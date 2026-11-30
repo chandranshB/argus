@@ -302,7 +302,7 @@
 {"company":"GMV","first_seen":"2026-11-25","id":"csod:gmv:4396","location":"Nigrán, Pontevedra, ES","posted":"2026-01-15","title":"Can't find the perfect fit?","url":"https://gmv.csod.com/ux/ats/careersite/6/home/requisition/4396?c=gmv"}
 {"company":"GMV","employment":"internship","first_seen":"2026-11-25","id":"csod:gmv:4398","location":"Nigrán, Pontevedra, ES","posted":"2026-01-15","title":"Looking for an internship?","url":"https://gmv.csod.com/ux/ats/careersite/6/home/requisition/4398?c=gmv"}
 {"company":"GMV","first_seen":"2026-11-25","id":"csod:gmv:4406","location":"Lisbon, Lisbon, PT; Tres Cantos, Madrid, ES","posted":"2026-04-17","title":"Technical Payload Leader"}
-{"company":"GMV","first_seen":"2026-11-25","id":"csod:gmv:4419","location":"Hospitalet de Llobregat, Barcelona, ES; Boecillo, Valladolid, ES; Tres Cantos, Madrid, ES","posted":"2026-09-28","title":"AI Innovation Leader"}
+{"company":"GMV","first_seen":"2026-11-25","id":"csod:gmv:4419","location":"Tres Cantos, Madrid, ES; Hospitalet de Llobregat, Barcelona, ES; Boecillo, Valladolid, ES","posted":"2026-09-28","title":"AI Innovation Leader"}
 {"company":"GMV","first_seen":"2026-11-25","id":"csod:gmv:4420","location":"Hospitalet de Llobregat, Barcelona, ES; Boecillo, Valladolid, ES; Tres Cantos, Madrid, ES","posted":"2026-04-15","title":"Software Architect and Data Manager"}
 {"company":"GMV","first_seen":"2026-11-25","id":"csod:gmv:4447","location":"Tres Cantos, Madrid, ES","posted":"2026-07-01","title":"DevSecOps Engineer (Security Infrastructure)"}
 {"company":"GMV","first_seen":"2026-11-25","id":"csod:gmv:4468","location":"Tres Cantos, Madrid, ES","posted":"2026-11-12","title":"Full Stack .NET Developer"}
@@ -409,9 +409,9 @@
 {"company":"GMV","first_seen":"2026-11-25","id":"csod:gmv:5090","location":"Bogotá, Bogotá, CO","posted":"2026-09-30","title":"AI Software Engineer"}
 {"company":"GMV","first_seen":"2026-11-25","id":"csod:gmv:5091","location":"United States, US","posted":"2026-09-25","title":"Senior Cloud Infrastructure Engineer"}
 {"company":"GMV","first_seen":"2026-11-25","id":"csod:gmv:5092","location":"Tres Cantos, Madrid, ES","posted":"2026-10-02","reposts":1,"title":"Embedded Software Engineer"}
-{"company":"GMV","first_seen":"2026-11-25","id":"csod:gmv:5094","location":"Tres Cantos, Madrid, ES","posted":"2026-11-16","title":"Pentesting engineer"}
-{"company":"GMV","first_seen":"2026-11-25","id":"csod:gmv:5096","location":"Tres Cantos, Madrid, ES","posted":"2026-11-19","title":"Red Team & Pentesting Engineer"}
-{"company":"GMV","first_seen":"2026-11-25","id":"csod:gmv:5098","location":"Tres Cantos, Madrid, ES","posted":"2026-11-16","title":"Pentesting Engineer Senior"}
+{"closed_at":"2026-11-30","company":"GMV","first_seen":"2026-11-25","id":"csod:gmv:5094","location":"Tres Cantos, Madrid, ES","posted":"2026-11-16","title":"Pentesting engineer"}
+{"closed_at":"2026-11-30","company":"GMV","first_seen":"2026-11-25","id":"csod:gmv:5096","location":"Tres Cantos, Madrid, ES","posted":"2026-11-19","title":"Red Team & Pentesting Engineer"}
+{"closed_at":"2026-11-30","company":"GMV","first_seen":"2026-11-25","id":"csod:gmv:5098","location":"Tres Cantos, Madrid, ES","posted":"2026-11-16","title":"Pentesting Engineer Senior"}
 {"company":"GMV","first_seen":"2026-11-25","id":"csod:gmv:5100","location":"Nigrán, Pontevedra, ES","posted":"2026-09-28","title":"Senior Space Technical Proposal Engineer"}
 {"company":"GMV","first_seen":"2026-11-25","id":"csod:gmv:5101","location":"Tres Cantos, Madrid, ES","posted":"2026-09-28","title":"DevOps Engineer for Satellite Control Centers"}
 {"company":"GMV","first_seen":"2026-11-25","id":"csod:gmv:5102","location":"Tres Cantos, Madrid, ES","posted":"2026-09-29","title":"Software Engineer for Satellite Control Centres"}

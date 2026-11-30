@@ -53,6 +53,7 @@
 {"company":"施耐德电气","first_seen":"2026-11-09","id":"moka:se/98712:0fdd9837-b882-4532-885a-2d45e4479bd1","posted":"2023-12-10","skills":["ifrs","customer_service","project_management","erp","sap","negotiation"],"team":"职能支持","title":"AP Manager","years":8}
 {"company":"施耐德电气","first_seen":"2026-11-24","id":"moka:se/98712:1031d8c7-4ed6-4daa-8f02-17a029343b10","location":"北京市","posted":"2026-11-23","skills":["autocad","python"],"team":"施耐德电气","title":"Project Assistant"}
 {"company":"施耐德电气","first_seen":"2026-11-09","id":"moka:se/98712:106bc810-a441-4651-b769-c4151f67cb9f","location":"上海市","posted":"2026-10-09","team":"施耐德电气","title":"HR Knowledge Management Program Leader"}
+{"company":"施耐德电气","first_seen":"2026-11-30","id":"moka:se/98712:10b371ad-9b8b-489c-bc1c-3d93591b8be1","location":"西安市","posted":"2026-11-30","reposts":3,"team":"施耐德电气","title":"Experienced Sales Engineer"}
 {"company":"施耐德电气","first_seen":"2026-11-09","id":"moka:se/98712:110d8017-3ea3-4830-90f0-34e50e411001","posted":"2023-12-10","team":"职能支持","title":"Microgrid Architect 微网架构师"}
 {"company":"施耐德电气","first_seen":"2026-11-09","id":"moka:se/98712:1186b118-4f05-4eb6-a60f-829851647e52","location":"南京市","posted":"2026-02-11","team":"销售/解决方案/售后服务","title":"项目执行工程师-母线槽"}
 {"company":"施耐德电气","first_seen":"2026-11-09","id":"moka:se/98712:1194282c-c7f8-4077-968b-8cd94b767e15","posted":"2026-08-27","team":"智能制造与供应链","title":"Experienced PCBA & Product Test Engineer"}
@@ -124,7 +125,7 @@
 {"company":"施耐德电气","first_seen":"2026-11-09","id":"moka:se/98712:268ca785-4cfb-4e89-a43b-7e2f462ad864","location":"翔安区","posted":"2026-10-21","team":"智能制造与供应链","title":"Assistant FQC Engineer"}
 {"closed_at":"2026-11-12","company":"施耐德电气","first_seen":"2026-11-09","id":"moka:se/98712:26abee83-c769-4e87-898f-c0ddce1c01cc","location":"浦东新区","posted":"2026-08-17","skills":["procurement","supply_chain","negotiation","project_management"],"team":"智能制造与供应链","title":"009JCW-Offer Procurement Leader","years":3}
 {"company":"施耐德电气","first_seen":"2026-11-09","id":"moka:se/98712:26c33fd9-8107-49e6-82df-f64a37bcc229","location":"翔安区","posted":"2026-10-21","team":"销售/解决方案/售后服务","title":"Electrical Design Engineer"}
-{"company":"施耐德电气","first_seen":"2026-11-09","id":"moka:se/98712:26d4a929-b3b0-4ebe-b191-38d3d6ad04a4","location":"浦东新区","posted":"2026-07-08","team":"产品研发创新中心","title":"变频器L3技术支持工程师"}
+{"closed_at":"2026-11-30","company":"施耐德电气","first_seen":"2026-11-09","id":"moka:se/98712:26d4a929-b3b0-4ebe-b191-38d3d6ad04a4","location":"浦东新区","posted":"2026-07-08","team":"产品研发创新中心","title":"变频器L3技术支持工程师"}
 {"company":"施耐德电气","first_seen":"2026-11-09","id":"moka:se/98712:27508f64-25d0-4d7b-95c7-7fc83ddc9127","location":"黄埔区","posted":"2026-10-10","team":"施耐德电气","title":"Experienced Logistics Method Engineer"}
 {"company":"施耐德电气","first_seen":"2026-11-24","id":"moka:se/98712:27cfd42e-027f-49e8-b697-cdb483e39bc5","location":"上海市","posted":"2026-11-23","skills":["supply_chain"],"team":"施耐德电气","title":"Supply Chain Planning Manager"}
 {"company":"施耐德电气","first_seen":"2026-11-17","id":"moka:se/98712:28775c9f-5c43-4667-8d36-62ed416b2750","location":"翔安区","posted":"2026-11-17","skills":["procurement","sap"],"team":"职能支持","title":"Plant Business Finance Specialist","years":3}
@@ -460,7 +461,7 @@
 {"closed_at":"2026-11-24","company":"施耐德电气","first_seen":"2026-11-09","id":"moka:se/98712:90d2497b-89dd-47ed-b765-1c402bc6b01f","location":"翔安区","posted":"2026-10-21","team":"智能制造与供应链","title":"Assistant FQC Engineer"}
 {"company":"施耐德电气","first_seen":"2026-11-09","id":"moka:se/98712:912d2130-638c-4891-a89c-de4a62731220","location":"新吴区","posted":"2026-05-28","team":"智能制造与供应链","title":"Lean Expert"}
 {"company":"施耐德电气","first_seen":"2026-11-09","id":"moka:se/98712:9141d366-25e9-4c0a-9504-1a4189e6568f","location":"上海市","posted":"2026-10-30","skills":["ml","llm","python","pytorch","tensorflow","docker","kubernetes"],"team":"智能制造与供应链","title":"AI Technical Leadar"}
-{"company":"施耐德电气","first_seen":"2026-11-23","id":"moka:se/98712:9279138b-a5be-408a-962c-20227750ebed","location":"浦东新区","posted":"2026-11-23","skills":["c#","postgres","ci/cd","sql","agile"],"team":"产品研发创新中心","title":"Back-End Developer – Engineering Tool"}
+{"company":"施耐德电气","first_seen":"2026-11-23","id":"moka:se/98712:9279138b-a5be-408a-962c-20227750ebed","location":"浦东新区","posted":"2026-11-30","skills":["c#","postgres","ci/cd","sql","agile"],"team":"产品研发创新中心","title":"Back-End Developer – Engineering Tool"}
 {"company":"施耐德电气","first_seen":"2026-11-09","id":"moka:se/98712:92b0a43d-c940-43c4-ac9f-a97dbc11d1de","location":"上海市","posted":"2026-07-16","team":"智能制造与供应链","title":"Senior Engineer I, Manufacturing Process Quality"}
 {"company":"施耐德电气","first_seen":"2026-11-09","id":"moka:se/98712:92e168f4-6d8e-42dd-b420-7bcef39a6b08","location":"翔安区","posted":"2026-09-04","team":"销售/解决方案/售后服务","title":"Electrical Design Engineer"}
 {"company":"施耐德电气","first_seen":"2026-11-09","id":"moka:se/98712:93242319-034b-4261-9ea9-35e67c78e422","location":"新吴区","posted":"2026-08-17","skills":["supply_chain"],"team":"采购/物流/计划","title":"Sr. Supply Chain Planner"}
@@ -529,7 +530,7 @@
 {"company":"施耐德电气","first_seen":"2026-11-09","id":"moka:se/98712:a9476f68-e60c-409b-ad6f-e05d620b07c4","posted":"2026-09-10","team":"施耐德电气","title":"Global Supplier Management"}
 {"company":"施耐德电气","first_seen":"2026-11-24","id":"moka:se/98712:a9ba8565-933e-473e-8b48-31ebf0eba41d","location":"北京市","posted":"2026-11-23","team":"施耐德电气","title":"AI Engineer"}
 {"closed_at":"2026-11-19","company":"施耐德电气","first_seen":"2026-11-09","id":"moka:se/98712:aab3e9ac-66fb-4d4a-b217-e6824dc8c15f","location":"滨江区","posted":"2026-09-30","team":"销售/解决方案/售后服务","title":"高级销售工程师"}
-{"company":"施耐德电气","first_seen":"2026-11-09","id":"moka:se/98712:ab248717-8f7b-49b4-820c-5da40336f2f8","posted":"2026-11-20","team":"施耐德电气","title":"销售工程师-宁波"}
+{"company":"施耐德电气","first_seen":"2026-11-09","id":"moka:se/98712:ab248717-8f7b-49b4-820c-5da40336f2f8","location":"江北区","posted":"2026-11-20","team":"销售/解决方案/售后服务","title":"Experienced Sales Engineer"}
 {"company":"施耐德电气","first_seen":"2026-11-09","id":"moka:se/98712:ab2ed5d7-da90-45e5-85e8-942c54b60ce2","location":"南山区","posted":"2025-08-12","team":"销售/解决方案/售后服务","title":"009I2C-Senior Sales Engineer"}
 {"company":"施耐德电气","first_seen":"2026-11-09","id":"moka:se/98712:ab408bf8-cb20-4956-abe4-5aeee32f024d","location":"相城区","posted":"2026-09-04","team":"销售/解决方案/售后服务","title":"Quality Engineer"}
 {"company":"施耐德电气","first_seen":"2026-11-09","id":"moka:se/98712:ab45e964-f21e-4eb9-bd91-bb94802a9678","location":"厦门市","posted":"2025-06-12","team":"智能制造与供应链","title":"厦门电气设计工程师"}
@@ -745,7 +746,7 @@
 {"company":"施耐德电气","first_seen":"2026-11-09","id":"moka:se/98712:f3a5b460-841d-48ae-8d0e-15c0eba30635","location":"普陀区","posted":"2026-07-23","team":"职能支持","title":"ACB市场实习生（上海长风）"}
 {"company":"施耐德电气","first_seen":"2026-11-09","id":"moka:se/98712:f3d36601-65ad-4818-8669-911a471e9f5b","location":"南山区","posted":"2026-04-02","skills":["project_management"],"team":"产品研发创新中心","title":"R&D Project Manager-Smart home","years":5}
 {"company":"施耐德电气","first_seen":"2026-11-09","id":"moka:se/98712:f3ed9a79-8b0c-407b-8bd7-e9996c0fadae","location":"上海市","posted":"2025-03-03","skills":["erp","ifrs"],"team":"职能支持","title":"Accounting Manager/Section Manager","years":8}
-{"company":"施耐德电气","first_seen":"2026-11-09","id":"moka:se/98712:f40eaf0b-88ba-4d6e-a0cb-c1ac4c8fa294","location":"南山区","posted":"2026-03-05","team":"产品研发创新中心","title":"项目硬件技术负责人-ODM项目"}
+{"company":"施耐德电气","first_seen":"2026-11-09","id":"moka:se/98712:f40eaf0b-88ba-4d6e-a0cb-c1ac4c8fa294","location":"南山区","posted":"2026-11-30","team":"产品研发创新中心","title":"项目硬件技术负责人-ODM项目"}
 {"company":"施耐德电气","first_seen":"2026-11-09","id":"moka:se/98712:f4753d73-f2ff-4255-ad9e-68ae6d5a6b02","location":"朝阳区","posted":"2024-04-15","team":"职能支持","title":"008VK3-Learning Solution Account Manager"}
 {"company":"施耐德电气","first_seen":"2026-11-09","id":"moka:se/98712:f47ac4b9-cfe4-48bd-aef5-8c3677958d34","posted":"2026-08-19","team":"施耐德电气","title":"Senior Associate, EMS Planning"}
 {"company":"施耐德电气","first_seen":"2026-11-09","id":"moka:se/98712:f4c06c86-d853-41b2-9a60-1255953bc522","location":"南山区","posted":"2026-06-23","skills":["project_management","pmp","agile","scrum","jira","git"],"team":"职能支持","title":"Project Quality Leader"}
@@ -755,6 +756,7 @@
 {"company":"施耐德电气","first_seen":"2026-11-26","id":"moka:se/98712:f5fa311b-c45f-4e8a-91ca-10c513da04d1","location":"上海市","posted":"2026-11-26","team":"销售/解决方案/售后服务","title":"OEM 定制化产品业务推广销售"}
 {"company":"施耐德电气","first_seen":"2026-11-09","id":"moka:se/98712:f69d0ae1-d175-45f3-be50-3a9dc2e5f87c","location":"苏州工业园区","posted":"2026-09-03","team":"销售/解决方案/售后服务","title":"Senior Sales Engineer"}
 {"company":"施耐德电气","first_seen":"2026-11-09","id":"moka:se/98712:f6d66372-3abb-437b-8338-31e3852301c6","location":"普陀区","posted":"2026-10-09","team":"销售/解决方案/售后服务","title":"销售工程师 - Energy Automation - 上海"}
+{"company":"施耐德电气","first_seen":"2026-11-30","id":"moka:se/98712:f703a04b-44c3-4bc3-b07c-1984f1c180e0","posted":"2026-11-30","team":"施耐德电气","title":"Engineer II / Senior Technician II, Manufacturing Process Quality"}
 {"company":"施耐德电气","first_seen":"2026-11-13","id":"moka:se/98712:f70ab7d0-4da4-4099-b051-5bea71263d8f","location":"西安市","posted":"2026-11-13","team":"智能制造与供应链","title":"Senior Process & MPH Engineer I"}
 {"company":"施耐德电气","first_seen":"2026-11-12","id":"moka:se/98712:f754ca78-fd6c-4de8-943b-d6eaee5b1d8d","location":"新吴区","posted":"2026-11-12","team":"产品研发创新中心","title":"电气工程师"}
 {"company":"施耐德电气","first_seen":"2026-11-09","id":"moka:se/98712:f7a3b387-8701-4e06-834b-c005dc262158","location":"南山区","posted":"2026-09-23","team":"施耐德电气","title":"Senior Engineer I, Supplier Quality Engineering"}
