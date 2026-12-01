@@ -37,7 +37,7 @@
 {"company":"Emanuel Medical Center","first_seen":"2026-10-09","id":"paycom:CA238BE253E335ECA168F5E2F7CEE6A2:64273","location":"Swainsboro, GA 30401","skills":["patient_care"],"title":"Mental Health Technician 12 (2434)"}
 {"company":"Emanuel Medical Center","employment":"full_time","first_seen":"2026-10-13","id":"paycom:CA238BE253E335ECA168F5E2F7CEE6A2:64613","location":"Swainsboro, GA 30401","title":"LPN 12 7P MED/SURG (2449)"}
 {"company":"Emanuel Medical Center","employment":"full_time","first_seen":"2026-10-13","id":"paycom:CA238BE253E335ECA168F5E2F7CEE6A2:64620","location":"Swainsboro, GA 30401","title":"RN 12 MED SURG 7P (2450)"}
-{"company":"Emanuel Medical Center","employment":"part_time","first_seen":"2026-10-15","id":"paycom:CA238BE253E335ECA168F5E2F7CEE6A2:65364","location":"Swainsboro, GA 30401","title":"MRI Technologist Part Time (2482)"}
+{"closed_at":"2026-12-01","company":"Emanuel Medical Center","employment":"part_time","first_seen":"2026-10-15","id":"paycom:CA238BE253E335ECA168F5E2F7CEE6A2:65364","location":"Swainsboro, GA 30401","title":"MRI Technologist Part Time (2482)"}
 {"company":"Emanuel Medical Center","employment":"full_time","first_seen":"2026-10-21","id":"paycom:CA238BE253E335ECA168F5E2F7CEE6A2:65966","location":"Swainsboro, GA 30401","title":"LPN Porter Medical  (2523)"}
 {"company":"Emanuel Medical Center","employment":"full_time","first_seen":"2026-10-21","id":"paycom:CA238BE253E335ECA168F5E2F7CEE6A2:66174","location":"Swainsboro, GA 30401","title":"Environmental Services I (2533)"}
 {"company":"Emanuel Medical Center","first_seen":"2026-10-24","id":"paycom:CA238BE253E335ECA168F5E2F7CEE6A2:66825","location":"Swainsboro, GA 30401","title":"Environmental Services I (2566)"}
@@ -57,3 +57,4 @@
 {"company":"Emanuel Medical Center","first_seen":"2026-11-25","id":"paycom:CA238BE253E335ECA168F5E2F7CEE6A2:71608","location":"Swainsboro, GA 30401","title":"Ultrasound Registered PRN (2771)"}
 {"company":"Emanuel Medical Center","employment":"full_time","first_seen":"2026-11-25","id":"paycom:CA238BE253E335ECA168F5E2F7CEE6A2:71825","location":"Swainsboro, GA 30401","title":"Medical Laboratory Technician 12 7P (2779)"}
 {"company":"Emanuel Medical Center","employment":"full_time","first_seen":"2026-11-25","id":"paycom:CA238BE253E335ECA168F5E2F7CEE6A2:71839","location":"Swainsboro, GA 30401","title":"Medical Technologist 12 7P (2780)"}
+{"company":"Emanuel Medical Center","first_seen":"2026-12-01","id":"paycom:CA238BE253E335ECA168F5E2F7CEE6A2:72352","location":"Swainsboro, GA 30401","skills":["phlebotomy"],"title":"Phlebotomist 12 (2793)"}

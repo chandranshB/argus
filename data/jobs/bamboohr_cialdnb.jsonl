@@ -12,7 +12,7 @@
 {"company":"CIAL Dun & Bradstreet","employment":"contract","first_seen":"2026-11-08","id":"bamboohr:cialdnb:713","remote":true,"skills":["python"],"team":"Data Science & Engineering","title":"Python Developer - IA"}
 {"company":"CIAL Dun & Bradstreet","employment":"full_time","first_seen":"2026-11-08","id":"bamboohr:cialdnb:714","location":"Lima, Lima","team":"Operations","title":"Project Manager QC"}
 {"company":"CIAL Dun & Bradstreet","employment":"full_time","first_seen":"2026-11-08","id":"bamboohr:cialdnb:721","location":"Lima, Lima","team":"Operations","title":"Analista SIG (Homologador)"}
-{"company":"CIAL Dun & Bradstreet","employment":"full_time","first_seen":"2026-11-14","id":"bamboohr:cialdnb:722","location":"Lima, Lima","team":"Operations","title":"Asistente SIG"}
+{"closed_at":"2026-12-01","company":"CIAL Dun & Bradstreet","employment":"full_time","first_seen":"2026-11-14","id":"bamboohr:cialdnb:722","location":"Lima, Lima","team":"Operations","title":"Asistente SIG"}
 {"company":"CIAL Dun & Bradstreet","employment":"full_time","first_seen":"2026-11-08","id":"bamboohr:cialdnb:725","location":"Mexico City, CDMX","team":"Operations","title":"Junior Business Analyst"}
 {"company":"CIAL Dun & Bradstreet","employment":"contract","first_seen":"2026-11-08","id":"bamboohr:cialdnb:728","remote":true,"team":"Data Science & Engineering","title":"Senior QA Engineer"}
 {"company":"CIAL Dun & Bradstreet","employment":"full_time","first_seen":"2026-11-08","id":"bamboohr:cialdnb:731","location":"Lima, Lima","team":"HR","title":"Project Coordinator"}
@@ -28,3 +28,4 @@
 {"company":"CIAL Dun & Bradstreet","employment":"internship","first_seen":"2026-11-08","id":"bamboohr:cialdnb:742","location":"São Paulo, Sao Paulo","team":"Operations","title":"Estagiário(a) de Operações – Automação"}
 {"company":"CIAL Dun & Bradstreet","first_seen":"2026-11-08","id":"bamboohr:cialdnb:743","location":"Mexico City, CDMX","team":"Product Marketing","title":"Product MKT Trainee"}
 {"company":"CIAL Dun & Bradstreet","first_seen":"2026-11-08","id":"bamboohr:cialdnb:744","location":"Mexico City, CDMX","team":"Sales","title":"Sales Trainee"}
+{"company":"CIAL Dun & Bradstreet","employment":"full_time","first_seen":"2026-12-01","id":"bamboohr:cialdnb:746","location":"CABA, Buenos Aires","team":"HR","title":"Inside Sales Conosur"}

@@ -55,7 +55,7 @@
 {"company":"OpenRoad Auto","first_seen":"2026-11-08","id":"bamboohr:orag:4992","location":"London, Ontario","team":"Service","title":"Apprentice Technician - Toyota Town"}
 {"company":"OpenRoad Auto","first_seen":"2026-11-08","id":"bamboohr:orag:4993","location":"Port Moody, British Columbia","team":"Sales","title":"Lot Associate- OpenRoad Lexus Port Moody"}
 {"company":"OpenRoad Auto","first_seen":"2026-11-08","id":"bamboohr:orag:4994","location":"Richmond, British Columbia","team":"Sales","title":"Product Advisor - OpenRoad Richmond Honda"}
-{"company":"OpenRoad Auto","first_seen":"2026-11-08","id":"bamboohr:orag:5000","location":"Richmond, British Columbia","team":"Information Technology","title":"Product Developer - OpenRoad Auto"}
+{"closed_at":"2026-12-01","company":"OpenRoad Auto","first_seen":"2026-11-08","id":"bamboohr:orag:5000","location":"Richmond, British Columbia","team":"Information Technology","title":"Product Developer - OpenRoad Auto"}
 {"company":"OpenRoad Auto","first_seen":"2026-11-08","id":"bamboohr:orag:5004","location":"Port Moody, British Columbia","team":"Parts","title":"Parts Advisor - OpenRoad Toyota Port Moody"}
 {"company":"OpenRoad Auto","first_seen":"2026-11-08","id":"bamboohr:orag:5005","location":"Richmond, British Columbia","team":"Human Resources","title":"Assistant HR Manager - Head Office"}
 {"company":"OpenRoad Auto","first_seen":"2026-11-08","id":"bamboohr:orag:5006","location":"Surrey, British Columbia","team":"Sales","title":"Sales Coordinator - OpenRoad Toyota Peace Arch"}
@@ -101,7 +101,7 @@
 {"company":"OpenRoad Auto","first_seen":"2026-11-08","id":"bamboohr:orag:5070","location":"Burnaby, British Columbia","team":"Sales","title":"Lot Associate - OpenRoad Audi Boundary"}
 {"company":"OpenRoad Auto","employment":"part_time","first_seen":"2026-11-08","id":"bamboohr:orag:5072","location":"Burnaby, British Columbia","team":"Sales","title":"Part-Time Lot Associate - OpenRoad Audi Boundary"}
 {"company":"OpenRoad Auto","first_seen":"2026-11-08","id":"bamboohr:orag:5074","location":"Port Moody, British Columbia","team":"Service","title":"Car Wash Associate OpenRoad Mazda Port Moody"}
-{"company":"OpenRoad Auto","first_seen":"2026-11-08","id":"bamboohr:orag:5075","location":"Port Moody, British Columbia","team":"Service","title":"Lot Associate OpenRoad Mazda Port Moody"}
+{"closed_at":"2026-12-01","company":"OpenRoad Auto","first_seen":"2026-11-08","id":"bamboohr:orag:5075","location":"Port Moody, British Columbia","team":"Service","title":"Lot Associate OpenRoad Mazda Port Moody"}
 {"closed_at":"2026-11-11","company":"OpenRoad Auto","first_seen":"2026-10-30","id":"bamboohr:orag:5076","location":"Brampton, Ontario","team":"Service","title":"Automotive Technician - OpenRoad Honda"}
 {"closed_at":"2026-11-08","company":"OpenRoad Auto","first_seen":"2026-10-30","id":"bamboohr:orag:5077","location":"Langley, British Columbia","team":"Sales","title":"Lot Associate - Porsche Centre Langley"}
 {"company":"OpenRoad Auto","first_seen":"2026-11-10","id":"bamboohr:orag:5078","location":"Surrey, British Columbia","team":"Service","title":"Service Advisor-OpenRoad Toyota Peace Arch"}

@@ -106,7 +106,7 @@
 {"company":"MMT Ambulance","first_seen":"2026-09-01","id":"paycom:C9BD38E12DCEDF11C25DA49AB5B3204B:520566","location":"Colorado Colorado Springs - Colorado Springs, CO 80907","title":"Operations Manager- Colorado Springs"}
 {"company":"MMT Ambulance","first_seen":"2026-09-01","id":"paycom:C9BD38E12DCEDF11C25DA49AB5B3204B:520595","location":"Ohio Clayton - Clayton, OH 45315","title":"Regional Manager - Clayton, Ohio"}
 {"company":"MMT Ambulance","first_seen":"2026-09-03","id":"paycom:C9BD38E12DCEDF11C25DA49AB5B3204B:521640","location":"Wisconsin Madison Perry - Madison, WI 53713","title":"EMT- Madison WI"}
-{"company":"MMT Ambulance","first_seen":"2026-09-03","id":"paycom:C9BD38E12DCEDF11C25DA49AB5B3204B:521671","location":"Florida Jacksonville - Jacksonville, FL 32216","title":"Nights Operations Supervisor - Jacksonville"}
+{"closed_at":"2026-12-01","company":"MMT Ambulance","first_seen":"2026-09-03","id":"paycom:C9BD38E12DCEDF11C25DA49AB5B3204B:521671","location":"Florida Jacksonville - Jacksonville, FL 32216","title":"Nights Operations Supervisor - Jacksonville"}
 {"closed_at":"2026-10-14","company":"MMT Ambulance","first_seen":"2026-09-03","id":"paycom:C9BD38E12DCEDF11C25DA49AB5B3204B:521692","location":"United States","posted":"2025-05-12","title":"Full-Time Paramedic (Nights) - Greenville"}
 {"closed_at":"2026-11-25","company":"MMT Ambulance","employment":"part_time","first_seen":"2026-09-03","id":"paycom:C9BD38E12DCEDF11C25DA49AB5B3204B:521701","location":"United States","posted":"2025-05-12","title":"Part-Time Paramedic - Greenville"}
 {"company":"MMT Ambulance","first_seen":"2026-09-04","id":"paycom:C9BD38E12DCEDF11C25DA49AB5B3204B:522278","location":"Georgia Valdosta - Valdosta, GA 31602","title":"EMT (Full Time) - Valdosta"}
@@ -221,3 +221,4 @@
 {"company":"MMT Ambulance","first_seen":"2026-11-25","id":"paycom:C9BD38E12DCEDF11C25DA49AB5B3204B:552526","location":"Nebraska Dispatch - Omaha, NE 68137","title":"Communication Specialist- Omaha"}
 {"company":"MMT Ambulance","first_seen":"2026-11-25","id":"paycom:C9BD38E12DCEDF11C25DA49AB5B3204B:553079","location":"Georgia Waycross - Waycross, GA 31501","reposts":1,"title":"EMT - Waycross, GA"}
 {"closed_at":"2026-11-28","company":"MMT Ambulance","first_seen":"2026-11-25","id":"paycom:C9BD38E12DCEDF11C25DA49AB5B3204B:553084","location":"Ohio North Ashland - Ashland, OH 44805","title":"Ambulance Driver - Ashland"}
+{"company":"MMT Ambulance","first_seen":"2026-12-01","id":"paycom:C9BD38E12DCEDF11C25DA49AB5B3204B:554387","location":"Nebraska Dispatch - Omaha, NE 68137","title":"Dispatch Supervisor- Omaha"}

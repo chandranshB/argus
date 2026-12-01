@@ -5,9 +5,8 @@
 {"company":"The Fortune Society","first_seen":"2026-10-01","id":"paycom:33B4B23E84A9B3F4CD16B8BC7604391F:256431","location":"Mandaela Community (South Bronx) - Bronx, NY 10456","title":"Community Engagement Coordinator"}
 {"company":"The Fortune Society","first_seen":"2026-10-01","id":"paycom:33B4B23E84A9B3F4CD16B8BC7604391F:267687","location":"Long Island City - Long Island City, NY 11101","title":"Accounting Manager"}
 {"company":"The Fortune Society","first_seen":"2026-10-01","id":"paycom:33B4B23E84A9B3F4CD16B8BC7604391F:269171","location":"Long Island City - Long Island City, NY 11101","title":"Peer Support Specialist"}
-{"company":"The Fortune Society","first_seen":"2026-10-01","id":"paycom:33B4B23E84A9B3F4CD16B8BC7604391F:269181","location":"Long Island City - Long Island City, NY 11101","title":"Substance Use Counselor DOC"}
+{"closed_at":"2026-12-01","company":"The Fortune Society","first_seen":"2026-10-01","id":"paycom:33B4B23E84A9B3F4CD16B8BC7604391F:269181","location":"Long Island City - Long Island City, NY 11101","title":"Substance Use Counselor DOC"}
 {"company":"The Fortune Society","first_seen":"2026-10-01","id":"paycom:33B4B23E84A9B3F4CD16B8BC7604391F:276444","location":"NY Correctional Facilities Rikers Island - East Elmhurst, NY 11370","title":"Social Worker Jail Based"}
-{"closed_at":"2026-09-01","company":"The Fortune Society","first_seen":"2026-05-24","id":"paycom:33B4B23E84A9B3F4CD16B8BC7604391F:276451","location":"United States","posted":"2023-04-12","title":"Facilitator/Discharge Planner"}
 {"closed_at":"2026-10-15","company":"The Fortune Society","first_seen":"2026-10-01","id":"paycom:33B4B23E84A9B3F4CD16B8BC7604391F:276463","location":"United States","posted":"2023-04-12","title":"Housing Specialist (Jail Based)"}
 {"company":"The Fortune Society","first_seen":"2026-10-01","id":"paycom:33B4B23E84A9B3F4CD16B8BC7604391F:307664","location":"Long Island City - Long Island City, NY 11101","title":"Licensed Clinical Social Worker"}
 {"company":"The Fortune Society","first_seen":"2026-10-01","id":"paycom:33B4B23E84A9B3F4CD16B8BC7604391F:319061","location":"Long Island City - Long Island City, NY 11101","pay":[57500,62500,"USD"],"title":"Case Manager, Pathway Home 5"}
@@ -107,9 +106,9 @@
 {"company":"The Fortune Society","first_seen":"2026-10-28","id":"paycom:33B4B23E84A9B3F4CD16B8BC7604391F:474606","location":"Castle Gardens (West Harlem) - New York, NY 10031","title":"Executive Assistant"}
 {"company":"The Fortune Society","first_seen":"2026-11-25","id":"paycom:33B4B23E84A9B3F4CD16B8BC7604391F:475199","location":"Brooklyn County Court - Brooklyn, NY 11201","title":"Care Manager II (1st Shift)"}
 {"company":"The Fortune Society","first_seen":"2026-11-25","id":"paycom:33B4B23E84A9B3F4CD16B8BC7604391F:475238","location":"Brooklyn County Court - Brooklyn, NY 11201","title":"Care Manager II (3rd Shift)"}
-{"closed_at":"2026-11-25","company":"The Fortune Society","first_seen":"2026-10-29","id":"paycom:33B4B23E84A9B3F4CD16B8BC7604391F:475248","location":"United States","posted":"2023-04-12","title":"Certified Peer Navigator (1st Shift)"}
-{"closed_at":"2026-11-25","company":"The Fortune Society","first_seen":"2026-10-29","id":"paycom:33B4B23E84A9B3F4CD16B8BC7604391F:475252","location":"United States","posted":"2023-04-12","title":"Certified Peer Navigator (2nd shift)"}
-{"closed_at":"2026-11-25","company":"The Fortune Society","first_seen":"2026-10-29","id":"paycom:33B4B23E84A9B3F4CD16B8BC7604391F:475256","location":"United States","posted":"2023-04-12","title":"Certified Peer Navigator (3rd Shift)"}
+{"company":"The Fortune Society","first_seen":"2026-10-29","id":"paycom:33B4B23E84A9B3F4CD16B8BC7604391F:475248","location":"Brooklyn County Court - Brooklyn, NY 11201","title":"Peer Navigator"}
+{"company":"The Fortune Society","first_seen":"2026-10-29","id":"paycom:33B4B23E84A9B3F4CD16B8BC7604391F:475252","location":"Brooklyn County Court - Brooklyn, NY 11201","title":"Peer Navigator"}
+{"company":"The Fortune Society","first_seen":"2026-10-29","id":"paycom:33B4B23E84A9B3F4CD16B8BC7604391F:475256","location":"Brooklyn County Court - Brooklyn, NY 11201","title":"Peer Navigator"}
 {"company":"The Fortune Society","first_seen":"2026-10-29","id":"paycom:33B4B23E84A9B3F4CD16B8BC7604391F:475316","location":"Castle Gardens (West Harlem) - New York, NY 10031","title":"Property Coordinator"}
 {"company":"The Fortune Society","first_seen":"2026-11-25","id":"paycom:33B4B23E84A9B3F4CD16B8BC7604391F:475448","location":"Long Island City - Long Island City, NY 11101","title":"Social Worker"}
 {"company":"The Fortune Society","first_seen":"2026-11-25","id":"paycom:33B4B23E84A9B3F4CD16B8BC7604391F:476648","location":"SRP 2 [Bronx] - Bronx, NY 10451","title":"Transformation Coach (Temp)"}
@@ -120,7 +119,7 @@
 {"company":"The Fortune Society","first_seen":"2026-11-25","id":"paycom:33B4B23E84A9B3F4CD16B8BC7604391F:478695","location":"Long Island City - Long Island City, NY 11101","title":"Outreach Worker"}
 {"company":"The Fortune Society","first_seen":"2026-11-25","id":"paycom:33B4B23E84A9B3F4CD16B8BC7604391F:480328","location":"SRP 2 [Bronx] - Bronx, NY 10451","reposts":1,"title":"Data Analyst"}
 {"company":"The Fortune Society","first_seen":"2026-11-25","id":"paycom:33B4B23E84A9B3F4CD16B8BC7604391F:480842","location":"SRP 2 [Bronx] - Bronx, NY 10451; Long Island City - Long Island City, NY 11101; Castle Gardens (West Harlem) - New York, NY 10031; Bronx Court - Bronx, NY 10451","title":"Outreach Worker"}
-{"company":"The Fortune Society","first_seen":"2026-11-25","id":"paycom:33B4B23E84A9B3F4CD16B8BC7604391F:481011","location":"Long Island City - Long Island City, NY 11101","title":"Employee and Labor Relations Specialist"}
+{"closed_at":"2026-12-01","company":"The Fortune Society","first_seen":"2026-11-25","id":"paycom:33B4B23E84A9B3F4CD16B8BC7604391F:481011","location":"Long Island City - Long Island City, NY 11101","title":"Employee and Labor Relations Specialist"}
 {"company":"The Fortune Society","first_seen":"2026-11-25","id":"paycom:33B4B23E84A9B3F4CD16B8BC7604391F:481727","location":"Freedom House - Hendrix  - Brooklyn, NY 11207-3611","title":"Case Manager"}
 {"company":"The Fortune Society","first_seen":"2026-11-25","id":"paycom:33B4B23E84A9B3F4CD16B8BC7604391F:482015","location":"Freedom House - Hendrix  - Brooklyn, NY 11207-3611","title":"Housing Specialist"}
 {"company":"The Fortune Society","first_seen":"2026-11-25","id":"paycom:33B4B23E84A9B3F4CD16B8BC7604391F:482471","location":"W. 97th Street (Upper West Side) - New York, NY 10025","title":"Case Manager"}
@@ -132,3 +131,4 @@
 {"company":"The Fortune Society","first_seen":"2026-11-25","id":"paycom:33B4B23E84A9B3F4CD16B8BC7604391F:483539","location":"Long Island City - Long Island City, NY 11101","title":"Director of ATI and Family Services"}
 {"company":"The Fortune Society","first_seen":"2026-11-25","id":"paycom:33B4B23E84A9B3F4CD16B8BC7604391F:484501","location":"NY Correctional Facilities Rikers Island - East Elmhurst, NY 11370","title":"Operations Supervisor"}
 {"company":"The Fortune Society","employment":"full_time","first_seen":"2026-11-30","id":"paycom:33B4B23E84A9B3F4CD16B8BC7604391F:484789","location":"Supervised Release Service Center (Bronx) - Bronx, NY 10451","reposts":1,"title":"Court Advocate - Night Shift"}
+{"company":"The Fortune Society","first_seen":"2026-12-01","id":"paycom:33B4B23E84A9B3F4CD16B8BC7604391F:484945","location":"Long Island City - Long Island City, NY 11101","title":"Employee and Labor Relations Specialist"}

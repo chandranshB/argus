@@ -23,9 +23,11 @@
 {"company":"McKenney's","first_seen":"2026-10-30","id":"jazzhr:mckenneys:I7lPt8OVv3","title":"Pipefitting Quality Foreman"}
 {"closed_at":"2026-11-24","company":"McKenney's","first_seen":"2026-10-30","id":"jazzhr:mckenneys:J7B61jEROk","title":"Financial Analyst - Atlanta"}
 {"closed_at":"2026-11-08","company":"McKenney's","employment":"internship","first_seen":"2026-10-30","id":"jazzhr:mckenneys:JURsHx78QG","title":"Spring 2027 Building Services Division Co-op"}
+{"company":"McKenney's","first_seen":"2026-12-01","id":"jazzhr:mckenneys:KFDI2pQvYh","title":"Assistant Project Manager"}
 {"closed_at":"2026-11-20","company":"McKenney's","first_seen":"2026-10-30","id":"jazzhr:mckenneys:LyFXzJKQRe","title":"Distribution Coordinator"}
 {"company":"McKenney's","first_seen":"2026-11-20","id":"jazzhr:mckenneys:MeaVar724s","title":"Senior Structural Engineer"}
 {"company":"McKenney's","first_seen":"2026-10-30","id":"jazzhr:mckenneys:PvEjitFKRZ","title":"HVAC Service Technician- Journeyman"}
+{"company":"McKenney's","first_seen":"2026-12-01","id":"jazzhr:mckenneys:PwqVypjbTU","reposts":2,"title":"Safety Manager"}
 {"closed_at":"2026-11-08","company":"McKenney's","first_seen":"2026-10-30","id":"jazzhr:mckenneys:QUjv02FlXz","title":"Sheet Metal Foreman"}
 {"closed_at":"2026-10-30","company":"McKenney's","first_seen":"2026-10-30","id":"jazzhr:mckenneys:Qk0O7iMFOZ","title":"Construction Support Manager"}
 {"company":"McKenney's","first_seen":"2026-10-30","id":"jazzhr:mckenneys:RFvBIjKzQJ","title":"Production Pipe Welder"}
@@ -39,7 +41,7 @@
 {"company":"McKenney's","first_seen":"2026-10-30","id":"jazzhr:mckenneys:WW0gcCCLO0","title":"Controls Configuration Technician I"}
 {"closed_at":"2026-11-16","company":"McKenney's","first_seen":"2026-10-30","id":"jazzhr:mckenneys:XItQFY1Q6q","title":"Billing Analyst"}
 {"company":"McKenney's","employment":"internship","first_seen":"2026-11-24","id":"jazzhr:mckenneys:Y8C8IWhZgm","title":"Summer 2027 Quality Intern"}
-{"company":"McKenney's","employment":"internship","first_seen":"2026-10-30","id":"jazzhr:mckenneys:c2oKO5hqfb","title":"Summer 2027 Preconstruction Co-op"}
+{"closed_at":"2026-12-01","company":"McKenney's","employment":"internship","first_seen":"2026-10-30","id":"jazzhr:mckenneys:c2oKO5hqfb","title":"Summer 2027 Preconstruction Co-op"}
 {"company":"McKenney's","first_seen":"2026-11-20","id":"jazzhr:mckenneys:cE1GYNDjGc","title":"Safety Manager"}
 {"closed_at":"2026-11-20","company":"McKenney's","first_seen":"2026-10-30","id":"jazzhr:mckenneys:cLoaY2ZKnD","title":"Project Safety Coordinator"}
 {"closed_at":"2026-11-08","company":"McKenney's","first_seen":"2026-10-30","id":"jazzhr:mckenneys:d0weWFg34T","title":"Administrative Assistant - Logistics"}
@@ -56,7 +58,7 @@
 {"closed_at":"2026-11-20","company":"McKenney's","first_seen":"2026-11-08","id":"jazzhr:mckenneys:jAbKIf2LGY","title":"Safety Manager"}
 {"company":"McKenney's","first_seen":"2026-10-30","id":"jazzhr:mckenneys:jdt3dRSJ4O","title":"Driver"}
 {"company":"McKenney's","first_seen":"2026-11-09","id":"jazzhr:mckenneys:mLOMIkjGI4","title":"Warranty Coordinator"}
-{"company":"McKenney's","employment":"internship","first_seen":"2026-11-14","id":"jazzhr:mckenneys:mz53sk6dqx","title":"Summer 2027 Commissioning Co-op"}
+{"closed_at":"2026-12-01","company":"McKenney's","employment":"internship","first_seen":"2026-11-14","id":"jazzhr:mckenneys:mz53sk6dqx","title":"Summer 2027 Commissioning Co-op"}
 {"company":"McKenney's","first_seen":"2026-10-30","id":"jazzhr:mckenneys:nRngkvcnxy","title":"Senior Construction Risk Analyst"}
 {"closed_at":"2026-11-12","company":"McKenney's","employment":"internship","first_seen":"2026-11-10","id":"jazzhr:mckenneys:ntWCHAitOZ","title":"Summer 2027 Engineering Co-op"}
 {"company":"McKenney's","first_seen":"2026-11-08","id":"jazzhr:mckenneys:ok5Ji1jaPl","skills":["revit"],"title":"Fabrication Detailer (Revit OR Stratus)"}
@@ -70,6 +72,6 @@
 {"company":"McKenney's","first_seen":"2026-11-08","id":"jazzhr:mckenneys:usD2JZSX9t","title":"Sheet Metal Foreman"}
 {"company":"McKenney's","first_seen":"2026-10-30","id":"jazzhr:mckenneys:v4QYE1Kkkh","skills":["procurement"],"title":"Senior Procurement Specialist- Mechanical"}
 {"company":"McKenney's","first_seen":"2026-10-30","id":"jazzhr:mckenneys:vDcQNwZefU","title":"Plumbing Service Technician"}
-{"company":"McKenney's","first_seen":"2026-11-12","id":"jazzhr:mckenneys:vjWjSHBexL","title":"Senior Business Technologist"}
+{"company":"McKenney's","first_seen":"2026-11-12","id":"jazzhr:mckenneys:vjWjSHBexL","skills":["salesforce"],"title":"Business Technologist - Salesforce"}
 {"company":"McKenney's","first_seen":"2026-10-30","id":"jazzhr:mckenneys:wkRbXqkrrc","title":"Facility Service Manager"}
 {"closed_at":"2026-11-08","company":"McKenney's","employment":"internship","first_seen":"2026-10-30","id":"jazzhr:mckenneys:z1dhsuS4cK","skills":["project_management"],"title":"Spring 2027 Automation & Controls Project Management Co-op"}

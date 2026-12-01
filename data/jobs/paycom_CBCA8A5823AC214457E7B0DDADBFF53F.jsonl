@@ -8,7 +8,7 @@
 {"company":"Electra Hospital District","first_seen":"2026-10-01","id":"paycom:CBCA8A5823AC214457E7B0DDADBFF53F:4666","location":"Electra Healthcare Center - Electra, TX 76360","title":"Certified Nursing Assistant - PT/PRN"}
 {"company":"Electra Hospital District","first_seen":"2026-10-01","id":"paycom:CBCA8A5823AC214457E7B0DDADBFF53F:4880","location":"Electra Healthcare Center - Electra, TX 76360","title":"Licensed Vocational Nurse - PT/PRN"}
 {"company":"Electra Hospital District","first_seen":"2026-10-01","id":"paycom:CBCA8A5823AC214457E7B0DDADBFF53F:52758","location":"Electra Healthcare Center - Electra, TX 76360","title":"Physical Therapy Assistant - PRN"}
-{"company":"Electra Hospital District","first_seen":"2026-10-01","id":"paycom:CBCA8A5823AC214457E7B0DDADBFF53F:57027","location":"Electra Healthcare Center - Electra, TX 76360","title":"Registered Nurse - PT/PRN"}
+{"closed_at":"2026-12-01","company":"Electra Hospital District","first_seen":"2026-10-01","id":"paycom:CBCA8A5823AC214457E7B0DDADBFF53F:57027","location":"Electra Healthcare Center - Electra, TX 76360","title":"Registered Nurse - PT/PRN"}
 {"company":"Electra Hospital District","first_seen":"2026-10-01","id":"paycom:CBCA8A5823AC214457E7B0DDADBFF53F:63727","location":"Electra Rehab & Fitness - Electra, TX 76360","title":"Occupational Therapist - PT"}
 {"company":"Electra Hospital District","first_seen":"2026-10-01","id":"paycom:CBCA8A5823AC214457E7B0DDADBFF53F:64072","location":"Electra Home Health - Electra, TX 76360","title":"Registered Nurse - PRN"}
 {"company":"Electra Hospital District","first_seen":"2026-10-01","id":"paycom:CBCA8A5823AC214457E7B0DDADBFF53F:6495","location":"Electra Memorial Hospital - Electra, TX 76360","title":"Speech Therapist - PT/PRN"}
@@ -51,3 +51,4 @@
 {"company":"Electra Hospital District","first_seen":"2026-11-25","id":"paycom:CBCA8A5823AC214457E7B0DDADBFF53F:98123","location":"Electra Memorial Hospital - Electra, TX 76360","title":"Radiology Tech - PT Weekend Days"}
 {"company":"Electra Hospital District","first_seen":"2026-11-25","id":"paycom:CBCA8A5823AC214457E7B0DDADBFF53F:98407","location":"Electra Memorial Hospital - Electra, TX 76360","title":"Advanced Emergency Medical Technician - PT/PRN"}
 {"company":"Electra Hospital District","first_seen":"2026-11-25","id":"paycom:CBCA8A5823AC214457E7B0DDADBFF53F:98436","location":"Electra Memorial Hospital - Electra, TX 76360","title":"Nurse Educator - FT"}
+{"company":"Electra Hospital District","first_seen":"2026-12-01","id":"paycom:CBCA8A5823AC214457E7B0DDADBFF53F:98733","location":"Electra Healthcare Center - Electra, TX 76360","reposts":1,"skills":["patient_care"],"title":"Housekeeper - FT"}

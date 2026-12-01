@@ -33,7 +33,7 @@
 {"closed_at":"2026-11-20","company":"Reily Foods Company","first_seen":"2026-10-26","id":"paycom:14F890E83F186F46D943A5F21A3441C1:223538","location":"United States","posted":"2024-01-12","title":"Coffee Shop Associate- PT"}
 {"company":"Reily Foods Company","employment":"full_time","first_seen":"2026-11-25","id":"paycom:14F890E83F186F46D943A5F21A3441C1:224287","location":"Malden Plant - Malden, MA 02148","title":"Plant Manager"}
 {"company":"Reily Foods Company","first_seen":"2026-11-25","id":"paycom:14F890E83F186F46D943A5F21A3441C1:224353","location":"Knoxville Plant - Knoxville, TN 37919","reposts":1,"title":"Quality Control Technician"}
-{"company":"Reily Foods Company","employment":"full_time","first_seen":"2026-11-25","id":"paycom:14F890E83F186F46D943A5F21A3441C1:224657","location":"Malden Plant - Malden, MA 02148","title":"Coffee Roaster (Processor I)"}
+{"closed_at":"2026-12-01","company":"Reily Foods Company","employment":"full_time","first_seen":"2026-11-25","id":"paycom:14F890E83F186F46D943A5F21A3441C1:224657","location":"Malden Plant - Malden, MA 02148","title":"Coffee Roaster (Processor I)"}
 {"company":"Reily Foods Company","first_seen":"2026-11-25","id":"paycom:14F890E83F186F46D943A5F21A3441C1:224679","location":"Knoxville Plant - Knoxville, TN 37919","skills":["forklift"],"title":"Distribution Center Forklift Operator"}
 {"company":"Reily Foods Company","employment":"full_time","first_seen":"2026-11-25","id":"paycom:14F890E83F186F46D943A5F21A3441C1:224724","location":"Elmwood Office RFC - New Orleans, LA 70123","title":"Database Architect"}
 {"company":"Reily Foods Company","first_seen":"2026-11-25","id":"paycom:14F890E83F186F46D943A5F21A3441C1:224952","location":"Knoxville Plant - Knoxville, TN 37919","title":"Shipping Coordinator"}
@@ -44,3 +44,7 @@
 {"company":"Reily Foods Company","employment":"full_time","first_seen":"2026-11-25","id":"paycom:14F890E83F186F46D943A5F21A3441C1:226018","location":"Elmwood Office RFC - New Orleans, LA 70123; Knoxville Plant - Knoxville, TN 37919; Malden Plant - Malden, MA 02148","reposts":1,"title":"Director, Purchasing"}
 {"company":"Reily Foods Company","first_seen":"2026-11-25","id":"paycom:14F890E83F186F46D943A5F21A3441C1:226101","location":"Knoxville Plant - Knoxville, TN 37919","skills":["forklift"],"title":"Material Handler I- 3rd Shift"}
 {"company":"Reily Foods Company","first_seen":"2026-11-25","id":"paycom:14F890E83F186F46D943A5F21A3441C1:226464","location":"Knoxville Plant - Knoxville, TN 37919","skills":["forklift"],"title":"Material Handler I DC"}
+{"company":"Reily Foods Company","first_seen":"2026-12-01","id":"paycom:14F890E83F186F46D943A5F21A3441C1:227209","location":"Knoxville Plant - Knoxville, TN 37919","title":"Coffee Line Operator"}
+{"company":"Reily Foods Company","first_seen":"2026-12-01","id":"paycom:14F890E83F186F46D943A5F21A3441C1:227230","location":"Knoxville Plant - Knoxville, TN 37919","title":"3rd Shift Line Operator"}
+{"company":"Reily Foods Company","first_seen":"2026-12-01","id":"paycom:14F890E83F186F46D943A5F21A3441C1:227269","location":"Knoxville Plant - Knoxville, TN 37919","title":"Gourmet Laborer"}
+{"company":"Reily Foods Company","first_seen":"2026-12-01","id":"paycom:14F890E83F186F46D943A5F21A3441C1:227281","location":"Malden Plant - Malden, MA 02148","skills":["customer_service"],"title":"Customer Service Representative"}

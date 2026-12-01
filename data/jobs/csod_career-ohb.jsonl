@@ -363,7 +363,7 @@
 {"company":"OHB","first_seen":"2026-11-25","id":"csod:career-ohb:7731","location":"Bremen, Bremen, DE","title":"Projektleiter:in für Raumfahrtsystemstudien zur militärischen Aufklärung (m,w,d)"}
 {"company":"OHB","first_seen":"2026-11-25","id":"csod:career-ohb:7733","location":"Bremen, Bremen, DE","title":"Systems Engineer Satellite Operations (m/f/d)"}
 {"company":"OHB","first_seen":"2026-11-25","id":"csod:career-ohb:7747","location":"Bremen, Bremen, DE","title":"Teamleiter:in Raumfahrtbetrieb (m/w/d)"}
-{"company":"OHB","employment":"internship","first_seen":"2026-11-25","id":"csod:career-ohb:7817","location":"Bremen, Bremen, DE","title":"Werkstudent:in (m/w/d) im IT-Support"}
+{"closed_at":"2026-12-01","company":"OHB","employment":"internship","first_seen":"2026-11-25","id":"csod:career-ohb:7817","location":"Bremen, Bremen, DE","title":"Werkstudent:in (m/w/d) im IT-Support"}
 {"company":"OHB","first_seen":"2026-11-25","id":"csod:career-ohb:7822","location":"Bremen, Bremen, DE","title":"AIT-Manager (m/w/d)"}
 {"company":"OHB","first_seen":"2026-11-25","id":"csod:career-ohb:7824","location":"Bremen, Bremen, DE","title":"E-AIT Teamleiter Leads & Seniors (m/w/d)"}
 {"company":"OHB","first_seen":"2026-11-25","id":"csod:career-ohb:7834","location":"Ottobrunn, Bayern, DE","title":"(Senior) Betriebsingenieur:in Satellitenbetrieb (m/w/d)"}
@@ -409,7 +409,7 @@
 {"company":"OHB","first_seen":"2026-11-25","id":"csod:career-ohb:8429","location":"Bremen, Bremen, DE","title":"AOCS & GNC Engineer Hardware & Testing (m/f/d)"}
 {"company":"OHB","first_seen":"2026-11-25","id":"csod:career-ohb:8447","location":"Bremen, Bremen, DE","reposts":1,"title":"System Engineer Space System Studies (m/f/d)"}
 {"company":"OHB","first_seen":"2026-11-25","id":"csod:career-ohb:8472","location":"Bremen, Bremen, DE","title":"Project Chief Engineer (m/w/d)"}
-{"company":"OHB","first_seen":"2026-11-25","id":"csod:career-ohb:8474","location":"Augsburg, Bayern, DE","title":"Leiter*in NC-Programmierung (m/w/d)"}
+{"closed_at":"2026-12-01","company":"OHB","first_seen":"2026-11-25","id":"csod:career-ohb:8474","location":"Augsburg, Bayern, DE","title":"Leiter*in NC-Programmierung (m/w/d)"}
 {"company":"OHB","first_seen":"2026-11-25","id":"csod:career-ohb:8478","location":"Bremen, Bremen, DE","title":"Subsystems Engineer (m/f/d) – Electrical Power Systems"}
 {"company":"OHB","first_seen":"2026-11-25","id":"csod:career-ohb:8486","location":"Augsburg, Bayern, DE","title":"Leiter*in Ground & Launch Operations (m/w/d)"}
 {"closed_at":"2026-11-27","company":"OHB","first_seen":"2026-11-25","id":"csod:career-ohb:8510","location":"Bremen, Bremen, DE; Weßling bei München, Bayern, DE","title":"Business Development Manager:in (m/w/d) - Earth Observation"}
@@ -436,7 +436,7 @@
 {"company":"OHB","employment":"internship","first_seen":"2026-11-25","id":"csod:career-ohb:8635","location":"Mainz, Rheinland-Pfalz, DE","title":"Werkstudent:in (m/w/d) Engineering Initiativ"}
 {"closed_at":"2026-11-27","company":"OHB","first_seen":"2026-11-25","id":"csod:career-ohb:8640","location":"Bremen, Bremen, DE; Weßling bei München, Bayern, DE","title":"Systems Engineer (m/f/d) - Navigation"}
 {"company":"OHB","employment":"internship","first_seen":"2026-11-25","id":"csod:career-ohb:8643","location":"Mainz, Rheinland-Pfalz, DE","title":"Praktikant:in (initiativ) (m/w/d)"}
-{"company":"OHB","first_seen":"2026-11-25","id":"csod:career-ohb:8654","location":"Weßling bei München, Bayern, DE","title":"IT System Specialist (m/w/d)"}
+{"closed_at":"2026-12-01","company":"OHB","first_seen":"2026-11-25","id":"csod:career-ohb:8654","location":"Weßling bei München, Bayern, DE","title":"IT System Specialist (m/w/d)"}
 {"company":"OHB","first_seen":"2026-11-25","id":"csod:career-ohb:8659","location":"Bremen, Bremen, DE","title":"Propulsion Test Engineer (m/w/d)"}
 {"company":"OHB","first_seen":"2026-11-25","id":"csod:career-ohb:8661","location":"Bremen, Bremen, DE","title":"Thermal Engineer (m/f/d)"}
 {"company":"OHB","first_seen":"2026-11-25","id":"csod:career-ohb:8666","location":"Augsburg, Bayern, DE","skills":["sap"],"title":"Business Engineer SAP FI/CO (m/w/d)"}
@@ -522,11 +522,12 @@
 {"company":"OHB","first_seen":"2026-11-25","id":"csod:career-ohb:8908","location":"Bremen, Bremen, DE","title":"Konfigurationsmanager:in (m/w/d)"}
 {"closed_at":"2026-11-25","company":"OHB","employment":"internship","first_seen":"2026-11-25","id":"csod:career-ohb:8910","location":"Bremen, Bremen, DE","title":"Studentischer Mitarbeiter / Praktikant  - Information Security (m/w/d)"}
 {"company":"OHB","first_seen":"2026-11-25","id":"csod:career-ohb:8915","location":"Bremen, Bremen, DE","reposts":1,"title":"Pentester / Security Engineer (m/w/d)"}
-{"company":"OHB","first_seen":"2026-11-25","id":"csod:career-ohb:8922","location":"Augsburg, Bayern, DE","title":"Leiter*in CFK Fertigung IPA (m/w/d)"}
+{"closed_at":"2026-12-01","company":"OHB","first_seen":"2026-11-25","id":"csod:career-ohb:8922","location":"Augsburg, Bayern, DE","title":"Leiter*in CFK Fertigung IPA (m/w/d)"}
 {"company":"OHB","first_seen":"2026-11-25","id":"csod:career-ohb:8923","location":"Bremen, Bremen, DE","title":"PMO Manager (m/f/d)"}
 {"company":"OHB","first_seen":"2026-11-25","id":"csod:career-ohb:8928","location":"Bremen, Bremen, DE","title":"Structural Engineer (m/f/d)"}
 {"company":"OHB","first_seen":"2026-11-25","id":"csod:career-ohb:8931","location":"Augsburg, Bayern, DE","title":"Junior Anlagenbediener*in AFP (m/w/d)"}
 {"company":"OHB","employment":"internship","first_seen":"2026-11-25","id":"csod:career-ohb:8932","location":"Augsburg, Bayern, DE","title":"Werkstudent*in Qualitätssicherung (m/w/d)"}
+{"company":"OHB","first_seen":"2026-12-01","id":"csod:career-ohb:8933","location":"Augsburg, Bayern, DE","title":"Finance Excellence Manager*in (m/w/d)"}
 {"company":"OHB","first_seen":"2026-11-25","id":"csod:career-ohb:8935","location":"Weßling bei München, Bayern, DE","title":"Manager:in Produktsicherung (m/w/d)"}
 {"company":"OHB","first_seen":"2026-11-25","id":"csod:career-ohb:8937","location":"Augsburg, Bayern, DE","title":"Qualitätssicherer*in - Leichtbau (m/w/d)"}
 {"company":"OHB","first_seen":"2026-11-25","id":"csod:career-ohb:8938","location":"Weßling bei München, Bayern, DE","title":"Electro-Functional Systems Engineer Instrument (m/f/d)"}
@@ -536,9 +537,9 @@
 {"company":"OHB","first_seen":"2026-11-25","id":"csod:career-ohb:8945","location":"Bremen, Bremen, DE","title":"Projektleiter:in Claimmanagement (m/w/d)"}
 {"company":"OHB","first_seen":"2026-11-25","id":"csod:career-ohb:8946","location":"Bremen, Bremen, DE","title":"Teilprojektleiter:in Betrieb & Erstbefähigung (m/w/d)"}
 {"company":"OHB","first_seen":"2026-11-25","id":"csod:career-ohb:8948","location":"Bremen, Bremen, DE","title":"Prüftechniker*in / ZfP-Prüfer*in UT2 (m/w/d)"}
-{"company":"OHB","first_seen":"2026-11-25","id":"csod:career-ohb:8958","location":"Bremen, Bremen, DE","title":"Teilprojektleiter:in Netzwerksegment (m/w/d)"}
+{"closed_at":"2026-12-01","company":"OHB","first_seen":"2026-11-25","id":"csod:career-ohb:8958","location":"Bremen, Bremen, DE","title":"Teilprojektleiter:in Netzwerksegment (m/w/d)"}
 {"closed_at":"2026-11-26","company":"OHB","first_seen":"2026-11-25","id":"csod:career-ohb:8959","location":"Bremen, Bremen, DE","title":"Teilprojektleiter:in Raumsegment Plattform (m/w/d)"}
-{"company":"OHB","first_seen":"2026-11-25","id":"csod:career-ohb:8962","location":"Bremen, Bremen, DE","title":"Teilprojektleiter:in Raumsegment Nutzlast (m/w/d)"}
+{"closed_at":"2026-12-01","company":"OHB","first_seen":"2026-11-25","id":"csod:career-ohb:8962","location":"Bremen, Bremen, DE","title":"Teilprojektleiter:in Raumsegment Nutzlast (m/w/d)"}
 {"company":"OHB","first_seen":"2026-11-25","id":"csod:career-ohb:8963","location":"Bremen, Bremen, DE","title":"Projektleiter:in Startsegment und Frequenzkoordination (m/w/d)"}
 {"company":"OHB","first_seen":"2026-11-25","id":"csod:career-ohb:8965","location":"Bremen, Bremen, DE","title":"Dokumentationsmanager:in (m/w/d)"}
 {"company":"OHB","first_seen":"2026-11-25","id":"csod:career-ohb:8966","location":"Bremen, Bremen, DE","title":"Safety Manager:in (m/w/d)"}
@@ -547,7 +548,7 @@
 {"company":"OHB","first_seen":"2026-11-25","id":"csod:career-ohb:8973","location":"Bremen, Bremen, DE","title":"Cyber Internal Auditor (m/w/d)"}
 {"company":"OHB","first_seen":"2026-11-25","id":"csod:career-ohb:8978","location":"Bremen, Bremen, DE","reposts":1,"title":"Software Test Engineer (m/f/d)"}
 {"company":"OHB","first_seen":"2026-11-25","id":"csod:career-ohb:8983","location":"Weßling bei München, Bayern, DE","title":"Key Account Manager (m/w/d)"}
-{"company":"OHB","first_seen":"2026-11-25","id":"csod:career-ohb:8985","location":"Augsburg, Bayern, DE","title":"Leiter*in Fertigungsplanung (m/w/d)"}
+{"closed_at":"2026-12-01","company":"OHB","first_seen":"2026-11-25","id":"csod:career-ohb:8985","location":"Augsburg, Bayern, DE","title":"Leiter*in Fertigungsplanung (m/w/d)"}
 {"company":"OHB","first_seen":"2026-11-25","id":"csod:career-ohb:8988","location":"Bremen, Bremen, DE","title":"Schülerpraktikant:in (m/w/d) Satelliten- und Raumfahrttechnik"}
 {"company":"OHB","first_seen":"2026-11-25","id":"csod:career-ohb:8989","location":"Bremen, Bremen, DE","title":"Mechaniker:in für die Satellitenintegration (m/w/d)"}
 {"company":"OHB","first_seen":"2026-11-25","id":"csod:career-ohb:8990","location":"Bremen, Bremen, DE","title":"Senior AIT Ingenieur:in (m/w/d)"}
@@ -590,4 +591,6 @@
 {"company":"OHB","first_seen":"2026-11-25","id":"csod:career-ohb:9080","location":"Bremen, Bremen, DE","title":"Systemingenieur:in Raumfahrtsystemstudien (m/w/d)"}
 {"company":"OHB","first_seen":"2026-11-25","id":"csod:career-ohb:9081","location":"Weßling bei München, Bayern, DE","title":"Proposal Coordinator (m/f/d)"}
 {"company":"OHB","first_seen":"2026-11-25","id":"csod:career-ohb:9082","location":"Bremen, Bremen, DE","title":"Teilprojektleitung (m/w/d)"}
+{"company":"OHB","first_seen":"2026-12-01","id":"csod:career-ohb:9096","location":"Weßling bei München, Bayern, DE","title":"Systemingenieur:in Instrumente (m/w/d)"}
 {"company":"OHB","first_seen":"2026-11-27","id":"csod:career-ohb:9101","location":"Bremen, Bremen, DE","title":"Unterauftragnehmer Manager:in (m/w/d)"}
+{"company":"OHB","first_seen":"2026-12-01","id":"csod:career-ohb:9108","location":"Bremen, Bremen, DE","title":"Head of Finance (m/w/d)"}

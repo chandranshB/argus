@@ -1,12 +1,10 @@
 {"closed_at":"2026-10-14","company":"Gateway Fiber","first_seen":"2026-10-01","id":"paycom:7601D99A5D7D97C9CDE9587D3C230F6D:199101","location":"United States","posted":"2025-04-28","title":"Field Marketing Specialist"}
-{"closed_at":"2026-09-01","company":"Gateway Fiber","first_seen":"2026-05-24","id":"paycom:7601D99A5D7D97C9CDE9587D3C230F6D:202654","location":"United States","posted":"2025-04-28","title":"Regional Marketing Coordinator"}
 {"closed_at":"2026-11-08","company":"Gateway Fiber","first_seen":"2026-10-01","id":"paycom:7601D99A5D7D97C9CDE9587D3C230F6D:204406","location":"United States","posted":"2025-04-28","title":"Construction Coordinator"}
 {"closed_at":"2026-11-08","company":"Gateway Fiber","first_seen":"2026-10-01","id":"paycom:7601D99A5D7D97C9CDE9587D3C230F6D:204413","location":"United States","posted":"2025-04-28","title":"Project Manager (Construction) - Western Massachusetts"}
 {"closed_at":"2026-10-14","company":"Gateway Fiber","first_seen":"2026-10-01","id":"paycom:7601D99A5D7D97C9CDE9587D3C230F6D:209176","location":"United States","posted":"2025-04-28","title":"MDU Sales Account Executive"}
-{"closed_at":"2026-09-01","company":"Gateway Fiber","first_seen":"2026-07-10","id":"paycom:7601D99A5D7D97C9CDE9587D3C230F6D:211169","location":"United States","posted":"2025-04-28","title":"Construction Support Specialist"}
 {"closed_at":"2026-10-13","company":"Gateway Fiber","first_seen":"2026-10-01","id":"paycom:7601D99A5D7D97C9CDE9587D3C230F6D:212467","location":"United States","posted":"2025-04-28","remote":true,"title":"Enterprise Data Administrator"}
 {"closed_at":"2026-11-08","company":"Gateway Fiber","first_seen":"2026-10-04","id":"paycom:7601D99A5D7D97C9CDE9587D3C230F6D:212691","location":"United States","posted":"2025-04-28","title":"TSR II"}
-{"company":"Gateway Fiber","first_seen":"2026-10-01","id":"paycom:7601D99A5D7D97C9CDE9587D3C230F6D:212802","location":"Greater St. Louis - O Fallon, MO 63368; Minnesota Location - Fridley, MN 55432","title":"Director of Performance Marketing & Customer Growth"}
+{"company":"Gateway Fiber","first_seen":"2026-10-01","id":"paycom:7601D99A5D7D97C9CDE9587D3C230F6D:212802","location":"Greater St. Louis - O Fallon, MO 63368; Minnesota Location - Fridley, MN 55432","remote":true,"title":"Director of Performance Marketing & Customer Growth"}
 {"company":"Gateway Fiber","first_seen":"2026-07-22","id":"paycom:7601D99A5D7D97C9CDE9587D3C230F6D:213102","location":"Greater St. Louis - O Fallon, MO 63368","title":"Workforce Management Coordinator"}
 {"closed_at":"2026-11-08","company":"Gateway Fiber","first_seen":"2026-10-08","id":"paycom:7601D99A5D7D97C9CDE9587D3C230F6D:216117","location":"United States","posted":"2025-04-28","title":"Inside Sales Representative"}
 {"closed_at":"2026-11-08","company":"Gateway Fiber","first_seen":"2026-10-25","id":"paycom:7601D99A5D7D97C9CDE9587D3C230F6D:222306","location":"United States","posted":"2025-04-28","title":"Customer Retention Lead"}
@@ -25,7 +23,7 @@
 {"company":"Gateway Fiber","first_seen":"2026-11-25","id":"paycom:7601D99A5D7D97C9CDE9587D3C230F6D:231041","location":"Massachusetts Location - Chicopee, MA 01022","title":"Fiber Optic Installation Technician"}
 {"company":"Gateway Fiber","first_seen":"2026-11-25","id":"paycom:7601D99A5D7D97C9CDE9587D3C230F6D:233749","location":"Greater St. Louis - O Fallon, MO 63368","title":"Construction Administrator"}
 {"company":"Gateway Fiber","first_seen":"2026-11-25","id":"paycom:7601D99A5D7D97C9CDE9587D3C230F6D:233758","location":"Greater St. Louis - O Fallon, MO 63368","title":"Fiber Optic Installation Technician"}
-{"company":"Gateway Fiber","first_seen":"2026-11-25","id":"paycom:7601D99A5D7D97C9CDE9587D3C230F6D:233971","location":"Fargo, ND - Fargo, ND 58047","title":"Direct Sales Representative"}
+{"closed_at":"2026-12-01","company":"Gateway Fiber","first_seen":"2026-11-25","id":"paycom:7601D99A5D7D97C9CDE9587D3C230F6D:233971","location":"Fargo, ND - Fargo, ND 58047","title":"Direct Sales Representative"}
 {"company":"Gateway Fiber","first_seen":"2026-11-25","id":"paycom:7601D99A5D7D97C9CDE9587D3C230F6D:233978","location":"Minnesota Location - Fridley, MN 55432","title":"Direct Sales Representative"}
 {"company":"Gateway Fiber","first_seen":"2026-11-25","id":"paycom:7601D99A5D7D97C9CDE9587D3C230F6D:234397","location":"Greater St. Louis - O Fallon, MO 63368","title":"Customer Retention Representative"}
 {"company":"Gateway Fiber","first_seen":"2026-11-25","id":"paycom:7601D99A5D7D97C9CDE9587D3C230F6D:234410","location":"Greater St. Louis - O Fallon, MO 63368","title":"Project Manager, Commercial, MDU (Multi-Dwelling Units) and Complex Builds"}
@@ -34,3 +32,5 @@
 {"company":"Gateway Fiber","first_seen":"2026-11-25","id":"paycom:7601D99A5D7D97C9CDE9587D3C230F6D:234687","location":"Greater St. Louis - O Fallon, MO 63368","title":"Engineering Project Lead"}
 {"company":"Gateway Fiber","employment":"full_time","first_seen":"2026-11-25","id":"paycom:7601D99A5D7D97C9CDE9587D3C230F6D:234694","location":"Remote MI - N/A, MI 00000","remote":true,"title":"Field Engineer"}
 {"company":"Gateway Fiber","first_seen":"2026-11-25","id":"paycom:7601D99A5D7D97C9CDE9587D3C230F6D:234701","location":"Detroit, MI - Detroit, MI 48127","reposts":1,"title":"Lead Field Technician"}
+{"company":"Gateway Fiber","first_seen":"2026-12-01","id":"paycom:7601D99A5D7D97C9CDE9587D3C230F6D:235476","remote":true,"title":"Manager of Construction"}
+{"company":"Gateway Fiber","first_seen":"2026-12-01","id":"paycom:7601D99A5D7D97C9CDE9587D3C230F6D:235535","location":"Minnesota Location - Fridley, MN 55432","title":"Project Manager (Construction)"}

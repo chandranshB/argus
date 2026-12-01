@@ -1,4 +1,4 @@
-{"company":"ÖBB","first_seen":"2026-11-25","id":"csod:oebb:20308","location":"AT","title":"Initiativbewerbung"}
+{"closed_at":"2026-12-01","company":"ÖBB","first_seen":"2026-11-25","id":"csod:oebb:20308","location":"AT","title":"Initiativbewerbung"}
 {"company":"ÖBB","first_seen":"2026-11-25","id":"csod:oebb:20316","location":"AT","title":"ÖBB Job Shop - Bewerbung vor Ort"}
 {"company":"ÖBB","first_seen":"2026-11-25","id":"csod:oebb:20404","location":"Wien-Favoriten, Wien, AT","title":"Fallweise Aushilfe (m/w/x) Geringfügig  Service und Küche für interne Veranstaltungen in Wien"}
 {"company":"ÖBB","first_seen":"2026-11-25","id":"csod:oebb:23513","location":"Bad Hofgastein, Salzburg, AT; Zell am See, Salzburg, AT","title":"Skibuslenker:innen Wintersaison 2026/27 - Salzburg"}
@@ -22,7 +22,7 @@
 {"company":"ÖBB","first_seen":"2026-11-25","id":"csod:oebb:23581","location":"Wolfurt, Vorarlberg, AT","title":"KFZ-Techniker:in - Vorarlberg"}
 {"company":"ÖBB","first_seen":"2026-11-25","id":"csod:oebb:23593","location":"Wels, Oberösterreich, AT; Linz, Oberösterreich, AT; Oberösterreich, AT; Passau, Bayern, DE","title":"Zugvorbereiter:in Quereinstieg, Oberösterreich (Voll- und Teilzeit)"}
 {"company":"ÖBB","first_seen":"2026-11-26","id":"csod:oebb:23595","location":"Mürzzuschlag, Steiermark, AT; Leoben, Steiermark, AT; Kapfenberg, Steiermark, AT; Selzthal, Steiermark, AT; Bruck an der Mur, Steiermark, AT; Graz, Steiermark, AT; Knittelfeld, Steiermark, AT","title":"Lokführer:in Quereinstieg, Steiermark"}
-{"company":"ÖBB","first_seen":"2026-11-25","id":"csod:oebb:23597","location":"Burgenland, AT; Wien, AT; Niederösterreich, AT","title":"Lokführer:in Quereinstieg, Wien"}
+{"closed_at":"2026-12-01","company":"ÖBB","first_seen":"2026-11-25","id":"csod:oebb:23597","location":"Burgenland, AT; Wien, AT; Niederösterreich, AT","title":"Lokführer:in Quereinstieg, Wien"}
 {"company":"ÖBB","first_seen":"2026-11-25","id":"csod:oebb:23600","location":"Linz, Oberösterreich, AT","title":"Mitarbeiter:in im Zugbegleitdienst Quereinstieg, Oberösterreich (Voll- und Teilzeit)"}
 {"company":"ÖBB","first_seen":"2026-11-25","id":"csod:oebb:23601","location":"Salzburg, Salzburg, AT; Saalfelden am Steinernen Meer, Salzburg, AT","title":"Mitarbeiter:in im Zugbegleitdienst Quereinstieg, Salzburg (Voll- und Teilzeit)"}
 {"company":"ÖBB","first_seen":"2026-11-25","id":"csod:oebb:23616","location":"Zell am See, Salzburg, AT","title":"Buslenker:in (Einstieg mit C-Schein möglich), Zell am See (Voll-und Teilzeit)"}
@@ -94,19 +94,22 @@
 {"company":"ÖBB","first_seen":"2026-11-25","id":"csod:oebb:25574","location":"Innsbruck, Tirol, AT; Wörgl, Tirol, AT","title":"Fahrzeugvorbereiter:in Quereinstieg, Innsbruck und Wörgl"}
 {"closed_at":"2026-11-25","company":"ÖBB","first_seen":"2026-11-25","id":"csod:oebb:25576","location":"Wien-Leopoldstadt, Wien, AT","skills":["sap"],"title":"SAP Spezialist:in HCM"}
 {"company":"ÖBB","first_seen":"2026-11-25","id":"csod:oebb:25637","location":"AT","title":"Ausgebildete:r Lokführer:in mit Erfahrung"}
+{"company":"ÖBB","first_seen":"2026-12-01","id":"csod:oebb:25644","location":"St. Pölten, Niederösterreich, AT; Wien-Floridsdorf, Wien, AT; Wien-Favoriten, Wien, AT; Linz, Oberösterreich, AT","reposts":1,"title":"Claim Manager:in"}
 {"company":"ÖBB","first_seen":"2026-11-25","id":"csod:oebb:25666","location":"Wien-Favoriten, Wien, AT","title":"Information Security Officer (m/w/x) (Voll- oder Teilzeit)"}
-{"company":"ÖBB","first_seen":"2026-11-25","id":"csod:oebb:25717","location":"Wien-Leopoldstadt, Wien, AT","title":"Senior Spezialist:in für Hochbau- und Projektentwicklung"}
+{"closed_at":"2026-12-01","company":"ÖBB","first_seen":"2026-11-25","id":"csod:oebb:25717","location":"Wien-Leopoldstadt, Wien, AT","title":"Senior Spezialist:in für Hochbau- und Projektentwicklung"}
 {"company":"ÖBB","first_seen":"2026-11-25","id":"csod:oebb:25728","location":"Innsbruck, Tirol, AT","title":"IT Generalist:in – Infrastructure & Cloud"}
 {"closed_at":"2026-11-30","company":"ÖBB","first_seen":"2026-11-25","id":"csod:oebb:25749","location":"Gloggnitz, Niederösterreich, AT","title":"Facharbeiter:in Bautechnik im Gleisbau - Gloggnitz"}
 {"company":"ÖBB","first_seen":"2026-11-25","id":"csod:oebb:25768","location":"St. Johann im Pongau, Salzburg, AT","title":"Allround-Fachkraft im Bereich Disposition und Lagerlogistik"}
+{"company":"ÖBB","first_seen":"2026-12-01","id":"csod:oebb:25789","location":"Wien-Leopoldstadt, Wien, AT","reposts":1,"skills":["java","angular"],"title":"Senior Fullstack Entwickler:in - Java/Angular"}
 {"company":"ÖBB","first_seen":"2026-11-25","id":"csod:oebb:25844","location":"Wien-Leopoldstadt, Wien, AT","title":"Test Engineer (m/w/x)"}
-{"company":"ÖBB","employment":"internship","first_seen":"2026-11-25","id":"csod:oebb:25848","location":"Wien-Favoriten, Wien, AT","title":"Werkstudent:in Telematik-Services (IT Projektmanagement)"}
+{"closed_at":"2026-12-01","company":"ÖBB","employment":"internship","first_seen":"2026-11-25","id":"csod:oebb:25848","location":"Wien-Favoriten, Wien, AT","title":"Werkstudent:in Telematik-Services (IT Projektmanagement)"}
 {"company":"ÖBB","employment":"internship","first_seen":"2026-11-27","id":"csod:oebb:25852","location":"Wien-Favoriten, Wien, AT","title":"Werkstudent:in IT-Architektur, -portfolio und InfoSec"}
+{"company":"ÖBB","employment":"internship","first_seen":"2026-12-01","id":"csod:oebb:25855","location":"Wien-Favoriten, Wien, AT","title":"Werkstudent:in Customer Experience – mit Schwerpunkt Onboard Services und Train Interior Design"}
 {"company":"ÖBB","employment":"internship","first_seen":"2026-11-26","id":"csod:oebb:25857","location":"Wien-Favoriten, Wien, AT","title":"Werkstudent:in Central Support (19,25 Stunden/Woche)"}
 {"closed_at":"2026-11-30","company":"ÖBB","first_seen":"2026-11-25","id":"csod:oebb:25861","location":"Graz, Steiermark, AT","reposts":1,"title":"Schienenfahrzeugtechnik Ingenieur:in für Diesel- und Elektrolokomotiven"}
 {"company":"ÖBB","first_seen":"2026-11-25","id":"csod:oebb:25863","location":"Bregenz, Vorarlberg, AT; Innsbruck, Tirol, AT","title":"Serviceteamkoordinator:in Travelmanagement West (T/Vbg) - Karenzvertretung"}
 {"company":"ÖBB","employment":"internship","first_seen":"2026-11-27","id":"csod:oebb:25876","location":"Wien-Favoriten, Wien, AT","title":"Werkstudent:in im Bereich System- und Betriebstechnik (19,25 Stunden/Woche)"}
-{"company":"ÖBB","employment":"internship","first_seen":"2026-11-25","id":"csod:oebb:25877","location":"Wien-Favoriten, Wien, AT","title":"Werkstudent:in im Bereich Flottenmanagement mit Schwerpunkt Datenaufbereitung (19,25 Stunden/Woche)"}
+{"closed_at":"2026-12-01","company":"ÖBB","employment":"internship","first_seen":"2026-11-25","id":"csod:oebb:25877","location":"Wien-Favoriten, Wien, AT","title":"Werkstudent:in im Bereich Flottenmanagement mit Schwerpunkt Datenaufbereitung (19,25 Stunden/Woche)"}
 {"company":"ÖBB","first_seen":"2026-11-25","id":"csod:oebb:25881","location":"Wien-Leopoldstadt, Wien, AT","title":"Pflichtpraktikant:in Engineering im IT-Bereich (1 Monat)"}
 {"company":"ÖBB","first_seen":"2026-11-25","id":"csod:oebb:25909","location":"Graz, Steiermark, AT","title":"Lehrberuf Fahrzeugtechnik – Nutzfahrzeugtechnik in Graz"}
 {"company":"ÖBB","first_seen":"2026-11-25","id":"csod:oebb:25912","location":"Wien, Wien, AT","title":"Lehrberuf Bürokauffrau:mann in Wien"}
@@ -142,9 +145,10 @@
 {"company":"ÖBB","first_seen":"2026-11-25","id":"csod:oebb:25988","location":"Wien-Leopoldstadt, Wien, AT","title":"Senior Systemarchitekt:in Backup/Restore & Storage"}
 {"company":"ÖBB","first_seen":"2026-11-25","id":"csod:oebb:25993","location":"Wien-Leopoldstadt, Wien, AT","title":"Senior Platform Engineer Data Integration (w/m/d)"}
 {"company":"ÖBB","first_seen":"2026-11-25","id":"csod:oebb:25994","location":"Wien-Leopoldstadt, Wien, AT","title":"Product Owner BI & Analytics (m/w/x)"}
-{"company":"ÖBB","first_seen":"2026-11-25","id":"csod:oebb:25997","location":"Wien-Leopoldstadt, Wien, AT","skills":["scrum","azure"],"title":"Scrum Master / DevOps Team Coach (m/w/x) mit Fokus Azure"}
+{"closed_at":"2026-12-01","company":"ÖBB","first_seen":"2026-11-25","id":"csod:oebb:25997","location":"Wien-Leopoldstadt, Wien, AT","skills":["scrum","azure"],"title":"Scrum Master / DevOps Team Coach (m/w/x) mit Fokus Azure"}
 {"company":"ÖBB","first_seen":"2026-11-25","id":"csod:oebb:26008","location":"Graz, Steiermark, AT","title":"Lehrberuf Elektrotechnik - Anlagen- und Betriebstechnik in Graz"}
 {"company":"ÖBB","first_seen":"2026-11-25","id":"csod:oebb:26017","location":"Wien-Favoriten, Wien, AT","title":"QSU-Manager:in mit Schwerpunkt Audit"}
+{"company":"ÖBB","first_seen":"2026-12-01","id":"csod:oebb:26023","location":"Wien-Favoriten, Wien, AT","title":"Software Engineer (m/w/x) mit Fokus Datenverarbeitung"}
 {"company":"ÖBB","first_seen":"2026-11-25","id":"csod:oebb:26026","location":"Wien-Favoriten, Wien, AT","title":"Expert:in Internationale Transportsteuerung"}
 {"company":"ÖBB","first_seen":"2026-11-25","id":"csod:oebb:26028","location":"Salzburg, Salzburg, AT","title":"Lehrberuf Mechatronik - Automatisierungstechnik  in Salzburg"}
 {"company":"ÖBB","first_seen":"2026-11-25","id":"csod:oebb:26029","location":"Bludenz, Vorarlberg, AT","reposts":1,"title":"Lehrberuf Metalltechnik - Maschinenbautechnik  in Bludenz"}
@@ -248,7 +252,7 @@
 {"company":"ÖBB","first_seen":"2026-11-25","id":"csod:oebb:26292","location":"Wien-Leopoldstadt, Wien, AT","title":"Service Owner:in für Reisendeninformationssysteme"}
 {"company":"ÖBB","first_seen":"2026-11-25","id":"csod:oebb:26294","location":"Wien-Leopoldstadt, Wien, AT","title":"Service Owner:in für Videoüberwachungssysteme"}
 {"company":"ÖBB","first_seen":"2026-11-25","id":"csod:oebb:26305","location":"Wien-Leopoldstadt, Wien, AT","title":"Unterstützung bei deiner Abschlussarbeit (ÖBB-Infrastruktur AG)"}
-{"company":"ÖBB","first_seen":"2026-11-25","id":"csod:oebb:26308","location":"Linz, Oberösterreich, AT","title":"Betrieblicher Baumanager:in Fokus Bahninfrastruktur – PL Oberösterreich Süd"}
+{"closed_at":"2026-12-01","company":"ÖBB","first_seen":"2026-11-25","id":"csod:oebb:26308","location":"Linz, Oberösterreich, AT","title":"Betrieblicher Baumanager:in Fokus Bahninfrastruktur – PL Oberösterreich Süd"}
 {"company":"ÖBB","first_seen":"2026-11-26","id":"csod:oebb:26313","location":"Wien-Leopoldstadt, Wien, AT","title":"Pflichtpraktikant:in Arbeitsfähigkeit & Gesundheit"}
 {"company":"ÖBB","first_seen":"2026-11-25","id":"csod:oebb:26316","location":"Wien-Leopoldstadt, Wien, AT","title":"Pflichtpraktikant:in im Bereich Recruiting & Active Sourcing (Teilzeit, 25-32h)"}
 {"company":"ÖBB","first_seen":"2026-11-25","id":"csod:oebb:26325","location":"Knittelfeld, Steiermark, AT; Villach, Kärnten, AT","title":"Lehrberuf Elektrotechnik - Anlagen- und Betriebstechnik in Villach"}
@@ -278,6 +282,8 @@
 {"company":"ÖBB","first_seen":"2026-11-25","id":"csod:oebb:26378","location":"Wien-Leopoldstadt, Wien, AT","skills":["java"],"title":"Senior Software Engineer Fullstack Java (m/w/x)"}
 {"company":"ÖBB","first_seen":"2026-11-25","id":"csod:oebb:26379","location":"Wien-Simmering, Wien, AT","title":"Spitzenfacharbeiter:in mit Option auf Besetzung als Produktionslogistiker:in"}
 {"company":"ÖBB","first_seen":"2026-11-25","id":"csod:oebb:26388","location":"Wien-Leopoldstadt, Wien, AT","title":"Senior Strategische:r Einkäufer:in Digitalisierungsprojekte Streckenausrüstung Infrastruktur"}
+{"company":"ÖBB","first_seen":"2026-12-01","id":"csod:oebb:26393","location":"Wien-Leopoldstadt, Wien, AT","title":"Spezialist:in Europathemen Eisenbahninfrastruktur"}
+{"company":"ÖBB","first_seen":"2026-12-01","id":"csod:oebb:26394","location":"Wien-Leopoldstadt, Wien, AT","title":"Senior Spezialist:in Europathemen Eisenbahninfrastruktur"}
 {"company":"ÖBB","first_seen":"2026-11-25","id":"csod:oebb:26398","location":"Wien-Favoriten, Wien, AT","title":"Vorstand/Geschäftsführung Markt, Nah- und Fernverkehr (m/w/x)"}
 {"company":"ÖBB","first_seen":"2026-11-25","id":"csod:oebb:26399","location":"Wien-Floridsdorf, Wien, AT","title":"Schienenfahrzeugtechniker:in E‑Triebwagen & Neuflottenimplementierung"}
 {"company":"ÖBB","first_seen":"2026-11-25","id":"csod:oebb:26400","location":"Linz, Oberösterreich, AT","reposts":1,"title":"Schweißer:in der Gleisanlagen – Schwerpunkt Thermitschweißen"}
@@ -291,7 +297,7 @@
 {"company":"ÖBB","employment":"internship","first_seen":"2026-11-25","id":"csod:oebb:26419","location":"Wien-Favoriten, Wien, AT","title":"Ausbildungsverantwortliche:r Speditionslehrlinge Rail Cargo Group (RCG)"}
 {"closed_at":"2026-11-30","company":"ÖBB","first_seen":"2026-11-25","id":"csod:oebb:26420","location":"Wien-Leopoldstadt, Wien, AT","title":"Spezialist:in Materialdisposition & operativer Einkauf - Baustellenversorgung"}
 {"company":"ÖBB","first_seen":"2026-11-25","id":"csod:oebb:26421","location":"Wien-Leopoldstadt, Wien, AT","title":"HR Business Partner:in"}
-{"company":"ÖBB","first_seen":"2026-11-25","id":"csod:oebb:26423","location":"Mistelbach, Niederösterreich, AT","title":"Facharbeiter:in Bautechnik im Gleisbau mit Perspektive - Mistelbach"}
+{"closed_at":"2026-12-01","company":"ÖBB","first_seen":"2026-11-25","id":"csod:oebb:26423","location":"Mistelbach, Niederösterreich, AT","title":"Facharbeiter:in Bautechnik im Gleisbau mit Perspektive - Mistelbach"}
 {"company":"ÖBB","first_seen":"2026-11-25","id":"csod:oebb:26424","location":"Innsbruck, Tirol, AT","title":"Facharbeiter:in Sicherungstechnik (Signale, Weichen, etc.)"}
 {"company":"ÖBB","first_seen":"2026-11-25","id":"csod:oebb:26425","location":"Wörgl, Tirol, AT; Kirchberg, Tirol, AT; Hochfilzen, Tirol, AT","title":"Oberleitungsmonteur:in"}
 {"company":"ÖBB","first_seen":"2026-11-25","id":"csod:oebb:26426","location":"Wörgl, Tirol, AT; Kirchberg, Tirol, AT; Hochfilzen, Tirol, AT","title":"Örtliche Bauaufsicht - Oberleitung"}
@@ -318,7 +324,7 @@
 {"company":"ÖBB","first_seen":"2026-11-25","id":"csod:oebb:26472","location":"Wien-Favoriten, Wien, AT","title":"Erfahrene:r Liegenschafts- und Objektmanager:in"}
 {"company":"ÖBB","first_seen":"2026-11-30","id":"csod:oebb:26473","location":"Wien-Favoriten, Wien, AT","title":"Jurist:in mit Schwerpunkt Kartell- und Regulierungsrecht"}
 {"closed_at":"2026-11-26","company":"ÖBB","first_seen":"2026-11-25","id":"csod:oebb:26474","location":"Attnang-Puchheim, Oberösterreich, AT","title":"Gebäude-, Liegenschafts- und Bahnhofsbetreuer:in vor Ort (Teilzeit 19,25h)"}
-{"company":"ÖBB","first_seen":"2026-11-25","id":"csod:oebb:26475","location":"St. Pölten, Niederösterreich, AT; Wien-Leopoldstadt, Wien, AT","title":"Spezialist:in Fachausbildung mit Schwerpunkt Pädagogik"}
+{"closed_at":"2026-12-01","company":"ÖBB","first_seen":"2026-11-25","id":"csod:oebb:26475","location":"St. Pölten, Niederösterreich, AT; Wien-Leopoldstadt, Wien, AT","title":"Spezialist:in Fachausbildung mit Schwerpunkt Pädagogik"}
 {"company":"ÖBB","first_seen":"2026-11-25","id":"csod:oebb:26477","location":"Innsbruck, Tirol, AT","title":"Ausbilder:in für den Lehrberuf Beruf Elektrotechnik - Anlagen- und Betriebstechnik"}
 {"company":"ÖBB","first_seen":"2026-11-25","id":"csod:oebb:26485","location":"Brixlegg, Tirol, AT; Wörgl, Tirol, AT; Kirchberg, Tirol, AT; Hochfilzen, Tirol, AT","title":"Facharbeiter:in für Schweiß- und Verbindungstechnik im Gleisbereich"}
 {"company":"ÖBB","first_seen":"2026-11-25","id":"csod:oebb:26486","location":"Wien-Floridsdorf, Wien, AT; Wien-Favoriten, Wien, AT","title":"Spezialist:in Schienenfahrzeugtechnik mit Schwerpunkt ETCS"}
@@ -336,21 +342,26 @@
 {"company":"ÖBB","first_seen":"2026-11-25","id":"csod:oebb:26501","location":"Innsbruck, Tirol, AT","title":"Referent:in für bahntechnische Steuerungsgremien"}
 {"company":"ÖBB","first_seen":"2026-11-25","id":"csod:oebb:26502","location":"AT","title":"Servicetechniker:in betriebliche Telefonie"}
 {"company":"ÖBB","first_seen":"2026-11-25","id":"csod:oebb:26504","location":"Wien-Leopoldstadt, Wien, AT","title":"Teamkoordinator:in OT / IT Plattformen"}
-{"company":"ÖBB","first_seen":"2026-11-25","id":"csod:oebb:26510","location":"Wien-Favoriten, Wien, AT","title":"Expert:in Controlling mit Schwerpunkt Angebotskalkulation und Beteiligungsmanagement"}
+{"closed_at":"2026-12-01","company":"ÖBB","first_seen":"2026-11-25","id":"csod:oebb:26510","location":"Wien-Favoriten, Wien, AT","title":"Expert:in Controlling mit Schwerpunkt Angebotskalkulation und Beteiligungsmanagement"}
 {"company":"ÖBB","first_seen":"2026-11-25","id":"csod:oebb:26513","location":"Wien-Floridsdorf, Wien, AT","reposts":1,"title":"Junior Spezialist:in für die Arbeitsvorbereitung elektronischer Komponenten für Schienenfahrzeuge"}
 {"company":"ÖBB","first_seen":"2026-11-26","id":"csod:oebb:26514","location":"Innsbruck, Tirol, AT","reposts":1,"title":"Elektrotechniker:in für Schaltanlagen (Facharbeiter:in Schutztechnik)"}
-{"company":"ÖBB","first_seen":"2026-11-25","id":"csod:oebb:26516","location":"Wien-Leopoldstadt, Wien, AT","title":"Senior Spezialist:in UX/UI für Kundeninformation"}
-{"company":"ÖBB","first_seen":"2026-11-25","id":"csod:oebb:26519","location":"Wien-Leopoldstadt, Wien, AT","title":"Mitarbeiter:in Qualitätssteuerung Kundeninformation"}
-{"company":"ÖBB","first_seen":"2026-11-25","id":"csod:oebb:26520","location":"Wien-Leopoldstadt, Wien, AT","title":"Teamkoordinator:in für Anforderungs- und Lösungsmanagement für Fahrgastinfo (befristet bis 02/2029)"}
-{"company":"ÖBB","first_seen":"2026-11-25","id":"csod:oebb:26521","location":"Wien-Leopoldstadt, Wien, AT","title":"Senior Spezialist:in Kundeninformationsmanagement Fahrplan- und Baustelleninformation"}
-{"company":"ÖBB","first_seen":"2026-11-25","id":"csod:oebb:26524","location":"Wien-Leopoldstadt, Wien, AT","title":"Personalverrechner:in"}
+{"closed_at":"2026-12-01","company":"ÖBB","first_seen":"2026-11-25","id":"csod:oebb:26516","location":"Wien-Leopoldstadt, Wien, AT","title":"Senior Spezialist:in UX/UI für Kundeninformation"}
+{"company":"ÖBB","first_seen":"2026-12-01","id":"csod:oebb:26517","location":"Villach, Kärnten, AT","title":"Expert:in Großkund:innenbetreuung"}
+{"closed_at":"2026-12-01","company":"ÖBB","first_seen":"2026-11-25","id":"csod:oebb:26519","location":"Wien-Leopoldstadt, Wien, AT","title":"Mitarbeiter:in Qualitätssteuerung Kundeninformation"}
+{"closed_at":"2026-12-01","company":"ÖBB","first_seen":"2026-11-25","id":"csod:oebb:26520","location":"Wien-Leopoldstadt, Wien, AT","title":"Teamkoordinator:in für Anforderungs- und Lösungsmanagement für Fahrgastinfo (befristet bis 02/2029)"}
+{"closed_at":"2026-12-01","company":"ÖBB","first_seen":"2026-11-25","id":"csod:oebb:26521","location":"Wien-Leopoldstadt, Wien, AT","title":"Senior Spezialist:in Kundeninformationsmanagement Fahrplan- und Baustelleninformation"}
+{"closed_at":"2026-12-01","company":"ÖBB","first_seen":"2026-11-25","id":"csod:oebb:26524","location":"Wien-Leopoldstadt, Wien, AT","title":"Personalverrechner:in"}
 {"company":"ÖBB","first_seen":"2026-11-25","id":"csod:oebb:26525","location":"Wien-Favoriten, Wien, AT","title":"HR-Business Partner:innen Support (Teilzeit 30h)"}
 {"company":"ÖBB","first_seen":"2026-11-25","id":"csod:oebb:26526","location":"Innsbruck, Tirol, AT","title":"Account Manager:in im Medienbereich für Tirol"}
 {"company":"ÖBB","first_seen":"2026-11-25","id":"csod:oebb:26528","location":"Wien-Leopoldstadt, Wien, AT","title":"Service Owner:in Fahrplansysteme"}
+{"company":"ÖBB","first_seen":"2026-12-01","id":"csod:oebb:26529","location":"Wien-Favoriten, Wien, AT","title":"Mitarbeiter:in Internes  Audit"}
 {"company":"ÖBB","first_seen":"2026-11-25","id":"csod:oebb:26531","location":"Wien-Leopoldstadt, Wien, AT","title":"Pflichtpraktikant:in Engineering im IT-Bereich (3 Monate)"}
 {"company":"ÖBB","first_seen":"2026-11-25","id":"csod:oebb:26536","location":"Wien-Leopoldstadt, Wien, AT","title":"Technik Spezialist:in Junior Bautechnik"}
 {"company":"ÖBB","first_seen":"2026-11-26","id":"csod:oebb:26537","location":"Wien-Leopoldstadt, Wien, AT","title":"Junior Spezialist:in Trassen-/Kapazitätsgrundlagen – Testmanagement"}
+{"company":"ÖBB","first_seen":"2026-12-01","id":"csod:oebb:26542","location":"Wien-Favoriten, Wien, AT","title":"Junior Projektassistent:in im Fuhrparkmanagement"}
 {"company":"ÖBB","first_seen":"2026-11-27","id":"csod:oebb:26543","location":"Wien-Leopoldstadt, Wien, AT","title":"Senior Software Testautomation Engineer (m/w/x) - Frontend"}
+{"company":"ÖBB","employment":"internship","first_seen":"2026-12-01","id":"csod:oebb:26544","location":"Wien-Leopoldstadt, Wien, AT","title":"Praktikant:in im Bereich Legal, Versicherungsmanagement und Datenschutz"}
+{"company":"ÖBB","first_seen":"2026-12-01","id":"csod:oebb:26546","location":"Wien-Favoriten, Wien, AT","title":"Projektleiter:in Schienenfahrzeuge DOSTO NEU mit Teamkoordination"}
 {"company":"ÖBB","first_seen":"2026-11-25","id":"csod:oebb:26547","location":"St. Pölten, Niederösterreich, AT","reposts":1,"title":"Gebäude-, Liegenschafts- und Bahnhofsbetreuer:in vor Ort"}
 {"company":"ÖBB","first_seen":"2026-11-25","id":"csod:oebb:26548","location":"Bruck a.d. Leitha, Niederösterreich, AT","reposts":1,"title":"Gebäude-, Liegenschafts- und Bahnhofsbetreuer:in vor Ort"}
 {"company":"ÖBB","first_seen":"2026-11-25","id":"csod:oebb:26549","location":"Wien-Favoriten, Wien, AT","title":"Mitarbeiter:in in der Störungs- und Notrufleitstelle"}
@@ -359,15 +370,28 @@
 {"company":"ÖBB","first_seen":"2026-11-26","id":"csod:oebb:26554","location":"Wien-Leopoldstadt, Wien, AT","title":"Senior Plattform Engineer & DevOps-Advocate (m/w/x)"}
 {"company":"ÖBB","first_seen":"2026-11-26","id":"csod:oebb:26556","location":"Tirol, AT","title":"Legal Counsel Immobilienrecht (m/w/x)"}
 {"company":"ÖBB","first_seen":"2026-11-26","id":"csod:oebb:26558","location":"Wien, AT","title":"Mitarbeiter:in Stammdatenmanagement Immobilien (Teilzeit 20 Std.)"}
+{"company":"ÖBB","first_seen":"2026-12-01","id":"csod:oebb:26560","location":"Linz, Oberösterreich, AT","title":"Regionale:r Bautechniker:in für konstruktiven Ingenieurbau – Unterbau & Ausstattung"}
 {"company":"ÖBB","first_seen":"2026-11-27","id":"csod:oebb:26561","location":"Wien-Leopoldstadt, Wien, AT","title":"Lead Backend Entwickler:in"}
 {"company":"ÖBB","first_seen":"2026-11-26","id":"csod:oebb:26563","location":"Innsbruck, Tirol, AT","title":"Regionale:r Leistungsmanager:in im Bereich Technikmanagement"}
+{"company":"ÖBB","first_seen":"2026-12-01","id":"csod:oebb:26564","location":"Innsbruck, Tirol, AT","reposts":1,"title":"Facility Monteur:in für ÖBB-Objekte"}
 {"company":"ÖBB","first_seen":"2026-11-27","id":"csod:oebb:26565","location":"Wien-Leopoldstadt, Wien, AT","title":"Senior Software Testautomation Engineer (m/w/x) - Backend"}
 {"company":"ÖBB","first_seen":"2026-11-26","id":"csod:oebb:26567","location":"Wien-Leopoldstadt, Wien, AT","reposts":1,"title":"Zentrale:r Senior Elektrotechniker:in (Proofmanagement – Schwerpunkt: Daten- & Systemmanagement)"}
+{"company":"ÖBB","employment":"internship","first_seen":"2026-12-01","id":"csod:oebb:26569","location":"Wien-Favoriten, Wien, AT","title":"Praktikant:innen im Bereich Umwelt und Nachhaltigkeit"}
+{"company":"ÖBB","first_seen":"2026-12-01","id":"csod:oebb:26573","location":"Wien-Favoriten, Wien, AT","title":"Fuhrparkmanager:in – Schwerpunkt Fremdfahrzeugimplementierung und Dokumentenmanagement"}
+{"company":"ÖBB","first_seen":"2026-12-01","id":"csod:oebb:26581","location":"Linz, Oberösterreich, AT","title":"Produktionsplaner im Fertigungscenter Recycling, Verwertung, Aufarbeitung  - GF PFM"}
 {"company":"ÖBB","first_seen":"2026-11-26","id":"csod:oebb:26585","location":"Tirol, AT","title":"Buslenker:in Schienenersatzverkehr Innsbruck (Voll- und Teilzeit)"}
 {"company":"ÖBB","first_seen":"2026-11-27","id":"csod:oebb:26588","location":"Wien-Leopoldstadt, Wien, AT","title":"Senior Recruiter:in für Management-Funktionen"}
 {"company":"ÖBB","first_seen":"2026-11-26","id":"csod:oebb:26589","location":"Vösendorf, Niederösterreich, AT","title":"HR-Business Partner:innen Support"}
 {"company":"ÖBB","first_seen":"2026-11-26","id":"csod:oebb:26590","location":"Wien-Leopoldstadt, Wien, AT","title":"Senior Spezialist:in HR-Governance mit Fokus Leistungscontrolling"}
 {"company":"ÖBB","first_seen":"2026-11-27","id":"csod:oebb:26594","location":"St. Pölten, Niederösterreich, AT; Wien-Floridsdorf, Wien, AT; Wien-Simmering, Wien, AT","title":"Senior Spezialist:in technisches Kund:innenmanagement inkl. Umsatzplanung"}
+{"company":"ÖBB","first_seen":"2026-12-01","id":"csod:oebb:26595","location":"Wien-Favoriten, Wien, AT","title":"OT-Security-Governance Profi (m/w/x) | Werkstätten & Anlagen"}
+{"company":"ÖBB","first_seen":"2026-12-01","id":"csod:oebb:26596","location":"Wien-Favoriten, Wien, AT","title":"Information Risk Manager:in mit Schwerpunkt Business-Impact-Analysen"}
+{"company":"ÖBB","first_seen":"2026-12-01","id":"csod:oebb:26597","location":"Wien-Favoriten, Wien, AT","title":"Information Security Officer (m/w/x) – IT-Security & GRC"}
+{"company":"ÖBB","first_seen":"2026-12-01","id":"csod:oebb:26602","location":"Linz, Oberösterreich, AT","title":"Berater:in Arbeitsfähigkeit und Gesundheit"}
+{"company":"ÖBB","first_seen":"2026-12-01","id":"csod:oebb:26603","location":"Wien-Favoriten, Wien, AT","title":"Pflichtpraktikant:in für Projekt- und Portfoliomanagement"}
+{"company":"ÖBB","first_seen":"2026-12-01","id":"csod:oebb:26604","location":"Wien-Favoriten, Wien, AT","title":"Senior Spezialist:in Bilanzierung und Steuern mit Fokus Umsatzsteuer"}
+{"company":"ÖBB","first_seen":"2026-12-01","id":"csod:oebb:26615","location":"Wien-Leopoldstadt, Wien, AT","title":"Expert:in Strategische Steuerung & Teamkoordination"}
+{"company":"ÖBB","first_seen":"2026-12-01","id":"csod:oebb:26617","location":"Salzburg, Salzburg, AT","title":"Buslenker:in Schienenersatzverkehr Salzburg (Voll- und Teilzeit)"}
 {"closed_at":"2026-11-25","company":"ÖBB","employment":"full_time","first_seen":"2026-10-04","id":"csod:oebb:4/20308","location":"Austria","posted":"2026-10-29","title":"Initiativbewerbung","url":"https://oebb.csod.com/ux/ats/careersite/4/home/requisition/20308?c=oebb"}
 {"closed_at":"2026-11-25","company":"ÖBB","employment":"full_time","first_seen":"2026-10-04","id":"csod:oebb:4/20316","location":"Austria","posted":"2026-10-29","title":"ÖBB Job Shop - Bewerbung vor Ort","url":"https://oebb.csod.com/ux/ats/careersite/4/home/requisition/20316?c=oebb"}
 {"closed_at":"2026-11-25","company":"ÖBB","employment":"full_time","first_seen":"2026-10-04","id":"csod:oebb:4/20404","location":"Austria","posted":"2026-10-30","title":"Fallweise Aushilfe (m/w/x) Geringfügig  Service und Küche für interne Veranstaltungen in Wien","url":"https://oebb.csod.com/ux/ats/careersite/4/home/requisition/20404?c=oebb"}
@@ -406,7 +430,6 @@
 {"closed_at":"2026-11-25","company":"ÖBB","employment":"full_time","first_seen":"2026-10-04","id":"csod:oebb:4/23597","location":"Austria","posted":"2026-10-29","title":"Lokführer:in Quereinstieg, Wien","url":"https://oebb.csod.com/ux/ats/careersite/4/home/requisition/23597?c=oebb"}
 {"closed_at":"2026-11-25","company":"ÖBB","employment":"full_time","first_seen":"2026-10-16","id":"csod:oebb:4/23600","location":"Austria","posted":"2026-10-29","title":"Mitarbeiter:in im Zugbegleitdienst Quereinstieg, Oberösterreich (Voll- und Teilzeit)","url":"https://oebb.csod.com/ux/ats/careersite/4/home/requisition/23600?c=oebb"}
 {"closed_at":"2026-11-25","company":"ÖBB","employment":"full_time","first_seen":"2026-10-15","id":"csod:oebb:4/23601","location":"Austria","posted":"2026-10-29","title":"Mitarbeiter:in im Zugbegleitdienst Quereinstieg, Salzburg (Voll- und Teilzeit)","url":"https://oebb.csod.com/ux/ats/careersite/4/home/requisition/23601?c=oebb"}
-{"closed_at":"2026-09-01","company":"ÖBB","employment":"full_time","first_seen":"2026-05-24","id":"csod:oebb:4/23615","location":"Austria","posted":"2026-05-24","title":"Lehrberuf Kraftfahrzeugtechnik und Systemelektronik für Nutzfahrzeuge in Wolfurt","url":"https://oebb.csod.com/ux/ats/careersite/4/home/requisition/23615?c=oebb"}
 {"closed_at":"2026-11-25","company":"ÖBB","employment":"full_time","first_seen":"2026-10-04","id":"csod:oebb:4/23616","location":"Austria","posted":"2026-10-29","title":"Buslenker:in (Einstieg mit C-Schein möglich), Zell am See (Voll-und Teilzeit)","url":"https://oebb.csod.com/ux/ats/careersite/4/home/requisition/23616?c=oebb"}
 {"closed_at":"2026-11-25","company":"ÖBB","employment":"full_time","first_seen":"2026-10-04","id":"csod:oebb:4/23622","location":"Austria","posted":"2026-10-29","title":"Buslenker:in (Einstieg mit C-Schein möglich), Stainach","url":"https://oebb.csod.com/ux/ats/careersite/4/home/requisition/23622?c=oebb"}
 {"closed_at":"2026-11-25","company":"ÖBB","employment":"full_time","first_seen":"2026-10-04","id":"csod:oebb:4/23639","location":"Austria","posted":"2026-10-29","title":"Buslenker:in, Wolfurt (Voll- und Teilzeit)","url":"https://oebb.csod.com/ux/ats/careersite/4/home/requisition/23639?c=oebb"}
@@ -525,7 +548,6 @@
 {"closed_at":"2026-09-10","company":"ÖBB","employment":"full_time","first_seen":"2026-07-03","id":"csod:oebb:4/25676","location":"Austria","posted":"2026-07-03","title":"Disponent:in im Eisenbahnwesen Graz","url":"https://oebb.csod.com/ux/ats/careersite/4/home/requisition/25676?c=oebb"}
 {"closed_at":"2026-11-25","company":"ÖBB","employment":"full_time","first_seen":"2026-08-29","id":"csod:oebb:4/25684","location":"Austria","posted":"2026-08-29","title":"Spezialist:in Projektcontrolling","url":"https://oebb.csod.com/ux/ats/careersite/4/home/requisition/25684?c=oebb"}
 {"closed_at":"2026-09-10","company":"ÖBB","employment":"full_time","first_seen":"2026-07-10","id":"csod:oebb:4/25687","location":"Austria","posted":"2026-07-10","title":"Product Owner:in - Data & AI Platforms","url":"https://oebb.csod.com/ux/ats/careersite/4/home/requisition/25687?c=oebb"}
-{"closed_at":"2026-09-01","company":"ÖBB","employment":"full_time","first_seen":"2026-07-21","id":"csod:oebb:4/25690","location":"Austria","posted":"2026-07-21","title":"Spezialist:in Normen und Qualität - ARP Productowner Ressourcenplanung Fahrzeug (Karenzvertretung)","url":"https://oebb.csod.com/ux/ats/careersite/4/home/requisition/25690?c=oebb"}
 {"closed_at":"2026-11-25","company":"ÖBB","employment":"full_time","first_seen":"2026-07-24","id":"csod:oebb:4/25693","location":"Austria","posted":"2026-07-24","title":"Teamleiter:in Travelmanagement Nord/West - Vollzeit oder Job Sharing","url":"https://oebb.csod.com/ux/ats/careersite/4/home/requisition/25693?c=oebb"}
 {"closed_at":"2026-09-08","company":"ÖBB","employment":"full_time","first_seen":"2026-07-09","id":"csod:oebb:4/25697","location":"Austria","posted":"2026-07-09","title":"Karosseriebautechniker:in - Salzburg","url":"https://oebb.csod.com/ux/ats/careersite/4/home/requisition/25697?c=oebb"}
 {"closed_at":"2026-11-25","company":"ÖBB","employment":"full_time","first_seen":"2026-10-04","id":"csod:oebb:4/25703","location":"Austria","posted":"2026-10-29","title":"Teamkoordinator:in Trusted Infrastructure Services","url":"https://oebb.csod.com/ux/ats/careersite/4/home/requisition/25703?c=oebb"}
@@ -561,7 +583,6 @@
 {"closed_at":"2026-10-09","company":"ÖBB","employment":"full_time","first_seen":"2026-10-04","id":"csod:oebb:4/25826","location":"Austria","posted":"2026-10-08","skills":["c#","angular"],"title":"Fullstack-Web-Entwickler:in (C#/Angular) - ab 30h/Woche","url":"https://oebb.csod.com/ux/ats/careersite/4/home/requisition/25826?c=oebb"}
 {"closed_at":"2026-11-25","company":"ÖBB","employment":"full_time","first_seen":"2026-08-11","id":"csod:oebb:4/25827","location":"Austria","posted":"2026-08-11","title":"Head of Process Management (m/w/x)","url":"https://oebb.csod.com/ux/ats/careersite/4/home/requisition/25827?c=oebb"}
 {"closed_at":"2026-11-25","company":"ÖBB","employment":"full_time","first_seen":"2026-10-04","id":"csod:oebb:4/25829","location":"Austria","posted":"2026-10-29","title":"Senior Spezialist:in Standortentwicklung/Anlagentechnik","url":"https://oebb.csod.com/ux/ats/careersite/4/home/requisition/25829?c=oebb"}
-{"closed_at":"2026-09-01","company":"ÖBB","employment":"full_time","first_seen":"2026-08-29","id":"csod:oebb:4/25831","location":"Austria","posted":"2026-08-29","title":"Technische:r Instruktor:in WIS - E-Lok 1293 - Vectron","url":"https://oebb.csod.com/ux/ats/careersite/4/home/requisition/25831?c=oebb"}
 {"closed_at":"2026-10-14","company":"ÖBB","employment":"full_time","first_seen":"2026-10-04","id":"csod:oebb:4/25832","location":"Austria","posted":"2026-10-13","title":"IT-Business Consultant (m/w/x) für Fahrplandatenmanagement","url":"https://oebb.csod.com/ux/ats/careersite/4/home/requisition/25832?c=oebb"}
 {"closed_at":"2026-10-14","company":"ÖBB","employment":"full_time","first_seen":"2026-10-04","id":"csod:oebb:4/25833","location":"Austria","posted":"2026-10-13","title":"IT-Business Analyst:in mit Fokus Produktion Schienenpersonenverkehr","url":"https://oebb.csod.com/ux/ats/careersite/4/home/requisition/25833?c=oebb"}
 {"closed_at":"2026-11-25","company":"ÖBB","employment":"full_time","first_seen":"2026-08-08","id":"csod:oebb:4/25835","location":"Austria","posted":"2026-08-08","title":"Service Owner:in für betriebliche Kommunikationssysteme","url":"https://oebb.csod.com/ux/ats/careersite/4/home/requisition/25835?c=oebb"}

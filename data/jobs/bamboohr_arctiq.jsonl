@@ -25,7 +25,7 @@
 {"closed_at":"2026-11-25","company":"Arctiq","employment":"full_time","first_seen":"2026-11-08","id":"bamboohr:arctiq:351","remote":true,"team":"Delivery - MSSP","title":"Technical Client Service Manager, MSSP"}
 {"company":"Arctiq","employment":"contract","first_seen":"2026-10-30","id":"bamboohr:arctiq:353","remote":true,"team":"Delivery - Staff Aug","title":"Network Engineer"}
 {"company":"Arctiq","employment":"contract","first_seen":"2026-11-09","id":"bamboohr:arctiq:357","location":"Duluth, Georgia","team":"Delivery - Staff Aug","title":"Network Security Engineer"}
-{"company":"Arctiq","employment":"full_time","first_seen":"2026-11-08","id":"bamboohr:arctiq:358","remote":true,"skills":["bilingual"],"team":"Inside Sales","title":"Bilingual Sales Ops Specialist"}
+{"closed_at":"2026-12-01","company":"Arctiq","employment":"full_time","first_seen":"2026-11-08","id":"bamboohr:arctiq:358","remote":true,"skills":["bilingual"],"team":"Inside Sales","title":"Bilingual Sales Ops Specialist"}
 {"closed_at":"2026-11-16","company":"Arctiq","employment":"contract","first_seen":"2026-11-08","id":"bamboohr:arctiq:359","location":"Brentwood, Tennessee","team":"Delivery - Staff Aug","title":"Desktop/PC Technician"}
 {"company":"Arctiq","employment":"contract","first_seen":"2026-11-10","id":"bamboohr:arctiq:360","remote":true,"team":"Delivery - Staff Aug","title":"Senior Systems Engineer"}
 {"company":"Arctiq","employment":"contract","first_seen":"2026-11-10","id":"bamboohr:arctiq:361","location":"Blue Bell, Pennsylvania","team":"Delivery - Staff Aug","title":"Cloud Infrastructure Engineer"}
@@ -41,3 +41,5 @@
 {"company":"Arctiq","employment":"full_time","first_seen":"2026-11-20","id":"bamboohr:arctiq:371","remote":true,"team":"Delivery - PS - DevOps","title":"Dynatrace Delivery Architect"}
 {"company":"Arctiq","employment":"full_time","first_seen":"2026-11-24","id":"bamboohr:arctiq:372","location":"Duluth, Georgia","team":"Delivery - MSSP","title":"NOC Engineer – Network"}
 {"company":"Arctiq","employment":"full_time","first_seen":"2026-11-24","id":"bamboohr:arctiq:373","location":"Duluth, Georgia","team":"Delivery - MSSP","title":"NOC Analyst – Network (L1)"}
+{"company":"Arctiq","employment":"full_time","first_seen":"2026-12-01","id":"bamboohr:arctiq:374","location":"Centereach, New York","team":"Delivery - Staff Aug","title":"Level 1 Helpdesk Technician"}
+{"company":"Arctiq","employment":"full_time","first_seen":"2026-12-01","id":"bamboohr:arctiq:375","remote":true,"team":"Delivery - PS - UEM","title":"Senior Citrix Consultant"}

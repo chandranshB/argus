@@ -21,7 +21,6 @@
 {"closed_at":"2026-10-10","company":"PayPay Card","first_seen":"2026-10-01","id":"greenhouse:paypaycard:5046820008","location":"Hybrid","posted":"2025-12-24","team":"リスク管理","title":"リスク管理担当（ERM／信用リスク／モデルリスク）"}
 {"company":"PayPay Card","first_seen":"2026-10-30","id":"greenhouse:paypaycard:5057959008","location":"Hybrid","posted":"2026-01-07","team":"サイバーセキュリティ","title":"情報セキュリティ推進/リーダー候補"}
 {"company":"PayPay Card","first_seen":"2026-10-30","id":"greenhouse:paypaycard:5082442008","location":"Hybrid","posted":"2026-01-25","team":"HR","title":"人事企画"}
-{"closed_at":"2026-09-01","company":"PayPay Card","first_seen":"2026-05-24","id":"greenhouse:paypaycard:5169408008","location":"Hybrid","posted":"2026-04-03","team":"サイバーセキュリティ","title":"シニア・サイバーセキュリティエンジニア/CSIRT"}
 {"company":"PayPay Card","first_seen":"2026-10-30","id":"greenhouse:paypaycard:5215482008","location":"Hybrid","posted":"2026-05-13","team":"リスク管理","title":"システムリスク管理担当"}
 {"company":"PayPay Card","first_seen":"2026-10-30","id":"greenhouse:paypaycard:5238540008","location":"Hybrid","posted":"2026-06-02","skills":["python","javascript"],"team":"システムプランニング/プロジェクトマネジメント/QC","title":"AIトランスフォーメーション・リード（AI Forward Deployed Engineer）"}
 {"company":"PayPay Card","first_seen":"2026-10-30","id":"greenhouse:paypaycard:5266696008","location":"Hybrid","posted":"2026-06-23","skills":["java","kotlin","typescript","python","spring-boot","docker","aws","vue"],"team":"プロダクト開発","title":"リードバックエンドエンジニア（審査/債権システム）"}
@@ -32,7 +31,7 @@
 {"company":"PayPay Card","first_seen":"2026-10-30","id":"greenhouse:paypaycard:5368179008","location":"Hybrid","posted":"2026-07-24","skills":["python","sql","gcp","ml","docker","crm"],"team":"金融事業開発・企画","title":"データサイエンティスト（ビジネスグロース領域）"}
 {"company":"PayPay Card","first_seen":"2026-10-30","id":"greenhouse:paypaycard:5368269008","location":"Hybrid","posted":"2026-07-24","skills":["python","sql","gcp","ml","docker","crm"],"team":"金融事業開発・企画","title":"データサイエンティスト/リーダー候補（ビジネスグロース領域）"}
 {"company":"PayPay Card","first_seen":"2026-10-30","id":"greenhouse:paypaycard:5382724008","location":"Tokyo/Fukuoka","posted":"2026-08-21","skills":["gcp","powerpoint"],"team":"金融事業開発・企画","title":"データサイエンス推進（与信領域）"}
-{"company":"PayPay Card","first_seen":"2026-10-30","id":"greenhouse:paypaycard:5397896008","location":"Tokyo/Fukuoka","posted":"2026-08-25","skills":["gcp","powerpoint"],"team":"金融事業開発・企画","title":"MLOpsエンジニア（与信領域）"}
+{"closed_at":"2026-12-01","company":"PayPay Card","first_seen":"2026-10-30","id":"greenhouse:paypaycard:5397896008","location":"Tokyo/Fukuoka","posted":"2026-08-25","skills":["gcp","powerpoint"],"team":"金融事業開発・企画","title":"MLOpsエンジニア（与信領域）"}
 {"closed_at":"2026-11-20","company":"PayPay Card","first_seen":"2026-10-30","id":"greenhouse:paypaycard:5407450008","location":"Hybrid","posted":"2026-08-27","skills":["aws"],"team":"サイバーセキュリティ","title":"セキュリティアーキテクト"}
 {"closed_at":"2026-11-20","company":"PayPay Card","first_seen":"2026-10-30","id":"greenhouse:paypaycard:5407503008","location":"Hybrid","posted":"2026-08-27","skills":["aws"],"team":"サイバーセキュリティ","title":"セキュリティアーキテクト（グループ長／部長補佐候補）"}
 {"company":"PayPay Card","first_seen":"2026-10-30","id":"greenhouse:paypaycard:5411934008","location":"Hybrid","posted":"2026-09-01","skills":["salesforce","crm"],"team":"プロダクトマネジメント/プロダクトデザイン","title":"プロダクトマネジャー（社内向け業務システム）"}

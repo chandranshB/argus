@@ -5,10 +5,8 @@
 {"company":"ClareMedica","first_seen":"2026-11-25","id":"paycom:0263BC33BDDF5D7C1695E95D4A36D41A:1785","location":"Plantation, FL 33332","title":"Medical Assistant"}
 {"company":"ClareMedica","first_seen":"2026-11-25","id":"paycom:0263BC33BDDF5D7C1695E95D4A36D41A:1793","location":"Palm Beach Gardens, FL 33410","title":"Medical Assistant"}
 {"company":"ClareMedica","first_seen":"2026-10-01","id":"paycom:0263BC33BDDF5D7C1695E95D4A36D41A:23015","location":"Miami, FL 33157","skills":["patient_care","bilingual","spanish"],"title":"Patient Care Concierge (Front Desk) -Bilingual Spanish"}
-{"closed_at":"2026-09-01","company":"ClareMedica","first_seen":"2026-05-24","id":"paycom:0263BC33BDDF5D7C1695E95D4A36D41A:23042","location":"United States","posted":"2025-05-05","skills":["bilingual","spanish"],"title":"Medical Assistant (Bilingual Spanish)"}
 {"company":"ClareMedica","first_seen":"2026-10-01","id":"paycom:0263BC33BDDF5D7C1695E95D4A36D41A:23083","location":"Miami, FL 33157","skills":["bilingual","spanish"],"title":"Medical Assistant (Bilingual Spanish)"}
 {"company":"ClareMedica","first_seen":"2026-10-01","id":"paycom:0263BC33BDDF5D7C1695E95D4A36D41A:2589","location":"Miami, FL 33157","title":"APRN"}
-{"closed_at":"2026-09-01","company":"ClareMedica","first_seen":"2026-05-24","id":"paycom:0263BC33BDDF5D7C1695E95D4A36D41A:31511","location":"United States","posted":"2025-05-05","skills":["bilingual","spanish"],"title":"APRN (Bilingual-Spanish)"}
 {"closed_at":"2026-10-14","company":"ClareMedica","first_seen":"2026-10-08","id":"paycom:0263BC33BDDF5D7C1695E95D4A36D41A:44788","location":"United States","posted":"2025-05-05","skills":["bilingual","spanish"],"title":"Physician (Bilingual-Spanish)"}
 {"company":"ClareMedica","first_seen":"2026-11-25","id":"paycom:0263BC33BDDF5D7C1695E95D4A36D41A:47457","location":"Hillsborough and Pinellas County, FL 33604","reposts":1,"skills":["bilingual","spanish"],"title":"Physician (Bilingual-Spanish)"}
 {"company":"ClareMedica","first_seen":"2026-11-25","id":"paycom:0263BC33BDDF5D7C1695E95D4A36D41A:53096","location":"Orlando, FL 32818; Clermont, FL 34711; Orlando, FL 32862","title":"Access Coordinator"}
@@ -54,7 +52,6 @@
 {"company":"ClareMedica","employment":"full_time","first_seen":"2026-08-14","id":"paycom:0263BC33BDDF5D7C1695E95D4A36D41A:83871","location":"Miami, FL 33126","title":"Director of Nutrition & Wellness Programs"}
 {"closed_at":"2026-09-02","company":"ClareMedica","employment":"contract","first_seen":"2026-08-15","id":"paycom:0263BC33BDDF5D7C1695E95D4A36D41A:84135","location":"United States","posted":"2025-05-05","remote":true,"title":"Medical Coder I (Temporary)"}
 {"company":"ClareMedica","first_seen":"2026-08-15","id":"paycom:0263BC33BDDF5D7C1695E95D4A36D41A:84156","location":"Palm Beach Gardens, FL 33410","title":"Referral Coordinator"}
-{"closed_at":"2026-09-01","company":"ClareMedica","first_seen":"2026-08-20","id":"paycom:0263BC33BDDF5D7C1695E95D4A36D41A:84875","location":"United States","posted":"2025-05-05","title":"Billing Specialist"}
 {"company":"ClareMedica","first_seen":"2026-08-25","id":"paycom:0263BC33BDDF5D7C1695E95D4A36D41A:85656","location":"Kissimmee, FL 34741","skills":["bilingual","spanish"],"title":"Physician (Bilingual-Spanish)"}
 {"company":"ClareMedica","first_seen":"2026-11-25","id":"paycom:0263BC33BDDF5D7C1695E95D4A36D41A:85693","location":"Miami, FL 33175","reposts":2,"title":"Medical Assistant I"}
 {"closed_at":"2026-10-08","company":"ClareMedica","first_seen":"2026-08-25","id":"paycom:0263BC33BDDF5D7C1695E95D4A36D41A:86019","location":"United States","posted":"2025-05-05","skills":["bilingual","spanish"],"title":"Medical Assistant I (Bilingual - Spanish)"}
@@ -103,3 +100,4 @@
 {"company":"ClareMedica","first_seen":"2026-11-25","id":"paycom:0263BC33BDDF5D7C1695E95D4A36D41A:98129","location":"Hialeah, FL 33012","reposts":2,"title":"Medical Assistant I"}
 {"company":"ClareMedica","first_seen":"2026-11-25","id":"paycom:0263BC33BDDF5D7C1695E95D4A36D41A:98142","location":"Miami Lakes, FL 33014","reposts":2,"title":"Medical Assistant I"}
 {"company":"ClareMedica","first_seen":"2026-11-25","id":"paycom:0263BC33BDDF5D7C1695E95D4A36D41A:98153","location":"Tampa, FL 33612","reposts":2,"skills":["patient_care"],"title":"Patient Care Concierge I"}
+{"company":"ClareMedica","first_seen":"2026-12-01","id":"paycom:0263BC33BDDF5D7C1695E95D4A36D41A:99159","location":"North Miami, FL 33161","reposts":2,"skills":["patient_care"],"title":"Patient Care Concierge I"}

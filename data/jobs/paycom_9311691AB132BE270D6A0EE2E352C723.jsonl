@@ -9,7 +9,7 @@
 {"company":"Northwest Tire","first_seen":"2026-11-25","id":"paycom:9311691AB132BE270D6A0EE2E352C723:122699","location":"023  Bismarck NE - Bismarck, ND 58503","reposts":1,"skills":["customer_service"],"title":"Tire and Lube Technician"}
 {"company":"Northwest Tire","first_seen":"2026-11-25","id":"paycom:9311691AB132BE270D6A0EE2E352C723:122754","location":"007 Bismarck N - Bismarck, ND 58503","reposts":2,"skills":["customer_service"],"title":"Team Member"}
 {"company":"Northwest Tire","first_seen":"2026-11-25","id":"paycom:9311691AB132BE270D6A0EE2E352C723:123309","location":"026  West Fargo Retail - West Fargo, ND 58078","reposts":2,"skills":["customer_service"],"title":"Team Member"}
-{"company":"Northwest Tire","first_seen":"2026-10-04","id":"paycom:9311691AB132BE270D6A0EE2E352C723:125494","location":"021  Williston - Williston, ND 58801","title":"Outside Sales"}
+{"closed_at":"2026-12-01","company":"Northwest Tire","first_seen":"2026-10-04","id":"paycom:9311691AB132BE270D6A0EE2E352C723:125494","location":"021  Williston - Williston, ND 58801","title":"Outside Sales"}
 {"company":"Northwest Tire","first_seen":"2026-10-04","id":"paycom:9311691AB132BE270D6A0EE2E352C723:126723","location":"029 Watertown - Watertown, SD 57201","skills":["customer_service"],"title":"Tire and Lube Technician"}
 {"company":"Northwest Tire","first_seen":"2026-11-25","id":"paycom:9311691AB132BE270D6A0EE2E352C723:126727","location":"029 Watertown - Watertown, SD 57201","reposts":2,"skills":["customer_service"],"title":"Team Member"}
 {"company":"Northwest Tire","first_seen":"2026-11-25","id":"paycom:9311691AB132BE270D6A0EE2E352C723:128843","location":"020  Bismarck S - Bismarck, ND 58504","reposts":2,"skills":["customer_service"],"title":"Team Member"}
@@ -75,3 +75,5 @@
 {"company":"Northwest Tire","first_seen":"2026-11-25","id":"paycom:9311691AB132BE270D6A0EE2E352C723:179240","location":"011  Jamestown Auto - Jamestown, ND 58401","reposts":2,"skills":["customer_service"],"title":"Team Member"}
 {"company":"Northwest Tire","first_seen":"2026-11-25","id":"paycom:9311691AB132BE270D6A0EE2E352C723:179362","location":"015  Dickinson Truck and Farm - Dickinson, ND 58601","reposts":2,"skills":["customer_service"],"title":"Outside Sales Representative"}
 {"company":"Northwest Tire","first_seen":"2026-11-25","id":"paycom:9311691AB132BE270D6A0EE2E352C723:179386","location":"028 Bemidji Truck and Farm - Bemidji, MN 56601","skills":["customer_service"],"title":"Manager in Training"}
+{"company":"Northwest Tire","first_seen":"2026-12-01","id":"paycom:9311691AB132BE270D6A0EE2E352C723:179692","location":"021  Williston - Williston, ND 58801","reposts":1,"skills":["customer_service"],"title":"Outside Sales Representative"}
+{"company":"Northwest Tire","first_seen":"2026-12-01","id":"paycom:9311691AB132BE270D6A0EE2E352C723:179701","location":"025  Jamestown Express - Jamestown, ND 58401","title":"Inside Sales"}
