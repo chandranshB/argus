@@ -40,7 +40,7 @@
 {"company":"Huntleigh USA","first_seen":"2026-07-14","id":"paycom:0764A8492067FBC1649C6BCF249495EB:220958","location":"PITTSBURGH, PA 15231","title":"JANITOR"}
 {"company":"Huntleigh USA","first_seen":"2026-07-18","id":"paycom:0764A8492067FBC1649C6BCF249495EB:222056","location":"NORFOLK, VA 23518","title":"WHEELCHAIR AGENT"}
 {"company":"Huntleigh USA","first_seen":"2026-07-21","id":"paycom:0764A8492067FBC1649C6BCF249495EB:222820","location":"HOUSTON, TX 77061","title":"CABIN CLEANER (OVERNIGHT)"}
-{"company":"Huntleigh USA","employment":"part_time","first_seen":"2026-07-24","id":"paycom:0764A8492067FBC1649C6BCF249495EB:224402","location":"KENNER, LA 70062","title":"WHEELCHAIR AGENT (PART TIME)"}
+{"closed_at":"2026-12-02","company":"Huntleigh USA","employment":"part_time","first_seen":"2026-07-24","id":"paycom:0764A8492067FBC1649C6BCF249495EB:224402","location":"KENNER, LA 70062","title":"WHEELCHAIR AGENT (PART TIME)"}
 {"closed_at":"2026-09-09","company":"Huntleigh USA","first_seen":"2026-07-25","id":"paycom:0764A8492067FBC1649C6BCF249495EB:224796","location":"United States","posted":"2025-05-05","title":"WHEELCHAIR AGENT (FULL TIME)"}
 {"company":"Huntleigh USA","first_seen":"2026-07-30","id":"paycom:0764A8492067FBC1649C6BCF249495EB:226076","location":"HOUSTON, TX 77061","title":"JANITOR  (FULL TIME)"}
 {"company":"Huntleigh USA","employment":"part_time","first_seen":"2026-11-25","id":"paycom:0764A8492067FBC1649C6BCF249495EB:226111","location":"HOUSTON, TX 77061","title":"JANITOR (PART-TIME)"}
@@ -98,6 +98,7 @@
 {"company":"Huntleigh USA","first_seen":"2026-12-01","id":"paycom:0764A8492067FBC1649C6BCF249495EB:255497","location":"CLEVELAND, OH 44135","title":"DISPATCH (FULL TIME)"}
 {"company":"Huntleigh USA","first_seen":"2026-12-01","id":"paycom:0764A8492067FBC1649C6BCF249495EB:255594","location":"CLEVELAND, OH 44135","title":"PASSENGER SERVICE AGENT"}
 {"company":"Huntleigh USA","first_seen":"2026-12-01","id":"paycom:0764A8492067FBC1649C6BCF249495EB:255614","location":"CLEVELAND, OH 44135","title":"Vendor Behind Counter (VBC) Agent - Full-Time"}
+{"company":"Huntleigh USA","first_seen":"2026-12-02","id":"paycom:0764A8492067FBC1649C6BCF249495EB:255853","location":"St. Louis, MO 63145","title":"PASSENGER SERVICE AGENT"}
 {"company":"Huntleigh USA","first_seen":"2026-11-25","id":"paycom:0764A8492067FBC1649C6BCF249495EB:28612","location":"Irving, TX 75062","reposts":1,"title":"CHARTER SCREENER"}
 {"company":"Huntleigh USA","first_seen":"2026-11-25","id":"paycom:0764A8492067FBC1649C6BCF249495EB:28677","location":"PANAMA CITY, FL 32409","title":"WHEELCHAIR AGENT"}
 {"company":"Huntleigh USA","first_seen":"2026-11-25","id":"paycom:0764A8492067FBC1649C6BCF249495EB:32204","location":"NORFOLK, VA 23518","title":"Janitor/Evening Shift"}

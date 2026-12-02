@@ -33,4 +33,5 @@
 {"company":"Blacksmith","employment":"full_time","first_seen":"2026-11-24","id":"yc:blacksmith:119708","location":"New York City","pay":[225000,300000,"USD"],"title":"Systems Security Engineer"}
 {"company":"Blacksmith","employment":"full_time","first_seen":"2026-11-24","id":"yc:blacksmith:120271","location":"San Francisco","pay":[190000,200000,"USD"],"title":"Technical Recruiter"}
 {"company":"Blacksmith","employment":"full_time","first_seen":"2026-11-24","id":"yc:blacksmith:120470","location":"San Francisco","pay":[260000,370000,"USD"],"title":"Enterprise Account Executive"}
-{"company":"Blacksmith","employment":"full_time","first_seen":"2026-11-24","id":"yc:blacksmith:120736","location":"SF / NYC","pay":[180000,220000,"USD"],"title":"Developer Marketer"}
+{"closed_at":"2026-12-02","company":"Blacksmith","employment":"full_time","first_seen":"2026-11-24","id":"yc:blacksmith:120736","location":"SF / NYC","pay":[180000,220000,"USD"],"title":"Developer Marketer"}
+{"company":"Blacksmith","employment":"full_time","first_seen":"2026-12-02","id":"yc:blacksmith:126545","location":"New York City","title":"Software Engineering Intern"}

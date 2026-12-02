@@ -7,7 +7,7 @@
 {"company":"Batchelor & Kimball","first_seen":"2026-11-08","id":"bamboohr:bkimechanical:300","location":"St. George, South Carolina","team":"BKI Carolinas Office","title":"Senior Project Manager"}
 {"company":"Batchelor & Kimball","first_seen":"2026-11-08","id":"bamboohr:bkimechanical:317","location":"Muskogee, Oklahoma","team":"BKI Oklahoma Office","title":"Assistant Project Manager"}
 {"company":"Batchelor & Kimball","first_seen":"2026-11-08","id":"bamboohr:bkimechanical:372","remote":true,"team":"BKI Georgia Main Office","title":"VDC (BIM) Specialist"}
-{"company":"Batchelor & Kimball","first_seen":"2026-11-08","id":"bamboohr:bkimechanical:374","location":"Apex, North Carolina","team":"BKI Carolinas Office","title":"Regional QAQC Manager"}
+{"closed_at":"2026-12-02","company":"Batchelor & Kimball","first_seen":"2026-11-08","id":"bamboohr:bkimechanical:374","location":"Apex, North Carolina","team":"BKI Carolinas Office","title":"Regional QAQC Manager"}
 {"company":"Batchelor & Kimball","first_seen":"2026-10-29","id":"bamboohr:bkimechanical:410","location":"Covington, Georgia","team":"BKI Georgia Field","title":"Mechanical Commissioning Manager"}
 {"company":"Batchelor & Kimball","first_seen":"2026-11-08","id":"bamboohr:bkimechanical:420","location":"Hampton, Georgia","team":"BKI Georgia Field","title":"Senior Project Manager - Mechanical MEP"}
 {"company":"Batchelor & Kimball","first_seen":"2026-11-08","id":"bamboohr:bkimechanical:451","location":"Fayetteville, Georgia","team":"BKI Georgia Main Office","title":"Assistant Project Manager - Mechanical"}
@@ -19,7 +19,7 @@
 {"company":"Batchelor & Kimball","employment":"internship","first_seen":"2026-11-08","id":"bamboohr:bkimechanical:493","location":"Birmingham, Alabama","team":"BKI Alabama Office","title":"Mechanical Intern - AL"}
 {"company":"Batchelor & Kimball","first_seen":"2026-11-08","id":"bamboohr:bkimechanical:497","location":"Athens, Georgia","team":"BKI Georgia Field","title":"Senior Project Manager - Mechanical Atlanta"}
 {"company":"Batchelor & Kimball","first_seen":"2026-11-08","id":"bamboohr:bkimechanical:499","location":"Hampton, Georgia","team":"BKI Georgia Field","title":"Traveling Senior Project Manager - Mechanical MEP"}
-{"company":"Batchelor & Kimball","first_seen":"2026-11-08","id":"bamboohr:bkimechanical:500","location":"Ellenwood, Georgia","team":"BKI Georgia Main Office","title":"QA / QC Specialist - Mechanical Systems"}
+{"closed_at":"2026-12-02","company":"Batchelor & Kimball","first_seen":"2026-11-08","id":"bamboohr:bkimechanical:500","location":"Ellenwood, Georgia","team":"BKI Georgia Main Office","title":"QA / QC Specialist - Mechanical Systems"}
 {"company":"Batchelor & Kimball","first_seen":"2026-10-19","id":"bamboohr:bkimechanical:503","location":"Apex, North Carolina","team":"BKI Carolinas Office","title":"Driver/Warehouse Associate"}
 {"company":"Batchelor & Kimball","first_seen":"2026-10-19","id":"bamboohr:bkimechanical:505","location":"North Charleston, South Carolina","team":"BKI Carolinas Field","title":"Assistant Project Manager"}
 {"company":"Batchelor & Kimball","employment":"internship","first_seen":"2026-11-08","id":"bamboohr:bkimechanical:506","location":"Muskogee, Oklahoma","team":"BKI Oklahoma Office","title":"Mechanical Intern"}
@@ -45,8 +45,10 @@
 {"company":"Batchelor & Kimball","first_seen":"2026-11-09","id":"bamboohr:bkimechanical:527","location":"Covington, Georgia","team":"BKI Georgia Field","title":"Mechanical Senior Project Manager - Process Piping"}
 {"closed_at":"2026-11-19","company":"Batchelor & Kimball","first_seen":"2026-11-12","id":"bamboohr:bkimechanical:528","location":"Covington, Georgia","team":"BKI Georgia Field","title":"QA/QC Administrative Assistant"}
 {"closed_at":"2026-11-19","company":"Batchelor & Kimball","first_seen":"2026-11-13","id":"bamboohr:bkimechanical:529","location":"Haskell, Texas","reposts":1,"team":"BKI Texas Office","title":"Administrative Assistant"}
-{"company":"Batchelor & Kimball","first_seen":"2026-11-13","id":"bamboohr:bkimechanical:530","location":"Haskell, Texas","team":"BKI Texas Office","title":"Commissioning Specialist Cx"}
+{"closed_at":"2026-12-02","company":"Batchelor & Kimball","first_seen":"2026-11-13","id":"bamboohr:bkimechanical:530","location":"Haskell, Texas","team":"BKI Texas Office","title":"Commissioning Specialist Cx"}
 {"company":"Batchelor & Kimball","first_seen":"2026-11-19","id":"bamboohr:bkimechanical:531","location":"Conyers, Georgia","team":"BKI Georgia Main Office","title":"Learning & Development Manager"}
 {"company":"Batchelor & Kimball","first_seen":"2026-11-24","id":"bamboohr:bkimechanical:532","location":"Conyers, Georgia","team":"BKI Georgia Field","title":"Senior Project Manager - Mechanical Atlanta"}
+{"company":"Batchelor & Kimball","first_seen":"2026-12-02","id":"bamboohr:bkimechanical:533","location":"Conyers, Georgia","team":"BKI Georgia Main Office","title":"Junior Buyer"}
+{"company":"Batchelor & Kimball","first_seen":"2026-12-02","id":"bamboohr:bkimechanical:534","location":"Conyers, Georgia","team":"BKI Georgia Main Office","title":"Buyer"}
 {"company":"Batchelor & Kimball","first_seen":"2026-11-08","id":"bamboohr:bkimechanical:54","location":"Conyers, Georgia","team":"BKI Controls","title":"HVAC Controls Solutions Engineer"}
 {"company":"Batchelor & Kimball","first_seen":"2026-11-08","id":"bamboohr:bkimechanical:77","location":"Conyers, Georgia","team":"BKI Georgia Main Office","title":"VDC (BIM) Spooler"}

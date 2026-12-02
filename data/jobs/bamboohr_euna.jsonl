@@ -20,8 +20,8 @@
 {"company":"Euna Solutions","employment":"full_time","first_seen":"2026-11-08","id":"bamboohr:euna:767","location":"Oakville, Ontario","team":"Development","title":"Senior Systems Architect"}
 {"company":"Euna Solutions","employment":"full_time","first_seen":"2026-11-08","id":"bamboohr:euna:768","location":"Atlanta, Georgia","team":"Development","title":"Senior Systems Architect"}
 {"company":"Euna Solutions","employment":"full_time","first_seen":"2026-11-08","id":"bamboohr:euna:770","location":"Atlanta, Georgia","team":"Sales","title":"Business Development Representative"}
-{"company":"Euna Solutions","employment":"full_time","first_seen":"2026-11-08","id":"bamboohr:euna:771","location":"Oakville, Ontario","team":"Development","title":"Senior Software Developer"}
-{"company":"Euna Solutions","employment":"full_time","first_seen":"2026-11-08","id":"bamboohr:euna:772","location":"Atlanta, Georgia","team":"Development","title":"Senior Software Developer"}
+{"closed_at":"2026-12-02","company":"Euna Solutions","employment":"full_time","first_seen":"2026-11-08","id":"bamboohr:euna:771","location":"Oakville, Ontario","team":"Development","title":"Senior Software Developer"}
+{"closed_at":"2026-12-02","company":"Euna Solutions","employment":"full_time","first_seen":"2026-11-08","id":"bamboohr:euna:772","location":"Atlanta, Georgia","team":"Development","title":"Senior Software Developer"}
 {"closed_at":"2026-11-26","company":"Euna Solutions","employment":"full_time","first_seen":"2026-11-08","id":"bamboohr:euna:775","location":"Oakville, Ontario","team":"Professional Services","title":"Project Manager - ECP, Grants"}
 {"company":"Euna Solutions","employment":"full_time","first_seen":"2026-11-08","id":"bamboohr:euna:776","location":"Atlanta, Georgia","team":"Professional Services","title":"Project Manager - ECP, Grants"}
 {"company":"Euna Solutions","employment":"full_time","first_seen":"2026-11-08","id":"bamboohr:euna:778","location":"Atlanta, Georgia","team":"Professional Services","title":"Senior Consultant (BudgetPro)"}
@@ -54,7 +54,7 @@
 {"company":"Euna Solutions","employment":"full_time","first_seen":"2026-11-08","id":"bamboohr:euna:807","location":"Oakville, Ontario","team":"Development","title":"DevOps Developer - Euna Grants"}
 {"company":"Euna Solutions","employment":"full_time","first_seen":"2026-11-08","id":"bamboohr:euna:808","location":"Atlanta, Georgia","team":"Development","title":"DevOps Developer - Euna Grants"}
 {"closed_at":"2026-11-27","company":"Euna Solutions","employment":"contract","first_seen":"2026-11-08","id":"bamboohr:euna:809","location":"Atlanta, Georgia","team":"Admin","title":"Data Architect - 12 month contract"}
-{"company":"Euna Solutions","employment":"contract","first_seen":"2026-11-08","id":"bamboohr:euna:810","location":"Oakville, Ontario","team":"Admin","title":"Data Architect - 12 month contract"}
+{"closed_at":"2026-12-02","company":"Euna Solutions","employment":"contract","first_seen":"2026-11-08","id":"bamboohr:euna:810","location":"Oakville, Ontario","team":"Admin","title":"Data Architect - 12 month contract"}
 {"closed_at":"2026-11-16","company":"Euna Solutions","employment":"full_time","first_seen":"2026-11-08","id":"bamboohr:euna:811","remote":true,"team":"Support Services","title":"Associate Support Analyst"}
 {"closed_at":"2026-11-24","company":"Euna Solutions","employment":"contract","first_seen":"2026-11-09","id":"bamboohr:euna:812","location":"Oakville, Ontario","team":"Product","title":"Senior Product Designer"}
 {"company":"Euna Solutions","employment":"full_time","first_seen":"2026-11-11","id":"bamboohr:euna:813","location":"Oakville, Ontario","team":"Finance","title":"Go to Market Intelligence Analyst"}
@@ -72,8 +72,11 @@
 {"company":"Euna Solutions","employment":"full_time","first_seen":"2026-11-19","id":"bamboohr:euna:825","location":"Atlanta, Georgia","team":"IT","title":"Integrations Project Manager"}
 {"company":"Euna Solutions","employment":"full_time","first_seen":"2026-11-20","id":"bamboohr:euna:826","location":"Oakville, Ontario","team":"IT - CloudOps/SRE","title":"Senior Cloud Engineer"}
 {"company":"Euna Solutions","employment":"full_time","first_seen":"2026-11-20","id":"bamboohr:euna:827","location":"Atlanta, Georgia","team":"IT - CloudOps/SRE","title":"Senior Cloud Engineer"}
-{"company":"Euna Solutions","employment":"internship","first_seen":"2026-11-24","id":"bamboohr:euna:828","location":"Oakville, Ontario","team":"Finance","title":"Accounting Co-op Associate"}
+{"closed_at":"2026-12-02","company":"Euna Solutions","employment":"internship","first_seen":"2026-11-24","id":"bamboohr:euna:828","location":"Oakville, Ontario","team":"Finance","title":"Accounting Co-op Associate"}
 {"company":"Euna Solutions","employment":"full_time","first_seen":"2026-11-24","id":"bamboohr:euna:829","location":"Oakville, Ontario","team":"Professional Services","title":"Sr. Implementation Manager (Budget)"}
 {"company":"Euna Solutions","employment":"full_time","first_seen":"2026-11-24","id":"bamboohr:euna:830","location":"Oakville, Ontario","skills":["scrum"],"team":"Development","title":"Scrum Master"}
 {"company":"Euna Solutions","employment":"full_time","first_seen":"2026-11-24","id":"bamboohr:euna:831","location":"Atlanta, Georgia","skills":["scrum"],"team":"Development","title":"Scrum Master"}
 {"company":"Euna Solutions","employment":"full_time","first_seen":"2026-11-25","id":"bamboohr:euna:832","remote":true,"team":"Sales","title":"Account Executive (GovTech)"}
+{"company":"Euna Solutions","employment":"full_time","first_seen":"2026-12-02","id":"bamboohr:euna:834","location":"Atlanta, Georgia","team":"Professional Services","title":"Learning Analyst"}
+{"company":"Euna Solutions","employment":"full_time","first_seen":"2026-12-02","id":"bamboohr:euna:835","location":"Oakville, Ontario","team":"Professional Services","title":"Learning Analyst"}
+{"company":"Euna Solutions","employment":"full_time","first_seen":"2026-12-02","id":"bamboohr:euna:836","location":"Oakville, Ontario","team":"Admin","title":"Senior GTM Systems Developer"}

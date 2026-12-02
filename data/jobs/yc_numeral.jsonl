@@ -1,13 +1,15 @@
 {"company":"Numeral","employment":"full_time","first_seen":"2026-11-24","id":"yc:numeral:100510","location":"New York","title":"Product Designer"}
 {"company":"Numeral","employment":"full_time","first_seen":"2026-11-24","id":"yc:numeral:114411","location":"San Francisco, CA, US / New York, NY, US","pay":[180000,300000,"USD"],"title":"Software Engineer, Platform"}
-{"company":"Numeral","employment":"full_time","first_seen":"2026-12-01","id":"yc:numeral:126273","location":"United States / New York, NY, US / San Francisco, CA, US / Remote (US)","pay":[170000,210000,"USD"],"remote":true,"title":"Forward Deployed Engineer"}
-{"company":"Numeral","employment":"full_time","first_seen":"2026-12-01","id":"yc:numeral:126275","location":"San Francisco (HQ)","pay":[170000,205000,"USD"],"title":"Partner Alliance Manager, Emerging Technology"}
+{"company":"Numeral","employment":"full_time","first_seen":"2026-12-01","id":"yc:numeral:126273","location":"Remote (US)","pay":[170000,210000,"USD"],"remote":true,"title":"Forward Deployed Engineer"}
+{"closed_at":"2026-12-02","company":"Numeral","employment":"full_time","first_seen":"2026-12-01","id":"yc:numeral:126275","location":"San Francisco (HQ)","pay":[170000,205000,"USD"],"title":"Partner Alliance Manager, Emerging Technology"}
 {"company":"Numeral","employment":"full_time","first_seen":"2026-12-01","id":"yc:numeral:126276","location":"New York","pay":[160000,230000,"USD"],"title":"Software Engineer, Growth"}
 {"company":"Numeral","employment":"full_time","first_seen":"2026-12-01","id":"yc:numeral:126277","location":"Salt Lake City","pay":[110000,165000,"USD"],"title":"Customer Success Manager"}
 {"company":"Numeral","employment":"full_time","first_seen":"2026-12-01","id":"yc:numeral:126278","location":"Salt Lake City","pay":[65000,90000,"USD"],"title":"Tier 2 Support Specialist"}
 {"company":"Numeral","employment":"full_time","first_seen":"2026-12-01","id":"yc:numeral:126279","location":"New York","pay":[150000,180000,"USD"],"title":"Onboarding Team Lead"}
 {"company":"Numeral","employment":"full_time","first_seen":"2026-12-01","id":"yc:numeral:126280","location":"Salt Lake City","pay":[65000,90000,"USD"],"title":"Priority Support Specialist"}
 {"company":"Numeral","employment":"full_time","first_seen":"2026-12-01","id":"yc:numeral:126281","location":"US / Remote (US)","pay":[240000,280000,"USD"],"remote":true,"title":"Account Executive, Wholesale & Distribution"}
+{"company":"Numeral","employment":"full_time","first_seen":"2026-12-02","id":"yc:numeral:126537","location":"San Francisco (HQ) / Salt Lake City / New York","pay":[100000,130000,"USD"],"title":"Onboarding Manager"}
+{"company":"Numeral","employment":"full_time","first_seen":"2026-12-02","id":"yc:numeral:126538","location":"San Francisco (HQ) / New York / United States","pay":[180000,300000,"USD"],"title":"Software Engineer, Platform"}
 {"company":"Numeral","employment":"full_time","first_seen":"2026-11-24","id":"yc:numeral:78001","location":"San Francisco (HQ) / New York","pay":[175000,300000,"USD"],"title":"Software Engineer, Product"}
 {"closed_at":"2026-12-01","company":"Numeral","employment":"full_time","first_seen":"2026-11-24","id":"yc:numeral:81383","location":"San Francisco, CA, US / Remote","pay":[180000,300000,"USD"],"remote":true,"title":"Software Engineer (Infra)"}
 {"closed_at":"2026-12-01","company":"Numeral","employment":"full_time","first_seen":"2026-11-24","id":"yc:numeral:82367","location":"HQ / Remote (US)","pay":[55000,65000,"USD"],"remote":true,"title":"Data Analyst"}

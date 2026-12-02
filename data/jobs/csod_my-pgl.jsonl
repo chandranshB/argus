@@ -40,7 +40,7 @@
 {"company":"PGL","first_seen":"2026-11-25","id":"csod:my-pgl:3813","location":"Shrewsbury, Shropshire, GB","posted":"2026-11-03","reposts":1,"title":"Chef"}
 {"closed_at":"2026-11-25","company":"PGL","first_seen":"2026-11-25","id":"csod:my-pgl:3817","location":"Dunkeld, Perthshire, GB","posted":"2026-11-06","title":"Retail Assistant"}
 {"company":"PGL","first_seen":"2026-11-25","id":"csod:my-pgl:3819","location":"Lesigny, FR","posted":"2026-11-06","title":"&lt;"}
-{"company":"PGL","first_seen":"2026-11-25","id":"csod:my-pgl:3820","location":"Winmarleigh, Lancashire, GB","posted":"2026-11-10","reposts":1,"title":"Housekeeping Assistant"}
+{"closed_at":"2026-12-02","company":"PGL","first_seen":"2026-11-25","id":"csod:my-pgl:3820","location":"Winmarleigh, Lancashire, GB","posted":"2026-11-10","reposts":1,"title":"Housekeeping Assistant"}
 {"company":"PGL","first_seen":"2026-11-25","id":"csod:my-pgl:3821","location":"Northallerton, North Yorkshire, GB","posted":"2026-11-10","reposts":1,"title":"Housekeeping Assistant"}
 {"company":"PGL","first_seen":"2026-11-25","id":"csod:my-pgl:3822","location":"Aylesbury, Buckinghamshire, GB","posted":"2026-11-10","reposts":1,"title":"Housekeeping Assistant"}
 {"company":"PGL","first_seen":"2026-11-25","id":"csod:my-pgl:3823","location":"Hindhead, Surrey, GB","posted":"2026-11-10","title":"Catering Team Leader"}
@@ -54,7 +54,7 @@
 {"closed_at":"2026-11-27","company":"PGL","first_seen":"2026-11-25","id":"csod:my-pgl:3835","location":"Aylesbury, Buckinghamshire, GB","posted":"2026-11-12","title":"Centre Operations Administrator"}
 {"company":"PGL","first_seen":"2026-11-25","id":"csod:my-pgl:3836","location":"Hindhead, Surrey, GB","posted":"2026-11-12","reposts":1,"title":"Facilities and Maintenance Operative"}
 {"closed_at":"2026-11-25","company":"PGL","first_seen":"2026-11-25","id":"csod:my-pgl:3837","location":"Aylesbury, Buckinghamshire, GB","posted":"2026-11-12","reposts":1,"title":"AIGL Team Leader"}
-{"company":"PGL","first_seen":"2026-11-25","id":"csod:my-pgl:3838","location":"Ross-on-Wye, Herefordshire, GB","posted":"2026-11-18","skills":["customer_service"],"title":"Customer Service Advisor"}
+{"closed_at":"2026-12-02","company":"PGL","first_seen":"2026-11-25","id":"csod:my-pgl:3838","location":"Ross-on-Wye, Herefordshire, GB","posted":"2026-11-18","skills":["customer_service"],"title":"Customer Service Advisor"}
 {"company":"PGL","first_seen":"2026-11-25","id":"csod:my-pgl:3839","location":"Ross-on-Wye, Herefordshire, GB","posted":"2026-11-18","skills":["customer_service"],"title":"Customer Service Advisor (Term -Time)"}
 {"company":"PGL","first_seen":"2026-11-25","id":"csod:my-pgl:3840","location":"Ross-on-Wye, Herefordshire, GB","posted":"2026-11-18","skills":["customer_service"],"title":"Customer Service Team Leader"}
 {"company":"PGL","first_seen":"2026-11-25","id":"csod:my-pgl:3842","location":"Aylesbury, Buckinghamshire, GB","posted":"2026-11-18","title":"Housekeeping Team Leader"}
@@ -65,9 +65,13 @@
 {"company":"PGL","first_seen":"2026-11-25","id":"csod:my-pgl:3847","location":"Doncaster, Yorkshire, GB","posted":"2026-11-18","reposts":2,"title":"Guest Experience Manager"}
 {"company":"PGL","first_seen":"2026-11-25","id":"csod:my-pgl:3849","location":"Ryde, Isle of Wight, GB","posted":"2026-11-24","title":"Facilities Assistant Manager"}
 {"company":"PGL","first_seen":"2026-11-25","id":"csod:my-pgl:3854","location":"Ross-on-Wye, Herefordshire, GB","posted":"2026-11-24","title":"Assistant Brand Manager"}
-{"closed_at":"2026-11-27","company":"PGL","first_seen":"2026-11-25","id":"csod:my-pgl:3855","location":"Ashford, Kent, GB","posted":"2026-11-24","title":"Outdoor Activity Team Leader"}
+{"company":"PGL","first_seen":"2026-11-25","id":"csod:my-pgl:3855","location":"Ashford, Kent, GB","posted":"2026-11-24","title":"Outdoor Activity Team Leader"}
 {"closed_at":"2026-12-01","company":"PGL","first_seen":"2026-11-25","id":"csod:my-pgl:3857","location":"Shrewsbury, Shropshire, GB","posted":"2026-11-25","reposts":1,"title":"Guest Support Assistant"}
 {"company":"PGL","first_seen":"2026-12-01","id":"csod:my-pgl:3859","location":"Ashford, Kent, GB","posted":"2026-11-30","title":"Equipment Maintenance Lead Technician"}
+{"company":"PGL","first_seen":"2026-12-02","id":"csod:my-pgl:3861","location":"Ashford, Kent, GB","posted":"2026-12-01","title":"Catering Team Leader - copy"}
+{"company":"PGL","first_seen":"2026-12-02","id":"csod:my-pgl:3862","location":"Winmarleigh, Lancashire, GB","posted":"2026-12-01","reposts":1,"title":"Outdoor Activity Team Leader"}
+{"company":"PGL","first_seen":"2026-12-02","id":"csod:my-pgl:3863","location":"Hailsham, East Sussex, GB","posted":"2026-12-01","reposts":1,"title":"Outdoor Activity Team Leader"}
+{"company":"PGL","first_seen":"2026-12-02","id":"csod:my-pgl:3864","location":"Ross-on-Wye, Herefordshire, GB","posted":"2026-12-01","title":"&lt;"}
 {"closed_at":"2026-11-25","company":"PGL","employment":"full_time","first_seen":"2026-10-04","id":"csod:my-pgl:4/2283","location":"France","posted":"2026-10-29","title":"Moniteur Sport de Pagaie F/H/X","url":"https://my-pgl.csod.com/ux/ats/careersite/4/home/requisition/2283?c=my-pgl"}
 {"closed_at":"2026-10-23","company":"PGL","employment":"full_time","first_seen":"2026-10-04","id":"csod:my-pgl:4/2781","location":"France","posted":"2026-10-22","title":"Catering/Housekeeping Assistant","url":"https://my-pgl.csod.com/ux/ats/careersite/4/home/requisition/2781?c=my-pgl"}
 {"closed_at":"2026-11-25","company":"PGL","employment":"full_time","first_seen":"2026-10-04","id":"csod:my-pgl:4/2896","location":"France","posted":"2026-10-29","title":"Accompagnateur d'Excursions F/H/X","url":"https://my-pgl.csod.com/ux/ats/careersite/4/home/requisition/2896?c=my-pgl"}

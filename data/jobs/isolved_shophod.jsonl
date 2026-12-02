@@ -14,7 +14,7 @@
 {"company":"House of Dank","first_seen":"2026-11-08","id":"isolved:shophod:1897618","location":"26829 Lawrence Ave, Center Line, MI 48015, USA","posted":"2026-11-03","team":"Delivery Team","title":"Delivery Dispatcher"}
 {"company":"House of Dank","first_seen":"2026-11-09","id":"isolved:shophod:1901546","location":"19333 M-239, New Buffalo, MI 49117, USA","posted":"2026-11-09","team":"Walk-In Team","title":"Receptionist"}
 {"company":"House of Dank","first_seen":"2026-11-09","id":"isolved:shophod:1901547","location":"19333 M-239, New Buffalo, MI 49117, USA","posted":"2026-11-09","team":"Curbside Team","title":"Curbside Runner/Filler"}
-{"company":"House of Dank","first_seen":"2026-11-09","id":"isolved:shophod:1901638","location":"11999 Gratiot Avenue, Detroit, MI 48213, USA","posted":"2026-11-09","team":"Walk-In Team","title":"Budtender"}
+{"closed_at":"2026-12-02","company":"House of Dank","first_seen":"2026-11-09","id":"isolved:shophod:1901638","location":"11999 Gratiot Avenue, Detroit, MI 48213, USA","posted":"2026-11-09","team":"Walk-In Team","title":"Budtender"}
 {"company":"House of Dank","employment":"full_time","first_seen":"2026-11-09","id":"isolved:shophod:1902104","location":"30335 Stephenson Hwy, Madison Heights, MI 48071, USA","pay":[85000,85000,"USD"],"posted":"2026-11-09","team":"Accounting Team","title":"Senior Accountant"}
 {"company":"House of Dank","first_seen":"2026-11-11","id":"isolved:shophod:1903293","location":"3054 E Holland Rd, Saginaw, MI 48601, USA","posted":"2026-11-11","team":"Delivery Team","title":"Delivery Driver/Dispatcher"}
 {"company":"House of Dank","first_seen":"2026-11-11","id":"isolved:shophod:1903294","location":"3054 E Holland Rd, Saginaw, MI 48601, USA","posted":"2026-11-11","team":"Walk-In Team","title":"Budtender"}
@@ -26,3 +26,5 @@
 {"company":"House of Dank","first_seen":"2026-11-19","id":"isolved:shophod:1908805","location":"1986 S Sprinkle Rd, Kalamazoo, MI 49048, USA","posted":"2026-11-19","reposts":2,"team":"Walk-In Team","title":"Budtender"}
 {"company":"House of Dank","first_seen":"2026-11-19","id":"isolved:shophod:1908809","location":"1986 S Sprinkle Rd, Kalamazoo, MI 49048, USA","posted":"2026-11-19","team":"Delivery Team","title":"Delivery Driver"}
 {"company":"House of Dank","first_seen":"2026-11-24","id":"isolved:shophod:1911247","location":"80 Ecorse Rd, Ypsilanti, MI 48198, USA","posted":"2026-11-24","reposts":4,"team":"Delivery Team","title":"Delivery Driver"}
+{"company":"House of Dank","first_seen":"2026-12-02","id":"isolved:shophod:1914219","location":"11999 Gratiot Avenue, Detroit, MI 48213, USA","posted":"2026-12-01","reposts":1,"team":"Inventory Team","title":"Inventory Support"}
+{"company":"House of Dank","first_seen":"2026-12-02","id":"isolved:shophod:1914829","location":"32330 Ford Road, Garden City, MI 48135, USA","posted":"2026-12-01","reposts":1,"team":"Inventory Team","title":"Inventory Support"}

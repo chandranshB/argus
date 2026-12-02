@@ -47,10 +47,10 @@
 {"company":"iServ Group","first_seen":"2026-11-25","id":"paycom:1EADA044529B8D22698053CDBBE3D7EF:164614","location":"Lake Mary, FL 32746","title":"Giovanni's Team Lead"}
 {"closed_at":"2026-11-25","company":"iServ Group","first_seen":"2026-10-21","id":"paycom:1EADA044529B8D22698053CDBBE3D7EF:167160","location":"United States","posted":"2025-04-07","title":"Coordinator - People Operations"}
 {"company":"iServ Group","first_seen":"2026-11-25","id":"paycom:1EADA044529B8D22698053CDBBE3D7EF:3438","location":"Ocala, FL 34470","title":"Sonny's BBQ Cook"}
-{"company":"iServ Group","employment":"full_time","first_seen":"2026-10-01","id":"paycom:1EADA044529B8D22698053CDBBE3D7EF:3729","location":"Lake Mary, FL 32746","title":"Giovanni's Restaurant Manager"}
-{"company":"iServ Group","employment":"full_time","first_seen":"2026-11-25","id":"paycom:1EADA044529B8D22698053CDBBE3D7EF:3733","location":"Oviedo, FL 32765","title":"Giovanni's Restaurant Manager"}
-{"company":"iServ Group","employment":"full_time","first_seen":"2026-11-25","id":"paycom:1EADA044529B8D22698053CDBBE3D7EF:3742","location":"Orlando, FL 32824","title":"Giovanni's Restaurant Manager"}
-{"company":"iServ Group","employment":"full_time","first_seen":"2026-11-25","id":"paycom:1EADA044529B8D22698053CDBBE3D7EF:3747","location":"Davenport, FL 33897","title":"Giovanni's Restaurant Manager"}
+{"company":"iServ Group","employment":"full_time","first_seen":"2026-10-01","id":"paycom:1EADA044529B8D22698053CDBBE3D7EF:3729","location":"Lake Mary, FL 32746","pay":[55000,60000,"USD"],"title":"Giovanni's Restaurant Manager"}
+{"company":"iServ Group","employment":"full_time","first_seen":"2026-11-25","id":"paycom:1EADA044529B8D22698053CDBBE3D7EF:3733","location":"Oviedo, FL 32765","pay":[55000,60000,"USD"],"title":"Giovanni's Restaurant Manager"}
+{"company":"iServ Group","employment":"full_time","first_seen":"2026-11-25","id":"paycom:1EADA044529B8D22698053CDBBE3D7EF:3742","location":"Orlando, FL 32824","pay":[55000,60000,"USD"],"title":"Giovanni's Restaurant Manager"}
+{"company":"iServ Group","employment":"full_time","first_seen":"2026-11-25","id":"paycom:1EADA044529B8D22698053CDBBE3D7EF:3747","location":"Davenport, FL 33897","pay":[55000,60000,"USD"],"title":"Giovanni's Restaurant Manager"}
 {"company":"iServ Group","first_seen":"2026-11-25","id":"paycom:1EADA044529B8D22698053CDBBE3D7EF:3752","location":"Ocala, FL 34471","title":"Sonny's BBQ Cook"}
 {"company":"iServ Group","first_seen":"2026-11-25","id":"paycom:1EADA044529B8D22698053CDBBE3D7EF:3756","location":"Ocala, FL 34473","title":"Sonny's BBQ Cook"}
 {"company":"iServ Group","first_seen":"2026-11-25","id":"paycom:1EADA044529B8D22698053CDBBE3D7EF:3760","location":"Belleview, FL 34420","title":"Sonny's BBQ Cook"}
@@ -210,14 +210,14 @@
 {"company":"iServ Group","first_seen":"2026-11-25","id":"paycom:1EADA044529B8D22698053CDBBE3D7EF:7207","location":"Orlando, FL 32824","title":"Giovanni's Restaurant Host"}
 {"company":"iServ Group","first_seen":"2026-10-01","id":"paycom:1EADA044529B8D22698053CDBBE3D7EF:86007","location":"Davenport, FL 33897","title":"Giovanni's Bartender"}
 {"company":"iServ Group","first_seen":"2026-11-25","id":"paycom:1EADA044529B8D22698053CDBBE3D7EF:9012","location":"Davenport, FL 33897","title":"Giovanni's Restaurant Host"}
-{"company":"iServ Group","employment":"full_time","first_seen":"2026-11-25","id":"paycom:1EADA044529B8D22698053CDBBE3D7EF:95174","location":"Gainesville, FL 32606","posted":"11 months ","title":"Sonny's BBQ Restaurant Manager"}
-{"company":"iServ Group","employment":"full_time","first_seen":"2026-11-25","id":"paycom:1EADA044529B8D22698053CDBBE3D7EF:95185","location":"Ocala, FL 34473","posted":"11 months ","title":"Sonny's BBQ Restaurant Manager"}
+{"company":"iServ Group","employment":"full_time","first_seen":"2026-11-25","id":"paycom:1EADA044529B8D22698053CDBBE3D7EF:95174","location":"Gainesville, FL 32606","posted":"1 year ago","title":"Sonny's BBQ Restaurant Manager"}
+{"company":"iServ Group","employment":"full_time","first_seen":"2026-11-25","id":"paycom:1EADA044529B8D22698053CDBBE3D7EF:95185","location":"Ocala, FL 34473","posted":"1 year ago","title":"Sonny's BBQ Restaurant Manager"}
 {"company":"iServ Group","employment":"full_time","first_seen":"2026-11-25","id":"paycom:1EADA044529B8D22698053CDBBE3D7EF:95863","location":"Starke, FL 32091","title":"Sonny's BBQ Restaurant Manager"}
 {"company":"iServ Group","employment":"full_time","first_seen":"2026-11-25","id":"paycom:1EADA044529B8D22698053CDBBE3D7EF:95880","location":"PALATKA, FL 32177","title":"Sonny's BBQ Restaurant Manager"}
-{"company":"iServ Group","employment":"full_time","first_seen":"2026-11-25","id":"paycom:1EADA044529B8D22698053CDBBE3D7EF:95896","location":"Jacksonville, FL 32223","posted":"11 months ","title":"Sonny's BBQ Restaurant Manager"}
-{"company":"iServ Group","employment":"full_time","first_seen":"2026-11-25","id":"paycom:1EADA044529B8D22698053CDBBE3D7EF:95910","location":"Belleview, FL 34420","posted":"11 months ","title":"Sonny's BBQ Restaurant Manager"}
+{"company":"iServ Group","employment":"full_time","first_seen":"2026-11-25","id":"paycom:1EADA044529B8D22698053CDBBE3D7EF:95896","location":"Jacksonville, FL 32223","posted":"1 year ago","title":"Sonny's BBQ Restaurant Manager"}
+{"company":"iServ Group","employment":"full_time","first_seen":"2026-11-25","id":"paycom:1EADA044529B8D22698053CDBBE3D7EF:95910","location":"Belleview, FL 34420","posted":"1 year ago","title":"Sonny's BBQ Restaurant Manager"}
 {"company":"iServ Group","employment":"full_time","first_seen":"2026-11-25","id":"paycom:1EADA044529B8D22698053CDBBE3D7EF:95970","location":"Brunswick, GA 31523","title":"Sonny's BBQ Restaurant Manager"}
-{"company":"iServ Group","employment":"full_time","first_seen":"2026-11-25","id":"paycom:1EADA044529B8D22698053CDBBE3D7EF:95983","location":"Kingsland, GA 31548","posted":"11 months ","title":"Sonny's BBQ Restaurant Manager"}
+{"company":"iServ Group","employment":"full_time","first_seen":"2026-11-25","id":"paycom:1EADA044529B8D22698053CDBBE3D7EF:95983","location":"Kingsland, GA 31548","posted":"1 year ago","title":"Sonny's BBQ Restaurant Manager"}
 {"company":"iServ Group","employment":"full_time","first_seen":"2026-11-25","id":"paycom:1EADA044529B8D22698053CDBBE3D7EF:95995","location":"Valdosta, GA 31601","title":"Sonny's BBQ Restaurant Manager"}
 {"company":"iServ Group","employment":"full_time","first_seen":"2026-11-25","id":"paycom:1EADA044529B8D22698053CDBBE3D7EF:96005","location":"Lake City, FL 32055","title":"Sonny's BBQ Restaurant Manager"}
 {"company":"iServ Group","employment":"full_time","first_seen":"2026-11-25","id":"paycom:1EADA044529B8D22698053CDBBE3D7EF:96015","location":"Ocala, FL 34470","title":"Sonny's BBQ Restaurant Manager"}

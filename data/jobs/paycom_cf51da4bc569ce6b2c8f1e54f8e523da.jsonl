@@ -29,7 +29,7 @@
 {"company":"BL Companies","first_seen":"2026-11-25","id":"paycom:cf51da4bc569ce6b2c8f1e54f8e523da:525343","location":"Meriden Office - Meriden, CT 06450","title":"MEP Engineering - Project Manager"}
 {"company":"BL Companies","first_seen":"2026-10-01","id":"paycom:cf51da4bc569ce6b2c8f1e54f8e523da:525929","location":"Meriden Office - Meriden, CT 06450","title":"Senior Project Scientist - Environmental Due Diligence"}
 {"company":"BL Companies","first_seen":"2026-10-01","id":"paycom:cf51da4bc569ce6b2c8f1e54f8e523da:527777","location":"Hartford Office - Hartford, CT 06103","title":"Bridge Inspector - Team Leader"}
-{"company":"BL Companies","first_seen":"2026-10-01","id":"paycom:cf51da4bc569ce6b2c8f1e54f8e523da:527802","location":"Orlando Office - Orlando, FL 32839","title":"Project Manager - Environmental Due Diligence/ Site Assessment"}
+{"closed_at":"2026-12-02","company":"BL Companies","first_seen":"2026-10-01","id":"paycom:cf51da4bc569ce6b2c8f1e54f8e523da:527802","location":"Orlando Office - Orlando, FL 32839","title":"Project Manager - Environmental Due Diligence/ Site Assessment"}
 {"company":"BL Companies","first_seen":"2026-11-25","id":"paycom:cf51da4bc569ce6b2c8f1e54f8e523da:528727","location":"Warwick Office - Warwick, RI 02888","title":"Bridge Inspector - Team Leader"}
 {"company":"BL Companies","first_seen":"2026-11-25","id":"paycom:cf51da4bc569ce6b2c8f1e54f8e523da:528740","location":"Meriden Office - Meriden, CT 06450","title":"Bridge Inspector - Team Leader"}
 {"company":"BL Companies","first_seen":"2026-10-01","id":"paycom:cf51da4bc569ce6b2c8f1e54f8e523da:530401","location":"Warwick Office - Warwick, RI 02888","title":"Project Manager / Senior Environmental Scientist"}
@@ -87,8 +87,8 @@
 {"company":"BL Companies","first_seen":"2026-11-25","id":"paycom:cf51da4bc569ce6b2c8f1e54f8e523da:592787","location":"Norwood Office - Norwood, MA 02026","reposts":1,"title":"Civil Engineer - Project Manager"}
 {"company":"BL Companies","first_seen":"2026-11-25","id":"paycom:cf51da4bc569ce6b2c8f1e54f8e523da:592816","location":"Melville Office - Melville, NY 11747","reposts":1,"title":"Civil Engineer - Project Manager"}
 {"closed_at":"2026-11-25","company":"BL Companies","first_seen":"2026-09-09","id":"paycom:cf51da4bc569ce6b2c8f1e54f8e523da:593767","location":"United States","posted":"2021-08-23","title":"Civil Engineer - Senior Project Manager"}
-{"company":"BL Companies","first_seen":"2026-09-09","id":"paycom:cf51da4bc569ce6b2c8f1e54f8e523da:593789","location":"Wilmington Office - Wilmington, NC 28411","title":"Civil Engineer - Senior Technical"}
-{"company":"BL Companies","first_seen":"2026-11-25","id":"paycom:cf51da4bc569ce6b2c8f1e54f8e523da:593803","location":"Wilmington Office - Wilmington, NC 28411","reposts":1,"title":"Civil Engineer - Project Manager"}
+{"closed_at":"2026-12-02","company":"BL Companies","first_seen":"2026-09-09","id":"paycom:cf51da4bc569ce6b2c8f1e54f8e523da:593789","location":"Wilmington Office - Wilmington, NC 28411","title":"Civil Engineer - Senior Technical"}
+{"closed_at":"2026-12-02","company":"BL Companies","first_seen":"2026-11-25","id":"paycom:cf51da4bc569ce6b2c8f1e54f8e523da:593803","location":"Wilmington Office - Wilmington, NC 28411","reposts":1,"title":"Civil Engineer - Project Manager"}
 {"company":"BL Companies","first_seen":"2026-11-25","id":"paycom:cf51da4bc569ce6b2c8f1e54f8e523da:594931","location":"Meriden Office - Meriden, CT 06450","reposts":1,"title":"Civil Engineer - Senior Technical"}
 {"company":"BL Companies","first_seen":"2026-11-25","id":"paycom:cf51da4bc569ce6b2c8f1e54f8e523da:594950","location":"Hartford Office - Hartford, CT 06103","reposts":1,"title":"Civil Engineer - Senior Technical"}
 {"company":"BL Companies","first_seen":"2026-11-25","id":"paycom:cf51da4bc569ce6b2c8f1e54f8e523da:594984","location":"Melville Office - Melville, NY 11747","reposts":1,"title":"Civil Engineer - Senior Technical"}
@@ -144,3 +144,6 @@
 {"company":"BL Companies","first_seen":"2026-11-25","id":"paycom:cf51da4bc569ce6b2c8f1e54f8e523da:614229","location":"Pittsburgh Office - Cranberry Township, PA 16066","title":"Land Survey - Licensed Land Surveyor"}
 {"company":"BL Companies","first_seen":"2026-11-25","id":"paycom:cf51da4bc569ce6b2c8f1e54f8e523da:614501","location":"Pittsburgh Office - Cranberry Township, PA 16066","title":"Structural Engineer"}
 {"company":"BL Companies","first_seen":"2026-11-25","id":"paycom:cf51da4bc569ce6b2c8f1e54f8e523da:614507","location":"Wilmington Office - Wilmington, NC 28411","title":"Structural Engineer"}
+{"company":"BL Companies","first_seen":"2026-12-02","id":"paycom:cf51da4bc569ce6b2c8f1e54f8e523da:616487","location":"Wilmington Office - Wilmington, NC 28411","reposts":2,"title":"Civil Engineer - Project Manager"}
+{"company":"BL Companies","first_seen":"2026-12-02","id":"paycom:cf51da4bc569ce6b2c8f1e54f8e523da:616505","location":"Wilmington Office - Wilmington, NC 28411","reposts":1,"title":"Civil Engineer - Senior Technical"}
+{"company":"BL Companies","first_seen":"2026-12-02","id":"paycom:cf51da4bc569ce6b2c8f1e54f8e523da:616519","location":"Wilmington Office - Wilmington, NC 28411","reposts":1,"title":"Civil Engineer Mid-Level - Land Development"}

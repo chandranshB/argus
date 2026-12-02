@@ -1,6 +1,6 @@
 {"company":"Sure Steel","first_seen":"2026-10-01","id":"paycom:999E6453BDB330033339AD3A2A3D5F58:100326","location":"Sunland Park, NM 88063; Tulsa, OK 74134; Sunland Park, NM 88063; Catoosa, OK 74015","title":"Construction Manager I"}
 {"company":"Sure Steel","first_seen":"2026-10-01","id":"paycom:999E6453BDB330033339AD3A2A3D5F58:102291","location":"Corinne, UT 84307","title":"Journeyman I American West"}
-{"company":"Sure Steel","first_seen":"2026-10-15","id":"paycom:999E6453BDB330033339AD3A2A3D5F58:105925","location":"Bastrop, TX 78602; Bastrop, TX 78602","title":"Quality Coordinator - National Central"}
+{"closed_at":"2026-12-02","company":"Sure Steel","first_seen":"2026-10-15","id":"paycom:999E6453BDB330033339AD3A2A3D5F58:105925","location":"Bastrop, TX 78602; Bastrop, TX 78602","title":"Quality Coordinator - National Central"}
 {"closed_at":"2026-12-01","company":"Sure Steel","first_seen":"2026-10-21","id":"paycom:999E6453BDB330033339AD3A2A3D5F58:106099","location":"Sandston, VA 94025","skills":["forklift"],"title":"Forklift Operator"}
 {"company":"Sure Steel","first_seen":"2026-10-04","id":"paycom:999E6453BDB330033339AD3A2A3D5F58:106243","location":"South Weber, UT 84405; Sanger, TX 76266; Chandler, AZ 85286-6610; Ogden, UT 84405","title":"Assistant Project Manager"}
 {"closed_at":"2026-12-01","company":"Sure Steel","first_seen":"2026-10-01","id":"paycom:999E6453BDB330033339AD3A2A3D5F58:107361","location":"Sunland Park, NM 88063","title":"Project Engineer"}
@@ -17,8 +17,8 @@
 {"closed_at":"2026-11-25","company":"Sure Steel","first_seen":"2026-10-01","id":"paycom:999E6453BDB330033339AD3A2A3D5F58:117561","location":"United States","posted":"2025-04-07","title":"Foreman I Midwest Location"}
 {"company":"Sure Steel","first_seen":"2026-10-01","id":"paycom:999E6453BDB330033339AD3A2A3D5F58:119930","location":"South Weber, UT 84405; Sanger, TX 76266; Chandler, AZ 85286-6610; West Des Moines, IA 50265; Ogden, UT 84405; West Linn, OR 97068","title":"Preconstruction Manager II"}
 {"company":"Sure Steel","employment":"full_time","first_seen":"2026-10-01","id":"paycom:999E6453BDB330033339AD3A2A3D5F58:120440","location":"Cheyenne, WY 82007; Corinne, UT 84307; Catoosa, OK 74015; Eagle Mountain , UT 84005; Los Lunas, NM 87031","title":"Safety Manager I - American West"}
-{"closed_at":"2026-12-01","company":"Sure Steel","first_seen":"2026-11-25","id":"paycom:999E6453BDB330033339AD3A2A3D5F58:121206","location":"Catoosa, OK 74015; Corinne, UT 84307; Eagle Mountain , UT 84005","title":"Construction Manager I"}
-{"closed_at":"2026-11-29","company":"Sure Steel","first_seen":"2026-10-08","id":"paycom:999E6453BDB330033339AD3A2A3D5F58:121210","location":"Malaga, WA 98828; Sullivan, IN 47882; Brownsville, TX 78521","title":"Superintendent I - Summit"}
+{"company":"Sure Steel","first_seen":"2026-11-25","id":"paycom:999E6453BDB330033339AD3A2A3D5F58:121206","location":"Catoosa, OK 74015; Corinne, UT 84307; Eagle Mountain , UT 84005","title":"Construction Manager I"}
+{"company":"Sure Steel","first_seen":"2026-10-08","id":"paycom:999E6453BDB330033339AD3A2A3D5F58:121210","location":"Malaga, WA 98828; Sullivan, IN 47882; Brownsville, TX 78521","title":"Superintendent I - Summit"}
 {"closed_at":"2026-11-25","company":"Sure Steel","first_seen":"2026-10-08","id":"paycom:999E6453BDB330033339AD3A2A3D5F58:121352","location":"United States","posted":"2025-04-07","title":"General Foreman I"}
 {"closed_at":"2026-11-25","company":"Sure Steel","first_seen":"2026-10-09","id":"paycom:999E6453BDB330033339AD3A2A3D5F58:121371","location":"United States","posted":"2025-04-07","team":"Construction","title":"Construction Manager I EAST/SOUTHEAST"}
 {"company":"Sure Steel","employment":"full_time","first_seen":"2026-10-09","id":"paycom:999E6453BDB330033339AD3A2A3D5F58:121432","location":"Sunland Park, NM 88063; Chandler, AZ 85286; Sandston, VA 94025; Sunland Park, NM 88063","title":"Safety Manager I - American Central"}
@@ -45,7 +45,7 @@
 {"closed_at":"2026-11-25","company":"Sure Steel","first_seen":"2026-07-11","id":"paycom:999E6453BDB330033339AD3A2A3D5F58:130873","location":"United States","posted":"2025-04-07","title":"Project Engineer - Midwest"}
 {"company":"Sure Steel","first_seen":"2026-10-28","id":"paycom:999E6453BDB330033339AD3A2A3D5F58:130877","location":"Sullivan, IN 47882; Sullivan, IN 47882","title":"Quality Manager"}
 {"company":"Sure Steel","first_seen":"2026-07-14","id":"paycom:999E6453BDB330033339AD3A2A3D5F58:131415","location":"Corinne, UT 84307","title":"Foreman I - AMERICAN WEST"}
-{"company":"Sure Steel","first_seen":"2026-11-25","id":"paycom:999E6453BDB330033339AD3A2A3D5F58:131426","location":"Corinne, UT 84307; Catoosa, OK 74015","title":"Quality Manager - American West"}
+{"closed_at":"2026-12-02","company":"Sure Steel","first_seen":"2026-11-25","id":"paycom:999E6453BDB330033339AD3A2A3D5F58:131426","location":"Corinne, UT 84307; Catoosa, OK 74015","title":"Quality Manager - American West"}
 {"closed_at":"2026-11-25","company":"Sure Steel","first_seen":"2026-10-01","id":"paycom:999E6453BDB330033339AD3A2A3D5F58:132798","location":"United States","posted":"2025-04-07","title":"Apprentice - West"}
 {"closed_at":"2026-09-05","company":"Sure Steel","first_seen":"2026-07-31","id":"paycom:999E6453BDB330033339AD3A2A3D5F58:135519","location":"United States","posted":"2025-04-07","title":"Roofer Helper - New Mexico"}
 {"closed_at":"2026-11-25","company":"Sure Steel","first_seen":"2026-10-14","id":"paycom:999E6453BDB330033339AD3A2A3D5F58:137305","location":"United States","posted":"2025-04-07","title":"General Laborer with Inventory Experience"}
@@ -57,11 +57,11 @@
 {"closed_at":"2026-10-16","company":"Sure Steel","first_seen":"2026-10-15","id":"paycom:999E6453BDB330033339AD3A2A3D5F58:150860","location":"United States","posted":"2025-04-07","remote":true,"skills":["ml"],"title":"Machine Learning Engineer"}
 {"company":"Sure Steel","first_seen":"2026-10-16","id":"paycom:999E6453BDB330033339AD3A2A3D5F58:151151","location":"South Weber, UT 84405","title":"Corporate Safety Manager"}
 {"company":"Sure Steel","employment":"full_time","first_seen":"2026-10-22","id":"paycom:999E6453BDB330033339AD3A2A3D5F58:151900","location":"South Weber, UT 84405; Sanger, TX 76266","title":"Fabrication Project Manager"}
-{"company":"Sure Steel","first_seen":"2026-11-25","id":"paycom:999E6453BDB330033339AD3A2A3D5F58:152615","location":"Cheyenne, WY 82007","skills":["forklift"],"title":"Forklift Operator"}
+{"closed_at":"2026-12-02","company":"Sure Steel","first_seen":"2026-11-25","id":"paycom:999E6453BDB330033339AD3A2A3D5F58:152615","location":"Cheyenne, WY 82007","skills":["forklift"],"title":"Forklift Operator"}
 {"company":"Sure Steel","first_seen":"2026-11-25","id":"paycom:999E6453BDB330033339AD3A2A3D5F58:154431","location":"South Weber, UT 84405; Sanger, TX 76266; Chandler, AZ 85286-6610; Charlotte, NC 28217; Sure Steel, OR 12345; HIALEAH, FL 33012; West Linn, OR 97068; Ontario, CA 91761","remote":true,"skills":["payroll"],"title":"Payroll Manager"}
-{"company":"Sure Steel","first_seen":"2026-11-25","id":"paycom:999E6453BDB330033339AD3A2A3D5F58:156275","location":"Castroville, TX 78009","title":"Laborer"}
+{"company":"Sure Steel","first_seen":"2026-11-25","id":"paycom:999E6453BDB330033339AD3A2A3D5F58:156275","location":"Castroville, TX 78009","title":"Laborer - Inventory"}
 {"company":"Sure Steel","first_seen":"2026-11-25","id":"paycom:999E6453BDB330033339AD3A2A3D5F58:157132","location":"Chandler, AZ 85286-6610","title":"Marketing Coordinator"}
-{"company":"Sure Steel","first_seen":"2026-12-01","id":"paycom:999E6453BDB330033339AD3A2A3D5F58:157925","location":"Castroville, TX 78009","title":"Project Engineer"}
+{"closed_at":"2026-12-02","company":"Sure Steel","first_seen":"2026-12-01","id":"paycom:999E6453BDB330033339AD3A2A3D5F58:157925","location":"Castroville, TX 78009","title":"Project Engineer"}
 {"closed_at":"2026-10-08","company":"Sure Steel","employment":"full_time","first_seen":"2026-08-07","id":"paycom:999E6453BDB330033339AD3A2A3D5F58:48639","location":"United States","posted":"2025-04-07","title":"Account Manager"}
 {"closed_at":"2026-11-25","company":"Sure Steel","first_seen":"2026-10-01","id":"paycom:999E6453BDB330033339AD3A2A3D5F58:48724","location":"United States","posted":"2025-04-07","title":"Welder- South Region- Quick Apply"}
 {"closed_at":"2026-11-25","company":"Sure Steel","first_seen":"2026-10-01","id":"paycom:999E6453BDB330033339AD3A2A3D5F58:48729","location":"United States","posted":"2025-04-07","title":"Welder- East Region- Quick Apply"}

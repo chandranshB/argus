@@ -9,7 +9,6 @@
 {"closed_at":"2026-09-05","company":"MMT Ambulance","first_seen":"2026-05-24","id":"paycom:C9BD38E12DCEDF11C25DA49AB5B3204B:422423","location":"United States","posted":"2025-05-12","title":"EMT (Night Shift) -Des Moines IA"}
 {"company":"MMT Ambulance","first_seen":"2026-10-01","id":"paycom:C9BD38E12DCEDF11C25DA49AB5B3204B:427112","location":"Florida Jacksonville - Jacksonville, FL 32216","title":"Paramedic - Jacksonville, FL"}
 {"company":"MMT Ambulance","first_seen":"2026-10-01","id":"paycom:C9BD38E12DCEDF11C25DA49AB5B3204B:433697","location":"Georgia Waycross - Waycross, GA 31501","title":"Paramedic - Waycross, GA"}
-{"closed_at":"2026-09-02","company":"MMT Ambulance","first_seen":"2026-05-24","id":"paycom:C9BD38E12DCEDF11C25DA49AB5B3204B:434431","location":"United States","posted":"2025-05-12","title":"Critical Care Paramedic - MICU - Cincinnati"}
 {"company":"MMT Ambulance","first_seen":"2026-10-01","id":"paycom:C9BD38E12DCEDF11C25DA49AB5B3204B:434963","location":"Ohio Hamilton - Hamilton, OH 45011; Ohio Cincinnati - Blue Ash, OH 45242; Ohio Oxford - Oxford, OH 45056","title":"Paramedic - Hamilton, OH"}
 {"company":"MMT Ambulance","first_seen":"2026-10-01","id":"paycom:C9BD38E12DCEDF11C25DA49AB5B3204B:443323","location":"Ohio Cincinnati - Blue Ash, OH 45242","title":"AEMT - Cincinnati"}
 {"company":"MMT Ambulance","first_seen":"2026-10-01","id":"paycom:C9BD38E12DCEDF11C25DA49AB5B3204B:444467","location":"Ohio Cincinnati - Blue Ash, OH 45242","title":"Critical Care Transport Nurse - Cincinnati, OH"}
@@ -113,11 +112,11 @@
 {"company":"MMT Ambulance","employment":"part_time","first_seen":"2026-09-04","id":"paycom:C9BD38E12DCEDF11C25DA49AB5B3204B:522285","location":"Georgia Valdosta - Valdosta, GA 31602","title":"EMT (Part Time) - Valdosta"}
 {"company":"MMT Ambulance","first_seen":"2026-09-04","id":"paycom:C9BD38E12DCEDF11C25DA49AB5B3204B:522304","location":"Georgia Valdosta - Valdosta, GA 31602","title":"Paramedic (Full Time) - Valdosta"}
 {"company":"MMT Ambulance","employment":"part_time","first_seen":"2026-09-04","id":"paycom:C9BD38E12DCEDF11C25DA49AB5B3204B:522312","location":"Georgia Valdosta - Valdosta, GA 31602","title":"Paramedic (Part Time) - Valdosta"}
-{"company":"MMT Ambulance","first_seen":"2026-09-05","id":"paycom:C9BD38E12DCEDF11C25DA49AB5B3204B:522738","location":"Wisconsin Menomonee Falls - Menomonee Falls, WI 53051","title":"EMT- Menomonee Falls"}
+{"company":"MMT Ambulance","employment":"part_time","first_seen":"2026-09-05","id":"paycom:C9BD38E12DCEDF11C25DA49AB5B3204B:522738","location":"Wisconsin Menomonee Falls - Menomonee Falls, WI 53051","title":"EMT (Part-time Weekends) - Menomonee Falls"}
 {"company":"MMT Ambulance","first_seen":"2026-09-05","id":"paycom:C9BD38E12DCEDF11C25DA49AB5B3204B:522743","location":"Georgia Valdosta - Valdosta, GA 31602","title":"EMS Operations Supervisor - Valdosta"}
 {"closed_at":"2026-11-25","company":"MMT Ambulance","first_seen":"2026-10-01","id":"paycom:C9BD38E12DCEDF11C25DA49AB5B3204B:522753","location":"United States","posted":"2025-05-12","title":"Paramedic- Kansas City"}
 {"company":"MMT Ambulance","first_seen":"2026-09-13","id":"paycom:C9BD38E12DCEDF11C25DA49AB5B3204B:524762","location":"Ohio North Cleveland CCT - Cleveland, OH 44195","title":"Critical Care EMT Basic - Cedar"}
-{"company":"MMT Ambulance","first_seen":"2026-09-13","id":"paycom:C9BD38E12DCEDF11C25DA49AB5B3204B:525022","location":"Iowa Iowa City - Iowa City, IA 52240","title":"EMT - Iowa City IA"}
+{"closed_at":"2026-12-02","company":"MMT Ambulance","first_seen":"2026-09-13","id":"paycom:C9BD38E12DCEDF11C25DA49AB5B3204B:525022","location":"Iowa Iowa City - Iowa City, IA 52240","title":"EMT - Iowa City IA"}
 {"company":"MMT Ambulance","first_seen":"2026-09-17","id":"paycom:C9BD38E12DCEDF11C25DA49AB5B3204B:527623","location":"Missouri Saint Louis - Saint Louis , MO 63134","title":"Operations Manager- Saint Louis"}
 {"company":"MMT Ambulance","employment":"part_time","first_seen":"2026-09-17","id":"paycom:C9BD38E12DCEDF11C25DA49AB5B3204B:528262","location":"South Carolina Lexington - West Columbia, SC 29169","title":"EMT (Part Time) - Lexington, SC"}
 {"closed_at":"2026-10-09","company":"MMT Ambulance","first_seen":"2026-10-01","id":"paycom:C9BD38E12DCEDF11C25DA49AB5B3204B:528422","location":"United States","posted":"2025-05-12","title":"EMT - Kansas City"}
@@ -222,3 +221,5 @@
 {"company":"MMT Ambulance","first_seen":"2026-11-25","id":"paycom:C9BD38E12DCEDF11C25DA49AB5B3204B:553079","location":"Georgia Waycross - Waycross, GA 31501","reposts":1,"title":"EMT - Waycross, GA"}
 {"closed_at":"2026-11-28","company":"MMT Ambulance","first_seen":"2026-11-25","id":"paycom:C9BD38E12DCEDF11C25DA49AB5B3204B:553084","location":"Ohio North Ashland - Ashland, OH 44805","title":"Ambulance Driver - Ashland"}
 {"company":"MMT Ambulance","first_seen":"2026-12-01","id":"paycom:C9BD38E12DCEDF11C25DA49AB5B3204B:554387","location":"Nebraska Dispatch - Omaha, NE 68137","title":"Dispatch Supervisor- Omaha"}
+{"company":"MMT Ambulance","first_seen":"2026-12-02","id":"paycom:C9BD38E12DCEDF11C25DA49AB5B3204B:554704","location":"Rhode Island Pawtucket - Pawtucket, RI 02861","title":"EMT - Cardiac Pawtucket RI"}
+{"company":"MMT Ambulance","first_seen":"2026-12-02","id":"paycom:C9BD38E12DCEDF11C25DA49AB5B3204B:554881","location":"Iowa Iowa City - Iowa City, IA 52240","title":"EMT- Iowa City"}

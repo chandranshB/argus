@@ -33,7 +33,7 @@
 {"company":"GableTek","first_seen":"2026-11-08","id":"jazzhr:gabletek:KyllP8CGCx","title":"Machine Builder"}
 {"company":"GableTek","first_seen":"2026-10-30","id":"jazzhr:gabletek:LOP4ClQjEp","title":"Robotics Technician"}
 {"company":"GableTek","first_seen":"2026-10-30","id":"jazzhr:gabletek:M1EvHMmW2x","skills":["aws"],"title":"AWS Certified Weld Inspector"}
-{"company":"GableTek","first_seen":"2026-10-30","id":"jazzhr:gabletek:Myp3jkXdwa","title":"Robot Programmer Trainee"}
+{"closed_at":"2026-12-02","company":"GableTek","first_seen":"2026-10-30","id":"jazzhr:gabletek:Myp3jkXdwa","title":"Robot Programmer Trainee"}
 {"company":"GableTek","first_seen":"2026-10-30","id":"jazzhr:gabletek:N2kmgGDOCH","title":"FANUC Robot Programmer / Developer (KAREL)"}
 {"company":"GableTek","first_seen":"2026-11-08","id":"jazzhr:gabletek:NZ2xuDh85b","title":"Machine Builder"}
 {"company":"GableTek","first_seen":"2026-11-08","id":"jazzhr:gabletek:NZfNA1AzjG","title":"Panel Builder"}
@@ -88,6 +88,7 @@
 {"company":"GableTek","first_seen":"2026-10-30","id":"jazzhr:gabletek:lEGlQkzXOq","title":"ABB Robotics Technician"}
 {"company":"GableTek","first_seen":"2026-10-30","id":"jazzhr:gabletek:lMw4BE48Bd","title":"Robotic Dispense Programmer"}
 {"company":"GableTek","first_seen":"2026-11-08","id":"jazzhr:gabletek:pGAk2vJgdz","title":"Electrician"}
+{"company":"GableTek","first_seen":"2026-12-02","id":"jazzhr:gabletek:pS8yNPo5OF","title":"Robot Programmer Trainee"}
 {"company":"GableTek","first_seen":"2026-10-30","id":"jazzhr:gabletek:pbNLdCXKIR","title":"Kuka Robot Programmer"}
 {"company":"GableTek","first_seen":"2026-11-08","id":"jazzhr:gabletek:quUW3ntgAb","title":"Pipefitter"}
 {"company":"GableTek","first_seen":"2026-11-08","id":"jazzhr:gabletek:rHIHjNY4FM","title":"Controls Engineer"}

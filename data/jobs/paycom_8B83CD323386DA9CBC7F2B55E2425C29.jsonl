@@ -60,7 +60,7 @@
 {"company":"Alexander Youth Network","employment":"full_time","first_seen":"2026-10-14","id":"paycom:8B83CD323386DA9CBC7F2B55E2425C29:304829","location":"Charlotte, NC 28211","title":"Supervisor - PRTF 1st Shift"}
 {"company":"Alexander Youth Network","first_seen":"2026-11-25","id":"paycom:8B83CD323386DA9CBC7F2B55E2425C29:304843","location":"Greensboro, NC 27405","title":"Registered Nurse - RTC - 1.0"}
 {"closed_at":"2026-12-01","company":"Alexander Youth Network","first_seen":"2026-10-16","id":"paycom:8B83CD323386DA9CBC7F2B55E2425C29:305162","location":"Winston Salem, NC 27127","title":"Program Manager - Day Treatment"}
-{"company":"Alexander Youth Network","first_seen":"2026-10-21","id":"paycom:8B83CD323386DA9CBC7F2B55E2425C29:305391","location":"Charlotte, NC 28211","title":"iPRTF Therapist"}
+{"closed_at":"2026-12-02","company":"Alexander Youth Network","first_seen":"2026-10-21","id":"paycom:8B83CD323386DA9CBC7F2B55E2425C29:305391","location":"Charlotte, NC 28211","title":"iPRTF Therapist"}
 {"company":"Alexander Youth Network","first_seen":"2026-10-21","id":"paycom:8B83CD323386DA9CBC7F2B55E2425C29:305413","location":"Charlotte, NC 28208","title":"Case Manager - Housing Program"}
 {"closed_at":"2026-11-25","company":"Alexander Youth Network","employment":"full_time","first_seen":"2026-10-23","id":"paycom:8B83CD323386DA9CBC7F2B55E2425C29:305764","location":"United States","posted":"2025-05-05","team":"Other","title":"Housekeeper"}
 {"company":"Alexander Youth Network","first_seen":"2026-10-27","id":"paycom:8B83CD323386DA9CBC7F2B55E2425C29:306273","location":"Gastonia, NC 28054","title":"Therapist - MST"}
@@ -71,7 +71,7 @@
 {"company":"Alexander Youth Network","employment":"full_time","first_seen":"2026-11-25","id":"paycom:8B83CD323386DA9CBC7F2B55E2425C29:307121","location":"Greensboro, NC 27405","title":"Behavioral Health Counselor - FBC - 1.0"}
 {"company":"Alexander Youth Network","first_seen":"2026-11-25","id":"paycom:8B83CD323386DA9CBC7F2B55E2425C29:307138","location":"Fayetteville, NC 28303","title":"Treatment Coach - TFC"}
 {"company":"Alexander Youth Network","employment":"full_time","first_seen":"2026-11-25","id":"paycom:8B83CD323386DA9CBC7F2B55E2425C29:307416","location":"Charlotte, NC 28211","title":"NMT Activity Specialist (Floater) - Day Treatment"}
-{"company":"Alexander Youth Network","first_seen":"2026-11-25","id":"paycom:8B83CD323386DA9CBC7F2B55E2425C29:307685","location":"Fayetteville, NC 28304; Fayetteville, NC 28306","title":"Licensed Clinician - Day Treatment  Full-time"}
+{"closed_at":"2026-12-02","company":"Alexander Youth Network","first_seen":"2026-11-25","id":"paycom:8B83CD323386DA9CBC7F2B55E2425C29:307685","location":"Fayetteville, NC 28304; Fayetteville, NC 28306","title":"Licensed Clinician - Day Treatment  Full-time"}
 {"company":"Alexander Youth Network","first_seen":"2026-11-25","id":"paycom:8B83CD323386DA9CBC7F2B55E2425C29:307879","location":"Charlotte, NC 28211","title":"Registered Nurse - PRTF - PRN"}
 {"company":"Alexander Youth Network","employment":"full_time","first_seen":"2026-11-25","id":"paycom:8B83CD323386DA9CBC7F2B55E2425C29:308089","location":"Charlotte, NC 28211","title":"Program Manager - Transition House"}
 {"company":"Alexander Youth Network","first_seen":"2026-11-25","id":"paycom:8B83CD323386DA9CBC7F2B55E2425C29:308190","location":"Charlotte, NC 28211","title":"Behavioral Health Counselor - PRTF - PT 2nd Shift 4pm-12am Friday-Monday"}
@@ -85,7 +85,7 @@
 {"company":"Alexander Youth Network","employment":"part_time","first_seen":"2026-11-25","id":"paycom:8B83CD323386DA9CBC7F2B55E2425C29:308516","location":"Greensboro, NC 27405","title":"Crisis Care Professional - Act Together [Awake] - .60"}
 {"company":"Alexander Youth Network","employment":"full_time","first_seen":"2026-11-25","id":"paycom:8B83CD323386DA9CBC7F2B55E2425C29:308675","location":"Charlotte, NC 28211","reposts":1,"title":"Mental Health Counselor - Day Treatment"}
 {"company":"Alexander Youth Network","first_seen":"2026-11-25","id":"paycom:8B83CD323386DA9CBC7F2B55E2425C29:308878","location":"Charlotte, NC 28208","reposts":1,"title":"Case Manager - On Ramp"}
-{"company":"Alexander Youth Network","first_seen":"2026-11-25","id":"paycom:8B83CD323386DA9CBC7F2B55E2425C29:308891","location":"Charlotte, NC 28211","reposts":1,"title":"Behavioral Health Counselor - PRTF - FT 3rd shift - 12am-8am"}
+{"closed_at":"2026-12-02","company":"Alexander Youth Network","first_seen":"2026-11-25","id":"paycom:8B83CD323386DA9CBC7F2B55E2425C29:308891","location":"Charlotte, NC 28211","reposts":1,"title":"Behavioral Health Counselor - PRTF - FT 3rd shift - 12am-8am"}
 {"company":"Alexander Youth Network","first_seen":"2026-11-25","id":"paycom:8B83CD323386DA9CBC7F2B55E2425C29:308904","location":"Charlotte, NC 28211","reposts":1,"title":"Behavioral Health Counselor - PRTF - FT 3rd shift - 12am-8am"}
 {"company":"Alexander Youth Network","first_seen":"2026-11-25","id":"paycom:8B83CD323386DA9CBC7F2B55E2425C29:308921","location":"Charlotte, NC 28211","title":"Behavioral Health Counselor  - FT 2nd shift - 4pm-12am"}
 {"company":"Alexander Youth Network","employment":"full_time","first_seen":"2026-11-25","id":"paycom:8B83CD323386DA9CBC7F2B55E2425C29:308958","location":"Greensboro, NC 27401","title":"Family Peer Support Specialist"}
@@ -93,6 +93,7 @@
 {"company":"Alexander Youth Network","employment":"part_time","first_seen":"2026-11-25","id":"paycom:8B83CD323386DA9CBC7F2B55E2425C29:309292","location":"Charlotte, NC 28211","title":"PRTF Therapist - Part Time"}
 {"company":"Alexander Youth Network","employment":"full_time","first_seen":"2026-11-25","id":"paycom:8B83CD323386DA9CBC7F2B55E2425C29:309441","location":"Charlotte, NC 28211","reposts":1,"title":"Family Peer Support Supervisor"}
 {"company":"Alexander Youth Network","employment":"full_time","first_seen":"2026-12-01","id":"paycom:8B83CD323386DA9CBC7F2B55E2425C29:310182","location":"Greensboro, NC 27405","title":"Behavioral Health Counselor - FBC - 1.0"}
+{"company":"Alexander Youth Network","first_seen":"2026-12-02","id":"paycom:8B83CD323386DA9CBC7F2B55E2425C29:310341","location":"Greensboro, NC 27405","reposts":1,"title":"Registered Nurse - RTC - 1.0"}
 {"company":"Alexander Youth Network","first_seen":"2026-10-01","id":"paycom:8B83CD323386DA9CBC7F2B55E2425C29:75838","location":"Greensboro, NC 27405","title":"Registered Nurse - FBC - PRN"}
 {"closed_at":"2026-11-25","company":"Alexander Youth Network","first_seen":"2026-10-01","id":"paycom:8B83CD323386DA9CBC7F2B55E2425C29:77535","location":"United States","posted":"2023-07-18","team":"Professional Services","title":"Registered Nurse - PRTF - PRN"}
 {"company":"Alexander Youth Network","first_seen":"2026-10-01","id":"paycom:8B83CD323386DA9CBC7F2B55E2425C29:77635","location":"Greensboro, NC 27405","title":"Registered Nurse - RTC - PRN"}

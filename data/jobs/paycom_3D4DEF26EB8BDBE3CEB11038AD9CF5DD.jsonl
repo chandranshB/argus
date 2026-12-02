@@ -19,7 +19,7 @@
 {"company":"Uwajimaya","first_seen":"2026-10-16","id":"paycom:3D4DEF26EB8BDBE3CEB11038AD9CF5DD:751090","location":"Uwajimaya - Bellevue - Bellevue, WA 98005","title":"GROCERY CLERK - BELLEVUE"}
 {"closed_at":"2026-11-08","company":"Uwajimaya","first_seen":"2026-10-21","id":"paycom:3D4DEF26EB8BDBE3CEB11038AD9CF5DD:754661","location":"United States","posted":"2025-04-28","title":"CASHIER - RENTON"}
 {"company":"Uwajimaya","first_seen":"2026-10-23","id":"paycom:3D4DEF26EB8BDBE3CEB11038AD9CF5DD:762879","location":"Uwajimaya - Bellevue - Bellevue, WA 98005","title":"MEAT WRAPPER (UNION)"}
-{"company":"Uwajimaya","first_seen":"2026-10-27","id":"paycom:3D4DEF26EB8BDBE3CEB11038AD9CF5DD:765374","location":"Uwajimaya - Bellevue - Bellevue, WA 98005","title":"DELI SUPERVISOR - BELLEVUE"}
+{"closed_at":"2026-12-02","company":"Uwajimaya","first_seen":"2026-10-27","id":"paycom:3D4DEF26EB8BDBE3CEB11038AD9CF5DD:765374","location":"Uwajimaya - Bellevue - Bellevue, WA 98005","title":"DELI SUPERVISOR - BELLEVUE"}
 {"closed_at":"2026-11-25","company":"Uwajimaya","first_seen":"2026-10-27","id":"paycom:3D4DEF26EB8BDBE3CEB11038AD9CF5DD:765408","location":"Uwajimaya - Bellevue - Bellevue, WA 98005","title":"DELI CLERK - BELLEVUE"}
 {"closed_at":"2026-11-08","company":"Uwajimaya","first_seen":"2026-10-28","id":"paycom:3D4DEF26EB8BDBE3CEB11038AD9CF5DD:767840","location":"United States","posted":"2018-11-12","title":"PRODUCE CLERK - BELLEVUE"}
 {"closed_at":"2026-11-08","company":"Uwajimaya","first_seen":"2026-10-29","id":"paycom:3D4DEF26EB8BDBE3CEB11038AD9CF5DD:768470","location":"United States","posted":"2018-11-12","title":"STORE GENERALIST -  RENTON"}
@@ -38,3 +38,6 @@
 {"company":"Uwajimaya","first_seen":"2026-11-25","id":"paycom:3D4DEF26EB8BDBE3CEB11038AD9CF5DD:790358","location":"Uwajimaya - Seattle - Seattle, WA 98104","reposts":1,"title":"STORE GENERALIST - SEATTLE"}
 {"company":"Uwajimaya","first_seen":"2026-11-25","id":"paycom:3D4DEF26EB8BDBE3CEB11038AD9CF5DD:792737","location":"Food Service Intl (FSI) - Seattle, WA 98108","title":"ASSISTANT LOGISTICS MANAGER - FSI"}
 {"company":"Uwajimaya","employment":"full_time","first_seen":"2026-11-26","id":"paycom:3D4DEF26EB8BDBE3CEB11038AD9CF5DD:798720","location":"Central Kitchen - Seattle, WA 98108","title":"ASSOCIATE CATEGORY MANAGER - DELI"}
+{"company":"Uwajimaya","first_seen":"2026-12-02","id":"paycom:3D4DEF26EB8BDBE3CEB11038AD9CF5DD:801506","location":"Uwajimaya - Bellevue - Bellevue, WA 98005","reposts":2,"title":"CASHIER - BELLEVUE"}
+{"company":"Uwajimaya","employment":"contract","first_seen":"2026-12-02","id":"paycom:3D4DEF26EB8BDBE3CEB11038AD9CF5DD:801514","location":"Uwajimaya - Beaverton - Beaverton, OR 97005","title":"STORE GENERALIST - BEAVERTON"}
+{"company":"Uwajimaya","employment":"contract","first_seen":"2026-12-02","id":"paycom:3D4DEF26EB8BDBE3CEB11038AD9CF5DD:801522","location":"Uwajimaya - Beaverton - Beaverton, OR 97005","title":"STORE GENERALIST - BEAVERTON"}

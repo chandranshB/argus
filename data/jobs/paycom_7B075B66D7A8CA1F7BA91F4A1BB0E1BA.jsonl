@@ -59,7 +59,7 @@
 {"company":"Ivy Fertility","employment":"full_time","first_seen":"2026-11-25","id":"paycom:7B075B66D7A8CA1F7BA91F4A1BB0E1BA:209542","location":"UFC - Pleasant Grove - Pleasant Grove, UT 84062","title":"3rd Party Assistant"}
 {"company":"Ivy Fertility","employment":"part_time","first_seen":"2026-11-25","id":"paycom:7B075B66D7A8CA1F7BA91F4A1BB0E1BA:209549","location":"UFC - Midvale - Midvale, UT 84047","title":"Phlebotomist"}
 {"company":"Ivy Fertility","first_seen":"2026-11-25","id":"paycom:7B075B66D7A8CA1F7BA91F4A1BB0E1BA:209568","location":"RPMG - Long Beach - Long Beach, CA 90808","title":"SART Coordinator"}
-{"company":"Ivy Fertility","employment":"part_time","first_seen":"2026-11-25","id":"paycom:7B075B66D7A8CA1F7BA91F4A1BB0E1BA:209994","location":"LARC - Encino - Encino, CA 91436","title":"Registered Nurse"}
+{"closed_at":"2026-12-02","company":"Ivy Fertility","employment":"part_time","first_seen":"2026-11-25","id":"paycom:7B075B66D7A8CA1F7BA91F4A1BB0E1BA:209994","location":"LARC - Encino - Encino, CA 91436","title":"Registered Nurse"}
 {"company":"Ivy Fertility","first_seen":"2026-11-25","id":"paycom:7B075B66D7A8CA1F7BA91F4A1BB0E1BA:210011","location":"SDFC - Del Mar - San Diego, CA 92130","reposts":1,"title":"RN"}
 {"company":"Ivy Fertility","employment":"full_time","first_seen":"2026-11-25","id":"paycom:7B075B66D7A8CA1F7BA91F4A1BB0E1BA:210076","location":"NFC - Las Vegas - Las Vegas, NV 89118","title":"Laboratory Manager"}
 {"company":"Ivy Fertility","first_seen":"2026-11-25","id":"paycom:7B075B66D7A8CA1F7BA91F4A1BB0E1BA:210083","location":"PNWF - Vancouver - Vancouver, WA 98686","title":"Ultrasound Technologist"}
@@ -68,3 +68,5 @@
 {"company":"Ivy Fertility","employment":"full_time","first_seen":"2026-11-25","id":"paycom:7B075B66D7A8CA1F7BA91F4A1BB0E1BA:210464","location":"NOVA - Mountain view, CA 94040","title":"Billing Specialist"}
 {"company":"Ivy Fertility","employment":"full_time","first_seen":"2026-11-25","id":"paycom:7B075B66D7A8CA1F7BA91F4A1BB0E1BA:210501","location":"ASC - Frisco, TX 75034","title":"Director of Nursing-RN (ASC)"}
 {"company":"Ivy Fertility","first_seen":"2026-12-01","id":"paycom:7B075B66D7A8CA1F7BA91F4A1BB0E1BA:211022","location":"SDFC - Del Mar - San Diego, CA 92130","title":"IVF Coordinator (MA/LVN/RN)"}
+{"company":"Ivy Fertility","employment":"full_time","first_seen":"2026-12-02","id":"paycom:7B075B66D7A8CA1F7BA91F4A1BB0E1BA:211125","location":"ASC - Frisco, TX 75034","reposts":2,"title":"RN"}
+{"company":"Ivy Fertility","employment":"full_time","first_seen":"2026-12-02","id":"paycom:7B075B66D7A8CA1F7BA91F4A1BB0E1BA:211153","location":"RPMG - Torrance - Torrance, CA 90505","pay":[140000,160000,"USD"],"reposts":1,"title":"Clinical Director-RN"}

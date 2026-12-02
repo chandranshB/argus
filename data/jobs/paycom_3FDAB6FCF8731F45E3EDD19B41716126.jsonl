@@ -4,7 +4,7 @@
 {"company":"Kalesta Healthcare Group","first_seen":"2026-11-25","id":"paycom:3FDAB6FCF8731F45E3EDD19B41716126:128550","title":"DIETARY DIRECTOR"}
 {"company":"Kalesta Healthcare Group","first_seen":"2026-11-25","id":"paycom:3FDAB6FCF8731F45E3EDD19B41716126:139739","reposts":1,"title":"HOUSEKEEPER ALF"}
 {"company":"Kalesta Healthcare Group","first_seen":"2026-11-25","id":"paycom:3FDAB6FCF8731F45E3EDD19B41716126:145576","location":"Modesto, CA 95350","reposts":1,"title":"LICENSED VOCATIONAL NURSE"}
-{"company":"Kalesta Healthcare Group","employment":"full_time","first_seen":"2026-09-03","id":"paycom:3FDAB6FCF8731F45E3EDD19B41716126:146582","location":"Rocklin, CA 95765","title":"GENERAL LEDGER ACCOUNTANT"}
+{"closed_at":"2026-12-02","company":"Kalesta Healthcare Group","employment":"full_time","first_seen":"2026-09-03","id":"paycom:3FDAB6FCF8731F45E3EDD19B41716126:146582","location":"Rocklin, CA 95765","title":"GENERAL LEDGER ACCOUNTANT"}
 {"company":"Kalesta Healthcare Group","employment":"full_time","first_seen":"2026-11-25","id":"paycom:3FDAB6FCF8731F45E3EDD19B41716126:158691","location":"Pullman, WA 99163","reposts":1,"title":"REGISTERED NURSE"}
 {"company":"Kalesta Healthcare Group","first_seen":"2026-11-25","id":"paycom:3FDAB6FCF8731F45E3EDD19B41716126:160879","location":"Modesto, CA 95350","title":"LICENSED VOCATIONAL NURSE (NOC)"}
 {"company":"Kalesta Healthcare Group","employment":"full_time","first_seen":"2026-11-25","id":"paycom:3FDAB6FCF8731F45E3EDD19B41716126:163067","location":"Bremerton, WA 98310","reposts":1,"skills":["patient_care"],"title":"PHYSICAL THERAPIST"}
@@ -62,7 +62,7 @@
 {"company":"Kalesta Healthcare Group","first_seen":"2026-11-25","id":"paycom:3FDAB6FCF8731F45E3EDD19B41716126:225621","location":"Saratoga, CA 95070","reposts":1,"title":"CERTIFIED NURSING ASSISTANT"}
 {"company":"Kalesta Healthcare Group","first_seen":"2026-11-25","id":"paycom:3FDAB6FCF8731F45E3EDD19B41716126:225629","location":"Saratoga, CA 95070","reposts":1,"title":"REGISTERED NURSE"}
 {"company":"Kalesta Healthcare Group","first_seen":"2026-11-25","id":"paycom:3FDAB6FCF8731F45E3EDD19B41716126:225639","location":"Saratoga, CA 95070","reposts":1,"title":"LICENSED VOCATIONAL NURSE"}
-{"company":"Kalesta Healthcare Group","employment":"full_time","first_seen":"2026-11-25","id":"paycom:3FDAB6FCF8731F45E3EDD19B41716126:228382","location":"Modesto, CA 95350","title":"DIRECTOR OF NURSING"}
+{"closed_at":"2026-12-02","company":"Kalesta Healthcare Group","employment":"full_time","first_seen":"2026-11-25","id":"paycom:3FDAB6FCF8731F45E3EDD19B41716126:228382","location":"Modesto, CA 95350","title":"DIRECTOR OF NURSING"}
 {"closed_at":"2026-12-01","company":"Kalesta Healthcare Group","first_seen":"2026-11-25","id":"paycom:3FDAB6FCF8731F45E3EDD19B41716126:229874","location":"Pullman, WA 99163","reposts":1,"title":"CERTIFIED NURSING ASSISTANT"}
 {"company":"Kalesta Healthcare Group","employment":"full_time","first_seen":"2026-11-25","id":"paycom:3FDAB6FCF8731F45E3EDD19B41716126:232113","location":"St Helens, OR 97051","reposts":1,"title":"LICENSED VOCATIONAL NURSE"}
 {"company":"Kalesta Healthcare Group","employment":"full_time","first_seen":"2026-11-25","id":"paycom:3FDAB6FCF8731F45E3EDD19B41716126:232126","location":"St Helens, OR 97051","reposts":1,"skills":["patient_care"],"title":"REGISTERED NURSE"}
@@ -159,7 +159,6 @@
 {"closed_at":"2026-11-09","company":"Kalesta Healthcare Group","employment":"part_time","first_seen":"2026-08-29","id":"paycom:3FDAB6FCF8731F45E3EDD19B41716126:284569","location":"United States","posted":"2025-10-07","team":"Health Care","title":"DIETARY AIDE ALF"}
 {"closed_at":"2026-11-09","company":"Kalesta Healthcare Group","employment":"full_time","first_seen":"2026-08-29","id":"paycom:3FDAB6FCF8731F45E3EDD19B41716126:284873","location":"United States","posted":"2023-08-16","team":"Nursing ","title":"CAREGIVER"}
 {"company":"Kalesta Healthcare Group","employment":"full_time","first_seen":"2026-08-29","id":"paycom:3FDAB6FCF8731F45E3EDD19B41716126:285061","location":"Saratoga, CA 95070","title":"MED TECH-ALF"}
-{"closed_at":"2026-09-02","company":"Kalesta Healthcare Group","employment":"full_time","first_seen":"2026-08-30","id":"paycom:3FDAB6FCF8731F45E3EDD19B41716126:285121","location":"United States","posted":"2025-10-07","team":"Health Care","title":"ACTIVITIES ASSISTANT"}
 {"company":"Kalesta Healthcare Group","employment":"full_time","first_seen":"2026-09-01","id":"paycom:3FDAB6FCF8731F45E3EDD19B41716126:285416","location":"Antioch, CA 94509","title":"RESIDENT AIDE ALF"}
 {"company":"Kalesta Healthcare Group","employment":"full_time","first_seen":"2026-09-01","id":"paycom:3FDAB6FCF8731F45E3EDD19B41716126:285429","location":"Rocklin, CA 95765","title":"REVENUE CYCLE SPECIALIST"}
 {"company":"Kalesta Healthcare Group","first_seen":"2026-09-02","id":"paycom:3FDAB6FCF8731F45E3EDD19B41716126:285621","location":"Chico, CA 95928","title":"LICENSED VOCATIONAL NURSE"}
@@ -187,7 +186,7 @@
 {"company":"Kalesta Healthcare Group","first_seen":"2026-11-25","id":"paycom:3FDAB6FCF8731F45E3EDD19B41716126:290997","location":"Modesto, CA 95350","reposts":2,"title":"Dietary Aide"}
 {"company":"Kalesta Healthcare Group","employment":"part_time","first_seen":"2026-09-25","id":"paycom:3FDAB6FCF8731F45E3EDD19B41716126:291142","location":"Merced, CA 95348","title":"Physical Therapist, PT"}
 {"company":"Kalesta Healthcare Group","employment":"part_time","first_seen":"2026-11-25","id":"paycom:3FDAB6FCF8731F45E3EDD19B41716126:291670","location":"Antioch, CA 94509","title":"MED TECH-ALF PART TIME"}
-{"company":"Kalesta Healthcare Group","employment":"part_time","first_seen":"2026-11-25","id":"paycom:3FDAB6FCF8731F45E3EDD19B41716126:292550","location":"Antioch, CA 94509","title":"ACTIVITIES ASSISTANT ALF SAT-SUN"}
+{"closed_at":"2026-12-02","company":"Kalesta Healthcare Group","employment":"part_time","first_seen":"2026-11-25","id":"paycom:3FDAB6FCF8731F45E3EDD19B41716126:292550","location":"Antioch, CA 94509","title":"ACTIVITIES ASSISTANT ALF SAT-SUN"}
 {"company":"Kalesta Healthcare Group","first_seen":"2026-11-25","id":"paycom:3FDAB6FCF8731F45E3EDD19B41716126:293260","location":"Bellevue, WA 98007","title":"Restorative Nursing Assistant, RNA"}
 {"company":"Kalesta Healthcare Group","employment":"full_time","first_seen":"2026-11-25","id":"paycom:3FDAB6FCF8731F45E3EDD19B41716126:293956","location":"Citrus Heights, CA 95610","title":"DIRECTOR OF NURSING"}
 {"company":"Kalesta Healthcare Group","first_seen":"2026-11-25","id":"paycom:3FDAB6FCF8731F45E3EDD19B41716126:293968","reposts":2,"title":"Dietary Aide ALF"}
@@ -210,6 +209,7 @@
 {"company":"Kalesta Healthcare Group","employment":"full_time","first_seen":"2026-11-25","id":"paycom:3FDAB6FCF8731F45E3EDD19B41716126:304496","location":"Rocklin, CA 95765","title":"Contract Manager"}
 {"company":"Kalesta Healthcare Group","employment":"full_time","first_seen":"2026-12-01","id":"paycom:3FDAB6FCF8731F45E3EDD19B41716126:305083","location":"Antioch, CA 94509","reposts":1,"title":"Cook ALF"}
 {"company":"Kalesta Healthcare Group","employment":"full_time","first_seen":"2026-12-01","id":"paycom:3FDAB6FCF8731F45E3EDD19B41716126:305110","location":"Port Angeles, WA 98362","title":"Pulmonary RN"}
+{"company":"Kalesta Healthcare Group","employment":"part_time","first_seen":"2026-12-02","id":"paycom:3FDAB6FCF8731F45E3EDD19B41716126:305277","location":"Sacramento, CA 95823","title":"Physical Therapist Assistant, PTA"}
 {"company":"Kalesta Healthcare Group","first_seen":"2026-11-25","id":"paycom:3FDAB6FCF8731F45E3EDD19B41716126:69180","location":"Sacramento, CA 95823","reposts":1,"title":"CERTIFIED NURSING ASSISTANT"}
 {"company":"Kalesta Healthcare Group","first_seen":"2026-11-25","id":"paycom:3FDAB6FCF8731F45E3EDD19B41716126:69418","location":"Manteca, CA 95336","title":"CNA - CERTIFIED NURSING ASSISTANT"}
 {"company":"Kalesta Healthcare Group","first_seen":"2026-11-25","id":"paycom:3FDAB6FCF8731F45E3EDD19B41716126:69427","location":"Manteca, CA 95336","title":"LVN - LICENSED VOCATIONAL NURSE"}
@@ -224,3 +224,4 @@
 {"company":"Kalesta Healthcare Group","employment":"full_time","first_seen":"2026-11-25","id":"paycom:3FDAB6FCF8731F45E3EDD19B41716126:80281","location":"Sacramento, CA 95823","reposts":2,"title":"ACTIVITIES ASSISTANT"}
 {"company":"Kalesta Healthcare Group","employment":"part_time","first_seen":"2026-11-25","id":"paycom:3FDAB6FCF8731F45E3EDD19B41716126:80285","location":"Sacramento, CA 95823","reposts":2,"title":"DIETARY AIDE"}
 {"closed_at":"2026-11-09","company":"Kalesta Healthcare Group","employment":"full_time","first_seen":"2026-09-04","id":"paycom:3FDAB6FCF8731F45E3EDD19B41716126:82962","location":"United States","posted":"2025-10-07","team":"Health Care","title":"MED TECH"}
+{"company":"Kalesta Healthcare Group","employment":"full_time","first_seen":"2026-12-02","id":"paycom:3FDAB6FCF8731F45E3EDD19B41716126:83676","location":"Sacremento, CA 95823","posted":"2 years ag","reposts":1,"title":"DIETARY AIDE"}
