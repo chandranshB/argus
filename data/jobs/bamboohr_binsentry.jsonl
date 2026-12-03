@@ -1,5 +1,5 @@
-{"company":"BinSentry","employment":"part_time","first_seen":"2026-11-08","id":"bamboohr:binsentry:223","remote":true,"team":"Operations","title":"Part-Time Field Technician - Quebec City"}
-{"company":"BinSentry","employment":"part_time","first_seen":"2026-11-08","id":"bamboohr:binsentry:246","remote":true,"team":"Operations","title":"Part-Time Field Technician - Springfield, Illinois"}
+{"closed_at":"2026-12-03","company":"BinSentry","employment":"part_time","first_seen":"2026-11-08","id":"bamboohr:binsentry:223","remote":true,"team":"Operations","title":"Part-Time Field Technician - Quebec City"}
+{"closed_at":"2026-12-03","company":"BinSentry","employment":"part_time","first_seen":"2026-11-08","id":"bamboohr:binsentry:246","remote":true,"team":"Operations","title":"Part-Time Field Technician - Springfield, Illinois"}
 {"closed_at":"2026-11-21","company":"BinSentry","employment":"full_time","first_seen":"2026-11-08","id":"bamboohr:binsentry:269","remote":true,"team":"Operations","title":"Customer Success Specialist (Swine)"}
 {"closed_at":"2026-11-21","company":"BinSentry","employment":"full_time","first_seen":"2026-11-08","id":"bamboohr:binsentry:278","location":"Kitchener, Ontario","team":"Software","title":"Senior Embedded Software Developer"}
 {"closed_at":"2026-11-16","company":"BinSentry","employment":"full_time","first_seen":"2026-11-08","id":"bamboohr:binsentry:279","location":"Kitchener, Ontario","team":"Operations","title":"Electronic Assembler"}
@@ -13,7 +13,7 @@
 {"closed_at":"2026-11-24","company":"BinSentry","employment":"full_time","first_seen":"2026-11-08","id":"bamboohr:binsentry:310","location":"Kitchener, Ontario","team":"Software","title":"Software Developer"}
 {"closed_at":"2026-11-19","company":"BinSentry","employment":"full_time","first_seen":"2026-11-08","id":"bamboohr:binsentry:311","location":"Kitchener, Ontario","team":"Software","title":"Senior Software Developer"}
 {"company":"BinSentry","employment":"full_time","first_seen":"2026-11-08","id":"bamboohr:binsentry:312","location":"Kitchener, Ontario","team":"Administration","title":"Accountant"}
-{"company":"BinSentry","employment":"part_time","first_seen":"2026-11-08","id":"bamboohr:binsentry:313","remote":true,"team":"Operations","title":"Part-Time Field Technician - Plymouth / Jansen / Reynolds, Nebraska"}
+{"closed_at":"2026-12-03","company":"BinSentry","employment":"part_time","first_seen":"2026-11-08","id":"bamboohr:binsentry:313","remote":true,"team":"Operations","title":"Part-Time Field Technician - Plymouth / Jansen / Reynolds, Nebraska"}
 {"company":"BinSentry","employment":"full_time","first_seen":"2026-11-08","id":"bamboohr:binsentry:314","location":"Kitchener, Ontario","team":"Software","title":"Software Developer, Critical Systems"}
 {"company":"BinSentry","employment":"part_time","first_seen":"2026-11-08","id":"bamboohr:binsentry:319","remote":true,"team":"Operations","title":"Part-Time Field Technician - Gordo, Alabama"}
 {"company":"BinSentry","employment":"full_time","first_seen":"2026-11-08","id":"bamboohr:binsentry:320","location":"Kitchener, Ontario","team":"Hardware","title":"Quality Manager"}
@@ -30,3 +30,6 @@
 {"company":"BinSentry","employment":"full_time","first_seen":"2026-11-21","id":"bamboohr:binsentry:332","location":"Kitchener, Ontario","team":"Software","title":"Senior Embedded Software Developer"}
 {"company":"BinSentry","employment":"full_time","first_seen":"2026-11-24","id":"bamboohr:binsentry:334","location":"Kitchener, Ontario","team":"Product","title":"Product Manager, Devices"}
 {"company":"BinSentry","employment":"full_time","first_seen":"2026-12-02","id":"bamboohr:binsentry:335","remote":true,"team":"Operations","title":"Customer Value Manager, Milling"}
+{"company":"BinSentry","employment":"part_time","first_seen":"2026-12-03","id":"bamboohr:binsentry:336","remote":true,"team":"Operations","title":"Part-Time Field Technician - Jansen / Reynolds / Plymouth, Nebraska"}
+{"company":"BinSentry","employment":"part_time","first_seen":"2026-12-03","id":"bamboohr:binsentry:337","remote":true,"team":"Operations","title":"Part-Time Field Technician - Springfield, Illinois"}
+{"company":"BinSentry","employment":"part_time","first_seen":"2026-12-03","id":"bamboohr:binsentry:338","remote":true,"team":"Operations","title":"Part-Time Field Technician - Quebec City"}

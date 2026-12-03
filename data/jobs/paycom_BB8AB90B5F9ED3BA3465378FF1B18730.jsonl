@@ -60,7 +60,7 @@
 {"company":"Campbell Street","first_seen":"2026-10-01","id":"paycom:BB8AB90B5F9ED3BA3465378FF1B18730:64585","location":"Des Moines, IA","title":"Registered Nurse RN or License Practical Nurse LPN Nurse"}
 {"company":"Campbell Street","first_seen":"2026-11-25","id":"paycom:BB8AB90B5F9ED3BA3465378FF1B18730:65304","location":"Norwalk, IA 50211","reposts":1,"title":"Certified Nurses Aide"}
 {"company":"Campbell Street","first_seen":"2026-10-01","id":"paycom:BB8AB90B5F9ED3BA3465378FF1B18730:65444","location":"Wellman, IA 52356","title":"Nurse RN/LPN"}
-{"company":"Campbell Street","first_seen":"2026-11-25","id":"paycom:BB8AB90B5F9ED3BA3465378FF1B18730:66538","location":"Anamosa, IA 52205","reposts":2,"title":"Dietary Aide"}
+{"company":"Campbell Street","employment":"part_time","first_seen":"2026-11-25","id":"paycom:BB8AB90B5F9ED3BA3465378FF1B18730:66538","location":"Anamosa, IA 52205","reposts":2,"title":"Dietary Aide - Part Time"}
 {"company":"Campbell Street","first_seen":"2026-05-27","id":"paycom:BB8AB90B5F9ED3BA3465378FF1B18730:66763","location":"BETTENDORF , IA 52722","title":"Certified Nurses Aide 2p-10:30p"}
 {"company":"Campbell Street","employment":"part_time","first_seen":"2026-05-27","id":"paycom:BB8AB90B5F9ED3BA3465378FF1B18730:66785","location":"Des Moines, IA 50314","title":"Certified Nurses Aide  PT 6PM - 10PM"}
 {"company":"Campbell Street","first_seen":"2026-10-01","id":"paycom:BB8AB90B5F9ED3BA3465378FF1B18730:66948","location":"Anamosa, IA 52205","title":"Nurse (RN/LPN)"}
@@ -180,6 +180,7 @@
 {"company":"Campbell Street","first_seen":"2026-11-25","id":"paycom:BB8AB90B5F9ED3BA3465378FF1B18730:82074","location":"Jefferson, IA 50129","title":"Registered Nurse"}
 {"company":"Campbell Street","first_seen":"2026-11-25","id":"paycom:BB8AB90B5F9ED3BA3465378FF1B18730:82087","location":"Jefferson, IA 50129","reposts":2,"title":"Licensed Practical Nurse"}
 {"company":"Campbell Street","first_seen":"2026-10-23","id":"paycom:BB8AB90B5F9ED3BA3465378FF1B18730:82096","location":"Grundy Center, IA 50638","title":"PRN RN/LPN 6p-6a"}
+{"company":"Campbell Street","first_seen":"2026-12-03","id":"paycom:BB8AB90B5F9ED3BA3465378FF1B18730:82182","location":"Adel, IA 50003","title":"Certified Nurses Aide"}
 {"company":"Campbell Street","employment":"full_time","first_seen":"2026-10-24","id":"paycom:BB8AB90B5F9ED3BA3465378FF1B18730:82197","location":"Iowa City, IA 52245","title":"Dietary Director"}
 {"company":"Campbell Street","first_seen":"2026-11-25","id":"paycom:BB8AB90B5F9ED3BA3465378FF1B18730:82254","location":"Dayton, IA 50530","title":"Night Shift, 6p-6a RN/LPN"}
 {"company":"Campbell Street","first_seen":"2026-11-25","id":"paycom:BB8AB90B5F9ED3BA3465378FF1B18730:82269","location":"Shenandoah, IA 51601","title":"Registered Nurse"}
@@ -204,7 +205,7 @@
 {"company":"Campbell Street","first_seen":"2026-11-25","id":"paycom:BB8AB90B5F9ED3BA3465378FF1B18730:83193","title":"Certified Nurses Aide- Weekend Package"}
 {"company":"Campbell Street","first_seen":"2026-11-25","id":"paycom:BB8AB90B5F9ED3BA3465378FF1B18730:83232","location":"Norwalk, IA 50211","title":"Certified Nurses Aide- Weekend Package"}
 {"company":"Campbell Street","first_seen":"2026-11-25","id":"paycom:BB8AB90B5F9ED3BA3465378FF1B18730:83296","reposts":1,"title":"FT 6p-6a Certified Nurses Aide"}
-{"company":"Campbell Street","first_seen":"2026-11-25","id":"paycom:BB8AB90B5F9ED3BA3465378FF1B18730:83329","location":"Norwalk, IA 50211","reposts":1,"title":"FT 6p-6a Certified Nurses Aide"}
+{"closed_at":"2026-12-03","company":"Campbell Street","first_seen":"2026-11-25","id":"paycom:BB8AB90B5F9ED3BA3465378FF1B18730:83329","location":"Norwalk, IA 50211","reposts":1,"title":"FT 6p-6a Certified Nurses Aide"}
 {"company":"Campbell Street","first_seen":"2026-11-25","id":"paycom:BB8AB90B5F9ED3BA3465378FF1B18730:83336","location":"Ankeny, IA 50023","title":"Laundry Aide"}
 {"company":"Campbell Street","first_seen":"2026-11-25","id":"paycom:BB8AB90B5F9ED3BA3465378FF1B18730:83343","location":"Denison, IA 51442","title":"PRN Environmental (Housekeeping/Laundry)"}
 {"company":"Campbell Street","employment":"full_time","first_seen":"2026-11-25","id":"paycom:BB8AB90B5F9ED3BA3465378FF1B18730:83402","title":"Assistant Director of Nursing RN/Infection Preventionist Nurse"}
@@ -215,7 +216,7 @@
 {"company":"Campbell Street","first_seen":"2026-11-25","id":"paycom:BB8AB90B5F9ED3BA3465378FF1B18730:83695","location":"Adel, IA 50003","title":"Assistant Director of Nursing"}
 {"closed_at":"2026-11-25","company":"Campbell Street","first_seen":"2026-11-25","id":"paycom:BB8AB90B5F9ED3BA3465378FF1B18730:83761","location":"Norwalk, IA 50211","reposts":1,"title":"Dietary Director"}
 {"company":"Campbell Street","first_seen":"2026-11-25","id":"paycom:BB8AB90B5F9ED3BA3465378FF1B18730:83796","location":"Wellman, IA 52356","reposts":1,"title":"Assisted Living Attendant"}
-{"company":"Campbell Street","first_seen":"2026-11-25","id":"paycom:BB8AB90B5F9ED3BA3465378FF1B18730:83899","location":"Norwalk, IA 50211","title":"Certified Medication Aide- 6am-6pm"}
+{"company":"Campbell Street","first_seen":"2026-11-25","id":"paycom:BB8AB90B5F9ED3BA3465378FF1B18730:83899","location":"Norwalk, IA 50211","title":"Certified Medication Aide- Weekend Package"}
 {"company":"Campbell Street","first_seen":"2026-11-25","id":"paycom:BB8AB90B5F9ED3BA3465378FF1B18730:83908","location":"Denison, IA 51442","title":"PRN Dietary Cook"}
 {"company":"Campbell Street","first_seen":"2026-11-25","id":"paycom:BB8AB90B5F9ED3BA3465378FF1B18730:83948","location":"Sioux City, IA 51103","reposts":1,"title":"Certified Nurses Aide"}
 {"company":"Campbell Street","first_seen":"2026-11-25","id":"paycom:BB8AB90B5F9ED3BA3465378FF1B18730:83968","location":"Monticello, IA 52310","reposts":1,"title":"Certified Nurses Aide"}
@@ -239,3 +240,5 @@
 {"company":"Campbell Street","first_seen":"2026-12-02","id":"paycom:BB8AB90B5F9ED3BA3465378FF1B18730:84769","location":"Norwalk, IA 50211","title":"Assisted Living Attendant/Medication Manager"}
 {"company":"Campbell Street","first_seen":"2026-12-02","id":"paycom:BB8AB90B5F9ED3BA3465378FF1B18730:84785","location":"Ankeny, IA 50023","reposts":1,"title":"Business Office Manager"}
 {"company":"Campbell Street","employment":"full_time","first_seen":"2026-12-02","id":"paycom:BB8AB90B5F9ED3BA3465378FF1B18730:84795","location":"Dayton, IA 50530","reposts":1,"title":"Licensed Nursing Home Administrator"}
+{"company":"Campbell Street","first_seen":"2026-12-03","id":"paycom:BB8AB90B5F9ED3BA3465378FF1B18730:84817","location":"Anamosa, IA 52205","reposts":1,"title":"Housekeeping"}
+{"company":"Campbell Street","first_seen":"2026-12-03","id":"paycom:BB8AB90B5F9ED3BA3465378FF1B18730:84857","location":"Des Moines, IA 50314","title":"Assistant Business Office Functions"}

@@ -24,7 +24,7 @@
 {"company":"DATA4","employment":"full_time","first_seen":"2026-11-08","id":"bamboohr:data4:335","location":"Hanau","team":"Product Engineering and Design","title":"Commissioning Manager"}
 {"closed_at":"2026-12-01","company":"DATA4","employment":"full_time","first_seen":"2026-11-08","id":"bamboohr:data4:336","location":"Madrid","team":"Product Engineering and Design","title":"Controls Engineer"}
 {"company":"DATA4","employment":"full_time","first_seen":"2026-11-16","id":"bamboohr:data4:341","location":"PARIS, PARIS","team":"Legal","title":"Juriste Corporate/M&A"}
-{"company":"DATA4","employment":"full_time","first_seen":"2026-11-08","id":"bamboohr:data4:342","location":"PARIS, PARIS","team":"Finance","title":"Transfer Pricing Analyst"}
+{"closed_at":"2026-12-03","company":"DATA4","employment":"full_time","first_seen":"2026-11-08","id":"bamboohr:data4:342","location":"PARIS, PARIS","team":"Finance","title":"Transfer Pricing Analyst"}
 {"company":"DATA4","employment":"full_time","first_seen":"2026-11-08","id":"bamboohr:data4:347","location":"Hanau","team":"DC Operations","title":"Security Lead Emerging Regions"}
 {"closed_at":"2026-11-27","company":"DATA4","employment":"full_time","first_seen":"2026-11-08","id":"bamboohr:data4:348","location":"Marcoussis","team":"DC Operations","title":"Technical Training & Competency Expert"}
 {"company":"DATA4","employment":"full_time","first_seen":"2026-11-08","id":"bamboohr:data4:349","location":"Marcoussis","team":"DC Operations","title":"Data Center Infrastructure Engineer (DCIE) France"}
@@ -37,8 +37,8 @@
 {"company":"DATA4","employment":"full_time","first_seen":"2026-11-08","id":"bamboohr:data4:360","location":"Marcoussis","team":"Sales","title":"Hyperscale Sales Executive"}
 {"company":"DATA4","employment":"full_time","first_seen":"2026-11-08","id":"bamboohr:data4:361","location":"Cornaredo, Lombardy","team":"H&S","title":"Operations H&S Manager Italy"}
 {"company":"DATA4","employment":"full_time","first_seen":"2026-11-08","id":"bamboohr:data4:362","location":"Cornaredo, Lombardy","team":"Finance","title":"CAPEX Financial Controller"}
-{"company":"DATA4","employment":"full_time","first_seen":"2026-11-08","id":"bamboohr:data4:364","location":"Cornaredo, Lombardy","team":"Global Infrastructure","title":"Fit Out Manager Italy"}
-{"closed_at":"2026-11-25","company":"DATA4","employment":"full_time","first_seen":"2026-11-08","id":"bamboohr:data4:365","location":"Marcoussis","team":"Construction","title":"Senior Construction Project Manager France"}
+{"closed_at":"2026-12-03","company":"DATA4","employment":"full_time","first_seen":"2026-11-08","id":"bamboohr:data4:364","location":"Cornaredo, Lombardy","team":"Global Infrastructure","title":"Fit Out Manager Italy"}
+{"company":"DATA4","employment":"full_time","first_seen":"2026-11-08","id":"bamboohr:data4:365","location":"Marcoussis","team":"Construction","title":"Senior Construction Project Manager France"}
 {"company":"DATA4","employment":"full_time","first_seen":"2026-11-08","id":"bamboohr:data4:366","location":"Marcoussis","team":"H&S","title":"Responsable Santé et Sécurité France"}
 {"closed_at":"2026-12-02","company":"DATA4","employment":"full_time","first_seen":"2026-11-08","id":"bamboohr:data4:367","location":"Cornaredo, Lombardy","team":"Global Infrastructure","title":"Service Delivery Manager Italy"}
 {"company":"DATA4","employment":"full_time","first_seen":"2026-10-29","id":"bamboohr:data4:368","location":"Madrid","team":"DC Operations","title":"Data Center Infrastructure Engineer (DCIE) Spain"}
@@ -50,5 +50,6 @@
 {"company":"DATA4","employment":"full_time","first_seen":"2026-11-18","id":"bamboohr:data4:375","location":"PARIS, PARIS","skills":["payroll"],"team":"HR","title":"Group HR Payroll Specialist - Gestionnaire de paie/RH Groupe"}
 {"company":"DATA4","employment":"full_time","first_seen":"2026-11-24","id":"bamboohr:data4:376","location":"Hanau","team":"DC Operations","title":"Techniker/in - Meister/in Elektrotechnik (m/w/d)  (Betrieb Rechenzentrumsinfrastruktur) - Data Center Operations Engineer Germany"}
 {"company":"DATA4","employment":"full_time","first_seen":"2026-11-24","id":"bamboohr:data4:377","location":"Hanau","team":"DC Operations","title":"Techniker/in - Meister/in Elektrotechnik (m/w/d)  (Wartungsplanung Rechenzentrumsinfrastruktur) - Data Center Infrastructure Engineer Germany"}
-{"company":"DATA4","employment":"full_time","first_seen":"2026-12-02","id":"bamboohr:data4:379","location":"PARIS, PARIS","team":"Global Infrastructure","title":"Design Manager"}
+{"company":"DATA4","employment":"full_time","first_seen":"2026-12-02","id":"bamboohr:data4:379","location":"Marcoussis","team":"Global Infrastructure","title":"Design Manager"}
 {"company":"DATA4","employment":"full_time","first_seen":"2026-12-02","id":"bamboohr:data4:380","location":"Marcoussis","team":"Information Technology & Digital","title":"Sage X3 Application Specialist (h/f)"}
+{"company":"DATA4","employment":"full_time","first_seen":"2026-12-03","id":"bamboohr:data4:381","location":"Madrid","team":"Projects controls","title":"PROJECT CAPEX CONTROL MANAGER"}

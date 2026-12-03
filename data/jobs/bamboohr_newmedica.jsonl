@@ -13,7 +13,7 @@
 {"closed_at":"2026-11-13","company":"Newmedica","first_seen":"2026-11-08","id":"bamboohr:newmedica:2261","location":"Shrewsbury, Shropshire","team":"OJV","title":"Ophthalmic Assistant"}
 {"closed_at":"2026-11-08","company":"Newmedica","first_seen":"2026-10-30","id":"bamboohr:newmedica:2265","location":"Nottingham, Nottinghamshire","team":"OJV","title":"Administration Supervisor"}
 {"closed_at":"2026-11-08","company":"Newmedica","first_seen":"2026-10-30","id":"bamboohr:newmedica:2266","location":"Whiteley, Hampshire","team":"OJV","title":"Pre-Assessment Nurse"}
-{"company":"Newmedica","first_seen":"2026-10-30","id":"bamboohr:newmedica:2271","location":"Gloucester, Gloucestershire","team":"OJV","title":"Private Patient Coodinator"}
+{"closed_at":"2026-12-03","company":"Newmedica","first_seen":"2026-10-30","id":"bamboohr:newmedica:2271","location":"Gloucester, Gloucestershire","team":"OJV","title":"Private Patient Coodinator"}
 {"closed_at":"2026-12-01","company":"Newmedica","first_seen":"2026-10-30","id":"bamboohr:newmedica:2272","location":"Leicester","team":"OJV","title":"Ophthalmic Assistant"}
 {"closed_at":"2026-11-08","company":"Newmedica","first_seen":"2026-10-30","id":"bamboohr:newmedica:2273","location":"Barlborough, Derbyshire","team":"OJV","title":"Theatre Runner"}
 {"closed_at":"2026-11-19","company":"Newmedica","first_seen":"2026-10-30","id":"bamboohr:newmedica:2275","location":"Northampton, Northamptonshire","team":"OJV","title":"Scrub Nurse/Practitioner"}
@@ -29,8 +29,8 @@
 {"company":"Newmedica","first_seen":"2026-11-08","id":"bamboohr:newmedica:2292","location":"Bury St Edmunds, Suffolk","team":"OJV","title":"Healthcare Cleaner"}
 {"closed_at":"2026-12-01","company":"Newmedica","first_seen":"2026-11-08","id":"bamboohr:newmedica:2293","location":"Plymouth, Devon","team":"OJV","title":"Part -time Regional Relationship Manager/Service Engagement Lead"}
 {"closed_at":"2026-11-11","company":"Newmedica","first_seen":"2026-11-08","id":"bamboohr:newmedica:2294","location":"Grimsby / Brigg, Lincolnshire","team":"OJV Bank","title":"Driver Assistant"}
-{"company":"Newmedica","first_seen":"2026-11-18","id":"bamboohr:newmedica:2299","location":"Abingdon, Oxfordshire","reposts":1,"team":"OJV","title":"Patient Administrator"}
-{"company":"Newmedica","first_seen":"2026-11-19","id":"bamboohr:newmedica:2302","remote":true,"team":"Commercial","title":"Senior Project Manager"}
+{"closed_at":"2026-12-03","company":"Newmedica","first_seen":"2026-11-18","id":"bamboohr:newmedica:2299","location":"Abingdon, Oxfordshire","reposts":1,"team":"OJV","title":"Patient Administrator"}
+{"closed_at":"2026-12-03","company":"Newmedica","first_seen":"2026-11-19","id":"bamboohr:newmedica:2302","remote":true,"team":"Commercial","title":"Senior Project Manager"}
 {"closed_at":"2026-11-25","company":"Newmedica","employment":"part_time","first_seen":"2026-11-19","id":"bamboohr:newmedica:2303","location":"Langley, Berkshire","team":"OJV","title":"Part time Patient Administrator"}
 {"company":"Newmedica","first_seen":"2026-11-19","id":"bamboohr:newmedica:2304","location":"Welwyn Garden City, Hertfordshire","team":"OJV","title":"Service Engagement Lead – NHS and Private"}
 {"company":"Newmedica","first_seen":"2026-11-20","id":"bamboohr:newmedica:2306","location":"Norwich, Norfolk","team":"OJV","title":"Office Manager and Governance Lead"}
@@ -45,3 +45,6 @@
 {"company":"Newmedica","first_seen":"2026-12-01","id":"bamboohr:newmedica:2317","location":"Almondsbury, Bristol, City of","reposts":2,"team":"OJV","title":"Ophthalmic Assistant"}
 {"company":"Newmedica","first_seen":"2026-12-02","id":"bamboohr:newmedica:2318","location":"Ellesmere Port, Cheshire","team":"OJV","title":"HR Lead"}
 {"company":"Newmedica","first_seen":"2026-12-02","id":"bamboohr:newmedica:2319","location":"Northampton, Northamptonshire","team":"OJV","title":"Optometrist - Glaucoma"}
+{"company":"Newmedica","first_seen":"2026-12-03","id":"bamboohr:newmedica:2320","location":"Abingdon, Oxfordshire","team":"OJV","title":"Senior Patient Administrator"}
+{"company":"Newmedica","first_seen":"2026-12-03","id":"bamboohr:newmedica:2321","location":"Abingdon, Oxfordshire","reposts":2,"team":"OJV","title":"Patient Administrator"}
+{"company":"Newmedica","first_seen":"2026-12-03","id":"bamboohr:newmedica:2322","location":"Whiteley, Hampshire","reposts":2,"team":"OJV","title":"Patient Administrator"}

@@ -27,8 +27,8 @@
 {"company":"Nékter Juice Bar","employment":"full_time","first_seen":"2026-10-01","id":"paycom:483B1B05A640A8D601D1907A91F1D47C:171016","location":"Ocean Ranch Nekter - Laguna Niguel, CA 92677","title":"Ocean Ranch-General Manager"}
 {"company":"Nékter Juice Bar","employment":"full_time","first_seen":"2026-10-01","id":"paycom:483B1B05A640A8D601D1907A91F1D47C:171020","location":"Lake Forest Store - Lake Forest, CA 92630","title":"Lake Forest - General Manager"}
 {"company":"Nékter Juice Bar","employment":"full_time","first_seen":"2026-10-01","id":"paycom:483B1B05A640A8D601D1907A91F1D47C:171029","location":"Quail Hill - Irvine, CA 92603","title":"General Manager-Quail Hill"}
-{"company":"Nékter Juice Bar","employment":"part_time","first_seen":"2026-11-25","id":"paycom:483B1B05A640A8D601D1907A91F1D47C:185809","title":"Juicer-Hilton Village"}
-{"company":"Nékter Juice Bar","employment":"part_time","first_seen":"2026-10-21","id":"paycom:483B1B05A640A8D601D1907A91F1D47C:185821","title":"Shift Lead-Hilton Village"}
+{"closed_at":"2026-12-03","company":"Nékter Juice Bar","employment":"part_time","first_seen":"2026-11-25","id":"paycom:483B1B05A640A8D601D1907A91F1D47C:185809","title":"Juicer-Hilton Village"}
+{"closed_at":"2026-12-03","company":"Nékter Juice Bar","employment":"part_time","first_seen":"2026-10-21","id":"paycom:483B1B05A640A8D601D1907A91F1D47C:185821","title":"Shift Lead-Hilton Village"}
 {"company":"Nékter Juice Bar","employment":"part_time","first_seen":"2026-11-25","id":"paycom:483B1B05A640A8D601D1907A91F1D47C:185826","title":"Shift Lead-Zocallo"}
 {"company":"Nékter Juice Bar","employment":"part_time","first_seen":"2026-10-01","id":"paycom:483B1B05A640A8D601D1907A91F1D47C:199286","location":"Dana Park - Mesa, AZ 85204","title":"Juicer-Dana Park"}
 {"company":"Nékter Juice Bar","employment":"part_time","first_seen":"2026-08-14","id":"paycom:483B1B05A640A8D601D1907A91F1D47C:207773","location":"Uptown - phoenix, AZ 85012","title":"Shift Lead-Uptown"}
@@ -53,6 +53,8 @@
 {"company":"Nékter Juice Bar","employment":"full_time","first_seen":"2026-10-27","id":"paycom:483B1B05A640A8D601D1907A91F1D47C:549295","location":"Orange Store - Orange, CA 92869","title":"Orange - General Manager"}
 {"company":"Nékter Juice Bar","employment":"full_time","first_seen":"2026-10-28","id":"paycom:483B1B05A640A8D601D1907A91F1D47C:549629","location":"CA Corporate - Ladera Ranch, CA 92694","title":"Marketing Manager"}
 {"company":"Nékter Juice Bar","employment":"full_time","first_seen":"2026-11-25","id":"paycom:483B1B05A640A8D601D1907A91F1D47C:553746","location":"Vineyard Towne Center - Queen Creek, AZ 85140","title":"Vineyard Towne Center General Manager"}
+{"company":"Nékter Juice Bar","employment":"part_time","first_seen":"2026-12-03","id":"paycom:483B1B05A640A8D601D1907A91F1D47C:555537","location":"Hilton Village - SCOTTSDALE, AZ 85250","title":"Juicer-Hilton Village"}
+{"company":"Nékter Juice Bar","employment":"part_time","first_seen":"2026-12-03","id":"paycom:483B1B05A640A8D601D1907A91F1D47C:555554","location":"Hilton Village - SCOTTSDALE, AZ 85250","title":"Shift Lead-Hilton Village"}
 {"company":"Nékter Juice Bar","employment":"full_time","first_seen":"2026-10-01","id":"paycom:483B1B05A640A8D601D1907A91F1D47C:55849","location":"Tempe - Tempe, AZ 85281","title":"General Manager-Tempe"}
 {"company":"Nékter Juice Bar","employment":"full_time","first_seen":"2026-10-01","id":"paycom:483B1B05A640A8D601D1907A91F1D47C:55851","location":"Zocallo - Scottsdale, AZ 85254","title":"General Manager-Zocallo"}
 {"company":"Nékter Juice Bar","employment":"full_time","first_seen":"2026-10-01","id":"paycom:483B1B05A640A8D601D1907A91F1D47C:55854","location":"Indian School - Phoenix, AZ 85018","title":"General Manager-Indian School"}

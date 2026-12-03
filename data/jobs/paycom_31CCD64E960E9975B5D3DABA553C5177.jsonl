@@ -170,7 +170,7 @@
 {"company":"Good 2 Go Stores","first_seen":"2026-11-25","id":"paycom:31CCD64E960E9975B5D3DABA553C5177:524939","location":"G2G Store 713 - Brighton, CO 80603","title":"Senior Store Associate - G2G"}
 {"company":"Good 2 Go Stores","first_seen":"2026-11-25","id":"paycom:31CCD64E960E9975B5D3DABA553C5177:524954","location":"SFPM HQ - Idaho Falls, ID 83404","title":"Construction Project Manager"}
 {"company":"Good 2 Go Stores","employment":"full_time","first_seen":"2026-11-25","id":"paycom:31CCD64E960E9975B5D3DABA553C5177:525381","location":"LP HQ - Idaho Falls, ID 83404","title":"Account Receivable Coordinator"}
-{"company":"Good 2 Go Stores","employment":"full_time","first_seen":"2026-11-25","id":"paycom:31CCD64E960E9975B5D3DABA553C5177:525413","location":"SP Mesa - Mesa, AZ 85210","skills":["welding"],"title":"Lead Equipment Technician"}
+{"company":"Good 2 Go Stores","employment":"full_time","first_seen":"2026-11-25","id":"paycom:31CCD64E960E9975B5D3DABA553C5177:525413","location":"SP Mesa - Mesa, AZ 85210","title":"Lead Equipment Technician"}
 {"company":"Good 2 Go Stores","first_seen":"2026-11-25","id":"paycom:31CCD64E960E9975B5D3DABA553C5177:525573","location":"G2G Store 503 - Globe, AZ 85501","reposts":2,"title":"Store Associate - G2G"}
 {"company":"Good 2 Go Stores","first_seen":"2026-11-25","id":"paycom:31CCD64E960E9975B5D3DABA553C5177:525580","location":"G2G Store 306 - Rio Rancho, NM 87124","reposts":2,"title":"Store Associate - G2G"}
 {"company":"Good 2 Go Stores","employment":"part_time","first_seen":"2026-11-25","id":"paycom:31CCD64E960E9975B5D3DABA553C5177:525588","location":"G2G Store 116 - Idaho Falls, ID 83402; G2G Store 121 - Idaho Falls, ID 83402","reposts":2,"title":"Store Associate - G2G"}
@@ -206,6 +206,8 @@
 {"company":"Good 2 Go Stores","first_seen":"2026-12-02","id":"paycom:31CCD64E960E9975B5D3DABA553C5177:528309","location":"G2G Store 701 - Silt, CO 81652","reposts":5,"title":"Store Associate - G2G"}
 {"company":"Good 2 Go Stores","first_seen":"2026-12-02","id":"paycom:31CCD64E960E9975B5D3DABA553C5177:528316","location":"G2G Store 332 - Albuquerque, NM 87121","reposts":5,"title":"Store Associate - G2G"}
 {"company":"Good 2 Go Stores","employment":"full_time","first_seen":"2026-12-02","id":"paycom:31CCD64E960E9975B5D3DABA553C5177:528325","location":"SP Roosevelt - Roosevelt, UT 84066","reposts":1,"title":"Driver"}
+{"company":"Good 2 Go Stores","employment":"internship","first_seen":"2026-12-03","id":"paycom:31CCD64E960E9975B5D3DABA553C5177:528378","location":"SP Gilbert - Gilbert, AZ 85233","skills":["social_media"],"title":"Social Media Intern"}
+{"company":"Good 2 Go Stores","employment":"full_time","first_seen":"2026-12-03","id":"paycom:31CCD64E960E9975B5D3DABA553C5177:528385","location":"SP Phoenix - Phoenix, AZ 85043","reposts":1,"title":"Warehouse Associate"}
 {"company":"Good 2 Go Stores","employment":"full_time","first_seen":"2026-10-01","id":"paycom:31CCD64E960E9975B5D3DABA553C5177:79356","location":"G2G Store 701 - Silt, CO 81652","title":"Store Manager in-Training"}
 {"closed_at":"2026-10-16","company":"Good 2 Go Stores","employment":"part_time","first_seen":"2026-10-01","id":"paycom:31CCD64E960E9975B5D3DABA553C5177:79632","location":"United States","posted":"2025-05-12","team":"Retail","title":"Store Associate"}
 {"company":"Good 2 Go Stores","first_seen":"2026-10-01","id":"paycom:31CCD64E960E9975B5D3DABA553C5177:82076","location":"G2G Store 506 - Kingman, AZ 86401","title":"Crew Member - Little Caesars Express"}

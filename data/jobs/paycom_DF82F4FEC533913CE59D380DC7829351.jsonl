@@ -16,7 +16,6 @@
 {"company":"Red Cat Holdings","first_seen":"2026-11-25","id":"paycom:DF82F4FEC533913CE59D380DC7829351:359737","location":"Blue Ops - Valdosta, GA 31601","title":"Naval Architect & Marine Systems Engineer"}
 {"closed_at":"2026-10-14","company":"Red Cat Holdings","first_seen":"2026-10-01","id":"paycom:DF82F4FEC533913CE59D380DC7829351:375158","location":"United States","posted":"2025-07-11","title":"Systems Engineer & Technical Project Manager"}
 {"closed_at":"2026-09-09","company":"Red Cat Holdings","first_seen":"2026-07-11","id":"paycom:DF82F4FEC533913CE59D380DC7829351:376090","location":"United States","posted":"2025-07-11","title":"Director of Manufacturing"}
-{"closed_at":"2026-09-03","company":"Red Cat Holdings","first_seen":"2026-07-24","id":"paycom:DF82F4FEC533913CE59D380DC7829351:383028","location":"United States","posted":"2025-07-11","title":"Senior Cost Accountant"}
 {"company":"Red Cat Holdings","first_seen":"2026-10-23","id":"paycom:DF82F4FEC533913CE59D380DC7829351:386169","location":"Blue Ops - Valdosta, GA 31601","title":"Materials Specialist"}
 {"closed_at":"2026-10-18","company":"Red Cat Holdings","first_seen":"2026-07-30","id":"paycom:DF82F4FEC533913CE59D380DC7829351:386918","location":"United States","posted":"2025-07-11","title":"Front Office, Administrative Coordinator"}
 {"closed_at":"2026-10-08","company":"Red Cat Holdings","first_seen":"2026-07-31","id":"paycom:DF82F4FEC533913CE59D380DC7829351:387698","location":"United States","posted":"2025-07-11","title":"Manufacturing Operator"}
@@ -33,7 +32,6 @@
 {"company":"Red Cat Holdings","first_seen":"2026-08-26","id":"paycom:DF82F4FEC533913CE59D380DC7829351:401931","location":"Teal Drones - SLC, UT 84115","title":"Electrical Engineering Manager"}
 {"closed_at":"2026-11-16","company":"Red Cat Holdings","employment":"full_time","first_seen":"2026-08-26","id":"paycom:DF82F4FEC533913CE59D380DC7829351:402060","location":"United States","posted":"2025-07-11","title":"Field Service Repair Technician"}
 {"company":"Red Cat Holdings","employment":"full_time","first_seen":"2026-08-29","id":"paycom:DF82F4FEC533913CE59D380DC7829351:402693","location":"Teal Drones - SLC, UT 84115","title":"Senior Electrical Engineer"}
-{"closed_at":"2026-09-03","company":"Red Cat Holdings","employment":"full_time","first_seen":"2026-08-29","id":"paycom:DF82F4FEC533913CE59D380DC7829351:402703","location":"United States","posted":"2025-07-11","title":"Senior Quality Assurance Engineer"}
 {"closed_at":"2026-09-05","company":"Red Cat Holdings","first_seen":"2026-08-29","id":"paycom:DF82F4FEC533913CE59D380DC7829351:403871","location":"United States","posted":"2025-07-11","title":"Project Manager"}
 {"company":"Red Cat Holdings","employment":"full_time","first_seen":"2026-09-03","id":"paycom:DF82F4FEC533913CE59D380DC7829351:407076","location":"Flightwave - Torrance, CA 90503","title":"Staff Electrical Engineer"}
 {"closed_at":"2026-11-16","company":"Red Cat Holdings","first_seen":"2026-09-04","id":"paycom:DF82F4FEC533913CE59D380DC7829351:407300","location":"United States","posted":"2025-07-11","title":"Production Planner II"}
@@ -112,7 +110,7 @@
 {"company":"Red Cat Holdings","first_seen":"2026-11-25","id":"paycom:DF82F4FEC533913CE59D380DC7829351:433781","location":"Teal Drones - SLC, UT 84115","skills":["scrum","agile"],"title":"Scrum Master"}
 {"company":"Red Cat Holdings","first_seen":"2026-11-25","id":"paycom:DF82F4FEC533913CE59D380DC7829351:434047","location":"Apium - San Diego, CA 92121","title":"Integration Engineer Swarm Systems"}
 {"company":"Red Cat Holdings","first_seen":"2026-11-25","id":"paycom:DF82F4FEC533913CE59D380DC7829351:434087","location":"Apium - San Diego, CA 92121","title":"Business Development & Sales Operations Analyst II"}
-{"company":"Red Cat Holdings","first_seen":"2026-11-25","id":"paycom:DF82F4FEC533913CE59D380DC7829351:434529","location":"Teal Drones - SLC, UT 84115","title":"Quality Specialist"}
+{"closed_at":"2026-12-03","company":"Red Cat Holdings","first_seen":"2026-11-25","id":"paycom:DF82F4FEC533913CE59D380DC7829351:434529","location":"Teal Drones - SLC, UT 84115","title":"Quality Specialist"}
 {"company":"Red Cat Holdings","employment":"full_time","first_seen":"2026-11-25","id":"paycom:DF82F4FEC533913CE59D380DC7829351:434869","location":"Blue Ops - Valdosta, GA 31601","title":"Planning Manager"}
 {"company":"Red Cat Holdings","first_seen":"2026-11-25","id":"paycom:DF82F4FEC533913CE59D380DC7829351:436168","location":"BlueOps - Fort Pierce - Fort Pierce, FL 34946-7331","title":"Quality & Mission Assurance Manager"}
 {"company":"Red Cat Holdings","first_seen":"2026-11-25","id":"paycom:DF82F4FEC533913CE59D380DC7829351:436318","location":"BlueOps - Fort Pierce - Fort Pierce, FL 34946-7331","title":"Quality/Configuration Engineer"}
@@ -124,3 +122,5 @@
 {"company":"Red Cat Holdings","first_seen":"2026-12-01","id":"paycom:DF82F4FEC533913CE59D380DC7829351:437182","location":"BlueOps - Fort Pierce - Fort Pierce, FL 34946-7331","title":"Senior Electrical Integration Engineer"}
 {"company":"Red Cat Holdings","first_seen":"2026-12-01","id":"paycom:DF82F4FEC533913CE59D380DC7829351:437189","location":"BlueOps - Fort Pierce - Fort Pierce, FL 34946-7331","title":"Electrical Integration Engineer"}
 {"company":"Red Cat Holdings","first_seen":"2026-12-02","id":"paycom:DF82F4FEC533913CE59D380DC7829351:437394","location":"Red Cat Corporate - Salt Lake City, UT 84115","title":"Senior Manager, SEC Reporting"}
+{"company":"Red Cat Holdings","first_seen":"2026-12-03","id":"paycom:DF82F4FEC533913CE59D380DC7829351:437558","location":"BlueOps - Fort Pierce - Fort Pierce, FL 34946-7331","title":"Field Test Engineer"}
+{"company":"Red Cat Holdings","first_seen":"2026-12-03","id":"paycom:DF82F4FEC533913CE59D380DC7829351:437722","location":"Flightwave - Torrance, CA 90503","title":"Quality Engineering Manager"}

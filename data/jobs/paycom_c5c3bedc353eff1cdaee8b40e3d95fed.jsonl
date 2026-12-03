@@ -33,7 +33,7 @@
 {"company":"Lone Star National Bank","first_seen":"2026-09-19","id":"paycom:c5c3bedc353eff1cdaee8b40e3d95fed:507965","location":"Brownsville - Brownsville, TX 78520","title":"Insurance Producer (Harlingen/Brownsville)"}
 {"company":"Lone Star National Bank","first_seen":"2026-11-25","id":"paycom:c5c3bedc353eff1cdaee8b40e3d95fed:507970","location":"Rio Grande City - Rio Grande City, TX 78582","title":"Insurance Producer"}
 {"closed_at":"2026-10-08","company":"Lone Star National Bank","employment":"part_time","first_seen":"2026-09-24","id":"paycom:c5c3bedc353eff1cdaee8b40e3d95fed:509321","location":"United States","posted":"2025-07-23","title":"Teller I (PT)"}
-{"company":"Lone Star National Bank","first_seen":"2026-10-01","id":"paycom:c5c3bedc353eff1cdaee8b40e3d95fed:511128","location":"Pharr - 2nd Floor - Pharr, TX 78577","skills":["customer_service"],"title":"Customer Service Representative I (PT)"}
+{"closed_at":"2026-12-03","company":"Lone Star National Bank","first_seen":"2026-10-01","id":"paycom:c5c3bedc353eff1cdaee8b40e3d95fed:511128","location":"Pharr - 2nd Floor - Pharr, TX 78577","skills":["customer_service"],"title":"Customer Service Representative I (PT)"}
 {"company":"Lone Star National Bank","employment":"full_time","first_seen":"2026-10-04","id":"paycom:c5c3bedc353eff1cdaee8b40e3d95fed:512237","location":"San Antonio Zarzamora - San Antonio, TX 78224","title":"Service Manager II (SA)"}
 {"company":"Lone Star National Bank","first_seen":"2026-10-04","id":"paycom:c5c3bedc353eff1cdaee8b40e3d95fed:512391","location":"LSIS - McAllen, TX 78504","title":"Client Services Agent I"}
 {"company":"Lone Star National Bank","employment":"full_time","first_seen":"2026-10-04","id":"paycom:c5c3bedc353eff1cdaee8b40e3d95fed:512395","location":"Corporate - 1st Floor - McAllen, TX 78504","title":"Licensed Financial Advisor"}
@@ -70,3 +70,5 @@
 {"company":"Lone Star National Bank","employment":"full_time","first_seen":"2026-12-01","id":"paycom:c5c3bedc353eff1cdaee8b40e3d95fed:527370","location":"Pharr - 2nd Floor - Pharr, TX 78577","title":"Operations Business Administrator"}
 {"company":"Lone Star National Bank","first_seen":"2026-12-01","id":"paycom:c5c3bedc353eff1cdaee8b40e3d95fed:527529","location":"Hidalgo - Hidalgo, TX 78557","reposts":4,"title":"Personal Banker I"}
 {"company":"Lone Star National Bank","first_seen":"2026-12-02","id":"paycom:c5c3bedc353eff1cdaee8b40e3d95fed:527676","location":"Boca Chica - Brownsville, TX 78520","title":"Merchant Services Specialist I"}
+{"company":"Lone Star National Bank","first_seen":"2026-12-03","id":"paycom:c5c3bedc353eff1cdaee8b40e3d95fed:528282","location":"M. Street - McAllen, TX 78503","title":"FID Analyst II"}
+{"company":"Lone Star National Bank","employment":"full_time","first_seen":"2026-12-03","id":"paycom:c5c3bedc353eff1cdaee8b40e3d95fed:528494","location":"Nolana - 1st Floor - McAllen, TX 78504","reposts":1,"title":"Teller Floater"}

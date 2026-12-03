@@ -14,7 +14,7 @@
 {"closed_at":"2026-11-17","company":"Irium","first_seen":"2026-11-10","id":"jazzhr:iriumspain:BgfbNX5UYC","skills":["kubernetes"],"title":"DevSecOps Engineer - Kubernetes"}
 {"closed_at":"2026-11-08","company":"Irium","first_seen":"2026-10-30","id":"jazzhr:iriumspain:CwholEFDuh","title":"Workplace Administrator Microsoft 365"}
 {"company":"Irium","first_seen":"2026-11-16","id":"jazzhr:iriumspain:DG72sUy0g4","title":"Técnico de Operaciones IT / Application Support (Infraestructura y Sistemas)"}
-{"company":"Irium","first_seen":"2026-11-24","id":"jazzhr:iriumspain:DKR055bhJk","skills":["php"],"title":"Desarrollador/a PHP - PHPRunner"}
+{"closed_at":"2026-12-03","company":"Irium","first_seen":"2026-11-24","id":"jazzhr:iriumspain:DKR055bhJk","skills":["php"],"title":"Desarrollador/a PHP - PHPRunner"}
 {"company":"Irium","first_seen":"2026-10-30","id":"jazzhr:iriumspain:EY6JgfgS9x","title":"Senior Automation Engineer – AI"}
 {"closed_at":"2026-11-10","company":"Irium","first_seen":"2026-10-30","id":"jazzhr:iriumspain:FoqbhK2KJN","title":"Fullstack Developer"}
 {"closed_at":"2026-11-08","company":"Irium","first_seen":"2026-10-30","id":"jazzhr:iriumspain:GvSP41iFXO","title":"ServiceNow Platform Architect"}
@@ -26,7 +26,7 @@
 {"closed_at":"2026-11-20","company":"Irium","first_seen":"2026-11-08","id":"jazzhr:iriumspain:NaGMUb0YzD","title":"Consultor Senior Factura Electrónica"}
 {"company":"Irium","first_seen":"2026-12-02","id":"jazzhr:iriumspain:O9mtmMMIUv","title":"Especialista Senior en Observabilidad y Monitorización"}
 {"closed_at":"2026-11-18","company":"Irium","first_seen":"2026-10-30","id":"jazzhr:iriumspain:OyfjXNwKLG","skills":["sap"],"title":"Consultor/a SAP BRIM"}
-{"company":"Irium","first_seen":"2026-11-18","id":"jazzhr:iriumspain:PP8bWNUp7e","skills":["sap"],"title":"Consultor/a sap"}
+{"closed_at":"2026-12-03","company":"Irium","first_seen":"2026-11-18","id":"jazzhr:iriumspain:PP8bWNUp7e","skills":["sap"],"title":"Consultor/a sap"}
 {"closed_at":"2026-12-02","company":"Irium","first_seen":"2026-11-17","id":"jazzhr:iriumspain:PZxkqX8ZeE","skills":["salesforce"],"title":"Analista funcional Salesforce"}
 {"closed_at":"2026-11-17","company":"Irium","first_seen":"2026-11-10","id":"jazzhr:iriumspain:PebWTtoM6g","skills":["postgres"],"title":"PostgreSQL Database Administrator (DBA)"}
 {"company":"Irium","first_seen":"2026-10-30","id":"jazzhr:iriumspain:PsiGPgYISi","skills":["aws"],"title":"generative ai engineer/aws architect – madrid"}
@@ -38,9 +38,10 @@
 {"closed_at":"2026-12-02","company":"Irium","first_seen":"2026-11-11","id":"jazzhr:iriumspain:T6kFt2Qmzw","title":"Desarrollador IBM Integration Bus (IIB/WMB)"}
 {"closed_at":"2026-11-17","company":"Irium","first_seen":"2026-11-10","id":"jazzhr:iriumspain:UWcLFXtLBi","title":"Power Platform Developer"}
 {"company":"Irium","first_seen":"2026-11-25","id":"jazzhr:iriumspain:UptZK1zIvc","title":"Palantir Engineer"}
+{"company":"Irium","first_seen":"2026-12-03","id":"jazzhr:iriumspain:V5CabBV95z","title":"Técnico/a de Plataforma Microsoft Teams Rooms - (Madrid/Barcelona)"}
 {"closed_at":"2026-11-11","company":"Irium","first_seen":"2026-10-30","id":"jazzhr:iriumspain:VZxdLv8EBh","title":"Especialista Sterling"}
 {"closed_at":"2026-11-08","company":"Irium","first_seen":"2026-10-30","id":"jazzhr:iriumspain:VbgjDArzIS","title":"COBOL functional analyst – Banking"}
-{"company":"Irium","first_seen":"2026-11-24","id":"jazzhr:iriumspain:WFEIkacYfp","skills":["sql"],"title":"Ingeniero/a de Infraestructura SQL Server"}
+{"closed_at":"2026-12-03","company":"Irium","first_seen":"2026-11-24","id":"jazzhr:iriumspain:WFEIkacYfp","skills":["sql"],"title":"Ingeniero/a de Infraestructura SQL Server"}
 {"closed_at":"2026-11-11","company":"Irium","first_seen":"2026-11-08","id":"jazzhr:iriumspain:WMOK7Pi95l","skills":["postgres"],"title":"Senior PostgreSQL DBA"}
 {"closed_at":"2026-11-16","company":"Irium","first_seen":"2026-10-30","id":"jazzhr:iriumspain:WPUdBSLsfu","skills":["postgres"],"title":"DBA PostgreSQL Senior (L3)"}
 {"closed_at":"2026-11-11","company":"Irium","first_seen":"2026-11-08","id":"jazzhr:iriumspain:Wng6hakoYE","title":"Técnico/a de monitorización"}
@@ -53,8 +54,9 @@
 {"closed_at":"2026-11-24","company":"Irium","first_seen":"2026-11-17","id":"jazzhr:iriumspain:cucTg6usEh","title":"IT Continuity Analyst - Business Continuity, DRP, DORA"}
 {"company":"Irium","first_seen":"2026-12-02","id":"jazzhr:iriumspain:eTsX4Rx17v","title":"Technical Delivery Lead"}
 {"company":"Irium","first_seen":"2026-10-30","id":"jazzhr:iriumspain:eWZSf9NBGI","skills":["crm"],"title":"data engineer – modeling, pricing, crm – remoto"}
-{"company":"Irium","first_seen":"2026-11-17","id":"jazzhr:iriumspain:fgVKUnPkPa","title":"Pega Business Analyst"}
-{"company":"Irium","first_seen":"2026-11-18","id":"jazzhr:iriumspain:g0riU314zk","title":"Desarrollador/a Pega Senior"}
+{"closed_at":"2026-12-03","company":"Irium","first_seen":"2026-11-17","id":"jazzhr:iriumspain:fgVKUnPkPa","title":"Pega Business Analyst"}
+{"company":"Irium","first_seen":"2026-12-03","id":"jazzhr:iriumspain:fpV7Fur0Yf","title":"Cisco NSO Network Automation Architect"}
+{"closed_at":"2026-12-03","company":"Irium","first_seen":"2026-11-18","id":"jazzhr:iriumspain:g0riU314zk","title":"Desarrollador/a Pega Senior"}
 {"closed_at":"2026-11-08","company":"Irium","first_seen":"2026-10-30","id":"jazzhr:iriumspain:g3cK0d983C","title":"Slicing de Red de Transporte y NTP"}
 {"company":"Irium","first_seen":"2026-11-08","id":"jazzhr:iriumspain:gSMYTAvjYz","skills":["sap"],"title":"SAP S/4HANA Developer"}
 {"closed_at":"2026-11-10","company":"Irium","first_seen":"2026-11-08","id":"jazzhr:iriumspain:hNR0OiacG3","skills":["sap"],"title":"SAP FI consultant – E-invoicing (DRC)"}
@@ -71,14 +73,14 @@
 {"closed_at":"2026-11-08","company":"Irium","first_seen":"2026-10-30","id":"jazzhr:iriumspain:n05C4luiWe","title":"COBOL developer analyst – Banking"}
 {"closed_at":"2026-11-18","company":"Irium","first_seen":"2026-11-08","id":"jazzhr:iriumspain:nP0Qv0JWRA","title":"Arquitecto/a de soluciones"}
 {"company":"Irium","first_seen":"2026-11-24","id":"jazzhr:iriumspain:nXx4BvdSNm","title":"Técnico/a de nóminas y ss"}
-{"company":"Irium","first_seen":"2026-11-24","id":"jazzhr:iriumspain:ngnXEgeA0o","skills":["node.js","typescript"],"title":"Analista Programador/a ASO/APX - Node.js/TypeScript"}
+{"closed_at":"2026-12-03","company":"Irium","first_seen":"2026-11-24","id":"jazzhr:iriumspain:ngnXEgeA0o","skills":["node.js","typescript"],"title":"Analista Programador/a ASO/APX - Node.js/TypeScript"}
 {"closed_at":"2026-11-12","company":"Irium","first_seen":"2026-10-30","id":"jazzhr:iriumspain:o3B1HmlhpS","title":"Presales Consultant"}
 {"company":"Irium","first_seen":"2026-11-17","id":"jazzhr:iriumspain:oY9cueSjGe","title":"Arquitecto Senior de Automatización de Redes"}
 {"company":"Irium","first_seen":"2026-10-30","id":"jazzhr:iriumspain:pcU3d9iaYf","title":"t24 / temenos technical consultant– ingles - remoto"}
 {"company":"Irium","first_seen":"2026-11-11","id":"jazzhr:iriumspain:pk29cK1u7r","title":"Project Manager DevSecOps"}
 {"company":"Irium","first_seen":"2026-10-30","id":"jazzhr:iriumspain:px0mPPXdAU","title":"Consultor DevSecOps Senior - GenIA"}
 {"company":"Irium","first_seen":"2026-11-12","id":"jazzhr:iriumspain:qXKpEh75q2","skills":["python"],"title":"Senior Developer Python & .NET"}
-{"company":"Irium","first_seen":"2026-11-19","id":"jazzhr:iriumspain:qjXGZBLmFA","title":"Desarrollador/a fullstack"}
+{"closed_at":"2026-12-03","company":"Irium","first_seen":"2026-11-19","id":"jazzhr:iriumspain:qjXGZBLmFA","title":"Desarrollador/a fullstack"}
 {"company":"Irium","first_seen":"2026-11-24","id":"jazzhr:iriumspain:sBCKy42ez4","title":"Técnico N3 Intune con Inglés Alto"}
 {"company":"Irium","first_seen":"2026-12-02","id":"jazzhr:iriumspain:stYySXyH6N","skills":["python"],"title":"Senior Python Engineer"}
 {"closed_at":"2026-11-24","company":"Irium","first_seen":"2026-11-19","id":"jazzhr:iriumspain:tPTZ1wuQbV","title":"Arquitecto/a de soluciones Amdocs"}
@@ -90,10 +92,11 @@
 {"closed_at":"2026-11-24","company":"Irium","first_seen":"2026-11-08","id":"jazzhr:iriumspain:wMN6kfi7Fe","title":"Consultor/a GRC Ciberseguridad"}
 {"company":"Irium","first_seen":"2026-11-08","id":"jazzhr:iriumspain:wNiXR5hyPT","title":"DevOps Engineer Senior"}
 {"closed_at":"2026-11-08","company":"Irium","first_seen":"2026-10-30","id":"jazzhr:iriumspain:wtrWrJJPwR","title":"Técnico/a de Sistemas Multidisciplinar"}
+{"company":"Irium","first_seen":"2026-12-03","id":"jazzhr:iriumspain:xX9NMTmNP6","title":"Analista DocPath - Formularios y Generación Documental"}
 {"company":"Irium","first_seen":"2026-10-30","id":"jazzhr:iriumspain:xmqptwd7b9","title":"IT Project Manager - Transición de Servicios"}
 {"closed_at":"2026-11-17","company":"Irium","first_seen":"2026-11-10","id":"jazzhr:iriumspain:xxDdYscIrG","title":"PMO Analyst - Telecom"}
-{"company":"Irium","first_seen":"2026-11-17","id":"jazzhr:iriumspain:xxdfiFc4xB","title":"DevOps Engineer - Ansible, OpenShift, Jenkins"}
-{"company":"Irium","first_seen":"2026-11-19","id":"jazzhr:iriumspain:yj1yYg2oIQ","title":"Analista programador/a"}
+{"closed_at":"2026-12-03","company":"Irium","first_seen":"2026-11-17","id":"jazzhr:iriumspain:xxdfiFc4xB","title":"DevOps Engineer - Ansible, OpenShift, Jenkins"}
+{"closed_at":"2026-12-03","company":"Irium","first_seen":"2026-11-19","id":"jazzhr:iriumspain:yj1yYg2oIQ","title":"Analista programador/a"}
 {"closed_at":"2026-11-08","company":"Irium","first_seen":"2026-10-30","id":"jazzhr:iriumspain:z1QEajmhFj","title":"Onsite IT Support Technician"}
 {"closed_at":"2026-12-02","company":"Irium","first_seen":"2026-11-08","id":"jazzhr:iriumspain:z5xlxjn1eb","skills":["sap"],"title":"Consultor/a funcional SAP ARIBA"}
 {"closed_at":"2026-11-17","company":"Irium","first_seen":"2026-11-08","id":"jazzhr:iriumspain:zvbrzDRFed","title":"Especialista BMC Helix"}

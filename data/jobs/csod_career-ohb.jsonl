@@ -392,7 +392,7 @@
 {"company":"OHB","first_seen":"2026-11-25","id":"csod:career-ohb:8294","location":"Gilching, Bayern, DE","title":"IT System Administrator:in (m/w/d)"}
 {"company":"OHB","first_seen":"2026-11-25","id":"csod:career-ohb:8313","location":"Bremen, Bremen, DE","title":"Simulator Software Engineer / Architect (m/f/d)"}
 {"company":"OHB","first_seen":"2026-11-25","id":"csod:career-ohb:8319","location":"Augsburg, Bayern, DE","title":"Qualitätssicherer*in (m/w/d)"}
-{"company":"OHB","first_seen":"2026-11-25","id":"csod:career-ohb:8331","location":"Bremen, Bremen, DE","title":"Systemingenieur:in Flugdynamik (m/w/d)"}
+{"closed_at":"2026-12-03","company":"OHB","first_seen":"2026-11-25","id":"csod:career-ohb:8331","location":"Bremen, Bremen, DE","title":"Systemingenieur:in Flugdynamik (m/w/d)"}
 {"company":"OHB","first_seen":"2026-11-25","id":"csod:career-ohb:8338","location":"Bremen, Bremen, DE","title":"Teamleiter:in Software Testing (m/w/d)"}
 {"company":"OHB","first_seen":"2026-11-25","id":"csod:career-ohb:8342","location":"Brno-Medlánky, CZ","title":"People & Communications Specialist"}
 {"company":"OHB","first_seen":"2026-11-25","id":"csod:career-ohb:8343","location":"Bremen, Bremen, DE","title":"Executive Assistant (m/w/d)"}
@@ -561,7 +561,7 @@
 {"company":"OHB","employment":"internship","first_seen":"2026-11-25","id":"csod:career-ohb:9004","location":"Bremen, Bremen, DE","title":"Werkstudent:in Operativer Einkauf (m/w/d) (m/w/d)"}
 {"company":"OHB","first_seen":"2026-11-25","id":"csod:career-ohb:9006","location":"Weßling bei München, Bayern, DE","title":"Senior Engineer Power and Analog Electronics (m/f/d)"}
 {"company":"OHB","first_seen":"2026-11-25","id":"csod:career-ohb:9009","location":"Weßling bei München, Bayern, DE","title":"Systems Engineer - Systems Engineer - Embedded Image Processing & Computer Vision (m/f/d)"}
-{"company":"OHB","first_seen":"2026-11-27","id":"csod:career-ohb:9010","location":"Bremen, Bremen, DE","title":"Architekt (m/w/d) Kryptographiesysteme"}
+{"company":"OHB","first_seen":"2026-11-27","id":"csod:career-ohb:9010","location":"Bremen, Bremen, DE","title":"Architekt:in (m/w/d) Kryptographiesysteme"}
 {"company":"OHB","employment":"contract","first_seen":"2026-11-25","id":"csod:career-ohb:9011","location":"Bremen, Bremen, DE","title":"Senior Project Controlling & Contract Manager:in  (m/w/d)"}
 {"closed_at":"2026-11-26","company":"OHB","first_seen":"2026-11-25","id":"csod:career-ohb:9012","location":"Bremen, Bremen, DE","title":"Manager:in Business Operations & Executive Support (m/w/d)"}
 {"company":"OHB","first_seen":"2026-11-25","id":"csod:career-ohb:9013","location":"Augsburg, Bayern, DE","title":"Qualitätssicherer*in - Institutionelle Raumfahrt (m/w/d)"}
@@ -586,13 +586,20 @@
 {"company":"OHB","employment":"internship","first_seen":"2026-11-25","id":"csod:career-ohb:9065","location":"DE","title":"Ausbildungsplatz: Fachinformatiker Fachrichtung Systemintegration (m/w/d)"}
 {"company":"OHB","employment":"internship","first_seen":"2026-11-25","id":"csod:career-ohb:9066","location":"DE","title":"Ausbildungsplatz: Fachinformatiker Fachrichtung Daten und Prozessanalyse(m/w/d)"}
 {"company":"OHB","first_seen":"2026-11-25","id":"csod:career-ohb:9071","location":"Bremen, Bremen, DE; Mainz, Rheinland-Pfalz, DE","skills":["agile"],"title":"Agile Coach:in (m/w/d) Satellitenbodensysteme"}
-{"company":"OHB","first_seen":"2026-11-25","id":"csod:career-ohb:9077","location":"Weßling bei München, Bayern, DE","title":"Systems Engineer - Instrument Performance & Calibration (m/f/d)"}
+{"company":"OHB","first_seen":"2026-12-03","id":"csod:career-ohb:9072","location":"Darmstadt, Hessen, DE","title":"Systemingenieur:in (m/w/d) Satellitenbetrieb"}
+{"company":"OHB","first_seen":"2026-12-03","id":"csod:career-ohb:9075","location":"Weßling bei München, Bayern, DE","title":"Systems Engineer - Instrument Performance & Calibration (m/f/d)"}
+{"company":"OHB","first_seen":"2026-12-03","id":"csod:career-ohb:9076","location":"Bremen, Bremen, DE","title":"Software Ingenieur:in (m/w/d) für Erdbeobachtungssatelliten – On-Board Software"}
+{"closed_at":"2026-12-03","company":"OHB","first_seen":"2026-11-25","id":"csod:career-ohb:9077","location":"Weßling bei München, Bayern, DE","title":"Systems Engineer - Instrument Performance & Calibration (m/f/d)"}
 {"company":"OHB","employment":"internship","first_seen":"2026-11-26","id":"csod:career-ohb:9078","location":"Weßling bei München, DE","title":"Praktikant:in Mechanism & Robotics – Exploration Mechanisms (m/f/d)"}
+{"company":"OHB","employment":"internship","first_seen":"2026-12-03","id":"csod:career-ohb:9079","location":"DE","title":"Praktikant Explorationsmissionen (m/w/d)"}
 {"company":"OHB","first_seen":"2026-11-25","id":"csod:career-ohb:9080","location":"Bremen, Bremen, DE","title":"Systemingenieur:in Raumfahrtsystemstudien (m/w/d)"}
 {"company":"OHB","first_seen":"2026-11-25","id":"csod:career-ohb:9081","location":"Weßling bei München, Bayern, DE","title":"Proposal Coordinator (m/f/d)"}
 {"company":"OHB","first_seen":"2026-11-25","id":"csod:career-ohb:9082","location":"Bremen, Bremen, DE","title":"Teilprojektleitung (m/w/d)"}
+{"company":"OHB","employment":"internship","first_seen":"2026-12-03","id":"csod:career-ohb:9094","location":"DE","title":"Praktikant:in (m/w/d)  Software Requirements"}
 {"company":"OHB","first_seen":"2026-12-01","id":"csod:career-ohb:9096","location":"Weßling bei München, Bayern, DE","title":"Systemingenieur:in Instrumente (m/w/d)"}
 {"company":"OHB","first_seen":"2026-11-27","id":"csod:career-ohb:9101","location":"Bremen, Bremen, DE","title":"Unterauftragnehmer Manager:in (m/w/d)"}
+{"company":"OHB","first_seen":"2026-12-03","id":"csod:career-ohb:9104","location":"Bremen, Bremen, DE","title":"Kabelbaumfertiger:in (m/w/d) im Bereich Raumfahrt"}
 {"company":"OHB","first_seen":"2026-12-01","id":"csod:career-ohb:9108","location":"Bremen, Bremen, DE","title":"Head of Finance (m/w/d)"}
+{"company":"OHB","employment":"internship","first_seen":"2026-12-03","id":"csod:career-ohb:9110","location":"Bremen, Bremen, DE","title":"Werkstudent:in (m/w/d)"}
 {"company":"OHB","employment":"internship","first_seen":"2026-12-02","id":"csod:career-ohb:9115","location":"Augsburg, Bayern, DE","title":"Praktikant*in Industrialisierung (m/w/d)"}
 {"company":"OHB","employment":"internship","first_seen":"2026-12-02","id":"csod:career-ohb:9116","location":"Augsburg, Bayern, DE","title":"Praktikant*in Digitalisierung (m/w/d)"}

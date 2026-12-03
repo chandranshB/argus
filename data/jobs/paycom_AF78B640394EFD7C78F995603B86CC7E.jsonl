@@ -10,7 +10,7 @@
 {"closed_at":"2026-10-10","company":"Servexo","first_seen":"2026-10-01","id":"paycom:AF78B640394EFD7C78F995603B86CC7E:393545","location":"United States","posted":"2025-04-07","team":"Other","title":"Salem Security Officer"}
 {"company":"Servexo","first_seen":"2026-11-25","id":"paycom:AF78B640394EFD7C78F995603B86CC7E:393555","title":"Bend Clinic Security Officer"}
 {"company":"Servexo","first_seen":"2026-10-01","id":"paycom:AF78B640394EFD7C78F995603B86CC7E:393562","title":"Portland Referral Center Security Officer"}
-{"company":"Servexo","first_seen":"2026-11-25","id":"paycom:AF78B640394EFD7C78F995603B86CC7E:396682","remote":true,"title":"Onboarding Specialist"}
+{"closed_at":"2026-12-03","company":"Servexo","first_seen":"2026-11-25","id":"paycom:AF78B640394EFD7C78F995603B86CC7E:396682","remote":true,"title":"Onboarding Specialist"}
 {"closed_at":"2026-10-09","company":"Servexo","first_seen":"2026-10-08","id":"paycom:AF78B640394EFD7C78F995603B86CC7E:503208","location":"United States","posted":"2025-04-07","remote":true,"skills":["talent_acquisition"],"title":"Talent Acquisition Manager"}
 {"closed_at":"2026-10-18","company":"Servexo","employment":"part_time","first_seen":"2026-10-14","id":"paycom:AF78B640394EFD7C78F995603B86CC7E:504218","location":"United States","posted":"2022-06-09","remote":true,"team":"Government - Federal","title":"Facility Security Officer"}
 {"company":"Servexo","employment":"full_time","first_seen":"2026-11-25","id":"paycom:AF78B640394EFD7C78F995603B86CC7E:504464","remote":true,"title":"Pricing Analyst- Government Contracting"}
@@ -20,3 +20,6 @@
 {"company":"Servexo","employment":"part_time","first_seen":"2026-11-25","id":"paycom:AF78B640394EFD7C78F995603B86CC7E:510978","location":"VAMC - Milwaukee VA Medical Center  - Milwaukee, WI 53295-0001","title":"On Call Unarmed Security Officer"}
 {"company":"Servexo","first_seen":"2026-11-25","id":"paycom:AF78B640394EFD7C78F995603B86CC7E:511240","location":"DLA Distribution - NAS Jacksonville - Jacksonville, FL 32212","title":"Site Security Supervisor"}
 {"company":"Servexo","employment":"full_time","first_seen":"2026-12-01","id":"paycom:AF78B640394EFD7C78F995603B86CC7E:512900","location":"DC - ATF National Headquarters - Washington, DC 20002","title":"Armed Security Officer"}
+{"company":"Servexo","employment":"part_time","first_seen":"2026-12-03","id":"paycom:AF78B640394EFD7C78F995603B86CC7E:513507","location":"United States Merchant Marine Academy (USMMA) - Kings Point, NY 11024","title":"Armed Security Officer (Kings Point NY)"}
+{"company":"Servexo","employment":"full_time","first_seen":"2026-12-03","id":"paycom:AF78B640394EFD7C78F995603B86CC7E:513512","location":"VA Alaska Muldoon Clinic - Anchorage, AK 99504","title":"Unarmed Security Officer AK PT"}
+{"company":"Servexo","employment":"part_time","first_seen":"2026-12-03","id":"paycom:AF78B640394EFD7C78F995603B86CC7E:513518","location":"DLA Distribution - NAS Jacksonville - Jacksonville, FL 32212","title":"On Call Unarmed Security Officer"}

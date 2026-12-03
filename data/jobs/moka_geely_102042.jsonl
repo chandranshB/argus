@@ -229,6 +229,7 @@
 {"company":"吉利","first_seen":"2026-11-09","id":"moka:geely/102042:238a754a-bc13-4d04-85c0-8aa15e1901ac","location":"大连市, 济南市, 青岛市, 沈阳市, 苏州市","posted":"2026-10-14","team":"吉利汽车集团","title":"新媒体运营-东鲁大区"}
 {"company":"吉利","first_seen":"2026-11-09","id":"moka:geely/102042:23b17e16-f4bd-4469-9789-e08fbcd94964","location":"慈溪市","posted":"2026-10-20","skills":["sql"],"team":"吉利汽车集团","title":"战略项目管理高级经理-极氪院"}
 {"company":"吉利","first_seen":"2026-11-25","id":"moka:geely/102042:23b79dc4-f3bc-4600-97b0-a692f712e1e9","location":"慈溪市","pay":[25,50,"CNY"],"posted":"2026-07-21","team":"吉利汽车集团","title":"软件总工-极氪院"}
+{"company":"吉利","first_seen":"2026-12-03","id":"moka:geely/102042:23b83e9e-98ec-4959-bb0a-aec5cdad5acc","location":"嘉定区","posted":"2026-12-02","skills":["linux","docker","kubernetes","pytorch"],"team":"吉利汽车集团","title":"系统工程师"}
 {"company":"吉利","first_seen":"2026-11-09","id":"moka:geely/102042:23bccc83-2882-4001-81ce-b6318e4a9962","location":"嘉定区","posted":"2026-09-19","team":"吉利汽车集团","title":"运维质量工程师"}
 {"company":"吉利","first_seen":"2026-11-09","id":"moka:geely/102042:23ef3e74-29cc-4bae-a269-a2d70b035a25","location":"慈溪市","pay":[20,50,"CNY"],"posted":"2026-09-16","team":"吉利汽车集团","title":"电池电气设计工程师"}
 {"company":"吉利","first_seen":"2026-11-09","id":"moka:geely/102042:23fed005-649e-41bc-bb58-83adf50e1d01","location":"宁波市","posted":"2026-09-17","team":"吉利汽车集团","title":"架构中心-下车身开发岗"}
@@ -328,7 +329,9 @@
 {"company":"吉利","first_seen":"2026-11-09","id":"moka:geely/102042:33a8577c-b947-4a7d-97af-46ad529a6aa0","location":"慈溪市","posted":"2026-09-24","team":"吉利汽车集团","title":"产品设计（安卓开发）经理-极氪院"}
 {"company":"吉利","first_seen":"2026-11-27","id":"moka:geely/102042:33be6724-cddf-4752-af97-1de3570251d0","location":"慈溪市","posted":"2026-11-27","team":"吉利汽车集团","title":"研发SQE"}
 {"company":"吉利","first_seen":"2026-11-09","id":"moka:geely/102042:33ee7ef5-6502-42a0-a090-ee9f39ec76d1","location":"青岛市","pay":[7,13,"CNY"],"posted":"2026-10-14","team":"吉利汽车集团","title":"东鲁大区HRBP/业务伙伴"}
+{"company":"吉利","first_seen":"2026-12-03","id":"moka:geely/102042:341adc40-bc98-4188-a940-6a2ad5622e17","location":"嘉定区","posted":"2026-12-02","team":"吉利汽车集团","title":"电源硬件工程师"}
 {"company":"吉利","first_seen":"2026-11-25","id":"moka:geely/102042:3446c31f-3925-4d4d-9f6d-d9a744c9f9b0","location":"徐汇区","posted":"2025-12-11","team":"吉利汽车集团","title":"座舱项目经理（前瞻方向）"}
+{"company":"吉利","first_seen":"2026-12-03","id":"moka:geely/102042:3452609b-778f-4b29-aac5-ed9bcce0deee","location":"北仑区","posted":"2026-12-02","team":"吉利汽车集团","title":"海外售后服务质量管理"}
 {"company":"吉利","first_seen":"2026-11-25","id":"moka:geely/102042:34c02c99-6082-4b45-a274-5c8f70fca7b3","location":"萧山区","posted":"2026-03-06","team":"吉利汽车集团","title":"服务运营经理/高级经理-极氪"}
 {"company":"吉利","first_seen":"2026-11-09","id":"moka:geely/102042:34e19da2-db76-4c82-a6d9-2c0f6067abb0","location":"宁波市","pay":[20,40,"CNY"],"posted":"2026-10-24","team":"吉利汽车集团","title":"造型管理岗"}
 {"company":"吉利","first_seen":"2026-11-09","id":"moka:geely/102042:351681c1-dd86-4dea-adb0-ec7937b5f0a0","location":"普陀区","posted":"2026-09-16","skills":["python"],"team":"吉利汽车集团","title":"射频通讯算法工程师"}
@@ -352,7 +355,7 @@
 {"company":"吉利","first_seen":"2026-11-09","id":"moka:geely/102042:3745a820-abc0-46cb-9ddc-1d3f982bfea3","location":"余姚市","posted":"2026-09-19","team":"吉利汽车集团","title":"现场质量处理岗"}
 {"company":"吉利","first_seen":"2026-11-09","id":"moka:geely/102042:375b2e2e-f24c-498f-98c5-e610bd5a0628","location":"萧山区","pay":[13,18,"CNY"],"posted":"2026-10-15","team":"吉利汽车集团","title":"岗位培训经理"}
 {"company":"吉利","first_seen":"2026-11-09","id":"moka:geely/102042:379602cd-59aa-45ab-9cb5-61467057811c","location":"慈溪市","pay":[18,35,"CNY"],"posted":"2026-09-17","team":"吉利汽车集团","title":"智能量产测试工程师 （智能驾驶-实车测试）"}
-{"company":"吉利","first_seen":"2026-11-09","id":"moka:geely/102042:37d5d358-3c3d-4b4c-b4b7-2ce9faa01348","location":"宁波市","pay":[15,20,"CNY"],"posted":"2026-11-26","team":"吉利汽车集团","title":"项目管理岗（项目经营）"}
+{"company":"吉利","first_seen":"2026-11-09","id":"moka:geely/102042:37d5d358-3c3d-4b4c-b4b7-2ce9faa01348","location":"宁波市","pay":[15,20,"CNY"],"posted":"2026-12-02","team":"吉利汽车集团","title":"项目管理岗（项目经营）"}
 {"closed_at":"2026-11-26","company":"吉利","first_seen":"2026-11-09","id":"moka:geely/102042:3836404f-3ec7-49a5-95d5-5709f6c20ea7","location":"沈阳市","posted":"2026-09-23","team":"吉利汽车集团","title":"AI工程师"}
 {"company":"吉利","first_seen":"2026-11-09","id":"moka:geely/102042:3866b660-c64d-4188-937a-7524e9218b62","location":"宁波市","posted":"2026-09-17","team":"吉利汽车集团","title":"质量改进管理岗"}
 {"company":"吉利","first_seen":"2026-11-09","id":"moka:geely/102042:386fd01d-861a-401e-81d2-1a4a6420cfd6","location":"慈溪市","pay":[20,60,"CNY"],"posted":"2026-09-19","team":"吉利汽车集团","title":"新能源系统控制功能测试"}
@@ -564,7 +567,7 @@
 {"company":"吉利","first_seen":"2026-11-25","id":"moka:geely/102042:57d10577-8e43-4f2d-ab5d-c27e384ebac7","location":"慈溪市","pay":[25,50,"CNY"],"posted":"2026-07-21","team":"吉利汽车集团","title":"创新产品专家"}
 {"company":"吉利","first_seen":"2026-11-09","id":"moka:geely/102042:57edb1e5-0ca7-4407-8b10-75c5484198b5","location":"宁波市, 上海市, 杭州市, 宁波市","posted":"2026-09-17","team":"吉利汽车集团","title":"智能驾驶软件开发岗（计算平台部）"}
 {"company":"吉利","first_seen":"2026-11-09","id":"moka:geely/102042:58039e6f-7d9e-4a6e-bff8-c10371a9c985","location":"萧山区","pay":[20,28,"CNY"],"posted":"2026-10-12","team":"吉利汽车集团","title":"吉利海外渠道经理（墨西哥）"}
-{"company":"吉利","first_seen":"2026-11-09","id":"moka:geely/102042:580bd719-94d9-4394-b366-966381d530cd","location":"滨江区","posted":"2026-09-21","team":"吉利汽车集团","title":"新媒体内容营销"}
+{"company":"吉利","first_seen":"2026-11-09","id":"moka:geely/102042:580bd719-94d9-4394-b366-966381d530cd","location":"滨江区","posted":"2026-12-02","team":"吉利汽车集团","title":"新媒体内容营销"}
 {"company":"吉利","first_seen":"2026-11-25","id":"moka:geely/102042:580de434-6e8f-4480-8f18-7775c3a8116b","location":"慈溪市","pay":[25,38,"CNY"],"posted":"2026-05-22","team":"吉利汽车集团","title":"热管理电机工程师"}
 {"closed_at":"2026-12-01","company":"吉利","first_seen":"2026-11-09","id":"moka:geely/102042:5840b3c3-f417-4f53-9b3c-0527f1fb7649","location":"萧山区","posted":"2026-11-16","team":"吉利汽车集团","title":"培训管理经理"}
 {"company":"吉利","first_seen":"2026-11-25","id":"moka:geely/102042:5888116d-61ec-4e4d-b164-8b9f8a0a8a70","location":"宁波市","posted":"2025-03-14","team":"吉利汽车集团","title":"质量改进管理岗（市场质量改进）"}
@@ -644,6 +647,7 @@
 {"closed_at":"2026-11-25","company":"吉利","first_seen":"2026-11-09","id":"moka:geely/102042:6541dbbc-22f9-4756-8b08-07f7e488f3aa","location":"萧山区","posted":"2026-09-17","team":"吉利汽车集团","title":"产品增长经理（经营分析与LTV方向）"}
 {"company":"吉利","first_seen":"2026-11-09","id":"moka:geely/102042:6567ce0a-508a-48f0-8e68-8b8d40e3e735","location":"慈溪市","pay":[20,55,"CNY"],"posted":"2026-09-17","team":"吉利汽车集团","title":"新能源电控产品开发岗"}
 {"company":"吉利","first_seen":"2026-11-09","id":"moka:geely/102042:656cf65e-0fe8-429e-b63c-2bbe4270a4f8","location":"慈溪市","posted":"2026-10-20","team":"吉利汽车集团","title":"新能源系统集成岗（市场与用户研究）"}
+{"company":"吉利","first_seen":"2026-12-03","id":"moka:geely/102042:656fcb45-d7f5-4ecc-a9f5-5a47e8c33fdc","location":"滨江区","posted":"2026-12-03","team":"吉利汽车集团","title":"财务BP经理（领克）"}
 {"company":"吉利","first_seen":"2026-11-09","id":"moka:geely/102042:658cd2e3-b831-4cdf-ac80-62263b14c7fd","location":"慈溪市","posted":"2026-09-17","team":"吉利汽车集团","title":"智能场景产品专家"}
 {"closed_at":"2026-11-19","company":"吉利","first_seen":"2026-11-09","id":"moka:geely/102042:65eb667f-d208-4ab3-a8f8-1b43b7f4fe93","location":"滨江区","posted":"2026-10-26","team":"吉利汽车集团","title":"售后站长（店端合同）"}
 {"company":"吉利","first_seen":"2026-11-09","id":"moka:geely/102042:65fca82b-8866-4672-bb46-23ecc8f42cbd","location":"宁波市","posted":"2026-08-24","team":"吉利汽车集团","title":"底盘-制动技术总工-极氪院"}
@@ -651,7 +655,7 @@
 {"company":"吉利","first_seen":"2026-11-25","id":"moka:geely/102042:6630afe4-1a4b-4cd4-99f5-44c36459a88d","location":"慈溪市","pay":[25,50,"CNY"],"posted":"2026-07-21","team":"吉利汽车集团","title":"设计质量岗"}
 {"company":"吉利","first_seen":"2026-11-09","id":"moka:geely/102042:6644457a-df2a-4289-a464-ff114fbbc5a7","location":"南京市, 苏州市","posted":"2026-03-18","team":"吉利汽车集团","title":"城市市场经理-江苏大区"}
 {"closed_at":"2026-11-27","company":"吉利","first_seen":"2026-11-09","id":"moka:geely/102042:664553e6-779e-4a49-a893-9c28f3fdc3be","location":"临海市","pay":[8000,15000,"CNY"],"posted":"2026-09-17","team":"吉利汽车集团","title":"【星际逐梦-国际社招班】产品技术岗"}
-{"company":"吉利","first_seen":"2026-11-09","id":"moka:geely/102042:6678b70f-c70a-4c68-9095-1f2ac776e4de","location":"萧山区","posted":"2026-09-16","team":"吉利汽车集团","title":"附件规划经理/高级经理-领克"}
+{"closed_at":"2026-12-03","company":"吉利","first_seen":"2026-11-09","id":"moka:geely/102042:6678b70f-c70a-4c68-9095-1f2ac776e4de","location":"萧山区","posted":"2026-09-16","team":"吉利汽车集团","title":"附件规划经理/高级经理-领克"}
 {"company":"吉利","first_seen":"2026-11-25","id":"moka:geely/102042:667aad1b-cd7d-4a56-b3e3-30507f7c52b6","location":"钱塘区","posted":"2026-11-25","team":"远程商用车集团","title":"新能源系统控制开发主任工程师"}
 {"company":"吉利","first_seen":"2026-11-09","id":"moka:geely/102042:669189f2-4054-493b-87a7-65f34bbc8210","location":"慈溪市","pay":[25,60,"CNY"],"posted":"2026-09-17","team":"吉利汽车集团","title":"新能源三电系统功能安全开发"}
 {"company":"吉利","first_seen":"2026-11-25","id":"moka:geely/102042:66c86ed3-4884-4654-87ec-8231e31d5739","location":"宁波市","posted":"2025-03-16","team":"吉利汽车集团","title":"轻量化开发岗"}
@@ -787,6 +791,7 @@
 {"company":"吉利","first_seen":"2026-11-09","id":"moka:geely/102042:7e054217-6d48-4d21-8de4-e069d12e35e5","location":"滨江区","posted":"2026-11-13","team":"吉利汽车集团","title":"自动化测试工程师"}
 {"closed_at":"2026-11-19","company":"吉利","first_seen":"2026-11-09","id":"moka:geely/102042:7e0a52ad-e1e5-4802-8865-e7dcb9c6ae4e","location":"慈溪市","posted":"2026-09-17","team":"吉利汽车集团","title":"电软-车身域功能开发岗"}
 {"company":"吉利","first_seen":"2026-11-09","id":"moka:geely/102042:7e1cc982-9a9d-43d9-8b82-154fbb0127c9","location":"慈溪市","pay":[25,50,"CNY"],"posted":"2026-09-17","team":"吉利汽车集团","title":"附件开发岗-后视镜"}
+{"company":"吉利","first_seen":"2026-12-03","id":"moka:geely/102042:7e4a61db-7e70-48ae-9c45-4efdc59c6b2f","location":"嘉定区","posted":"2026-12-02","team":"吉利汽车集团","title":"硬件工程师"}
 {"company":"吉利","first_seen":"2026-11-09","id":"moka:geely/102042:7e92542b-0137-4711-9022-c4dfe7d590a8","location":"沈阳市","posted":"2026-10-08","team":"吉利汽车集团","title":"零部件质量管理岗"}
 {"company":"吉利","first_seen":"2026-11-09","id":"moka:geely/102042:7eb2181f-bb45-4281-bd77-aa52ae48acfd","location":"慈溪市","pay":[20,40,"CNY"],"posted":"2026-10-20","team":"吉利汽车集团","title":"碳化硅（SiC）衬底材料研发工程师"}
 {"company":"吉利","first_seen":"2026-11-09","id":"moka:geely/102042:7eb59e00-a0d7-44e9-8025-7647466b5d7b","location":"慈溪市","posted":"2026-09-16","team":"吉利汽车集团","title":"项目管理经理/高级经理"}
@@ -854,7 +859,7 @@
 {"company":"吉利","first_seen":"2026-11-09","id":"moka:geely/102042:86aec213-30c5-47c4-8e09-13a9fdd34e1a","location":"慈溪市","pay":[30,60,"CNY"],"posted":"2026-10-20","team":"吉利汽车集团","title":"SiC芯片研发专家"}
 {"company":"吉利","first_seen":"2026-11-09","id":"moka:geely/102042:86d6d1d5-537a-40de-b4a5-ca9de36cb0f2","location":"萧山区","pay":[15,35,"CNY"],"posted":"2026-09-16","team":"吉利汽车集团","title":"用户研究（极氪）"}
 {"company":"吉利","first_seen":"2026-11-09","id":"moka:geely/102042:86deab54-6fa5-4a7f-abe7-5db370cac333","location":"普陀区, 杭州市, 慈溪市","pay":[20,40,"CNY"],"posted":"2026-03-25","team":"吉利汽车集团","title":"智能驾驶功能设计岗(安全辅助)"}
-{"company":"吉利","first_seen":"2026-11-09","id":"moka:geely/102042:87440edd-5557-4b6e-ae58-21f163405584","location":"萧山区","posted":"2026-09-16","team":"吉利汽车集团","title":"服务规划经理/高级经理-领克"}
+{"closed_at":"2026-12-03","company":"吉利","first_seen":"2026-11-09","id":"moka:geely/102042:87440edd-5557-4b6e-ae58-21f163405584","location":"萧山区","posted":"2026-09-16","team":"吉利汽车集团","title":"服务规划经理/高级经理-领克"}
 {"company":"吉利","first_seen":"2026-11-09","id":"moka:geely/102042:87541b57-3de0-4971-8623-1a2344923d6e","location":"慈溪市","posted":"2026-09-20","team":"吉利汽车集团","title":"新能源系统集成岗（轻量化）"}
 {"company":"吉利","first_seen":"2026-11-09","id":"moka:geely/102042:87784879-3c6c-47b3-aff1-30d61292429a","location":"慈溪市","posted":"2026-09-16","team":"吉利汽车集团","title":"新产品工艺验证岗"}
 {"closed_at":"2026-11-26","company":"吉利","first_seen":"2026-11-09","id":"moka:geely/102042:87a2af0b-e29e-42af-b0be-7f0c1ec581b0","location":"沈阳市","posted":"2026-10-06","team":"吉利汽车集团","title":"政府事务岗"}
@@ -890,7 +895,7 @@
 {"company":"吉利","first_seen":"2026-11-25","id":"moka:geely/102042:8dc903a4-8c84-4705-a79a-3503ce888577","location":"宁波市","posted":"2026-01-29","skills":["scrum"],"team":"吉利汽车集团","title":"车联网项目经理"}
 {"company":"吉利","first_seen":"2026-11-09","id":"moka:geely/102042:8dcc0b69-7592-479c-8ef4-e54695fdfeda","location":"慈溪市","posted":"2026-09-17","team":"吉利汽车集团","title":"对外院-产品经理"}
 {"company":"吉利","first_seen":"2026-11-25","id":"moka:geely/102042:8de1429c-dd3f-4632-bf3e-85eb2a422bbe","location":"宁波市","posted":"2026-07-10","team":"吉利汽车集团","title":"用户体验运营专家"}
-{"company":"吉利","first_seen":"2026-11-09","id":"moka:geely/102042:8e067483-ac7c-4559-858d-cdfdc9745aef","location":"萧山区","posted":"2026-11-24","team":"吉利汽车集团","title":"3D美术（Unity/Laya方向）"}
+{"closed_at":"2026-12-03","company":"吉利","first_seen":"2026-11-09","id":"moka:geely/102042:8e067483-ac7c-4559-858d-cdfdc9745aef","location":"萧山区","posted":"2026-11-24","team":"吉利汽车集团","title":"3D美术（Unity/Laya方向）"}
 {"closed_at":"2026-11-23","company":"吉利","first_seen":"2026-11-09","id":"moka:geely/102042:8e5ba5c7-5d02-4236-a366-38eabd950c8f","location":"萧山区","posted":"2026-09-16","team":"吉利汽车集团","title":"产品规划（海外方向）"}
 {"company":"吉利","first_seen":"2026-11-09","id":"moka:geely/102042:8e75bdb2-0f1f-4b2f-80ea-2e0d37b80e9b","location":"宁波市","posted":"2026-09-19","team":"吉利汽车集团","title":"安全性能开发岗"}
 {"company":"吉利","first_seen":"2026-11-09","id":"moka:geely/102042:8e7edba0-6d7d-40d8-8c48-b41a2fc4f772","location":"徐汇区","posted":"2026-09-17","team":"吉利汽车集团","title":"车载以太网开发"}
@@ -913,6 +918,7 @@
 {"company":"吉利","first_seen":"2026-11-09","id":"moka:geely/102042:916c3f77-49b2-4d31-8489-22d52fde6abe","location":"宁波市","posted":"2026-09-19","team":"吉利汽车集团","title":"国际供应链经营目标管理岗"}
 {"company":"吉利","first_seen":"2026-11-09","id":"moka:geely/102042:91b8ae95-2887-47a1-9560-3fd6da10b417","location":"慈溪市","pay":[15,30,"CNY"],"posted":"2026-09-17","team":"吉利汽车集团","title":"智能驾驶仿真验证岗"}
 {"company":"吉利","first_seen":"2026-11-09","id":"moka:geely/102042:91dd628c-a3cf-4a48-a0d9-a71c3797a810","location":"宁波市, 湖州市, 绍兴市, 杭州市, 嘉兴市, 台州市, 温州市, 金华市","pay":[10,15,"CNY"],"posted":"2026-09-17","team":"吉利汽车集团","title":"市场营销--浙江战区 2026"}
+{"company":"吉利","first_seen":"2026-12-03","id":"moka:geely/102042:923304fa-558e-43f6-bbfc-8fb72111690c","location":"萧山区","posted":"2026-12-03","skills":["python","kubernetes"],"team":"吉利汽车集团","title":"高级运维开发工程师（DevOps / SRE）"}
 {"company":"吉利","first_seen":"2026-11-09","id":"moka:geely/102042:9251514c-7549-4885-ae1b-f86d6ea5ab58","location":"滨江区","posted":"2026-11-09","skills":["spark","python","tableau"],"team":"吉利汽车集团","title":"数据分析主管工程师-生态业务"}
 {"company":"吉利","first_seen":"2026-11-09","id":"moka:geely/102042:92613680-c51d-4efd-8ea8-7f32eb5d9311","location":"宁波市","posted":"2026-09-17","team":"吉利汽车集团","title":"对外院-工程经理"}
 {"company":"吉利","first_seen":"2026-11-09","id":"moka:geely/102042:92abdc17-b6ad-4870-ac40-ffa75204265f","location":"宁波市","posted":"2026-09-19","team":"吉利汽车集团","title":"成本管理"}
@@ -931,7 +937,7 @@
 {"company":"吉利","first_seen":"2026-11-09","id":"moka:geely/102042:94ab4570-009c-4990-b5ab-07150d2a4ec9","location":"慈溪市","pay":[20,50,"CNY"],"posted":"2026-04-20","team":"吉利汽车集团","title":"新能源运动控制子系统开发"}
 {"company":"吉利","first_seen":"2026-11-09","id":"moka:geely/102042:94ec96ff-6eeb-4a49-9ca4-89f392e37131","location":"滨江区","posted":"2026-09-16","team":"吉利汽车集团","title":"智能技术运营"}
 {"company":"吉利","first_seen":"2026-11-20","id":"moka:geely/102042:954d6836-3e02-411c-9b00-0fe99419d457","location":"宁波市","pay":[40,70,"CNY"],"posted":"2026-11-20","team":"吉利汽车集团","title":"整车功能集成管理"}
-{"company":"吉利","first_seen":"2026-11-09","id":"moka:geely/102042:95a7d49d-c901-4893-867d-f03329aad9ab","location":"滨江区","posted":"2026-09-20","team":"吉利汽车集团","title":"VIP客户经理/高级经理"}
+{"company":"吉利","first_seen":"2026-11-09","id":"moka:geely/102042:95a7d49d-c901-4893-867d-f03329aad9ab","location":"滨江区","posted":"2026-09-20","team":"吉利汽车集团","title":"销售促进HK"}
 {"company":"吉利","first_seen":"2026-11-09","id":"moka:geely/102042:95afdc4b-2455-4429-b60e-9e3a586eca46","location":"徐汇区","pay":[25,50,"CNY"],"posted":"2026-09-19","skills":["linux"],"team":"吉利汽车集团","title":"车载软件架构师"}
 {"company":"吉利","first_seen":"2026-11-09","id":"moka:geely/102042:95c41b39-b9bc-4df7-b459-f55b44ce71df","location":"慈溪市","pay":[15,40,"CNY"],"posted":"2026-10-20","team":"吉利汽车集团","title":"电池热管理设计工程师（电池系统部）"}
 {"company":"吉利","first_seen":"2026-11-09","id":"moka:geely/102042:9601bb7b-f3c0-42b0-a5b4-ef021ac05a09","location":"徐汇区","posted":"2026-09-16","team":"吉利汽车集团","title":"Camera驱动开发工程师"}
@@ -974,7 +980,7 @@
 {"company":"吉利","first_seen":"2026-11-25","id":"moka:geely/102042:9b6d0ebf-04ec-49eb-868a-e0ace38958dd","location":"慈溪市","pay":[25,38,"CNY"],"posted":"2026-05-22","team":"吉利汽车集团","title":"热管理集成模块（水侧）总成工程师"}
 {"company":"吉利","first_seen":"2026-11-09","id":"moka:geely/102042:9ba14776-6125-4e86-a9f0-dbcf8ad9e396","location":"慈溪市","posted":"2026-09-17","team":"吉利汽车集团","title":"底盘域控系统集成岗"}
 {"company":"吉利","first_seen":"2026-11-09","id":"moka:geely/102042:9ba4c729-ebfc-4f1e-a32c-68f9f5c9e956","location":"慈溪市","posted":"2026-09-19","team":"吉利汽车集团","title":"外饰开发岗—极氪院"}
-{"company":"吉利","first_seen":"2026-11-09","id":"moka:geely/102042:9bc1f00e-3a11-4499-9829-fe1592e515ed","location":"慈溪市","posted":"2026-09-17","team":"吉利汽车集团","title":"对外院-整车功能验证岗"}
+{"closed_at":"2026-12-03","company":"吉利","first_seen":"2026-11-09","id":"moka:geely/102042:9bc1f00e-3a11-4499-9829-fe1592e515ed","location":"慈溪市","posted":"2026-09-17","team":"吉利汽车集团","title":"对外院-整车功能验证岗"}
 {"company":"吉利","first_seen":"2026-11-09","id":"moka:geely/102042:9c051c79-5301-4fa0-8387-748bb1f321dd","location":"慈溪市","posted":"2026-09-19","team":"吉利汽车集团","title":"电驱项目管理专家（电驱系统部）"}
 {"company":"吉利","first_seen":"2026-11-09","id":"moka:geely/102042:9c205518-a38f-4f12-99ed-5b41b480c518","location":"慈溪市","posted":"2026-09-16","team":"吉利汽车集团","title":"整车软件开发技术支持工程师"}
 {"company":"吉利","first_seen":"2026-11-09","id":"moka:geely/102042:9c7d2cc9-32ee-47e2-a3ce-590fc4870de2","location":"海口市, 三亚市","posted":"2026-07-27","team":"吉利汽车集团","title":"高级体验顾问（海南）"}
@@ -991,6 +997,7 @@
 {"company":"吉利","first_seen":"2026-11-09","id":"moka:geely/102042:9dbacac3-56a3-44b4-8346-fe41240cbc34","location":"慈溪市","posted":"2026-09-16","team":"吉利汽车集团","title":"电池电气设计工程师（电池系统部）"}
 {"company":"吉利","first_seen":"2026-11-25","id":"moka:geely/102042:9dec700a-f7a1-4289-b00b-397fda788e8e","location":"慈溪市","pay":[25,38,"CNY"],"posted":"2026-05-22","team":"吉利汽车集团","title":"热管理CFD（流体仿真）工程师"}
 {"closed_at":"2026-11-11","company":"吉利","first_seen":"2026-11-09","id":"moka:geely/102042:9e0db49a-a934-4432-a2df-02a527d4ff26","location":"相城区","posted":"2026-09-17","skills":["c++","python"],"team":"吉利汽车集团","title":"前瞻技术研究岗（算法移植）"}
+{"company":"吉利","first_seen":"2026-12-03","id":"moka:geely/102042:9e25c61c-b374-4909-a453-851cfcdc3fd5","location":"滨江区","posted":"2026-12-03","team":"吉利汽车集团","title":"业务助理"}
 {"closed_at":"2026-11-26","company":"吉利","first_seen":"2026-11-09","id":"moka:geely/102042:9e5bbef9-2b6e-404e-b9b4-5b95b176d2b9","location":"沈阳市","posted":"2026-11-09","team":"吉利汽车集团","title":"现场质量处理岗"}
 {"company":"吉利","first_seen":"2026-11-09","id":"moka:geely/102042:9e8fb6c9-ba28-41bd-a57f-b6ad035a63d7","location":"萧山区","posted":"2026-10-29","team":"吉利汽车集团","title":"产品营销经理"}
 {"closed_at":"2026-11-11","company":"吉利","first_seen":"2026-11-09","id":"moka:geely/102042:9f97127d-632b-461b-a07f-0382794df7da","location":"萧山区","posted":"2026-10-09","team":"吉利汽车集团","title":"KD自动化技术经理/高级经理"}
@@ -1277,6 +1284,7 @@
 {"company":"吉利","first_seen":"2026-11-09","id":"moka:geely/102042:cbbd8eca-39a3-4e32-828d-7e4ce9fb2973","location":"萧山区","posted":"2026-10-16","team":"吉利汽车集团","title":"产品营销（领克）"}
 {"company":"吉利","first_seen":"2026-11-09","id":"moka:geely/102042:cbd45b20-9fdd-4283-98c0-9715983c3c61","location":"慈溪市","posted":"2026-10-29","team":"吉利汽车集团","title":"海外质量运营管理-极氪院"}
 {"company":"吉利","first_seen":"2026-11-09","id":"moka:geely/102042:cc1e1e07-90b7-4dc9-b38d-8df18e34be3a","location":"慈溪市","pay":[25,60,"CNY"],"posted":"2026-09-17","skills":["python","pytorch","tensorflow"],"team":"吉利汽车集团","title":"人工智能算法研究岗（数据算法岗）"}
+{"company":"吉利","first_seen":"2026-12-03","id":"moka:geely/102042:cc366396-064b-42ba-b89d-0a5a53a8d6ad","location":"北仑区","posted":"2026-12-02","team":"吉利汽车集团","title":"海外质量改进管理"}
 {"company":"吉利","first_seen":"2026-11-09","id":"moka:geely/102042:cc4ad958-6729-411e-a237-bf2516fa0dc6","location":"慈溪市","posted":"2026-11-05","team":"吉利汽车集团","title":"HRBP"}
 {"company":"吉利","first_seen":"2026-11-09","id":"moka:geely/102042:cc5de6b3-b310-4a96-a24d-f040921d8a92","location":"宁波市","pay":[50,80,"CNY"],"posted":"2026-11-15","team":"吉利汽车集团","title":"项目总工（整车）"}
 {"company":"吉利","first_seen":"2026-11-09","id":"moka:geely/102042:cc6ab976-4ad9-4905-b576-66c417068795","location":"慈溪市","pay":[25,38,"CNY"],"posted":"2026-09-19","team":"吉利汽车集团","title":"热管理尺寸工程师"}
@@ -1319,7 +1327,7 @@
 {"company":"吉利","first_seen":"2026-11-09","id":"moka:geely/102042:d0ed210b-fe6c-4317-9b58-5fbc708598b0","location":"慈溪市","posted":"2026-09-16","skills":["python"],"team":"吉利汽车集团","title":"VD CAE 车辆动力学仿真-极氪院"}
 {"company":"吉利","first_seen":"2026-11-10","id":"moka:geely/102042:d0fce5c5-dcfe-4da2-a7ff-4e93352d11de","location":"萧山区","posted":"2026-11-10","team":"吉利汽车集团","title":"品牌管理经理（BTL 活动管理）"}
 {"company":"吉利","first_seen":"2026-11-09","id":"moka:geely/102042:d0fe3d58-a8da-4774-87ca-db466930bef3","location":"宁波市","pay":[50,70,"CNY"],"posted":"2026-10-15","team":"吉利汽车集团","title":"光模块专家"}
-{"company":"吉利","first_seen":"2026-11-11","id":"moka:geely/102042:d10c84f0-33af-4767-a1f5-1ed8a745c037","location":"宁波市","pay":[20,40,"CNY"],"posted":"2026-12-01","skills":["python"],"team":"吉利汽车集团","title":"数据分析师（数据建模方向）"}
+{"company":"吉利","first_seen":"2026-11-11","id":"moka:geely/102042:d10c84f0-33af-4767-a1f5-1ed8a745c037","location":"宁波市","pay":[20,40,"CNY"],"posted":"2026-12-03","skills":["python"],"team":"吉利汽车集团","title":"数据分析师（数据建模方向）"}
 {"company":"吉利","first_seen":"2026-11-09","id":"moka:geely/102042:d128fa56-736b-4292-be6a-144aa411c3a4","location":"慈溪市","posted":"2026-09-17","team":"吉利汽车集团","title":"热管理系统集成岗"}
 {"company":"吉利","first_seen":"2026-11-09","id":"moka:geely/102042:d14dd36a-a2e5-4383-b7bd-584ea423bd78","location":"慈溪市","posted":"2026-09-16","skills":["sap"],"team":"吉利汽车集团","title":"SAP 开发实施顾问"}
 {"company":"吉利","first_seen":"2026-11-17","id":"moka:geely/102042:d16c731b-4885-443b-bf74-1ce4a8c935e4","location":"萧山区","posted":"2026-11-24","skills":["mysql","postgres","kubernetes"],"team":"吉利汽车集团","title":"DBA 数据库工程师（运维+开发复合方向）"}
@@ -1511,7 +1519,7 @@
 {"company":"吉利","first_seen":"2026-11-09","id":"moka:geely/102042:ee940bf6-fb41-4dba-a936-1cd027f9b2c0","location":"宁波市","posted":"2026-09-17","team":"吉利汽车集团","title":"对外院-视觉交互设计岗"}
 {"company":"吉利","first_seen":"2026-11-09","id":"moka:geely/102042:eeaa1bce-6364-439c-8a7c-9d19b97574d8","location":"慈溪市","posted":"2026-07-02","team":"吉利汽车集团","title":"空气动力学开发—极氪院"}
 {"company":"吉利","first_seen":"2026-11-09","id":"moka:geely/102042:eeebbc00-9c20-453c-8cfb-e73cf3aee55e","location":"嘉定区","pay":[25,50,"CNY"],"posted":"2026-09-19","skills":["linux"],"team":"吉利汽车集团","title":"车载以太网测试工程师"}
-{"company":"吉利","first_seen":"2026-11-09","id":"moka:geely/102042:ef31da33-c769-4976-946e-dc51b6d250ea","location":"慈溪市","posted":"2026-09-20","team":"吉利汽车集团","title":"产品策划总监-极氪院"}
+{"company":"吉利","first_seen":"2026-11-09","id":"moka:geely/102042:ef31da33-c769-4976-946e-dc51b6d250ea","location":"慈溪市","posted":"2026-09-20","team":"吉利汽车集团","title":"产品定义总监-极氪院"}
 {"company":"吉利","first_seen":"2026-11-27","id":"moka:geely/102042:ef33def9-926f-4b62-b9d4-ab1e1229dce1","location":"佩斯克","posted":"2026-11-27","team":"吉利汽车集团","title":"驻外售后备件运营经理"}
 {"company":"吉利","first_seen":"2026-11-09","id":"moka:geely/102042:ef4aa470-ad80-44c6-a6d5-2121fdd5e431","location":"宁波市","posted":"2026-09-19","team":"吉利汽车集团","title":"产品数据岗"}
 {"company":"吉利","first_seen":"2026-11-09","id":"moka:geely/102042:ef74ed8a-a7dd-4234-b086-802ee3a62bbe","location":"徐汇区, 慈溪市","posted":"2026-09-17","team":"吉利汽车集团","title":"车身电控部件开发"}
@@ -1548,7 +1556,7 @@
 {"company":"吉利","first_seen":"2026-11-09","id":"moka:geely/102042:f4b6797c-8f5d-4665-8775-2628138fa713","location":"宁波市","pay":[20,40,"CNY"],"posted":"2026-11-03","team":"吉利汽车集团","title":"外饰开发岗"}
 {"company":"吉利","first_seen":"2026-11-09","id":"moka:geely/102042:f4da344e-cdf9-4be6-bd1a-6aca9b568411","location":"上海市, 杭州市","posted":"2026-10-20","team":"吉利汽车集团","title":"用户洞察经理"}
 {"company":"吉利","first_seen":"2026-11-09","id":"moka:geely/102042:f51f16a5-c266-422c-ae78-210bde96b378","location":"慈溪市","pay":[20,50,"CNY"],"posted":"2026-09-19","team":"吉利汽车集团","title":"整车动力功能安全测试"}
-{"company":"吉利","first_seen":"2026-11-25","id":"moka:geely/102042:f53ed0d3-c3aa-4270-9a29-b6ec29e4d6c9","location":"历城区","posted":"2026-07-09","team":"吉利汽车集团","title":"总装工艺岗"}
+{"closed_at":"2026-12-03","company":"吉利","first_seen":"2026-11-25","id":"moka:geely/102042:f53ed0d3-c3aa-4270-9a29-b6ec29e4d6c9","location":"历城区","posted":"2026-07-09","team":"吉利汽车集团","title":"总装工艺岗"}
 {"company":"吉利","first_seen":"2026-11-25","id":"moka:geely/102042:f56d892c-dc3b-4f27-b727-bddfa13167f2","location":"宁波市","posted":"2026-07-10","team":"吉利汽车集团","title":"版本规划经理"}
 {"company":"吉利","first_seen":"2026-11-09","id":"moka:geely/102042:f5ee57da-1fcc-4685-8840-655db23f8fac","location":"萧山区","posted":"2026-09-16","team":"吉利汽车集团","title":"产品企划（极氪）"}
 {"company":"吉利","first_seen":"2026-11-09","id":"moka:geely/102042:f61cb334-f3cc-4d6a-92ff-02189731ba0b","location":"萧山区","posted":"2026-10-16","team":"吉利汽车集团","title":"车型负责人"}

@@ -1,3 +1,4 @@
+{"company":"Finger Lakes Community Health","employment":"full_time","first_seen":"2026-12-03","id":"bamboohr:flchealth:273","location":"Geneva, New York","team":"Preventive Health","title":"Health Advocate (Reproductive Health)"}
 {"closed_at":"2026-12-02","company":"Finger Lakes Community Health","employment":"full_time","first_seen":"2026-11-08","id":"bamboohr:flchealth:319","location":"Geneva, New York","team":"Nursing","title":"Registered Nurse"}
 {"closed_at":"2026-11-19","company":"Finger Lakes Community Health","employment":"full_time","first_seen":"2026-11-09","id":"bamboohr:flchealth:329","location":"Port Byron, New York","team":"Nursing","title":"Medical Assistant"}
 {"company":"Finger Lakes Community Health","employment":"full_time","first_seen":"2026-11-08","id":"bamboohr:flchealth:334","location":"Sodus, New York","team":"Dental Hygiene","title":"Registered Dental Hygienist"}
@@ -7,7 +8,8 @@
 {"company":"Finger Lakes Community Health","employment":"full_time","first_seen":"2026-10-30","id":"bamboohr:flchealth:354","location":"Geneva, New York","team":"Dental Hygiene","title":"Registered Dental Hygienist"}
 {"company":"Finger Lakes Community Health","employment":"full_time","first_seen":"2026-11-08","id":"bamboohr:flchealth:355","location":"Bath, New York","team":"Provider","title":"Dentist"}
 {"company":"Finger Lakes Community Health","employment":"full_time","first_seen":"2026-11-08","id":"bamboohr:flchealth:356","location":"Geneva, New York","team":"Community Health","title":"Community Health Worker"}
-{"company":"Finger Lakes Community Health","employment":"full_time","first_seen":"2026-11-08","id":"bamboohr:flchealth:363","location":"Geneva, New York","team":"Scheduling","title":"Scheduling Specialist"}
+{"company":"Finger Lakes Community Health","employment":"part_time","first_seen":"2026-12-03","id":"bamboohr:flchealth:361","location":"Port Byron, New York","team":"Facilities","title":"Custodian"}
+{"closed_at":"2026-12-03","company":"Finger Lakes Community Health","employment":"full_time","first_seen":"2026-11-08","id":"bamboohr:flchealth:363","location":"Geneva, New York","team":"Scheduling","title":"Scheduling Specialist"}
 {"company":"Finger Lakes Community Health","employment":"full_time","first_seen":"2026-11-08","id":"bamboohr:flchealth:364","location":"Geneva, New York","team":"Patient Access","title":"Patient Navigator"}
 {"closed_at":"2026-11-12","company":"Finger Lakes Community Health","employment":"full_time","first_seen":"2026-11-08","id":"bamboohr:flchealth:367","location":"Geneva, New York","team":"Community Health","title":"Geriatric Case Manager"}
 {"company":"Finger Lakes Community Health","employment":"full_time","first_seen":"2026-11-08","id":"bamboohr:flchealth:368","location":"Geneva, New York","team":"Behavioral Health","title":"Medical Assistant, Behavioral Health (Geneva & Sodus Location)"}
@@ -15,5 +17,5 @@
 {"closed_at":"2026-11-10","company":"Finger Lakes Community Health","employment":"full_time","first_seen":"2026-11-08","id":"bamboohr:flchealth:377","location":"Sodus, New York","team":"Patient Service","title":"Patient Service Representative"}
 {"closed_at":"2026-11-12","company":"Finger Lakes Community Health","employment":"full_time","first_seen":"2026-11-08","id":"bamboohr:flchealth:378","remote":true,"team":"Call Center","title":"Call Center Representative"}
 {"company":"Finger Lakes Community Health","employment":"full_time","first_seen":"2026-11-08","id":"bamboohr:flchealth:379","location":"Geneva, New York","team":"Patient Service","title":"Virtual Patient Service Representative"}
-{"company":"Finger Lakes Community Health","employment":"full_time","first_seen":"2026-11-08","id":"bamboohr:flchealth:382","remote":true,"team":"Preventive Health","title":"Preventive Health Data Management Specialist"}
+{"closed_at":"2026-12-03","company":"Finger Lakes Community Health","employment":"full_time","first_seen":"2026-11-08","id":"bamboohr:flchealth:382","remote":true,"team":"Preventive Health","title":"Preventive Health Data Management Specialist"}
 {"company":"Finger Lakes Community Health","employment":"full_time","first_seen":"2026-11-12","id":"bamboohr:flchealth:383","location":"Geneva, New York","skills":["bilingual"],"team":"Care Management","title":"Care Manager HHUNY Bilingual"}

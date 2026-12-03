@@ -12,7 +12,7 @@
 {"company":"Gridworks","first_seen":"2026-11-25","id":"paycom:C88EDB0209C1D96ACD176CCAFB6C74BD:268420","remote":true,"title":"Sr. Structural Engineer"}
 {"company":"Gridworks","first_seen":"2026-11-25","id":"paycom:C88EDB0209C1D96ACD176CCAFB6C74BD:268692","remote":true,"title":"Senior Project Manager High Voltage"}
 {"company":"Gridworks","first_seen":"2026-11-25","id":"paycom:C88EDB0209C1D96ACD176CCAFB6C74BD:268948","location":"Corazon - Albuquerque, NM 87121","title":"Electrical General Foreman"}
-{"company":"Gridworks","first_seen":"2026-11-25","id":"paycom:C88EDB0209C1D96ACD176CCAFB6C74BD:268973","location":"Fruitland, NM - Sunbelt - Fruitland, NM 87416; ABQ Main Office - Albuquerque, NM 87109; Deming PNM Batt Phase 2 - Deming, NM 88030","reposts":1,"title":"Journeyman Electrician"}
+{"closed_at":"2026-12-03","company":"Gridworks","first_seen":"2026-11-25","id":"paycom:C88EDB0209C1D96ACD176CCAFB6C74BD:268973","location":"Fruitland, NM - Sunbelt - Fruitland, NM 87416; ABQ Main Office - Albuquerque, NM 87109; Deming PNM Batt Phase 2 - Deming, NM 88030","reposts":1,"title":"Journeyman Electrician"}
 {"company":"Gridworks","first_seen":"2026-11-25","id":"paycom:C88EDB0209C1D96ACD176CCAFB6C74BD:269336","title":"Project Engineer"}
 {"company":"Gridworks","first_seen":"2026-11-25","id":"paycom:C88EDB0209C1D96ACD176CCAFB6C74BD:269556","location":"San Antonio, TX - Ferdinand BESS - San Antonio, TX 78211","reposts":1,"title":"Electrical Superintendent"}
 {"company":"Gridworks","first_seen":"2026-11-25","id":"paycom:C88EDB0209C1D96ACD176CCAFB6C74BD:269562","location":"Village - Pueblo, CO 81006","reposts":1,"title":"Electrical Superintendent"}
@@ -29,4 +29,5 @@
 {"company":"Gridworks","first_seen":"2026-11-25","id":"paycom:C88EDB0209C1D96ACD176CCAFB6C74BD:271802","location":"Sun Lasso - Albuquerque, NM 87121","reposts":1,"title":"Construction Manager"}
 {"company":"Gridworks","first_seen":"2026-11-25","id":"paycom:C88EDB0209C1D96ACD176CCAFB6C74BD:271806","location":"Sherco - Becker, MN 55308","reposts":1,"title":"Electrical Superintendent"}
 {"closed_at":"2026-12-02","company":"Gridworks","first_seen":"2026-11-25","id":"paycom:C88EDB0209C1D96ACD176CCAFB6C74BD:271861","location":"Hatchbo - Clarksville, AR 72830","skills":["forklift"],"title":"Equipment Operator"}
-{"company":"Gridworks","first_seen":"2026-12-01","id":"paycom:C88EDB0209C1D96ACD176CCAFB6C74BD:272216","location":"San Antonio, TX - Ferdinand BESS - San Antonio, TX 78211","title":"Electrician"}
+{"company":"Gridworks","first_seen":"2026-12-01","id":"paycom:C88EDB0209C1D96ACD176CCAFB6C74BD:272216","location":"San Antonio, TX - Ferdinand BESS - San Antonio, TX 78211; Dickinson, TX - Evelyn BESS - Galveston County, TX 77539; Edinburg, TX- ANEMUPS - Edinburg, TX 78541","title":"Electrician"}
+{"company":"Gridworks","first_seen":"2026-12-03","id":"paycom:C88EDB0209C1D96ACD176CCAFB6C74BD:272441","location":"Corazon - Albuquerque, NM 87121","title":"Electrician"}

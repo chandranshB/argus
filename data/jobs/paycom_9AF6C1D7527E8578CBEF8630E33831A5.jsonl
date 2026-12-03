@@ -32,7 +32,6 @@
 {"company":"Northeast Kingdom Human Services","first_seen":"2026-10-01","id":"paycom:9AF6C1D7527E8578CBEF8630E33831A5:30203","location":"Newport, VT 05855","title":"Behavior Interventionist"}
 {"company":"Northeast Kingdom Human Services","first_seen":"2026-05-27","id":"paycom:9AF6C1D7527E8578CBEF8630E33831A5:30676","location":"Newport, VT 05855; Derby, VT 05855","title":"Respite Provider"}
 {"company":"Northeast Kingdom Human Services","first_seen":"2026-11-25","id":"paycom:9AF6C1D7527E8578CBEF8630E33831A5:38116","location":"Derby, VT 05855","title":"Registered Nurse"}
-{"closed_at":"2026-09-03","company":"Northeast Kingdom Human Services","first_seen":"2026-05-24","id":"paycom:9AF6C1D7527E8578CBEF8630E33831A5:42548","location":"United States","posted":"2025-05-12","title":"BRIDGE CARE COORDINATOR"}
 {"company":"Northeast Kingdom Human Services","employment":"full_time","first_seen":"2026-10-01","id":"paycom:9AF6C1D7527E8578CBEF8630E33831A5:44788","location":"Newport, VT 05855","pay":[52603,71169,"USD"],"title":"Urgent Care Therapist"}
 {"company":"Northeast Kingdom Human Services","first_seen":"2026-10-01","id":"paycom:9AF6C1D7527E8578CBEF8630E33831A5:49055","location":"Newport, VT 05855","title":"School Based Clinician"}
 {"company":"Northeast Kingdom Human Services","first_seen":"2026-10-01","id":"paycom:9AF6C1D7527E8578CBEF8630E33831A5:49882","location":"Sutton, VT 05867","title":"Residential Staff - Sutton"}
@@ -69,7 +68,7 @@
 {"closed_at":"2026-11-25","company":"Northeast Kingdom Human Services","employment":"full_time","first_seen":"2026-10-08","id":"paycom:9AF6C1D7527E8578CBEF8630E33831A5:80479","location":"United States","posted":"2025-05-12","skills":["accounts_payable"],"title":"ACCOUNTS PAYABLE ASSOCIATE"}
 {"company":"Northeast Kingdom Human Services","first_seen":"2026-10-08","id":"paycom:9AF6C1D7527E8578CBEF8630E33831A5:80521","location":"St Johnsbury, VT 05819; Derby, VT 05855","title":"STAFF PSYCHIATRIST"}
 {"company":"Northeast Kingdom Human Services","employment":"part_time","first_seen":"2026-10-13","id":"paycom:9AF6C1D7527E8578CBEF8630E33831A5:81264","location":"St Johnsbury, VT 05819; Derby, VT 05855","title":"CCBHC Veteran's Outreach Case Manager"}
-{"company":"Northeast Kingdom Human Services","first_seen":"2026-10-13","id":"paycom:9AF6C1D7527E8578CBEF8630E33831A5:81284","location":"St Johnsbury, VT 05819","title":"Mental Health Consultant-AWARE"}
+{"closed_at":"2026-12-03","company":"Northeast Kingdom Human Services","first_seen":"2026-10-13","id":"paycom:9AF6C1D7527E8578CBEF8630E33831A5:81284","location":"St Johnsbury, VT 05819","title":"Mental Health Consultant-AWARE"}
 {"closed_at":"2026-11-25","company":"Northeast Kingdom Human Services","first_seen":"2026-10-13","id":"paycom:9AF6C1D7527E8578CBEF8630E33831A5:81298","location":"United States","posted":"2025-05-12","title":"CONTROLLER"}
 {"company":"Northeast Kingdom Human Services","first_seen":"2026-10-21","id":"paycom:9AF6C1D7527E8578CBEF8630E33831A5:82483","location":"Derby, VT 05855","title":"CLIENT ACCESS SPECIALIST"}
 {"company":"Northeast Kingdom Human Services","first_seen":"2026-10-27","id":"paycom:9AF6C1D7527E8578CBEF8630E33831A5:83611","location":"St Johnsbury, VT 05819","title":"EMPLOYMENT SUPPORT PROFESSIONAL"}
@@ -79,3 +78,4 @@
 {"company":"Northeast Kingdom Human Services","employment":"full_time","first_seen":"2026-11-25","id":"paycom:9AF6C1D7527E8578CBEF8630E33831A5:86156","location":"St Johnsbury, VT 05819","title":"DS TEAM LEADER"}
 {"company":"Northeast Kingdom Human Services","employment":"full_time","first_seen":"2026-11-25","id":"paycom:9AF6C1D7527E8578CBEF8630E33831A5:87261","location":"St Johnsbury, VT 05819","title":"BEHAVIOR INTERVENTIONIST"}
 {"company":"Northeast Kingdom Human Services","employment":"full_time","first_seen":"2026-11-25","id":"paycom:9AF6C1D7527E8578CBEF8630E33831A5:87609","location":"Sheffield, VT 05866; Burke, VT 05871","title":"RESIDENTIAL - TEAM LEADER"}
+{"company":"Northeast Kingdom Human Services","employment":"full_time","first_seen":"2026-12-03","id":"paycom:9AF6C1D7527E8578CBEF8630E33831A5:88301","location":"St Johnsbury, VT 05819","title":"EMPLOYMENT SPECIALIST"}

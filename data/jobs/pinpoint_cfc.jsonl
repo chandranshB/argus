@@ -21,9 +21,9 @@
 {"closed_at":"2026-11-23","company":"CFC","first_seen":"2026-11-08","id":"pinpoint:cfc:403ecf23-7c7d-4474-9f9f-dea2379bb501","location":"AU - Melbourne","title":"Underwriter - Financial Lines","years":2}
 {"company":"CFC","first_seen":"2026-10-29","id":"pinpoint:cfc:41b392fb-982e-4b66-aaca-ba981d212c0c","location":"US - California","pay":[80000,100000,"USD"],"title":"Cyber & Tech Underwriter"}
 {"company":"CFC","first_seen":"2026-11-08","id":"pinpoint:cfc:4320a44f-f81b-48a1-82da-534b16dd909f","location":"UK - London","title":"Lead Security Engineer (Access)"}
-{"company":"CFC","first_seen":"2026-11-08","id":"pinpoint:cfc:453e8c9d-b670-404e-a5a8-261efa872e21","location":"UK - London","title":"Group Financial Crime Manager","years":8}
+{"closed_at":"2026-12-03","company":"CFC","first_seen":"2026-11-08","id":"pinpoint:cfc:453e8c9d-b670-404e-a5a8-261efa872e21","location":"UK - London","title":"Group Financial Crime Manager","years":8}
 {"company":"CFC","first_seen":"2026-12-02","id":"pinpoint:cfc:46258abb-a475-4fe1-a647-0224e56dd0df","location":"UK - London","skills":["customer_service"],"title":"Claims Adjuster, Emerging Risk"}
-{"company":"CFC","first_seen":"2026-11-08","id":"pinpoint:cfc:46926ca3-69e8-4e0a-b10c-a612315be070","location":"US - New York","pay":[140000,160000,"USD"],"skills":["talent_acquisition"],"title":"Talent Acquisition Partner"}
+{"closed_at":"2026-12-03","company":"CFC","first_seen":"2026-11-08","id":"pinpoint:cfc:46926ca3-69e8-4e0a-b10c-a612315be070","location":"US - New York","pay":[140000,160000,"USD"],"skills":["talent_acquisition"],"title":"Talent Acquisition Partner"}
 {"company":"CFC","first_seen":"2026-11-08","id":"pinpoint:cfc:4a73e54c-64b7-4372-9de5-bc3554782c32","location":"UK - London","skills":["excel"],"title":"Reward & Benefits Manager"}
 {"closed_at":"2026-11-17","company":"CFC","first_seen":"2026-11-08","id":"pinpoint:cfc:4b756a37-2991-4b71-a8f0-a241c99e321e","location":"AU - Brisbane","skills":["customer_service","ms_office"],"title":"Assistant Underwriter - Financial Lines","years":2}
 {"company":"CFC","first_seen":"2026-11-08","id":"pinpoint:cfc:4de3da3f-2d0f-4012-93cc-919cf943efd7","location":"US - California","pay":[110000,150000,"USD"],"title":"US Media Underwriter"}
@@ -68,7 +68,7 @@
 {"company":"CFC","first_seen":"2026-10-30","id":"pinpoint:cfc:bb44d077-a58c-4850-9b2c-ac49605688f7","location":"US - New York","pay":[90000,105000,"USD"],"title":"Cyber & Tech Underwriter"}
 {"company":"CFC","first_seen":"2026-11-08","id":"pinpoint:cfc:bbdbbf2a-102e-4a36-89f1-146d0a769bf1","location":"UK - London","skills":["customer_service"],"title":"Claims Adjuster, Cyber"}
 {"company":"CFC","first_seen":"2026-11-08","id":"pinpoint:cfc:bdb54b95-2c68-4462-96fb-9e3315161e35","location":"UK - London","title":"Lead Security Engineer (Data)"}
-{"company":"CFC","first_seen":"2026-11-20","id":"pinpoint:cfc:bf8daa2f-031e-48fb-9e7f-136178f8f280","location":"UK - London","skills":["customer_service","ml"],"title":"Underwriter - UK Management Liability"}
+{"closed_at":"2026-12-03","company":"CFC","first_seen":"2026-11-20","id":"pinpoint:cfc:bf8daa2f-031e-48fb-9e7f-136178f8f280","location":"UK - London","skills":["customer_service","ml"],"title":"Underwriter - UK Management Liability"}
 {"company":"CFC","first_seen":"2026-11-08","id":"pinpoint:cfc:c30496bc-626c-425f-ab72-808f7e44d130","location":"UK - London","skills":["ml","terraform","llm","python","java","c#","postgres","azure"],"title":"Senior Software Engineer (AI & ML)"}
 {"company":"CFC","first_seen":"2026-11-24","id":"pinpoint:cfc:c922c19d-244a-4608-8e74-5e8687e2b901","location":"US - Texas","skills":["azure"],"title":"Senior Platform Engineer"}
 {"company":"CFC","first_seen":"2026-11-08","id":"pinpoint:cfc:c986d7b0-ff38-4ccb-a5bf-aafa576a69a5","location":"US - New York","pay":[180000,220000,"USD"],"skills":["excel","sql","python"],"title":"Pricing Manager"}
@@ -82,7 +82,7 @@
 {"company":"CFC","first_seen":"2026-11-08","id":"pinpoint:cfc:de609976-45d6-4fb1-b5b4-ca2a49f3a740","location":"UK - London","title":"Actuarial Analyst"}
 {"company":"CFC","first_seen":"2026-11-08","id":"pinpoint:cfc:de7dea50-8f6e-4288-ad32-7c7757c06126","location":"CA - Ontario","skills":["customer_service"],"title":"Claims Specialist, Cyber/Tech"}
 {"company":"CFC","employment":"contract","first_seen":"2026-11-08","id":"pinpoint:cfc:df7d88cb-0cdb-4715-a872-dc04f4997f52","location":"AU - Gold Coast","title":"Data Reviewer - Casual"}
-{"company":"CFC","first_seen":"2026-11-08","id":"pinpoint:cfc:e57688b2-188a-4227-a5d9-6bab631ec287","location":"CA - Ontario","title":"Director of Operations - Canada"}
+{"closed_at":"2026-12-03","company":"CFC","first_seen":"2026-11-08","id":"pinpoint:cfc:e57688b2-188a-4227-a5d9-6bab631ec287","location":"CA - Ontario","title":"Director of Operations - Canada"}
 {"company":"CFC","first_seen":"2026-11-08","id":"pinpoint:cfc:ea820003-4f95-499a-9453-1ec66f6ddb79","location":"UK - London","title":"Skills Development Partner"}
 {"company":"CFC","first_seen":"2026-11-08","id":"pinpoint:cfc:ebed4854-3838-461c-912c-ab58e2eb5328","location":"UK - London","title":"Underwriter, Portfolio Partnerships"}
 {"company":"CFC","first_seen":"2026-11-08","id":"pinpoint:cfc:f1e906ba-a1c0-4129-8dfe-f323d86c4abc","location":"US - New York","pay":[110000,130000,"USD"],"title":"Insurance Paralegal, US Legal & Compliance"}
