@@ -1,6 +1,7 @@
 """Resilient HTTP client and request session manager with exponential backoff."""
 import datetime as dt
 import html
+import os
 import re
 import time
 from typing import Any, Callable, Optional
@@ -65,6 +66,104 @@ def body(call: Callable[[], requests.Response], tries: int = 3) -> Any:
 def get(url: str, **kw) -> Any:
     """Convenience helper to fetch and parse JSON using the global session."""
     return body(lambda: S.get(url, timeout=TIMEOUT, **kw))
+
+
+_STEALTH_SESSION = None
+
+
+def stealth_session():
+    """Return a TLS-impersonating session (curl_cffi if installed, else requests.Session) with optional ARGUS_PROXY."""
+    global _STEALTH_SESSION
+    if _STEALTH_SESSION is not None:
+        return _STEALTH_SESSION
+    proxy = os.environ.get("ARGUS_PROXY") or os.environ.get("HTTPS_PROXY") or os.environ.get("HTTP_PROXY")
+    proxies = {"http": proxy, "https": proxy} if proxy else None
+    try:
+        from curl_cffi import requests as cf_requests  # type: ignore
+        sess = cf_requests.Session(impersonate="chrome")
+        if proxies:
+            sess.proxies.update(proxies)
+        _STEALTH_SESSION = sess
+        return _STEALTH_SESSION
+    except ImportError:
+        if proxies:
+            S.proxies.update(proxies)
+        _STEALTH_SESSION = S
+        return S
+
+
+def stealth_get(url: str, **kw):
+    """GET request using TLS-impersonating session with browser-like fallback headers."""
+    kw.setdefault("timeout", TIMEOUT)
+    headers = {"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"}
+    if "headers" in kw and isinstance(kw["headers"], dict):
+        headers.update(kw["headers"])
+    kw["headers"] = headers
+    return stealth_session().get(url, **kw)
+
+
+def stealth_post(url: str, **kw):
+    """POST request using TLS-impersonating session with browser-like fallback headers."""
+    kw.setdefault("timeout", TIMEOUT)
+    headers = {"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"}
+    if "headers" in kw and isinstance(kw["headers"], dict):
+        headers.update(kw["headers"])
+    kw["headers"] = headers
+    return stealth_session().post(url, **kw)
+
+
+def browser_get(url: str, wait_ms: int = 2500) -> str:
+    """Render a JS-heavy page in headless Chromium (via Playwright) and return final HTML."""
+    try:
+        from playwright.sync_api import sync_playwright  # type: ignore
+    except ImportError as exc:
+        raise RuntimeError("playwright is not installed; run `pip install playwright && playwright install chromium`") from exc
+    proxy = os.environ.get("ARGUS_PROXY") or os.environ.get("HTTPS_PROXY") or os.environ.get("HTTP_PROXY")
+    launch_kw: dict[str, Any] = {"headless": True}
+    if proxy:
+        launch_kw["proxy"] = {"server": proxy}
+    with sync_playwright() as p:
+        browser = p.chromium.launch(**launch_kw)
+        try:
+            page = browser.new_page()
+            page.goto(url, wait_until="domcontentloaded", timeout=30000)
+            page.wait_for_timeout(wait_ms)
+            return page.content()
+        finally:
+            browser.close()
+
+
+def browser_sniff(url: str, match_substring: str, wait_ms: int = 4000) -> list[Any]:
+    """Open `url` in headless Chromium and capture JSON XHR/Fetch payloads matching `match_substring`."""
+    try:
+        from playwright.sync_api import sync_playwright  # type: ignore
+    except ImportError as exc:
+        raise RuntimeError("playwright is not installed; run `pip install playwright && playwright install chromium`") from exc
+    proxy = os.environ.get("ARGUS_PROXY") or os.environ.get("HTTPS_PROXY") or os.environ.get("HTTP_PROXY")
+    launch_kw: dict[str, Any] = {"headless": True}
+    if proxy:
+        launch_kw["proxy"] = {"server": proxy}
+    captured: list[Any] = []
+    with sync_playwright() as p:
+        browser = p.chromium.launch(**launch_kw)
+        try:
+            page = browser.new_page()
+
+            def _on_response(resp):
+                try:
+                    if match_substring in resp.url and resp.status == 200:
+                        ct = (resp.headers or {}).get("content-type", "")
+                        if "json" in ct or "javascript" in ct or match_substring in resp.url:
+                            captured.append(resp.json())
+                except Exception:
+                    pass
+
+            page.on("response", _on_response)
+            page.goto(url, wait_until="domcontentloaded", timeout=30000)
+            page.wait_for_timeout(wait_ms)
+            return captured
+        finally:
+            browser.close()
 
 
 def text(h: Optional[str]) -> str:

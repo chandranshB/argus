@@ -586,6 +586,322 @@ class TestNewCrawlers(unittest.TestCase):
         self.assertEqual(jobs[0]["id"], "taleo:textron.taleo.net:1546790")
         self.assertTrue(all(".taleo.net.taleo.net" not in u for u in seen_urls))
 
+    def test_dover_and_hibob_and_homerun(self):
+        def fake_get(url, params=None, headers=None, timeout=None):
+            if "careers-page-slug/acme" in url:
+                return MagicMock(ok=True, raise_for_status=lambda: None, json=lambda: {"id": "cid-1"})
+            if "/careers-page/cid-1/jobs" in url:
+                return MagicMock(ok=True, raise_for_status=lambda: None, json=lambda: {
+                    "results": [{"id": "j1", "title": "Founding Engineer", "is_published": True, "workplace_type": "REMOTE",
+                                 "locations": [{"location_option": {"display_name": "Remote, US"}}]}],
+                    "next": None,
+                })
+            if "careers.hibob.com/api/job-ad" in url:
+                return MagicMock(ok=True, raise_for_status=lambda: None, json=lambda: {
+                    "jobAdDetails": [{"id": "b1", "title": "Product Designer", "site": "London", "country": "UK",
+                                      "workspaceType": "remote", "description": "<p>Design things</p>", "publishedAt": "2026-12-01T00:00:00Z"}]
+                })
+            if "feed.homerun.co/acme" in url:
+                xml = b'<feed xmlns="http://www.w3.org/2005/Atom"><entry><id>https://acme.homerun.co/jobs/42</id><title>Ops Lead</title><link rel="alternate" href="https://acme.homerun.co/jobs/42"/><location><name>Amsterdam</name></location><type><name>Full-time</name></type><updated>2026-12-01T10:00:00Z</updated><content>Manage ops</content></entry></feed>'
+                return MagicMock(ok=True, raise_for_status=lambda: None, content=xml)
+            raise AssertionError(f"unexpected url: {url}")
+
+        with patch.object(scraper.S, "get", side_effect=fake_get):
+            d_jobs = scraper.dover("acme", "Acme")
+            b_jobs = scraper.hibob("acme", "Acme")
+            h_jobs = scraper.homerun("acme", "Acme")
+        self.assertEqual([j["id"] for j in d_jobs], ["dover:acme:j1"])
+        self.assertTrue(d_jobs[0]["remote"])
+        self.assertEqual([j["id"] for j in b_jobs], ["hibob:acme:b1"])
+        self.assertEqual(b_jobs[0]["country"], "United Kingdom")
+        self.assertEqual([j["id"] for j in h_jobs], ["homerun:acme:42"])
+
+    def test_dvinci_traffit_softgarden_keka_gupy(self):
+        def fake_get(url, params=None, headers=None, timeout=None):
+            if "jobPublication/list.json" in url:
+                return MagicMock(ok=True, raise_for_status=lambda: None, json=lambda: [
+                    {"id": 99, "position": "Java Dev", "jobPublicationURL": "https://acme.dvinci-hr.com/p/99",
+                     "jobOpening": {"createdDate": "2026-12-01", "company": {"name": "Acme GmbH"},
+                                    "locations": [{"address": {"city": "Berlin"}, "country": {"name": "Germany"}}]}}
+                ])
+            if "traffit.com/public/an/list/" in url:
+                return MagicMock(ok=True, raise_for_status=lambda: None, json=lambda: [
+                    {"id": 77, "title": "QA Engineer", "city": "Warsaw", "remote": True, "created_at": "2026-12-01"}
+                ])
+            if "jobs.feed.json" in url:
+                return MagicMock(ok=True, raise_for_status=lambda: None, json=lambda: {
+                    "results": [{"identifier": "sg1", "title": "Data Analyst", "hiringOrganization": {"name": "Acme AG"},
+                                 "jobLocation": [{"address": {"addressLocality": "Munich", "addressCountry": "DE"}}],
+                                 "datePosted": "2026-12-01"}]
+                })
+            if "careerportalinfo" in url:
+                return MagicMock(ok=True, raise_for_status=lambda: None, json=lambda: {"id": "org-1"})
+            if "embedjobs/default/active/org-1" in url:
+                return MagicMock(ok=True, raise_for_status=lambda: None, json=lambda: [
+                    {"id": "k1", "title": "Backend Engineer", "jobLocations": [{"city": "Bengaluru", "countryName": "India"}],
+                     "departmentName": "Engineering", "jobType": "Full-Time"}
+                ])
+            if "acme.gupy.io" in url:
+                html = '<script id="__NEXT_DATA__" type="application/json">{"props":{"pageProps":{"company":{"name":"Acme BR"},"jobs":[{"id":321,"name":"DevOps","city":"Sao Paulo","country":"Brazil","workplaceType":"remote","publishedDate":"2026-12-01"}]}}}</script>'
+                return MagicMock(ok=True, raise_for_status=lambda: None, text=html)
+            raise AssertionError(f"unexpected url: {url}")
+
+        with patch.object(scraper.S, "get", side_effect=fake_get):
+            self.assertEqual(scraper.dvinci("acme", "Acme")[0]["id"], "dvinci:acme:99")
+            self.assertEqual(scraper.traffit("acme", "Acme")[0]["id"], "traffit:acme:77")
+            self.assertEqual(scraper.softgarden("acme", "Acme")[0]["id"], "softgarden:acme:sg1")
+            self.assertEqual(scraper.keka("acme", "Acme")[0]["id"], "keka:acme:k1")
+            self.assertEqual(scraper.gupy("acme", "Acme")[0]["id"], "gupy:acme:321")
+
+    def test_darwinbox_and_tiktok(self):
+        def fake_post(url, headers=None, json=None, timeout=None):
+            if "darwinbox" in url:
+                return MagicMock(ok=True, raise_for_status=lambda: None, json=lambda: {
+                    "message": [{"id": "db1", "title": "SRE", "city": "Hyderabad", "country": "India", "is_remote": 0}]
+                })
+            if "lifeattiktok" in url:
+                return MagicMock(ok=True, raise_for_status=lambda: None, json=lambda: {
+                    "data": {"count": 1, "job_post_list": [
+                        {"id": "tt1", "title": "ML Engineer", "city_info": {"en_name": "San Jose", "parent": {"en_name": "United States"}},
+                         "job_category": {"en_name": "R&D"}, "recruit_type": {"en_name": "Regular"}, "publish_time": 1796000000}
+                    ]}
+                })
+            raise AssertionError(f"unexpected post: {url}")
+
+        with patch.object(scraper.S, "post", side_effect=fake_post):
+            self.assertEqual(scraper.darwinbox("acme", "Acme")[0]["id"], "darwinbox:acme:db1")
+            self.assertEqual(scraper.tiktok("tiktok", "TikTok")[0]["id"], "tiktok:tiktok:tt1")
+
+    def test_new_global_and_regional_feeds(self):
+        def fake_get(url, params=None, headers=None, timeout=None):
+            if "jobs.workable.com/api/v1/jobs" in url:
+                return MagicMock(ok=True, raise_for_status=lambda: None, json=lambda: {
+                    "jobs": [{"id": "wm1", "title": "Sales Rep", "company": {"title": "WorldVia"},
+                              "location": {"city": "Austin", "countryName": "United States"}, "workplace": "remote"}],
+                    "nextPageToken": None,
+                })
+            if "aws.api.mercor.com" in url:
+                return MagicMock(ok=True, raise_for_status=lambda: None, json=lambda: {
+                    "listings": [{"listingId": "m1", "title": "AI Trainer", "location": "Remote", "rateMin": 60, "rateMax": 80, "payRateFrequency": "hourly"}]
+                })
+            if "seek.com.au" in url:
+                return MagicMock(ok=True, raise_for_status=lambda: None, json=lambda: {
+                    "data": [{"id": "sk1", "title": "Courier", "advertiser": {"description": "NSW Health"},
+                              "locations": [{"label": "Sydney NSW"}], "listingDate": "2026-12-04T00:00:00Z"}]
+                })
+            if "api.bdjobs.com" in url:
+                return MagicMock(ok=True, raise_for_status=lambda: None, json=lambda: {
+                    "data": [{"Jobid": "bd1", "jobTitle": "Software Dev", "companyName": "Acme BD", "location": "Dhaka"}]
+                })
+            if "python.org/jobs/feed/rss" in url:
+                xml = b"<rss><channel><item><title>Python Dev at Acme</title><link>https://www.python.org/jobs/1/</link><pubDate>Thu, 04 Dec 2026 10:00:00 GMT</pubDate></item></channel></rss>"
+                return MagicMock(ok=True, raise_for_status=lambda: None, content=xml)
+            if "search_by_date" in url:
+                return MagicMock(ok=True, raise_for_status=lambda: None, json=lambda: {
+                    "hits": [{"objectID": "999", "title": "Ask HN: Who is hiring? (December 2026)"}]
+                })
+            if "hn.algolia.com/api/v1/items/999" in url:
+                return MagicMock(ok=True, raise_for_status=lambda: None, json=lambda: {
+                    "children": [{"id": 1001, "text": "Acme AI | Backend Engineer | San Francisco / Remote<p>Python, Postgres", "created_at": "2026-12-01T16:00:00Z"}]
+                })
+            raise AssertionError(f"unexpected get: {url}")
+
+        def fake_post(url, headers=None, json=None, timeout=None):
+            if "CSEKHVMS53" in url:
+                return MagicMock(ok=True, raise_for_status=lambda: None, json=lambda: {
+                    "nbHits": 1, "hits": [{"objectID": "wt1", "name": "Data Eng", "slug": "data-eng", "organization": {"name": "Shape It", "slug": "shape-it"},
+                                           "offices": [{"city": "Paris", "country": "France"}], "remote": "fulltime", "published_at": "2026-12-04T10:00:00Z"}]
+                })
+            if "europa.eu/eures" in url:
+                return MagicMock(ok=True, raise_for_status=lambda: None, json=lambda: {
+                    "jvs": [{"id": "eu1", "title": "Mechanic", "employer": {"name": "PISO"}, "locationMap": {"BE": ["BE242"]}, "creationDate": 1796000000000}]
+                })
+            if "W6KM1UDIB3" in url:
+                return MagicMock(ok=True, raise_for_status=lambda: None, json=lambda: {
+                    "nbHits": 1, "hits": [{"objectID": "80k1", "title": "AI Policy Advisor", "company_name": "SecureBio", "url_external": "https://example.org/1", "posted_at": 1796000000}]
+                })
+            raise AssertionError(f"unexpected post: {url}")
+
+        with patch.object(scraper.S, "get", side_effect=fake_get), patch.object(scraper.S, "post", side_effect=fake_post):
+            self.assertEqual(scraper.workable_marketplace()[0]["id"], "workable_marketplace:wm1")
+            self.assertEqual(scraper.mercor()[0]["id"], "mercor:m1")
+            self.assertEqual(scraper.seek()[0]["id"], "seek:sk1")
+            self.assertEqual(scraper.bdjobs()[0]["id"], "bdjobs:bd1")
+            self.assertEqual(len(scraper.pythonorg()), 1)
+            self.assertEqual(scraper.hnhiring()[0]["id"], "hnhiring:1001")
+            self.assertEqual(scraper.welcometothejungle()[0]["id"], "welcometothejungle:wt1")
+            self.assertEqual(scraper.eures()[0]["id"], "eures:eu1")
+            self.assertEqual(scraper.eightythousandhours()[0]["id"], "eightythousandhours:80k1")
+
+    def test_enterprise_gov_eu_ats_and_jsonld(self):
+        ld_html = '<script type="application/ld+json">{"@type":"JobPosting","identifier":{"value":"ld1"},"title":"Cloud Architect","url":"https://careers.acme.com/jobs/ld1","hiringOrganization":{"name":"Acme"},"jobLocation":{"address":{"addressLocality":"Zurich","addressCountry":"CH"}},"datePosted":"2026-12-01","description":"Require 4+ years experience in AWS and Python."}</script>'
+
+        def fake_get(url, params=None, headers=None, timeout=None):
+            if "governmentjobs.com" in url:
+                return MagicMock(ok=True, text=ld_html if (params or {}).get("page") == 1 else "")
+            if "recruitingbypaycor.com" in url:
+                return MagicMock(ok=True, raise_for_status=lambda: None, text=ld_html)
+            if "rexx-recruitment.com" in url or "umantis.com" in url or "talent-soft.com" in url or "careers.acme.com" in url:
+                return MagicMock(ok=True, raise_for_status=lambda: None, text=ld_html)
+            if "varbi.com" in url:
+                return MagicMock(ok=True, raise_for_status=lambda: None, text='<a href="/en/what:job/jobID:88">Security Engineer</a>')
+            if "emp.jobylon.com" in url:
+                return MagicMock(ok=True, raise_for_status=lambda: None, text='[{"id": 77, "title": "Frontend Dev", "company": {"name": "Acme"}, "locations": [{"city": "Stockholm"}], "urls": {"ad": "https://emp.jobylon.com/jobs/77"}}]', json=lambda: [{"id": 77, "title": "Frontend Dev", "company": {"name": "Acme"}, "locations": [{"city": "Stockholm"}], "urls": {"ad": "https://emp.jobylon.com/jobs/77"}}])
+            if "jobbank.gc.ca" in url:
+                html_doc = '<article id="article-jb1"><span class="noctitle">Nurse</span><li class="business">Ottawa Hosp</li><li class="location">Location Ottawa, ON</li></article>'
+                return MagicMock(ok=True, text=html_doc if (params or {}).get("page") == 1 else "")
+            raise AssertionError(f"unexpected get: {url}")
+
+        def fake_post(url, headers=None, json=None, timeout=None):
+            if "ProcessSortAndShowMoreJobs" in url:
+                return MagicMock(ok=True, raise_for_status=lambda: None, json=lambda: {
+                    "Jobs": {"Job": [{"JobId": "br1", "Questions": [{"QuestionName": "reqid", "Value": "BR100"}, {"QuestionName": "jobtitle", "Value": "Systems Eng"}, {"QuestionName": "location", "Value": "Seattle, WA"}]}]}
+                })
+            if "LoadSearchResults" in url:
+                return MagicMock(ok=True, raise_for_status=lambda: None, json=lambda: {
+                    "totalCount": 1, "opportunities": [{"Id": "ukg1", "Title": "Analyst", "Locations": [{"Address": {"City": "Austin", "State": {"Code": "TX"}, "Country": {"Code": "US"}}}]}]
+                })
+            raise AssertionError(f"unexpected post: {url}")
+
+        with patch.object(scraper.S, "get", side_effect=fake_get), patch.object(scraper.S, "post", side_effect=fake_post):
+            self.assertEqual(scraper.brassring("sjobs.brassring.com?partnerid=1&siteid=2", "Acme")[0]["id"], "brassring:sjobs.brassring.com?partnerid=1&siteid=2:BR100")
+            self.assertEqual(scraper.neogov("sacramento", "Sacramento")[0]["id"], "neogov:sacramento:ld1")
+            self.assertEqual(scraper.ukg("rec.ultipro.com/T/G", "Acme")[0]["id"], "ukg:rec.ultipro.com/T/G:ukg1")
+            self.assertEqual(scraper.paycor("123", "Acme")[0]["id"], "paycor:123:ld1")
+            self.assertEqual(scraper.rexx("acme", "Acme")[0]["id"], "rexx:acme:ld1")
+            self.assertEqual(scraper.varbi("acme", "Acme")[0]["id"], "varbi:acme:88")
+            self.assertEqual(scraper.jobylon("acme", "Acme")[0]["id"], "jobylon:acme:77")
+            self.assertEqual(scraper.umantis("acme", "Acme")[0]["id"], "umantis:acme:ld1")
+            self.assertEqual(scraper.talentsoft("acme", "Acme")[0]["id"], "talentsoft:acme:ld1")
+            j_ld = scraper.jsonld("careers.acme.com", "Acme")
+            self.assertEqual(j_ld[0]["id"], "jsonld:careers.acme.com:ld1")
+            self.assertEqual(j_ld[0]["years"], 4)
+            self.assertIn("python", j_ld[0]["skills"])
+            self.assertEqual(scraper.jobbankca()[0]["id"], "jobbankca:jb1")
+
+    def test_stealth_feeds_and_hydration_and_discovery(self):
+        def fake_stealth(url, params=None, headers=None, timeout=None):
+            if "jobs.uber.com" in url:
+                return MagicMock(ok=True, raise_for_status=lambda: None, json=lambda: {
+                    "totalPages": 1, "jobs": [{"id": "ub1", "title": "Staff Eng", "location": {"city": "San Francisco", "countryName": "United States"}}]
+                })
+            if "builtin.com" in url:
+                return MagicMock(ok=True, text='<a data-id="job-card-title" href="/job/backend-eng/12345">Backend Eng</a>' if (params or {}).get("page") == 1 else "")
+            if "naukri.com" in url:
+                return MagicMock(ok=True, json=lambda: {"jobDetails": [{"jobId": "nk1", "title": "SDE 2", "companyName": "Flipkart", "placeholders": [{"type": "location", "label": "Bengaluru"}]}]})
+            if "bayt.com" in url:
+                return MagicMock(ok=True, text='<li data-job-id="by1"><h2><a href="/en/job/by1/">PM</a></h2><span class="jb-company">Careem</span></li>' if (params or {}).get("page") == 1 else "")
+            if "hellowork.com" in url:
+                return MagicMock(ok=True, text='<li data-id-storage-target="item" data-id-storage-item-id="hw1"><a href="/emplois/hw1.html">Dev</a></li>' if (params or {}).get("p") == 1 else "")
+            if "google.com/search" in url:
+                return MagicMock(ok=True, text='<div data-share-url="https://example.com/g1"><div role="heading">SWE</div><div class="vNEEBe">Google</div><div class="Qk80Jf">Mountain View</div></div>')
+            raise AssertionError(f"unexpected stealth_get: {url}")
+
+        with patch.object(scraper, "stealth_get", side_effect=fake_stealth):
+            self.assertEqual(scraper.uber()[0]["id"], "uber:ub1")
+            self.assertEqual(scraper.builtin()[0]["id"], "builtin:12345")
+            self.assertEqual(scraper.naukri()[0]["id"], "naukri:nk1")
+            self.assertEqual(scraper.bayt()[0]["id"], "bayt:by1")
+            self.assertEqual(scraper.hellowork()[0]["id"], "hellowork:hw1")
+            self.assertEqual(scraper.googlejobs()[0]["company"], "Google")
+
+        # Test unseen-only hydration
+        j_list = [scraper.job("dover", "dover:acme", "j1", "Acme", "ML Eng", "https://app.dover.com/apply/acme/j1")]
+        hydrated = scraper.hydrate_details(j_list, "dover:acme", lambda j: "Requires 5+ years experience in Python and Kubernetes.")
+        self.assertEqual(hydrated[0]["years"], 5)
+        self.assertIn("python", hydrated[0]["skills"])
+
+        # Test board discovery helper
+        import argus.discover
+        with patch.object(argus.discover.S, "get", return_value=MagicMock(status_code=200, content=b"<feed></feed>", text="__NEXT_DATA__")):
+            self.assertTrue(argus.discover.probe_board("dover", "acme"))
+            self.assertTrue(argus.discover.probe_board("homerun", "acme"))
+
+    def test_international_ats_feeds_and_browser_tier(self):
+        def fake_get(url, params=None, headers=None, timeout=None):
+            if "applitrack.com" in url:
+                return MagicMock(ok=True, raise_for_status=lambda: None, text='<a href="default.aspx?AppliTrackJobId=10">Math Teacher</a>')
+            if "greetinghr.com" in url:
+                return MagicMock(ok=True, raise_for_status=lambda: None, text='<script id="__NEXT_DATA__" type="application/json">{"props":{"pageProps":{"dehydratedState":{"queries":[{"state":{"data":[{"id":"g1","title":"PM","place":"Seoul"}]}}]}}}}</script>')
+            if "herp.careers" in url:
+                return MagicMock(ok=True, raise_for_status=lambda: None, text='<a href="/v1/acme/h1">SWE</a>')
+            if "hiringthing.com" in url:
+                return MagicMock(ok=True, raise_for_status=lambda: None, text='<a href="/job/ht1">Designer</a>')
+            if "hrmos.co" in url:
+                return MagicMock(ok=True, raise_for_status=lambda: None, text='<a href="/pages/acme/jobs/hm1">SRE</a>')
+            if "api.ninehire.com" in url:
+                return MagicMock(ok=True, raise_for_status=lambda: None, json=lambda: [{"id": "nh1", "title": "QA"}])
+            if "onlyfy.jobs" in url:
+                return MagicMock(ok=True, raise_for_status=lambda: None, text='<script type="application/ld+json">{"@type":"JobPosting","identifier":"on1","title":"Dev"}</script>')
+            if "pandape.infojobs.com.br" in url:
+                return MagicMock(ok=True, raise_for_status=lambda: None, text='<a href="/Detail/pd1">Analista</a>')
+            if "peopleadmin.com" in url:
+                return MagicMock(ok=True, text='<a href="/postings/90">Professor</a>' if (params or {}).get("page") == 1 else "")
+            if "open.talentio.com" in url:
+                return MagicMock(ok=True, raise_for_status=lambda: None, text='<a href="/r/1/c/acme/pages/100">Engineer</a>')
+            if "wantedly.com/api/v1/projects" in url:
+                return MagicMock(ok=True, raise_for_status=lambda: None, json=lambda: {"data": [{"id": "wl1", "title": "iOS Dev"}]} if (params or {}).get("page") == 1 else {"data": []})
+            if "wintalent.cn" in url:
+                return MagicMock(ok=True, raise_for_status=lambda: None, text='<a href="/job/wt1">Java Dev</a>')
+            if "jobs.ch/api" in url:
+                return MagicMock(ok=True, raise_for_status=lambda: None, json=lambda: {"documents": [{"job_id": "jc1", "title": "Architect", "company_name": "SBB"}]} if (params or {}).get("page") == 1 else {"documents": []})
+            if "getmanfred.com" in url:
+                return MagicMock(ok=True, raise_for_status=lambda: None, json=lambda: [{"id": "mf1", "position": "Rust Dev", "company": {"name": "Manfred"}}])
+            if "thehub.io" in url:
+                return MagicMock(ok=True, raise_for_status=lambda: None, json=lambda: {"hasNextPage": False, "docs": [{"_id": "th1", "title": "CTO", "company": {"name": "Nordic"}}]})
+            if "wanted.co.kr" in url:
+                return MagicMock(ok=True, raise_for_status=lambda: None, json=lambda: {"data": [{"id": "wd1", "position": "Backend", "company": {"name": "Kakao"}}]})
+            if "programathor.com.br" in url:
+                return MagicMock(ok=True, text='<a href="/jobs/55"><h3>Fullstack</h3></a>' if (params or {}).get("page") == 1 else "")
+            if "brightermonday.co.ke" in url or "jobberman.com" in url:
+                return MagicMock(ok=True, text='<a data-cy="listing-title" href="/listings/dev-77">Accountant</a>' if (params or {}).get("page") == 1 else "")
+            if "emploitic.com" in url:
+                xml = b'<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"><url><loc>https://www.emploitic.com/offres/eng-1</loc></url></urlset>'
+                return MagicMock(ok=True, raise_for_status=lambda: None, content=xml)
+            if "jobs.cz" in url:
+                return MagicMock(ok=True, text='<article class="SearchResultCard"><h2><a href="/rpd/88">Tester</a></h2></article>' if (params or {}).get("page") == 1 else "")
+            if "google.com/about/careers" in url:
+                return MagicMock(ok=True, text='<a href="jobs/results/999">Staff SWE</a>' if (params or {}).get("page") == 1 else "")
+            raise AssertionError(f"unexpected get: {url}")
+
+        def fake_stealth(url, params=None, headers=None, timeout=None):
+            if "infojobs.net" in url:
+                return MagicMock(ok=True, text='<script type="application/ld+json">{"@type":"JobPosting","identifier":"ij1","title":"DevOps"}</script>')
+            if "tesla.com" in url:
+                return MagicMock(ok=True, text='{"listings":[{"id":"ts1","t":"Autopilot Eng","l":"Palo Alto"}]}', json=lambda: {"listings": [{"id": "ts1", "t": "Autopilot Eng", "l": "Palo Alto"}]})
+            raise AssertionError(f"unexpected stealth: {url}")
+
+        with patch.object(scraper.S, "get", side_effect=fake_get), \
+             patch.object(scraper, "stealth_get", side_effect=fake_stealth), \
+             patch.object(scraper, "browser_sniff", return_value=[{"data": {"job_search": {"all_jobs": [{"id": "mt1", "title": "Research Scientist", "locations": ["Menlo Park"]}]}}}]), \
+             patch.object(scraper, "browser_get", return_value='<script id="__NEXT_DATA__" type="application/json">{"props":{"pageProps":{"apolloState":{"data":{"JobListing:1":{"id":"wf1","title":"Founding Eng","remote":true}}}}}}</script>'):
+            self.assertEqual(scraper.applitrack("dist1", "Dist1")[0]["id"], "applitrack:dist1:10")
+            self.assertEqual(scraper.greeting("acme", "Acme")[0]["id"], "greeting:acme:g1")
+            self.assertEqual(scraper.herp("acme", "Acme")[0]["id"], "herp:acme:h1")
+            self.assertEqual(scraper.hiringthing("acme", "Acme")[0]["id"], "hiringthing:acme:ht1")
+            self.assertEqual(scraper.hrmos("acme", "Acme")[0]["id"], "hrmos:acme:hm1")
+            self.assertEqual(scraper.ninehire("acme", "Acme")[0]["id"], "ninehire:acme:nh1")
+            self.assertEqual(scraper.onlyfy("acme", "Acme")[0]["id"], "onlyfy:acme:on1")
+            self.assertEqual(scraper.pandape("acme", "Acme")[0]["id"], "pandape:acme:pd1")
+            self.assertEqual(scraper.peopleadmin("acme", "Acme")[0]["id"], "peopleadmin:acme:90")
+            self.assertEqual(scraper.talentio("acme", "Acme")[0]["id"], "talentio:acme:100")
+            self.assertEqual(scraper.wantedly("acme", "Acme")[0]["id"], "wantedly:acme:wl1")
+            self.assertEqual(scraper.wintalent("wintalent.cn", "Acme")[0]["id"], "wintalent:wintalent.cn:jobwt1")
+            self.assertEqual(scraper.jobsch()[0]["id"], "jobsch:jc1")
+            self.assertEqual(scraper.manfred()[0]["id"], "manfred:mf1")
+            self.assertEqual(scraper.thehub()[0]["id"], "thehub:th1")
+            self.assertEqual(scraper.wanted()[0]["id"], "wanted:wd1")
+            self.assertEqual(scraper.programathor()[0]["id"], "programathor:55")
+            self.assertEqual(scraper.brightermonday()[0]["id"], "brightermonday:77")
+            self.assertEqual(scraper.jobberman()[0]["id"], "jobberman:77")
+            self.assertEqual(scraper.emploitic()[0]["id"], "emploitic:eng-1")
+            self.assertEqual(scraper.jobs_cz()[0]["id"], "jobs_cz:88")
+            self.assertEqual(scraper.infojobs_es()[0]["id"], "infojobs_es:ij1")
+            self.assertEqual(scraper.google()[0]["id"], "google:999")
+            self.assertEqual(scraper.meta()[0]["id"], "meta:mt1")
+            self.assertEqual(scraper.tesla()[0]["id"], "tesla:ts1")
+            self.assertEqual(scraper.wellfound()[0]["id"], "wellfound:wf1")
+
 
 if __name__ == "__main__":
     unittest.main()

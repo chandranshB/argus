@@ -229,16 +229,48 @@ URLS = dict(
     mycareersfuture="https://www.mycareersfuture.gov.sg/job/{r}",
     yc="https://www.workatastartup.com/jobs/{r}",
     jibe="https://{s}.jibeapply.com/jobs/{r}",
-    talentbrew="https://{s}/job/{r}"
+    talentbrew="https://{s}/job/{r}",
+    dover="https://app.dover.com/apply/{s}/{r}",
+    hibob="https://{s}.careers.hibob.com/jobs/{r}",
+    homerun="https://{s}.homerun.co/{r}",
+    dvinci="https://{s}/jobPublication/{r}",
+    traffit="https://{s}.traffit.com/public/an/{r}",
+    softgarden="https://{s}.career.softgarden.de/job/{r}",
+    darwinbox="https://{s}.darwinbox.in/ms/candidate/careers/job/{r}",
+    keka="https://{s}.keka.com/careers/jobdetails/{r}",
+    gupy="https://{s}.gupy.io/jobs/{r}",
+    tiktok="https://lifeattiktok.com/search/{r}",
+    brassring="https://{s}/TGnewUI/Search/home/HomeWithPreLoad?PageType=JobDetail&jobId={r}",
+    neogov="https://www.governmentjobs.com/careers/{s}/jobs/{r}",
+    ukg="https://{s}/OpportunityDetail?opportunityId={r}",
+    paycor="https://recruitingbypaycor.com/career/JobIntroduction.action?clientId={s}&id={r}",
+    rexx="https://{s}/job/{r}",
+    varbi="https://{s}.varbi.com/en/what:job/jobID:{r}",
+    jobylon="https://emp.jobylon.com/jobs/{r}",
+    umantis="https://{s}/Vacancies/{r}/Description",
+    talentsoft="https://{s}.talent-soft.com/job/job_{r}.aspx",
+    jsonld="https://{s}/{r}",
+    applitrack="https://www.applitrack.com/{s}/onlineapp/default.aspx?AppliTrackJobId={r}",
+    greeting="https://{s}.career.greetinghr.com/o/{r}",
+    herp="https://herp.careers/v1/{s}/{r}",
+    hiringthing="https://{s}.hiringthing.com/job/{r}",
+    hrmos="https://hrmos.co/pages/{s}/jobs/{r}",
+    ninehire="https://{s}.ninehire.site/job_posting/{r}",
+    onlyfy="https://{s}.onlyfy.jobs/job/{r}",
+    pandape="https://{s}.pandape.infojobs.com.br/Detail/{r}",
+    peopleadmin="https://{s}.peopleadmin.com/postings/{r}",
+    talentio="https://open.talentio.com/r/1/c/{s}/pages/{r}",
+    wantedly="https://www.wantedly.com/projects/{r}",
+    wintalent="https://{s}/{r}"
 )
 
 DEFAULTS = dict(company="", closed_at=None, location="", country="", team="", remote=False, years=None, skills=[], pay=None, employment="", posted=None, reposts=0)
 
 # Capped / windowed feeds where missing postings cannot be assumed closed
-CAPPED = {"workday", "eightfold", "himalayas", "jobicy", "jobtech", "usajobs", "oracle", "phenom", "apple", "themuse", "aidevboard", "nofluffjobs", "arbeitsagentur", "mycareersfuture", "freehire", "workatastartup", "talentbrew"}
+CAPPED = {"workday", "eightfold", "himalayas", "jobicy", "jobtech", "usajobs", "oracle", "phenom", "apple", "themuse", "aidevboard", "nofluffjobs", "arbeitsagentur", "mycareersfuture", "freehire", "workatastartup", "talentbrew", "workable_marketplace", "welcometothejungle", "eures", "seek", "bdjobs", "eightythousandhours", "uber", "builtin", "naukri", "bayt", "hellowork", "jobbankca", "googlejobs", "jobsch", "wanted", "jobs_cz", "infojobs_es", "brightermonday", "jobberman", "programathor", "emploitic", "google", "meta", "tesla", "wellfound"}
 
 # Public feeds skipped during Kaggle export
-SKIP = {"remotive", "remoteok", "himalayas", "jobicy", "weworkremotely", "getonbrd", "workingnomads", "cryptojobs", "themuse", "aidevboard", "larajobs", "fourdayweek", "nodesk", "remotepython", "nofluffjobs", "landingjobs", "cryptocurrencyjobs", "cryptojobslist", "golangprojects", "arbeitsagentur", "mycareersfuture", "freehire", "workatastartup"}
+SKIP = {"remotive", "remoteok", "himalayas", "jobicy", "weworkremotely", "getonbrd", "workingnomads", "cryptojobs", "themuse", "aidevboard", "larajobs", "fourdayweek", "nodesk", "remotepython", "nofluffjobs", "landingjobs", "cryptocurrencyjobs", "cryptojobslist", "golangprojects", "arbeitsagentur", "mycareersfuture", "freehire", "workatastartup", "workable_marketplace", "welcometothejungle", "mercor", "eures", "seek", "bdjobs", "pythonorg", "eightythousandhours", "hnhiring", "uber", "builtin", "naukri", "bayt", "hellowork", "jobbankca", "googlejobs", "jobsch", "manfred", "thehub", "wanted", "programathor", "brightermonday", "jobberman", "emploitic", "jobs_cz", "infojobs_es", "google", "meta", "tesla", "wellfound"}
 
 # Lane concurrency defaults (boards fetched in parallel per provider)
 LANE_OF = {"microsoft": "eightfold"}
@@ -255,7 +287,19 @@ LANES = {
     "yc": 16, "workatastartup": 4,
     "jibe": 8, "talentbrew": 8,
     "aidevboard": 2, "larajobs": 2, "fourdayweek": 2, "nodesk": 2, "remotepython": 2,
-    "nofluffjobs": 2, "landingjobs": 2, "cryptocurrencyjobs": 2, "cryptojobslist": 2, "golangprojects": 2
+    "nofluffjobs": 2, "landingjobs": 2, "cryptocurrencyjobs": 2, "cryptojobslist": 2, "golangprojects": 2,
+    "dover": 8, "hibob": 12, "homerun": 8, "dvinci": 12, "traffit": 8, "softgarden": 12,
+    "darwinbox": 8, "keka": 8, "gupy": 8, "tiktok": 2,
+    "workable_marketplace": 1, "welcometothejungle": 2, "mercor": 2, "eures": 4,
+    "seek": 2, "bdjobs": 2, "pythonorg": 2, "eightythousandhours": 2, "hnhiring": 2,
+    "brassring": 4, "neogov": 4, "ukg": 8, "paycor": 8, "rexx": 8,
+    "varbi": 8, "jobylon": 8, "umantis": 8, "talentsoft": 8, "jsonld": 4,
+    "uber": 1, "builtin": 2, "naukri": 2, "bayt": 2, "hellowork": 2, "jobbankca": 2, "googlejobs": 1,
+    "applitrack": 4, "greeting": 8, "herp": 8, "hiringthing": 8, "hrmos": 8, "ninehire": 8,
+    "onlyfy": 8, "pandape": 8, "peopleadmin": 4, "talentio": 8, "wantedly": 4, "wintalent": 4,
+    "jobsch": 2, "manfred": 2, "thehub": 2, "wanted": 2, "programathor": 2,
+    "brightermonday": 2, "jobberman": 2, "emploitic": 2, "jobs_cz": 2, "infojobs_es": 1,
+    "google": 1, "meta": 1, "tesla": 1, "wellfound": 1
 }
 
 # Crawl limits
@@ -270,6 +314,18 @@ JT_CAP = 100000
 AIDEV_CAP = 50000
 NFJ_CAP = 50000
 USAJOBS_CAP = 50000
+WORKABLE_MKT_CAP = 10000
+WTTJ_CAP = 20000
+EURES_CAP = 10000
+SEEK_CAP = 5000
+BDJOBS_CAP = 5000
+UBER_CAP = 5000
+BUILTIN_CAP = 5000
+NAUKRI_CAP = 2000
+BAYT_CAP = 2000
+HELLOWORK_CAP = 2000
+JOBBANK_CAP = 5000
+GOOGLEJOBS_CAP = 500
 
 PERSONIO_LEVEL = {
     "entry-level": "junior", "trainee": "junior", "working student": "intern",

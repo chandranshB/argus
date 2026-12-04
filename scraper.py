@@ -5,6 +5,7 @@ Every job is enriched from its title/description: level, category, employment ty
 skills and pay. Only those facts are stored (never the description), and empty values are left out of the files.
 """
 import argparse
+import base64
 from collections import Counter
 import csv
 import datetime as dt
@@ -13,6 +14,7 @@ import html
 import json
 import os
 import re
+import secrets
 import shutil
 import sys
 import time
@@ -283,6 +285,116 @@ def body(call, tries=3):  # retries JSON decoding errors, rate-limits, and trans
 
 def get(url, **kw):
     return body(lambda: S.get(url, timeout=TIMEOUT, **kw))
+
+
+def stealth_get(url, **kw):
+    from argus.client import stealth_get as _sg
+    return _sg(url, **kw)
+
+
+def stealth_post(url, **kw):
+    from argus.client import stealth_post as _sp
+    return _sp(url, **kw)
+
+
+def browser_get(url, wait_ms=2500):
+    from argus.client import browser_get as _bg
+    return _bg(url, wait_ms=wait_ms)
+
+
+def browser_sniff(url, match_substring, wait_ms=4000):
+    from argus.client import browser_sniff as _bs
+    return _bs(url, match_substring, wait_ms=wait_ms)
+
+
+def load_seen_ids(scope):
+    """Return set of open job IDs in data/jobs/<scope>.jsonl that already have enriched fields."""
+    p = DIR / f"{scope.replace(':', '_').replace('/', '_')}.jsonl"
+    if not p.exists():
+        return set()
+    seen = set()
+    try:
+        with p.open("r", encoding="utf-8") as fh:
+            for line in fh:
+                if not line.strip():
+                    continue
+                obj = json.loads(line)
+                if obj.get("closed_at") is None and (obj.get("skills") or obj.get("years") is not None):
+                    seen.add(obj.get("id"))
+    except (OSError, ValueError):
+        pass
+    return seen
+
+
+def hydrate_details(jobs, scope, fetch_detail, cap=50):
+    """Fetch per-job descriptions only for unseen IDs (up to `cap` per run) and re-enrich."""
+    seen = load_seen_ids(scope)
+    targets = [j for j in jobs if j["id"] not in seen][:cap]
+    if not targets:
+        return jobs
+
+    def _enrich(j):
+        try:
+            desc = fetch_detail(j)
+            if desc:
+                txt = text(desc)
+                j["years"] = j.get("years") if j.get("years") is not None else years_req(txt)
+                j["skills"] = sorted(set(j.get("skills") or ()) | set(skills(txt)))
+                j["pay"] = j.get("pay") or find_pay(txt)
+                j["level"] = level(j["title"], j["years"])
+        except Exception:
+            pass
+        return j
+
+    pmap(_enrich, targets, workers=4)
+    return jobs
+
+
+def _extract_jsonld_jobs(html_text, source, scope, name, base_url):
+    """Parse schema.org/JobPosting JSON-LD blocks from an HTML document."""
+    out, seen = [], set()
+    for m in re.finditer(r'<script[^>]+type=["\']application/ld(?:\+|&#x2B;)json["\'][^>]*>(.*?)</script>', html_text or "", re.DOTALL | re.IGNORECASE):
+        try:
+            data = json.loads(html.unescape(m.group(1)))
+        except ValueError:
+            continue
+        items = data if isinstance(data, list) else (data.get("@graph") if isinstance(data, dict) and "@graph" in data else [data])
+        for item in items:
+            if not isinstance(item, dict):
+                continue
+            t = item.get("@type")
+            if t != "JobPosting" and not (isinstance(t, list) and "JobPosting" in t):
+                continue
+            title = (item.get("title") or "").strip()
+            url = (item.get("url") or "").strip()
+            if url and not url.startswith("http"):
+                url = urllib.parse.urljoin(base_url, url)
+            ident = item.get("identifier")
+            rid = (ident.get("value") if isinstance(ident, dict) else ident) or (url.rstrip("/").split("/")[-1] if url else "")
+            rid = str(rid or "").strip()
+            if not rid or not title or rid in seen:
+                continue
+            seen.add(rid)
+            org = item.get("hiringOrganization") or {}
+            comp = (org.get("name") if isinstance(org, dict) else str(org or "")) or name or scope.split(":", 1)[-1]
+            locs = []
+            jl = item.get("jobLocation") or []
+            if isinstance(jl, dict):
+                jl = [jl]
+            for l in jl:
+                addr = (l.get("address") or {}) if isinstance(l, dict) else {}
+                if isinstance(addr, dict):
+                    part = ", ".join(x for x in (addr.get("addressLocality"), addr.get("addressRegion"), addr.get("addressCountry")) if x and isinstance(x, str))
+                    if part:
+                        locs.append(part)
+            loc = "; ".join(dict.fromkeys(locs))
+            emp_raw = item.get("employmentType")
+            emp = emp_raw if isinstance(emp_raw, list) else ([emp_raw] if emp_raw else ())
+            remote = (item.get("jobLocationType") or "").upper() == "TELECOMMUTE" or "remote" in loc.lower()
+            out.append(job(source, scope, rid, clean_company(comp), title, url or base_url,
+                           location=loc, remote=remote, emp=emp,
+                           posted=day(item.get("datePosted")), desc=text(item.get("description") or "")))
+    return out
 
 
 def day(v):  # epoch ms / epoch s / ISO string -> YYYY-MM-DD
@@ -575,7 +687,7 @@ def workday(s, name):  # s = "<tenant>.<pod>.myworkdayjobs.com/<site>"; the list
                  for d in docs for j in d.get("jobPostings", []) if j.get("externalPath") and j.get("title")}.values())  # entries with no link or no title exist (KBR has one): skip them, not the board
 
 
-CAPPED = {"workday", "eightfold", "himalayas", "jobicy", "jobtech", "usajobs", "oracle", "phenom", "apple", "themuse", "aidevboard", "nofluffjobs", "arbeitsagentur", "mycareersfuture", "freehire", "workatastartup", "talentbrew"}
+CAPPED = {"workday", "eightfold", "himalayas", "jobicy", "jobtech", "usajobs", "oracle", "phenom", "apple", "themuse", "aidevboard", "nofluffjobs", "arbeitsagentur", "mycareersfuture", "freehire", "workatastartup", "talentbrew", "workable_marketplace", "welcometothejungle", "eures", "seek", "bdjobs", "eightythousandhours", "uber", "builtin", "naukri", "bayt", "hellowork", "jobbankca", "googlejobs", "jobsch", "wanted", "jobs_cz", "infojobs_es", "brightermonday", "jobberman", "programathor", "emploitic", "google", "meta", "tesla", "wellfound"}
 AIDEV_CAP = 50000  # AI Dev Jobs (~9k total)
 HIM_CAP = 2000  # newest N Himalayas jobs (cursor paging; 20/req)
 MUSE_CAP = 1000  # newest N jobs from The Muse
@@ -584,6 +696,18 @@ USAJOBS_CAP = 50000  # federal postings
 JT_CAP = 100000  # Swedish public-employment ads (~43k, partitioned past 2k offset cap)
 EF_CAP = 100000  # per Eightfold site (Starbucks ~22k, Microsoft, etc.)
 APPLE_CAP = 50000  # all Apple jobs
+WORKABLE_MKT_CAP = 10000
+WTTJ_CAP = 20000
+EURES_CAP = 10000
+SEEK_CAP = 5000
+BDJOBS_CAP = 5000
+UBER_CAP = 5000
+BUILTIN_CAP = 5000
+NAUKRI_CAP = 2000
+BAYT_CAP = 2000
+HELLOWORK_CAP = 2000
+JOBBANK_CAP = 5000
+GOOGLEJOBS_CAP = 500
 
 
 def pcsx(host, domain, source, scope, name, cap=None):  # Eightfold "PCSX" search API behind a careers site; their robots.txt allows /api/pcsx
@@ -4308,6 +4432,1508 @@ def workatastartup():
     return out
 
 
+# ---------- additional ATS crawlers ----------
+
+def dover(s, name):  # Dover career pages (app.dover.com/api/v1)
+    client = get(f"https://app.dover.com/api/v1/careers-page-slug/{s}")
+    cid = (client or {}).get("id")
+    if not cid:
+        return []
+    out, seen, url = [], set(), f"https://app.dover.com/api/v1/careers-page/{cid}/jobs?limit=300"
+    for _ in range(50):
+        if not url:
+            break
+        d = get(url)
+        for j in (d or {}).get("results") or []:
+            jid = str(j.get("id") or "").strip()
+            title = (j.get("title") or "").strip()
+            if not jid or not title or jid in seen or not j.get("is_published", True):
+                continue
+            seen.add(jid)
+            locs = []
+            for loc_obj in j.get("locations") or []:
+                opt = loc_obj.get("location_option") or {}
+                part = opt.get("display_name") or ", ".join(x for x in (opt.get("city"), opt.get("state"), opt.get("country")) if x)
+                if part:
+                    locs.append(part)
+            loc = "; ".join(dict.fromkeys(locs))
+            wt = (j.get("workplace_type") or "").upper()
+            remote = wt == "REMOTE" or "remote" in loc.lower()
+            out.append(job("dover", f"dover:{s}", jid, name or s, title,
+                           f"https://app.dover.com/apply/{s}/{jid}",
+                           location=loc, remote=remote))
+        url = (d or {}).get("next")
+    return hydrate_details(out, f"dover:{s}", lambda j: (get(f"https://app.dover.com/api/v1/jobs/{j['id'].split(':')[-1]}") or {}).get("user_provided_description") or "")
+
+
+def hibob(s, name):  # HiBob (<slug>.careers.hibob.com/api/job-ad)
+    d = get(f"https://{s}.careers.hibob.com/api/job-ad",
+            headers={"Referer": f"https://{s}.careers.hibob.com/jobs"})
+    out = []
+    for ad in (d or {}).get("jobAdDetails") or []:
+        jid = str(ad.get("id") or "").strip()
+        title = (ad.get("title") or "").strip()
+        if not jid or not title:
+            continue
+        loc = ", ".join(x for x in (ad.get("site"), ad.get("country")) if x)
+        wt = (ad.get("workspaceType") or "").lower()
+        remote = wt == "remote" or "remote" in loc.lower()
+        desc = text("\n".join(x for x in (ad.get("description"), ad.get("responsibilities"), ad.get("requirements"), ad.get("benefits")) if x))
+        out.append(job("hibob", f"hibob:{s}", jid, name or s, title,
+                       f"https://{s}.careers.hibob.com/jobs/{jid}",
+                       location=loc, remote=remote, posted=day(ad.get("publishedAt")), desc=desc))
+    return out
+
+
+def homerun(s, name):  # Homerun Atom feed (https://feed.homerun.co/<slug>)
+    r = S.get(f"https://feed.homerun.co/{s}", timeout=TIMEOUT)
+    r.raise_for_status()
+    root = ET.fromstring(r.content)
+    ns = {"a": "http://www.w3.org/2005/Atom"}
+    out = []
+    for entry in root.findall("a:entry", ns) or root.findall("entry"):
+        eid = (entry.findtext("a:id", namespaces=ns) or entry.findtext("id") or "").strip()
+        title = (entry.findtext("a:title", namespaces=ns) or entry.findtext("title") or "").strip()
+        if not eid or not title:
+            continue
+        rid = eid.rstrip("/").split("/")[-1]
+        href = ""
+        for link in entry.findall("a:link", ns) or entry.findall("link"):
+            if link.attrib.get("rel", "alternate") == "alternate" and link.attrib.get("href"):
+                href = link.attrib["href"].strip()
+                break
+        loc = (entry.findtext("a:location/a:name", namespaces=ns) or entry.findtext("location/name") or "").strip()
+        emp_raw = (entry.findtext("a:type/a:name", namespaces=ns) or entry.findtext("type/name") or "").strip()
+        updated = (entry.findtext("a:updated", namespaces=ns) or entry.findtext("updated") or "").strip()
+        body_html = entry.findtext("a:content", namespaces=ns) or entry.findtext("content") or entry.findtext("a:description", namespaces=ns) or entry.findtext("description") or ""
+        out.append(job("homerun", f"homerun:{s}", rid, name or s, title,
+                       href or f"https://{s}.homerun.co/{rid}",
+                       location=loc, remote="remote" in loc.lower(),
+                       emp=[emp_raw] if emp_raw else (), posted=day(updated), desc=text(body_html)))
+    return out
+
+
+def dvinci(s, name):  # d.vinci (<host>/jobPublication/list.json)
+    host = s if "." in s else f"{s}.dvinci-hr.com"
+    d = get(f"https://{host}/jobPublication/list.json")
+    if not isinstance(d, list):
+        return []
+    out = []
+    for pub in d:
+        pid = str(pub.get("id") or "").strip()
+        title = (pub.get("position") or "").strip()
+        if not pid or not title:
+            continue
+        op = pub.get("jobOpening") or {}
+        comp = (op.get("company") or {}).get("name") or name or s
+        locs = []
+        for l in op.get("locations") or []:
+            city = (l.get("address") or {}).get("city") or l.get("name") or ""
+            ctry = (l.get("country") or {}).get("name") or ""
+            part = ", ".join(x for x in (city, ctry) if x)
+            if part:
+                locs.append(part)
+        loc = "; ".join(dict.fromkeys(locs))
+        parts = [pub.get("introduction"), pub.get("tasks"), pub.get("profile"), pub.get("weOffer")]
+        desc = text("\n".join(p for p in parts if p))
+        emp = [w.get("internalName") for w in op.get("workingTimes") or [] if w.get("internalName")]
+        url = pub.get("jobPublicationURL") or f"https://{host}/jobPublication/{pid}"
+        out.append(job("dvinci", f"dvinci:{s}", pid, clean_company(comp), title, url,
+                       location=loc, remote="remote" in (loc + " " + title).lower(),
+                       emp=emp, posted=day(op.get("createdDate") or pub.get("startDate")), desc=desc))
+    return out
+
+
+def traffit(s, name):  # Traffit (<slug>.traffit.com/public/an/list/)
+    out, offset, limit = [], 0, 100
+    for _ in range(50):
+        d = get(f"https://{s}.traffit.com/public/an/list/", params={"limit": limit, "offset": offset})
+        rows = d if isinstance(d, list) else (d or {}).get("data") or (d or {}).get("items") or []
+        if not rows:
+            break
+        for j in rows:
+            jid = str(j.get("id") or "").strip()
+            title = (j.get("title") or j.get("name") or "").strip()
+            if not jid or not title:
+                continue
+            loc = j.get("location") or j.get("city") or ""
+            if isinstance(loc, list):
+                loc = ", ".join(str(x) for x in loc if x)
+            url = j.get("url") or f"https://{s}.traffit.com/public/an/{jid}"
+            desc = text(j.get("description") or "")
+            out.append(job("traffit", f"traffit:{s}", jid, name or s, title, url,
+                           location=str(loc), remote=bool(j.get("remote")) or "remote" in str(loc).lower(),
+                           posted=day(j.get("created_at") or j.get("published_at")), desc=desc))
+        if len(rows) < limit:
+            break
+        offset += len(rows)
+    return out
+
+
+def softgarden(s, name):  # Softgarden (<slug>.career.softgarden.de/jobs.feed.json)
+    d = get(f"https://{s}.career.softgarden.de/jobs.feed.json")
+    rows = (d or {}).get("results") or (d or {}).get("jobs") or []
+    out = []
+    for j in rows:
+        jid = str(j.get("identifier") or j.get("id") or "").strip()
+        title = (j.get("title") or "").strip()
+        if not jid or not title:
+            continue
+        org = j.get("hiringOrganization")
+        comp = org.get("name") if isinstance(org, dict) else (name or s)
+        locs = []
+        raw_locs = j.get("jobLocation") or []
+        if isinstance(raw_locs, dict):
+            raw_locs = [raw_locs]
+        for l in raw_locs:
+            addr = (l.get("address") or {}) if isinstance(l, dict) else {}
+            part = ", ".join(x for x in (addr.get("addressLocality"), addr.get("addressRegion"), addr.get("addressCountry")) if x)
+            if part:
+                locs.append(part)
+        loc = "; ".join(dict.fromkeys(locs))
+        emp_raw = j.get("employmentType")
+        emp = emp_raw if isinstance(emp_raw, list) else ([emp_raw] if emp_raw else ())
+        url = j.get("url") or f"https://{s}.career.softgarden.de/job/{jid}"
+        out.append(job("softgarden", f"softgarden:{s}", jid, clean_company(comp or name or s), title, url,
+                       location=loc, remote="remote" in (loc + " " + title).lower(),
+                       emp=emp, posted=day(j.get("datePosted")), desc=text(j.get("description") or "")))
+    return out
+
+
+def darwinbox(s, name):  # Darwinbox (<slug>.darwinbox.{in,com}/ms/candidateapi/job/alljobs)
+    host = s if "." in s else f"{s}.darwinbox.in"
+    base = f"https://{host}"
+    d = body(lambda: S.post(f"{base}/ms/candidateapi/job/alljobs",
+                            headers={"Referer": f"{base}/ms/candidatev2/main/careers/allJobs"},
+                            json={}, timeout=TIMEOUT))
+    rows = (d or {}).get("message") or (d or {}).get("jobs") or (d or {}).get("data") or []
+    if isinstance(rows, dict):
+        rows = rows.get("jobs") or rows.get("list") or []
+    out = []
+    for j in rows:
+        jid = str(j.get("id") or "").strip()
+        title = (j.get("designation_display_name") or j.get("title") or j.get("designation_name") or "").strip()
+        if not jid or not title:
+            continue
+        loc = ", ".join(x for x in (j.get("city"), j.get("state"), j.get("country")) if x and isinstance(x, str))
+        emp = [x for x in (j.get("emp_type_name") or j.get("emp_type"),) if x]
+        team = j.get("department_name") or j.get("functional_area_name") or ""
+        out.append(job("darwinbox", f"darwinbox:{s}", jid, name or s, title,
+                       f"{base}/ms/candidate/careers/job/{jid}",
+                       location=loc, remote=bool(j.get("is_remote")) or "remote" in loc.lower(),
+                       team=str(team), emp=emp, posted=day(j.get("created_on") or j.get("posted_on"))))
+    return out
+
+
+def keka(s, name):  # Keka Hire (<slug>.keka.com/careers/api/embedjobs/{portal}/active/{id})
+    parts = s.split("/", 1)
+    host = parts[0] if "." in parts[0] else f"{parts[0]}.keka.com"
+    portal = parts[1] if len(parts) > 1 else "default"
+    api_root = f"https://{host}/careers/api"
+    info = get(f"{api_root}/organization/{portal}/careerportalinfo")
+    ident = (info or {}).get("id") or (info or {}).get("identifier") or portal
+    rows = get(f"{api_root}/embedjobs/{portal}/active/{ident}")
+    if not isinstance(rows, list):
+        rows = (rows or {}).get("data") or []
+    out = []
+    for j in rows:
+        jid = str(j.get("id") or "").strip()
+        title = (j.get("title") or "").strip()
+        if not jid or not title:
+            continue
+        locs = []
+        for l in j.get("jobLocations") or []:
+            part = ", ".join(x for x in (l.get("city"), l.get("state"), l.get("countryName")) if x)
+            if part:
+                locs.append(part)
+        loc = "; ".join(dict.fromkeys(locs))
+        out.append(job("keka", f"keka:{s}", jid, name or s.split(".")[0], title,
+                       f"https://{host}/careers/jobdetails/{jid}",
+                       location=loc, remote="remote" in (loc + " " + title).lower(),
+                       team=j.get("departmentName") or "",
+                       emp=[j.get("jobType")] if j.get("jobType") else (),
+                       desc=text(j.get("description") or "")))
+    return out
+
+
+def gupy(s, name):  # Gupy (<slug>.gupy.io __NEXT_DATA__)
+    r = S.get(f"https://{s}.gupy.io/", timeout=TIMEOUT)
+    r.raise_for_status()
+    m = re.search(r'<script id="__NEXT_DATA__"[^>]*>(.*?)</script>', r.text, re.DOTALL)
+    if not m:
+        return []
+    data = json.loads(m.group(1))
+    pp = data.get("props", {}).get("pageProps", {})
+    rows = pp.get("jobs") or (pp.get("initialData") or {}).get("jobs") or []
+    comp = (pp.get("company") or {}).get("name") or name or s
+    out = []
+    for j in rows:
+        jid = str(j.get("id") or "").strip()
+        title = (j.get("name") or j.get("title") or "").strip()
+        if not jid or not title:
+            continue
+        loc = ", ".join(x for x in (j.get("city"), j.get("state"), j.get("country")) if x)
+        wm = (j.get("workplaceType") or "").lower()
+        out.append(job("gupy", f"gupy:{s}", jid, clean_company(comp), title,
+                       j.get("jobUrl") or f"https://{s}.gupy.io/jobs/{jid}",
+                       location=loc, remote=wm == "remote" or bool(j.get("isRemoteWork")),
+                       team=j.get("departmentName") or "",
+                       emp=[j.get("type")] if j.get("type") else (),
+                       posted=day(j.get("publishedDate")), desc=text(j.get("description") or "")))
+    return out
+
+
+def tiktok(s, name):  # TikTok / Life@TikTok careers API
+    headers = {"website-path": "tiktok", "origin": "https://lifeattiktok.com", "referer": "https://lifeattiktok.com/", "content-type": "application/json"}
+    out, offset, limit = [], 0, 100
+    for _ in range(100):
+        d = body(lambda: S.post("https://api.lifeattiktok.com/api/v1/public/supplier/search/job/posts",
+                                headers=headers,
+                                json={"limit": limit, "offset": offset, "keyword": "", "category_id_list": [], "subject_id_list": [], "location_code_list": [], "job_function_id_list": []},
+                                timeout=TIMEOUT))
+        pdata = (d or {}).get("data") or {}
+        rows = pdata.get("job_post_list") or []
+        if not rows:
+            break
+        for j in rows:
+            jid = str(j.get("id") or "").strip()
+            title = (j.get("title") or "").strip()
+            if not jid or not title:
+                continue
+            ci = j.get("city_info") or {}
+            loc = ", ".join(x for x in (ci.get("en_name"), (ci.get("parent") or {}).get("en_name")) if x)
+            cat = (j.get("job_category") or {}).get("en_name") or ""
+            rt = (j.get("recruit_type") or {}).get("en_name") or ""
+            desc = text("\n".join(x for x in (j.get("description"), j.get("requirement")) if x))
+            out.append(job("tiktok", f"tiktok:{s}", jid, name or "TikTok", title,
+                           f"https://lifeattiktok.com/search/{jid}",
+                           location=loc, remote="remote" in loc.lower(), team=cat,
+                           emp=[rt] if rt else (), posted=day(j.get("publish_time")), desc=desc))
+        offset += len(rows)
+        if offset >= (pdata.get("count") or 0) or len(rows) < limit:
+            break
+    return out
+
+
+# ---------- additional global & regional feeds ----------
+
+def workable_marketplace():  # Workable public marketplace (jobs.workable.com/api/v1/jobs)
+    out, seen, token = [], set(), None
+    while len(out) < WORKABLE_MKT_CAP:
+        params = {"query": "", "location": ""}
+        if token:
+            params["pageToken"] = token
+        d = get("https://jobs.workable.com/api/v1/jobs", params=params)
+        rows = (d or {}).get("jobs") or []
+        if not rows:
+            break
+        for j in rows:
+            jid = str(j.get("id") or "").strip()
+            title = (j.get("title") or "").strip()
+            if not jid or not title or jid in seen:
+                continue
+            seen.add(jid)
+            comp = ((j.get("company") or {}).get("title") or "").strip() or "Employer"
+            lo = j.get("location") or {}
+            loc = ", ".join(x for x in (lo.get("city"), lo.get("subregion"), lo.get("countryName")) if x)
+            wp = (j.get("workplace") or "").lower()
+            desc = text("\n".join(x for x in (j.get("description"), j.get("requirementsSection"), j.get("benefitsSection")) if x))
+            out.append(job("workable_marketplace", "workable_marketplace", jid, clean_company(comp), title,
+                           j.get("url") or f"https://jobs.workable.com/view/{jid}",
+                           location=loc, remote=wp == "remote", team=j.get("department") or "",
+                           emp=[j.get("employmentType")] if j.get("employmentType") else (),
+                           posted=day(j.get("published") or j.get("created")), desc=desc))
+        token = (d or {}).get("nextPageToken")
+        if not token:
+            break
+    return out
+
+
+def welcometothejungle():  # Welcome to the Jungle public Algolia index (time-window partitioned past 1k Algolia cap)
+    headers = {
+        "x-algolia-application-id": "CSEKHVMS53",
+        "x-algolia-api-key": "4bd8f6215d0cc52b26430765769e65a0",
+        "origin": "https://www.welcometothejungle.com",
+        "referer": "https://www.welcometothejungle.com/",
+    }
+    out, seen = [], set()
+    now_ts = int(time.time())
+    step = 7 * 86400  # 7-day buckets to stay well under Algolia's 1,000-hit traversal cap
+    windows = [(None, None)] if WTTJ_CAP <= 1000 else [(t - step, t) for t in range(now_ts, now_ts - 90 * 86400, -step)]
+    for lo_ts, hi_ts in windows:
+        if len(out) >= WTTJ_CAP:
+            break
+        nf = f"&numericFilters=published_at_timestamp>={lo_ts},published_at_timestamp<{hi_ts}" if lo_ts is not None else ""
+        page, per_page = 0, 1000
+        while len(out) < WTTJ_CAP:
+            d = body(lambda: S.post("https://CSEKHVMS53-dsn.algolia.net/1/indexes/wttj_jobs_production_en/query",
+                                    headers=headers, json={"params": f"hitsPerPage={per_page}&page={page}{nf}"}, timeout=TIMEOUT))
+            hits = (d or {}).get("hits") or []
+            if not hits:
+                break
+            for j in hits:
+                jid = str(j.get("objectID") or "").strip()
+                title = (j.get("name") or "").strip()
+                if not jid or not title or jid in seen:
+                    continue
+                seen.add(jid)
+                org = j.get("organization") or {}
+                comp = org.get("name") or "Employer"
+                org_slug = org.get("slug") or "company"
+                slug = j.get("slug") or jid
+                offices = j.get("offices") or []
+                loc = ", ".join(x for x in (offices[0].get("city"), offices[0].get("country")) if x) if offices else ""
+                smin, smax, scurr = j.get("salary_yearly_minimum"), j.get("salary_maximum"), j.get("salary_currency") or "EUR"
+                pay = [int(smin), int(smax or smin), scurr] if smin else None
+                out.append(job("welcometothejungle", "welcometothejungle", jid, clean_company(comp), title,
+                               f"https://www.welcometothejungle.com/en/companies/{org_slug}/jobs/{slug}",
+                               location=loc, remote=j.get("remote") in ("fulltime", "remote", True),
+                               emp=[j.get("contract_type")] if j.get("contract_type") else (),
+                               pay=pay, posted=day(j.get("published_at")),
+                               desc=text(j.get("summary") or j.get("description") or "")))
+            if len(hits) < per_page or (page + 1) * per_page >= (d or {}).get("nbHits", 0):
+                break
+            page += 1
+    return out
+
+
+def mercor():  # Mercor explore listings API
+    d = get("https://aws.api.mercor.com/work/listings-explore-page",
+            headers={"Accept": "application/json, text/plain, */*", "Authorization": "Bearer",
+                     "Origin": "https://work.mercor.com", "Referer": "https://work.mercor.com/", "X-Client-Ip": "true"})
+    out = []
+    for j in (d or {}).get("listings") or []:
+        jid = str(j.get("listingId") or "").strip()
+        title = (j.get("title") or "").strip()
+        if not jid or not title:
+            continue
+        comp = j.get("companyName") or "Mercor"
+        loc = j.get("location") or "Remote"
+        rmin, rmax = j.get("rateMin"), j.get("rateMax")
+        freq = (j.get("payRateFrequency") or "").lower()
+        pay = None
+        if rmin and freq in ("yearly", "annually"):
+            pay = [int(rmin), int(rmax or rmin), "USD"]
+        out.append(job("mercor", "mercor", jid, clean_company(comp), title,
+                       f"https://work.mercor.com/jobs/{jid}",
+                       location=loc, remote="remote" in loc.lower() or (j.get("workArrangement") or "").lower() == "remote",
+                       emp=["contract"], pay=pay, posted=day(j.get("postedAt") or j.get("createdAt")),
+                       desc=text(j.get("description") or "")))
+    return out
+
+
+def eures():  # European Commission EURES job portal (country-partitioned when >10k)
+    out, seen, page_size = [], set(), 50
+
+    def _pull(loc_codes):
+        max_pages = max(1, min(200, EURES_CAP // page_size))
+        for page in range(1, max_pages + 1):
+            d = body(lambda: S.post("https://europa.eu/eures/api/jv-searchengine/public/jv-search/search",
+                                    json={"resultsPerPage": page_size, "page": page, "sortSearch": "MOST_RECENT",
+                                          "keywords": [], "locationCodes": loc_codes, "sessionId": "argus"},
+                                    timeout=TIMEOUT))
+            if page == 1 and not loc_codes and (d or {}).get("numberRecords", 0) > 10000 and EURES_CAP > 10000:
+                for cc in ("DE", "FR", "NL", "BE", "SE", "ES", "IT", "PL", "AT", "DK", "FI", "NO", "CH", "IE", "PT", "CZ"):
+                    if len(out) >= EURES_CAP:
+                        break
+                    _pull([cc])
+                return
+            rows = (d or {}).get("jvs") or []
+            if not rows:
+                break
+            for j in rows:
+                jid = str(j.get("id") or "").strip()
+                title = (j.get("title") or "").strip()
+                if not jid or not title or jid in seen:
+                    continue
+                seen.add(jid)
+                comp = (j.get("employer") or {}).get("name") or "Employer"
+                loc_map = j.get("locationMap") or {}
+                loc = ", ".join(sorted(loc_map.keys())) if isinstance(loc_map, dict) else ""
+                emp = [x for x in (j.get("positionScheduleCodes") or []) if x]
+                out.append(job("eures", "eures", jid, clean_company(comp), title,
+                               f"https://europa.eu/eures/portal/jv-se/jv-details/{jid}?lang=en",
+                               location=loc, emp=emp, posted=day(j.get("creationDate")),
+                               desc=text(j.get("description") or "")))
+            if len(rows) < page_size or len(out) >= EURES_CAP:
+                break
+
+    _pull([])
+    return out
+
+
+def seek():  # SEEK Australia/NZ job search API
+    out, seen, page_size = [], set(), 50
+    for page in range(1, (SEEK_CAP // page_size) + 1):
+        d = get("https://www.seek.com.au/api/jobsearch/v5/search",
+                params={"siteKey": "AU-Main", "page": page, "pageSize": page_size})
+        rows = (d or {}).get("data") or []
+        if not rows:
+            break
+        for j in rows:
+            jid = str(j.get("id") or "").strip()
+            title = (j.get("title") or "").strip()
+            if not jid or not title or jid in seen:
+                continue
+            seen.add(jid)
+            comp = (j.get("advertiser") or {}).get("description") or j.get("companyName") or "Employer"
+            locs = [l.get("label") for l in j.get("locations") or [] if isinstance(l, dict) and l.get("label")]
+            loc = "; ".join(locs)
+            sal = j.get("salaryLabel") or ""
+            out.append(job("seek", "seek", jid, clean_company(comp), title,
+                           f"https://www.seek.com.au/job/{jid}",
+                           location=loc, remote="remote" in (loc + " " + title).lower(),
+                           emp=[w for w in (j.get("workTypes") or []) if w],
+                           pay=find_pay(sal) if sal else None,
+                           posted=day(j.get("listingDate")), desc=text(j.get("teaser") or "")))
+        if len(rows) < page_size or len(out) >= SEEK_CAP:
+            break
+    return out
+
+
+def bdjobs():  # BDJobs API (Bangladesh)
+    out, seen, page_size = [], set(), 50
+    for page in range(1, (BDJOBS_CAP // page_size) + 1):
+        d = get("https://api.bdjobs.com/Jobs/api/JobSearch/GetJobSearch", params={"pg": page, "rpp": page_size})
+        rows = ((d or {}).get("data") or []) + ((d or {}).get("premiumData") or [])
+        if not rows:
+            break
+        for j in rows:
+            jid = str(j.get("Jobid") or "").strip()
+            title = (j.get("jobTitle") or "").strip()
+            if not jid or not title or jid in seen:
+                continue
+            seen.add(jid)
+            comp = j.get("companyName") or "Employer"
+            loc = j.get("location") or "Bangladesh"
+            out.append(job("bdjobs", "bdjobs", jid, clean_company(comp), title,
+                           f"https://jobs.bdjobs.com/jobdetails.asp?id={jid}",
+                           location=loc, remote="remote" in (loc + " " + title).lower(),
+                           posted=day(j.get("publishDate")), desc=text(j.get("jobDescription") or j.get("jobContext") or "")))
+        if len(rows) < page_size or len(out) >= BDJOBS_CAP:
+            break
+    return out
+
+
+def pythonorg():  # Official Python.org Jobs RSS feed
+    return rss_board("https://www.python.org/jobs/feed/rss/", "pythonorg", remote=False)
+
+
+def eightythousandhours():  # 80,000 Hours Algolia jobs index
+    headers = {"x-algolia-application-id": "W6KM1UDIB3", "x-algolia-api-key": "d1d7f2c8696e7b36837d5ed337c4a319"}
+    out, seen, page, per_page = [], set(), 0, 1000
+    for _ in range(10):
+        d = body(lambda: S.post("https://W6KM1UDIB3-dsn.algolia.net/1/indexes/jobs_prod/query",
+                                headers=headers, json={"params": f"hitsPerPage={per_page}&page={page}"}, timeout=TIMEOUT))
+        hits = (d or {}).get("hits") or []
+        if not hits:
+            break
+        for j in hits:
+            jid = str(j.get("objectID") or j.get("post_pk") or "").strip()
+            title = (j.get("title") or "").strip()
+            if not jid or not title or jid in seen:
+                continue
+            seen.add(jid)
+            comp = j.get("company_name") or "Employer"
+            locs = j.get("locations") or []
+            loc = ", ".join(str(x) for x in locs if x) if isinstance(locs, list) else str(locs or "")
+            url = (j.get("url_external") or f"https://jobs.80000hours.org/jobs/{jid}").split("?")[0]
+            out.append(job("eightythousandhours", "eightythousandhours", jid, clean_company(comp), title, url,
+                           location=loc, remote="remote" in loc.lower(),
+                           team=", ".join(j.get("tags_area") or []) if isinstance(j.get("tags_area"), list) else "",
+                           posted=day(j.get("posted_at") or j.get("created_at")),
+                           desc=text(j.get("description") or j.get("description_short") or "")))
+        if len(hits) < per_page or (page + 1) * per_page >= (d or {}).get("nbHits", 0):
+            break
+        page += 1
+    return out
+
+
+def hnhiring():  # Hacker News "Who is hiring?" latest thread via Algolia API
+    d = get("https://hn.algolia.com/api/v1/search_by_date",
+            params={"tags": "story,author_whoishiring", "hitsPerPage": 3})
+    hits = (d or {}).get("hits") or []
+    story_id = None
+    for h in hits:
+        if "who is hiring" in (h.get("title") or "").lower():
+            story_id = h.get("objectID")
+            break
+    if not story_id:
+        return []
+    item = get(f"https://hn.algolia.com/api/v1/items/{story_id}")
+    out = []
+    for c in (item or {}).get("children") or []:
+        cid = str(c.get("id") or "").strip()
+        raw = c.get("text") or ""
+        if not cid or not raw:
+            continue
+        plain = text(raw)
+        first_line = plain.split("\n", 1)[0].strip()
+        parts = [p.strip() for p in first_line.split("|") if p.strip()]
+        if len(parts) < 2:
+            continue
+        comp, title = parts[0][:80], parts[1][:120]
+        loc = parts[2][:100] if len(parts) > 2 else ""
+        out.append(job("hnhiring", "hnhiring", cid, clean_company(comp), title,
+                       f"https://news.ycombinator.com/item?id={cid}",
+                       location=loc, remote="remote" in first_line.lower(),
+                       posted=day(c.get("created_at")), desc=plain))
+    return out
+
+
+def brassring(s, name):  # IBM/Kenexa BrassRing (<host>?partnerid=<p>&siteid=<id>)
+    host, _, qs = s.partition("?")
+    q = urllib.parse.parse_qs(qs)
+    partner = (q.get("partnerid") or q.get("PartnerId") or [""])[0]
+    site = (q.get("siteid") or q.get("SiteId") or [""])[0]
+    if not host or not partner or not site:
+        return []
+    ajax = f"https://{host}/TgNewUI/Search/Ajax/ProcessSortAndShowMoreJobs"
+    out, seen = [], set()
+    for page in range(1, 41):
+        d = body(lambda: S.post(ajax, json={
+            "partnerId": partner, "siteId": site, "keyword": "", "location": "",
+            "keywordCustomSolrFields": "", "locationCustomSolrFields": "",
+            "linkId": "", "EncryptionValue": "", "pageNumber": page,
+            "sortOrder": "DESC", "sortBy": "PostedDate",
+        }, timeout=TIMEOUT))
+        rows = ((d or {}).get("Jobs") or {}).get("Job") or []
+        if not rows:
+            break
+        for j in rows:
+            jid = ""
+            title = ""
+            loc = ""
+            for qitem in j.get("Questions") or []:
+                qn = (qitem.get("QuestionName") or "").lower()
+                val = (qitem.get("Value") or "").strip()
+                if qn == "reqid" and not jid:
+                    jid = val
+                elif qn == "jobtitle" and not title:
+                    title = val
+                elif "location" in qn and not loc:
+                    loc = val
+            jid = jid or str(j.get("JobId") or "").strip()
+            url = (j.get("Link") or "").strip() or f"https://{host}/TGnewUI/Search/home/HomeWithPreLoad?PageType=JobDetail&partnerid={partner}&siteid={site}&jobId={jid}"
+            if not jid or not title or jid in seen:
+                continue
+            seen.add(jid)
+            out.append(job("brassring", f"brassring:{s}", jid, name or host.split(".")[0], title, url,
+                           location=loc, remote="remote" in (loc + " " + title).lower()))
+        if len(rows) < 50:
+            break
+    return out
+
+
+def neogov(s, name):  # NEOGOV / GovernmentJobs.com (<agency> or <domain>/<agency>)
+    domain, agency = (s.split("/", 1) if "/" in s else ("governmentjobs.com", s))
+    out, seen = [], set()
+    for page in range(1, 21):
+        r = S.get(f"https://www.{domain}/careers/{agency}", params={"page": page}, timeout=TIMEOUT)
+        if not r.ok:
+            break
+        parsed = _extract_jsonld_jobs(r.text, "neogov", f"neogov:{s}", name or agency, f"https://www.{domain}")
+        if not parsed:
+            soup = BeautifulSoup(r.text, "html.parser")
+            for a in soup.select("a.item-details-link, a[href*='/jobs/']"):
+                href = (a.get("href") or "").strip()
+                title = a.get_text(" ", strip=True)
+                m = re.search(r"/jobs/(\d+)", href)
+                if not m or not title:
+                    continue
+                jid = m.group(1)
+                if jid in seen:
+                    continue
+                seen.add(jid)
+                parsed.append(job("neogov", f"neogov:{s}", jid, name or agency, title,
+                                  urllib.parse.urljoin(f"https://www.{domain}", href)))
+        else:
+            parsed = [j for j in parsed if j["id"].split(":")[-1] not in seen]
+            for j in parsed:
+                seen.add(j["id"].split(":")[-1])
+        if not parsed:
+            break
+        out.extend(parsed)
+    return out
+
+
+def ukg(s, name):  # UKG Pro Recruiting (<host>/<tenant>/<guid>)
+    parts = s.split("/")
+    if len(parts) < 3:
+        return []
+    host, tenant, guid = parts[0], parts[1], parts[2]
+    url = f"https://{host}/{tenant}/JobBoard/{guid}/JobBoardView/LoadSearchResults"
+    out, seen, offset, limit = [], set(), 0, 50
+    for _ in range(40):
+        d = body(lambda: S.post(url, json={"opportunitySearch": {"Top": limit, "Skip": offset, "QueryString": "", "OrderBy": [{"Value": "postedDateDesc", "PropertyName": "PostedDate", "Ascending": False}]}}, timeout=TIMEOUT))
+        rows = (d or {}).get("opportunities") or []
+        if not rows:
+            break
+        for j in rows:
+            jid = str(j.get("Id") or "").strip()
+            title = (j.get("Title") or "").strip()
+            if not jid or not title or jid in seen:
+                continue
+            seen.add(jid)
+            locs = []
+            for l in j.get("Locations") or []:
+                addr = (l.get("Address") or {}) if isinstance(l, dict) else {}
+                part = ", ".join(x for x in (addr.get("City"), (addr.get("State") or {}).get("Code"), (addr.get("Country") or {}).get("Code")) if x)
+                if part:
+                    locs.append(part)
+            loc = "; ".join(dict.fromkeys(locs))
+            out.append(job("ukg", f"ukg:{s}", jid, name or tenant, title,
+                           f"https://{host}/{tenant}/JobBoard/{guid}/OpportunityDetail?opportunityId={jid}",
+                           location=loc, remote=bool(j.get("IsRemote")) or "remote" in loc.lower(),
+                           posted=day(j.get("PostedDate")), desc=text(j.get("BriefDescription") or "")))
+        offset += len(rows)
+        if len(rows) < limit or offset >= (d or {}).get("totalCount", 0):
+            break
+    return out
+
+
+def paycor(s, name):  # Paycor Recruiting (recruitingbypaycor.com/career/CareerHome.action?clientId=<s>)
+    r = S.get("https://recruitingbypaycor.com/career/CareerHome.action", params={"clientId": s}, timeout=TIMEOUT)
+    r.raise_for_status()
+    parsed = _extract_jsonld_jobs(r.text, "paycor", f"paycor:{s}", name or s, "https://recruitingbypaycor.com")
+    if parsed:
+        return parsed
+    soup = BeautifulSoup(r.text, "html.parser")
+    out, seen = [], set()
+    for a in soup.select("a[href*='JobIntroduction.action']"):
+        href = (a.get("href") or "").strip()
+        title = a.get_text(" ", strip=True)
+        m = re.search(r"[?&]id=([^&]+)", href)
+        if not m or not title or m.group(1) in seen:
+            continue
+        seen.add(m.group(1))
+        out.append(job("paycor", f"paycor:{s}", m.group(1), name or s, title,
+                       urllib.parse.urljoin("https://recruitingbypaycor.com/career/", href)))
+    return out
+
+
+def rexx(s, name):  # rexx systems (<host>)
+    host = s if "." in s else f"{s}.rexx-recruitment.com"
+    r = S.get(f"https://{host}/", timeout=TIMEOUT)
+    r.raise_for_status()
+    return _extract_jsonld_jobs(r.text, "rexx", f"rexx:{s}", name or s, f"https://{host}")
+
+
+def varbi(s, name):  # Varbi (https://<s>.varbi.com/en/what:jobs/)
+    r = S.get(f"https://{s}.varbi.com/en/what:jobs/", timeout=TIMEOUT)
+    r.raise_for_status()
+    parsed = _extract_jsonld_jobs(r.text, "varbi", f"varbi:{s}", name or s, f"https://{s}.varbi.com")
+    if parsed:
+        return parsed
+    soup = BeautifulSoup(r.text, "html.parser")
+    out, seen = [], set()
+    for a in soup.select("a[href*='jobID:']"):
+        href = (a.get("href") or "").strip()
+        title = a.get_text(" ", strip=True)
+        m = re.search(r"jobID:(\d+)", href)
+        if not m or not title or m.group(1) in seen:
+            continue
+        seen.add(m.group(1))
+        out.append(job("varbi", f"varbi:{s}", m.group(1), name or s, title,
+                       urllib.parse.urljoin(f"https://{s}.varbi.com", href)))
+    return out
+
+
+def jobylon(s, name):  # Jobylon (https://emp.jobylon.com/feeds/<s>/ or HTML/JSON-LD)
+    r = S.get(f"https://emp.jobylon.com/feeds/{s}/", timeout=TIMEOUT)
+    if r.ok and r.text.lstrip().startswith(("[", "{")):
+        rows = r.json()
+        if isinstance(rows, dict):
+            rows = rows.get("jobs") or rows.get("items") or []
+        out = []
+        for j in rows or []:
+            jid = str(j.get("id") or "").strip()
+            title = (j.get("title") or "").strip()
+            if not jid or not title:
+                continue
+            locs = [l.get("text") or l.get("city") for l in j.get("locations") or [] if isinstance(l, dict)]
+            loc = "; ".join(x for x in locs if x)
+            out.append(job("jobylon", f"jobylon:{s}", jid, name or (j.get("company") or {}).get("name") or s, title,
+                           j.get("urls", {}).get("ad") or f"https://emp.jobylon.com/jobs/{jid}",
+                           location=loc, remote="remote" in loc.lower(),
+                           posted=day(j.get("from_date")), desc=text(j.get("descr") or "")))
+        return out
+    r.raise_for_status()
+    return _extract_jsonld_jobs(r.text, "jobylon", f"jobylon:{s}", name or s, "https://emp.jobylon.com")
+
+
+def umantis(s, name):  # Abacus Umantis (<host>/Vacancies)
+    host = s if "." in s else f"{s}.umantis.com"
+    r = S.get(f"https://{host}/Vacancies", timeout=TIMEOUT)
+    r.raise_for_status()
+    parsed = _extract_jsonld_jobs(r.text, "umantis", f"umantis:{s}", name or s, f"https://{host}")
+    if parsed:
+        return parsed
+    soup = BeautifulSoup(r.text, "html.parser")
+    out, seen = [], set()
+    for a in soup.select("a[href*='/Vacancies/']"):
+        href = (a.get("href") or "").strip()
+        title = a.get_text(" ", strip=True)
+        m = re.search(r"/Vacancies/(\d+)", href)
+        if not m or not title or m.group(1) in seen:
+            continue
+        seen.add(m.group(1))
+        out.append(job("umantis", f"umantis:{s}", m.group(1), name or s, title,
+                       urllib.parse.urljoin(f"https://{host}", href)))
+    return out
+
+
+def talentsoft(s, name):  # Cegid Talentsoft (<s>.talent-soft.com/offer/all/0/)
+    host = s if "." in s else f"{s}.talent-soft.com"
+    r = S.get(f"https://{host}/offer/all/0/", timeout=TIMEOUT)
+    r.raise_for_status()
+    return _extract_jsonld_jobs(r.text, "talentsoft", f"talentsoft:{s}", name or s, f"https://{host}")
+
+
+def jsonld(s, name):  # Generic schema.org/JobPosting JSON-LD crawler for any careers host/URL
+    url = s if s.startswith("http") else f"https://{s}"
+    r = S.get(url, timeout=TIMEOUT)
+    r.raise_for_status()
+    return _extract_jsonld_jobs(r.text, "jsonld", f"jsonld:{s}", name or s, url)
+
+
+def uber():  # Uber careers API (uses stealth_get for Cloudflare TLS)
+    out, seen = [], set()
+    for page in range(1, 20):
+        r = stealth_get("https://jobs.uber.com/api/jobs/search/",
+                        params={"page": page, "pagesize": 1000},
+                        headers={"Accept": "application/json", "Referer": "https://jobs.uber.com/en/jobs/"})
+        r.raise_for_status()
+        d = r.json()
+        rows = (d or {}).get("jobs") or []
+        if not rows:
+            break
+        for j in rows:
+            jid = str(j.get("id") or "").strip()
+            title = (j.get("title") or "").strip()
+            if not jid or not title or jid in seen:
+                continue
+            seen.add(jid)
+            loc_obj = j.get("location") or {}
+            loc = ", ".join(x for x in (loc_obj.get("city"), loc_obj.get("region"), loc_obj.get("countryName")) if x) if isinstance(loc_obj, dict) else str(loc_obj or "")
+            out.append(job("uber", "uber", jid, "Uber", title,
+                           f"https://www.uber.com/global/en/careers/list/{jid}/",
+                           location=loc, remote=bool(j.get("isRemote")) or "remote" in loc.lower(),
+                           team=j.get("department") or "",
+                           emp=[j.get("employmentType")] if j.get("employmentType") else (),
+                           posted=day(j.get("creationDate")), desc=text(j.get("description") or "")))
+        if len(out) >= UBER_CAP or page >= (d or {}).get("totalPages", 1):
+            break
+    return out
+
+
+def builtin():  # Built In tech jobs (ItemList JSON-LD + card parsing via stealth_get)
+    out, seen = [], set()
+    for page in range(1, 51):
+        r = stealth_get("https://builtin.com/jobs", params={"allLocations": "true", "page": page})
+        if not r.ok:
+            break
+        parsed = _extract_jsonld_jobs(r.text, "builtin", "builtin", "", "https://builtin.com")
+        if not parsed:
+            soup = BeautifulSoup(r.text, "html.parser")
+            for a in soup.select("a[data-id='job-card-title'], a[href*='/job/']"):
+                href = (a.get("href") or "").strip()
+                title = a.get_text(" ", strip=True)
+                m = re.search(r"/job/[^/]+/(\d+)", href)
+                if not m or not title or m.group(1) in seen:
+                    continue
+                seen.add(m.group(1))
+                parsed.append(job("builtin", "builtin", m.group(1), "Employer", title,
+                                  urllib.parse.urljoin("https://builtin.com", href)))
+        else:
+            parsed = [j for j in parsed if j["id"].split(":")[-1] not in seen]
+            for j in parsed:
+                seen.add(j["id"].split(":")[-1])
+        if not parsed:
+            break
+        out.extend(parsed)
+        if len(out) >= BUILTIN_CAP:
+            break
+    return out
+
+
+_NAUKRI_PUBKEY = (
+    "MFwwDQYJKoZIhvcNAQEBBQADSwAwSAJBALrlQ+djR0RjJwBF1xuisHmdFv334MImK6LgzJhmLhN7"
+    "B5yuEyaKoasgXQk3+OQglsOaBxEJ0j5PcTL3nbOvt80CAwEAAQ=="
+)
+
+
+def _naukri_nkparam(page="srp"):
+    der = base64.b64decode(_NAUKRI_PUBKEY)
+    modulus = int.from_bytes(der[29:94], "big")
+    exponent = int.from_bytes(der[96:99], "big")
+    size = (modulus.bit_length() + 7) // 8
+    msg = f"v0|{int(time.time() * 1000)}|121_{page}".encode()
+    pad = bytes(secrets.randbelow(254) + 1 for _ in range(size - 3 - len(msg)))
+    block = b"\x00\x02" + pad + b"\x00" + msg
+    return base64.b64encode(pow(int.from_bytes(block, "big"), exponent, modulus).to_bytes(size, "big")).decode()
+
+
+def naukri():  # Naukri.com search API (India's largest job portal)
+    out, seen = [], set()
+    for page in range(1, (NAUKRI_CAP // 20) + 1):
+        r = stealth_get("https://www.naukri.com/jobapi/v3/search",
+                        params={"noOfResults": 20, "urlType": "search_by_keyword", "searchType": "adv", "pageNo": page, "keyword": "software"},
+                        headers={"appid": "109", "systemid": "Naukri", "nkparam": _naukri_nkparam("srp"), "Accept": "application/json"})
+        if not r.ok:
+            break
+        rows = (r.json() or {}).get("jobDetails") or []
+        if not rows:
+            break
+        for j in rows:
+            jid = str(j.get("jobId") or "").strip()
+            title = (j.get("title") or "").strip()
+            if not jid or not title or jid in seen:
+                continue
+            seen.add(jid)
+            comp = j.get("companyName") or "Employer"
+            loc = ", ".join(p.get("label") for p in j.get("placeholders") or [] if isinstance(p, dict) and p.get("type") == "location" and p.get("label"))
+            url = urllib.parse.urljoin("https://www.naukri.com", j.get("jdURL") or f"/job-listings-{jid}")
+            out.append(job("naukri", "naukri", jid, clean_company(comp), title, url,
+                           location=loc or "India", remote="remote" in (loc + " " + title).lower(),
+                           posted=day(j.get("createdDate")), desc=text(j.get("jobDescription") or "")))
+        if len(rows) < 20 or len(out) >= NAUKRI_CAP:
+            break
+    return out
+
+
+def bayt():  # Bayt.com (Middle East / MENA jobs)
+    out, seen = [], set()
+    for page in range(1, 51):
+        r = stealth_get("https://www.bayt.com/en/international/jobs/", params={"page": page})
+        if not r.ok:
+            break
+        soup = BeautifulSoup(r.text, "html.parser")
+        cards = soup.select("li[data-job-id]")
+        if not cards:
+            break
+        for c in cards:
+            jid = str(c.get("data-job-id") or "").strip()
+            a = c.select_one("h2 a")
+            title = a.get_text(" ", strip=True) if a else ""
+            if not jid or not title or jid in seen:
+                continue
+            seen.add(jid)
+            comp_el = c.select_one("[data-automation-id='job-company-name'], .jb-company")
+            comp = comp_el.get_text(" ", strip=True) if comp_el else "Employer"
+            loc_el = c.select_one(".jb-loc, [data-automation-id='job-location']")
+            loc = loc_el.get_text(" ", strip=True) if loc_el else ""
+            href = urllib.parse.urljoin("https://www.bayt.com", a.get("href") or f"/en/job/{jid}/")
+            out.append(job("bayt", "bayt", jid, clean_company(comp), title, href,
+                           location=loc, remote="remote" in (loc + " " + title).lower()))
+        if len(out) >= BAYT_CAP:
+            break
+    return out
+
+
+def hellowork():  # HelloWork (France)
+    out, seen = [], set()
+    for page in range(1, 51):
+        r = stealth_get("https://www.hellowork.com/fr-fr/emploi/recherche.html", params={"p": page})
+        if not r.ok:
+            break
+        soup = BeautifulSoup(r.text, "html.parser")
+        cards = soup.select("li[data-id-storage-target='item']")
+        if not cards:
+            break
+        for c in cards:
+            jid = str(c.get("data-id-storage-item-id") or "").strip()
+            a = c.select_one("a[href*='/emplois/']")
+            title = a.get_text(" ", strip=True) if a else ""
+            if not jid or not title or jid in seen:
+                continue
+            seen.add(jid)
+            comp_el = c.select_one("[data-cy='companyName'], .tw-text-grey-500")
+            comp = comp_el.get_text(" ", strip=True) if comp_el else "Employer"
+            href = urllib.parse.urljoin("https://www.hellowork.com", a.get("href") or "")
+            out.append(job("hellowork", "hellowork", jid, clean_company(comp), title, href, location="France"))
+        if len(out) >= HELLOWORK_CAP:
+            break
+    return out
+
+
+def jobbankca():  # Canada Job Bank (jobbank.gc.ca)
+    out, seen = [], set()
+    for page in range(1, 101):
+        r = S.get("https://www.jobbank.gc.ca/jobsearch/jobsearch", params={"searchstring": "", "sort": "D", "page": page}, timeout=TIMEOUT)
+        if not r.ok:
+            break
+        soup = BeautifulSoup(r.text, "html.parser")
+        cards = soup.select("article[id^='article-']")
+        if not cards:
+            break
+        for c in cards:
+            jid = c.get("id", "").replace("article-", "").strip()
+            title_el = c.select_one("span.noctitle")
+            title = title_el.get_text(" ", strip=True) if title_el else ""
+            if not jid or not title or jid in seen:
+                continue
+            seen.add(jid)
+            comp_el = c.select_one("li.business")
+            comp = comp_el.get_text(" ", strip=True) if comp_el else "Employer"
+            loc_el = c.select_one("li.location")
+            loc = loc_el.get_text(" ", strip=True).replace("Location", "").strip() if loc_el else "Canada"
+            out.append(job("jobbankca", "jobbankca", jid, clean_company(comp), title,
+                           f"https://www.jobbank.gc.ca/jobsearch/jobposting/{jid}",
+                           location=loc, remote="remote" in (loc + " " + title).lower()))
+        if len(out) >= JOBBANK_CAP:
+            break
+    return out
+
+
+def googlejobs():  # Direct Google Jobs search parser
+    out, seen = [], set()
+    for q in ("software engineer", "data engineer", "product manager", "devops engineer"):
+        r = stealth_get("https://www.google.com/search", params={"q": f"{q} jobs", "udm": "8", "hl": "en"})
+        if not r.ok:
+            continue
+        soup = BeautifulSoup(r.text, "html.parser")
+        for card in soup.select("div[data-share-url], div.PwjeAc"):
+            title_el = card.select_one("div[role='heading'], div.BjJfJf")
+            comp_el = card.select_one("div.vNEEBe")
+            loc_el = card.select_one("div.Qk80Jf")
+            title = title_el.get_text(" ", strip=True) if title_el else ""
+            comp = comp_el.get_text(" ", strip=True) if comp_el else ""
+            url = (card.get("data-share-url") or "").strip()
+            if not title or not comp:
+                continue
+            jid = re.sub(r"[^a-zA-Z0-9_-]", "", (url or f"{comp}_{title}")[-40:])
+            if jid in seen:
+                continue
+            seen.add(jid)
+            loc = loc_el.get_text(" ", strip=True) if loc_el else ""
+            out.append(job("googlejobs", "googlejobs", jid, clean_company(comp), title,
+                           url or f"https://www.google.com/search?q={urllib.parse.quote(title + ' ' + comp)}&udm=8",
+                           location=loc, remote="remote" in (loc + " " + title).lower()))
+            if len(out) >= GOOGLEJOBS_CAP:
+                return out
+    return out
+
+
+# ---------- additional international ATS & regional feeds ----------
+
+def applitrack(s, name):  # AppliTrack K-12 school districts
+    r = S.get(f"https://www.applitrack.com/{s}/onlineapp/default.aspx", timeout=TIMEOUT)
+    r.raise_for_status()
+    soup = BeautifulSoup(r.text, "html.parser")
+    out, seen = [], set()
+    for a in soup.select("a[href*='AppliTrackJobId=']"):
+        href = (a.get("href") or "").strip()
+        m = re.search(r"AppliTrackJobId=(\d+)", href)
+        title = a.get_text(" ", strip=True)
+        if not m or not title or m.group(1) in seen:
+            continue
+        seen.add(m.group(1))
+        out.append(job("applitrack", f"applitrack:{s}", m.group(1), name or s, title,
+                       f"https://www.applitrack.com/{s}/onlineapp/default.aspx?AppliTrackJobId={m.group(1)}"))
+    return out
+
+
+def greeting(s, name):  # GreetingHR (Korea Next.js careers)
+    base = f"https://{s}.career.greetinghr.com"
+    r = S.get(f"{base}/", timeout=TIMEOUT)
+    r.raise_for_status()
+    m = re.search(r'<script id="__NEXT_DATA__"[^>]*>(.*?)</script>', r.text, re.DOTALL)
+    if not m:
+        return _extract_jsonld_jobs(r.text, "greeting", f"greeting:{s}", name or s, base)
+    data = json.loads(m.group(1))
+    out, seen = [], set()
+    for q in (data.get("props", {}).get("pageProps", {}).get("dehydratedState", {}).get("queries") or []):
+        state_data = (q.get("state") or {}).get("data")
+        rows = state_data if isinstance(state_data, list) else (state_data or {}).get("openings") or (state_data or {}).get("content") or []
+        if not isinstance(rows, list):
+            continue
+        for j in rows:
+            if not isinstance(j, dict):
+                continue
+            jid = str(j.get("id") or "").strip()
+            title = (j.get("title") or "").strip()
+            if not jid or not title or jid in seen:
+                continue
+            seen.add(jid)
+            out.append(job("greeting", f"greeting:{s}", jid, name or s, title, f"{base}/o/{jid}",
+                           location=j.get("place") or "", posted=day(j.get("createdAt"))))
+    return out
+
+
+def herp(s, name):  # HERP Hire (herp.careers/v1/<s>)
+    r = S.get(f"https://herp.careers/v1/{s}", timeout=TIMEOUT)
+    r.raise_for_status()
+    parsed = _extract_jsonld_jobs(r.text, "herp", f"herp:{s}", name or s, "https://herp.careers")
+    if parsed:
+        return parsed
+    soup = BeautifulSoup(r.text, "html.parser")
+    out, seen = [], set()
+    for a in soup.select(f"a[href*='/v1/{s}/']"):
+        href = (a.get("href") or "").strip()
+        jid = href.rstrip("/").split("/")[-1]
+        title = a.get_text(" ", strip=True)
+        if not jid or not title or jid in seen:
+            continue
+        seen.add(jid)
+        out.append(job("herp", f"herp:{s}", jid, name or s, title, f"https://herp.careers/v1/{s}/{jid}", location="Japan"))
+    return out
+
+
+def hiringthing(s, name):  # HiringThing (<s>.hiringthing.com)
+    host = s if "." in s else f"{s}.hiringthing.com"
+    r = S.get(f"https://{host}/", timeout=TIMEOUT)
+    r.raise_for_status()
+    parsed = _extract_jsonld_jobs(r.text, "hiringthing", f"hiringthing:{s}", name or s, f"https://{host}")
+    if parsed:
+        return parsed
+    soup = BeautifulSoup(r.text, "html.parser")
+    out, seen = [], set()
+    for a in soup.select("a[href*='/job/']"):
+        href = (a.get("href") or "").strip()
+        m = re.search(r"/job/([^/?#]+)", href)
+        title = a.get_text(" ", strip=True)
+        if not m or not title or m.group(1) in seen:
+            continue
+        seen.add(m.group(1))
+        out.append(job("hiringthing", f"hiringthing:{s}", m.group(1), name or s, title,
+                       urllib.parse.urljoin(f"https://{host}", href)))
+    return out
+
+
+def hrmos(s, name):  # HRMOS (hrmos.co/pages/<s>/jobs)
+    r = S.get(f"https://hrmos.co/pages/{s}/jobs", timeout=TIMEOUT)
+    r.raise_for_status()
+    parsed = _extract_jsonld_jobs(r.text, "hrmos", f"hrmos:{s}", name or s, "https://hrmos.co")
+    if parsed:
+        return parsed
+    soup = BeautifulSoup(r.text, "html.parser")
+    out, seen = [], set()
+    for a in soup.select(f"a[href*='/pages/{s}/jobs/']"):
+        href = (a.get("href") or "").strip()
+        jid = href.rstrip("/").split("/")[-1]
+        title = a.get_text(" ", strip=True)
+        if not jid or not title or jid in seen:
+            continue
+        seen.add(jid)
+        out.append(job("hrmos", f"hrmos:{s}", jid, name or s, title,
+                       urllib.parse.urljoin("https://hrmos.co", href), location="Japan"))
+    return out
+
+
+def ninehire(s, name):  # Ninehire (Korea)
+    d = get("https://api.ninehire.com/identity-access/homepage/recruitments",
+            params={"companyId": s}, headers={"Origin": f"https://{s}.ninehire.site"})
+    rows = d if isinstance(d, list) else (d or {}).get("results") or (d or {}).get("data") or []
+    out = []
+    for j in rows:
+        jid = str(j.get("id") or "").strip()
+        title = (j.get("title") or "").strip()
+        if not jid or not title:
+            continue
+        out.append(job("ninehire", f"ninehire:{s}", jid, name or s, title,
+                       f"https://{s}.ninehire.site/job_posting/{jid}",
+                       location="South Korea", posted=day(j.get("createdAt"))))
+    return out
+
+
+def onlyfy(s, name):  # XING Onlyfy (<s>.onlyfy.jobs)
+    r = S.get(f"https://{s}.onlyfy.jobs/", timeout=TIMEOUT)
+    r.raise_for_status()
+    return _extract_jsonld_jobs(r.text, "onlyfy", f"onlyfy:{s}", name or s, f"https://{s}.onlyfy.jobs")
+
+
+def pandape(s, name):  # Pandape InfoJobs BR (<s>.pandape.infojobs.com.br)
+    base = f"https://{s}.pandape.infojobs.com.br"
+    r = S.get(f"{base}/ListVacancies", timeout=TIMEOUT)
+    if not r.ok:
+        r = S.get(f"{base}/Vacancies", timeout=TIMEOUT)
+    r.raise_for_status()
+    soup = BeautifulSoup(r.text, "html.parser")
+    out, seen = [], set()
+    for a in soup.select("a[href*='/Detail/']"):
+        href = (a.get("href") or "").strip()
+        m = re.search(r"/Detail/([^/?#]+)", href)
+        title = a.get_text(" ", strip=True)
+        if not m or not title or m.group(1) in seen:
+            continue
+        seen.add(m.group(1))
+        out.append(job("pandape", f"pandape:{s}", m.group(1), name or s, title,
+                       urllib.parse.urljoin(base, href), location="Brazil"))
+    return out
+
+
+def peopleadmin(s, name):  # PeopleAdmin (<s>.peopleadmin.com/postings/search)
+    base = f"https://{s}.peopleadmin.com"
+    out, seen = [], set()
+    for page in range(1, 21):
+        r = S.get(f"{base}/postings/search", params={"page": page}, timeout=TIMEOUT)
+        if not r.ok:
+            break
+        soup = BeautifulSoup(r.text, "html.parser")
+        links = soup.select("a[href*='/postings/']")
+        new_found = 0
+        for a in links:
+            href = (a.get("href") or "").strip()
+            m = re.search(r"/postings/(\d+)", href)
+            title = a.get_text(" ", strip=True)
+            if not m or not title or m.group(1) in seen:
+                continue
+            seen.add(m.group(1))
+            new_found += 1
+            out.append(job("peopleadmin", f"peopleadmin:{s}", m.group(1), name or s, title,
+                           urllib.parse.urljoin(base, href)))
+        if not new_found:
+            break
+    return out
+
+
+def talentio(s, name):  # Talentio (Japan)
+    parts = s.split("/", 1)
+    ns, hid = parts[0], (parts[1] if len(parts) > 1 else "1")
+    r = S.get(f"https://open.talentio.com/r/1/c/{ns}/homes/{hid}", timeout=TIMEOUT)
+    r.raise_for_status()
+    soup = BeautifulSoup(r.text, "html.parser")
+    out, seen = [], set()
+    for a in soup.select("a[href*='/pages/']"):
+        href = (a.get("href") or "").strip()
+        m = re.search(r"/pages/(\d+)", href)
+        title = a.get_text(" ", strip=True)
+        if not m or not title or m.group(1) in seen:
+            continue
+        seen.add(m.group(1))
+        out.append(job("talentio", f"talentio:{s}", m.group(1), name or ns, title,
+                       f"https://open.talentio.com/r/1/c/{ns}/pages/{m.group(1)}", location="Japan"))
+    return out
+
+
+def wantedly(s, name):  # Wantedly (Japan company projects API)
+    out, seen = [], set()
+    for page in range(1, 21):
+        d = get("https://www.wantedly.com/api/v1/projects",
+                params={"company_id": s, "type": "recent", "per_page": 10, "page": page})
+        rows = (d or {}).get("data") or []
+        if not rows:
+            break
+        for j in rows:
+            jid = str(j.get("id") or "").strip()
+            title = (j.get("title") or "").strip()
+            if not jid or not title or jid in seen:
+                continue
+            seen.add(jid)
+            comp = ((j.get("company") or {}).get("name") or name or s)
+            out.append(job("wantedly", f"wantedly:{s}", jid, clean_company(comp), title,
+                           f"https://www.wantedly.com/projects/{jid}",
+                           location=j.get("location") or "Japan", posted=day(j.get("published_at")),
+                           desc=text(j.get("description") or "")))
+        if len(rows) < 10:
+            break
+    return out
+
+
+def wintalent(s, name):  # Wintalent (China)
+    base = s if s.startswith("http") else f"https://{s}"
+    r = S.get(base, timeout=TIMEOUT)
+    r.raise_for_status()
+    parsed = _extract_jsonld_jobs(r.text, "wintalent", f"wintalent:{s}", name or s, base)
+    if parsed:
+        return parsed
+    soup = BeautifulSoup(r.text, "html.parser")
+    out, seen = [], set()
+    for a in soup.select("a[href*='recruit'], a[href*='job']"):
+        href = (a.get("href") or "").strip()
+        title = a.get_text(" ", strip=True)
+        jid = re.sub(r"[^a-zA-Z0-9_-]", "", href[-24:])
+        if not jid or not title or jid in seen:
+            continue
+        seen.add(jid)
+        out.append(job("wintalent", f"wintalent:{s}", jid, name or s, title, urllib.parse.urljoin(base, href), location="China"))
+    return out
+
+
+def jobsch():  # jobs.ch public REST API (Switzerland)
+    out, seen = [], set()
+    for page in range(1, 51):
+        d = get("https://www.jobs.ch/api/v1/public/search", params={"page": page, "rows": 20})
+        rows = (d or {}).get("documents") or []
+        if not rows:
+            break
+        for j in rows:
+            jid = str(j.get("job_id") or j.get("id") or "").strip()
+            title = (j.get("title") or "").strip()
+            if not jid or not title or jid in seen:
+                continue
+            seen.add(jid)
+            comp = (j.get("company_name") or (j.get("company") or {}).get("name") or "Employer")
+            loc = j.get("place") or "Switzerland"
+            out.append(job("jobsch", "jobsch", jid, clean_company(comp), title,
+                           f"https://www.jobs.ch/en/vacancies/detail/{jid}/",
+                           location=loc, posted=day(j.get("publication_date"))))
+        if len(rows) < 20:
+            break
+    return out
+
+
+def manfred():  # Manfred public REST API (getmanfred.com)
+    d = get("https://www.getmanfred.com/api/v2/public/offers")
+    rows = d if isinstance(d, list) else (d or {}).get("data") or (d or {}).get("offers") or []
+    out = []
+    for j in rows:
+        jid = str(j.get("id") or "").strip()
+        title = (j.get("position") or j.get("title") or "").strip()
+        if not jid or not title:
+            continue
+        comp = ((j.get("company") or {}).get("name") or "Employer")
+        out.append(job("manfred", "manfred", jid, clean_company(comp), title,
+                       f"https://www.getmanfred.com/ofertas-empleo/{jid}",
+                       location="Spain", remote=bool(j.get("remote")), posted=day(j.get("publishedAt"))))
+    return out
+
+
+def thehub():  # The Hub Nordic startup jobs API (thehub.io/api/v2/jobs)
+    out, seen = [], set()
+    for page in range(1, 31):
+        d = get("https://thehub.io/api/v2/jobs", params={"page": page})
+        rows = (d or {}).get("docs") or (d or {}).get("jobs") or []
+        if not rows:
+            break
+        for j in rows:
+            jid = str(j.get("_id") or j.get("id") or "").strip()
+            title = (j.get("title") or "").strip()
+            if not jid or not title or jid in seen:
+                continue
+            seen.add(jid)
+            comp = ((j.get("company") or {}).get("name") or "Employer")
+            loc_obj = j.get("location") or {}
+            loc = ", ".join(x for x in (loc_obj.get("city"), loc_obj.get("country")) if x) if isinstance(loc_obj, dict) else str(loc_obj or "")
+            out.append(job("thehub", "thehub", jid, clean_company(comp), title,
+                           f"https://thehub.io/jobs/{jid}",
+                           location=loc, remote=bool(j.get("remote")), posted=day(j.get("createdAt"))))
+        if not (d or {}).get("hasNextPage", len(rows) >= 20):
+            break
+    return out
+
+
+def wanted():  # Wanted (wanted.co.kr/api/v4/jobs - Korea/Japan)
+    out, seen, offset, limit = [], set(), 0, 100
+    for _ in range(30):
+        d = get("https://www.wanted.co.kr/api/v4/jobs", params={"limit": limit, "offset": offset})
+        rows = (d or {}).get("data") or []
+        if not rows:
+            break
+        for j in rows:
+            jid = str(j.get("id") or "").strip()
+            title = (j.get("position") or "").strip()
+            if not jid or not title or jid in seen:
+                continue
+            seen.add(jid)
+            comp = ((j.get("company") or {}).get("name") or "Employer")
+            addr = j.get("address") or {}
+            loc = ", ".join(x for x in (addr.get("location"), addr.get("country")) if x) if isinstance(addr, dict) else "South Korea"
+            out.append(job("wanted", "wanted", jid, clean_company(comp), title,
+                           f"https://www.wanted.co.kr/wd/{jid}", location=loc))
+        offset += len(rows)
+        if len(rows) < limit:
+            break
+    return out
+
+
+def programathor():  # Programathor (Brazil tech jobs)
+    out, seen = [], set()
+    for page in range(1, 21):
+        r = S.get("https://programathor.com.br/jobs", params={"page": page}, timeout=TIMEOUT)
+        if not r.ok:
+            break
+        soup = BeautifulSoup(r.text, "html.parser")
+        cards = soup.select("a[href^='/jobs/']")
+        new_found = 0
+        for a in cards:
+            href = (a.get("href") or "").strip()
+            m = re.search(r"/jobs/(\d+)", href)
+            h3 = a.select_one("h3")
+            title = (h3.get_text(" ", strip=True) if h3 else a.get_text(" ", strip=True))
+            if not m or not title or m.group(1) in seen:
+                continue
+            seen.add(m.group(1))
+            new_found += 1
+            out.append(job("programathor", "programathor", m.group(1), "Employer", title,
+                           f"https://programathor.com.br{href}", location="Brazil"))
+        if not new_found:
+            break
+    return out
+
+
+def _listings_board(base_url, source, country_name):
+    out, seen = [], set()
+    for page in range(1, 21):
+        r = S.get(f"{base_url}/jobs", params={"page": page}, timeout=TIMEOUT)
+        if not r.ok:
+            break
+        parsed = _extract_jsonld_jobs(r.text, source, source, "", base_url)
+        if not parsed:
+            soup = BeautifulSoup(r.text, "html.parser")
+            for a in soup.select("a[data-cy='listing-title'], a[href*='/listings/']"):
+                href = (a.get("href") or "").strip()
+                title = a.get_text(" ", strip=True)
+                jid = href.rstrip("/").split("-")[-1]
+                if not jid or not title or jid in seen:
+                    continue
+                seen.add(jid)
+                parsed.append(job(source, source, jid, "Employer", title, urllib.parse.urljoin(base_url, href), location=country_name))
+        else:
+            parsed = [j for j in parsed if j["id"].split(":")[-1] not in seen]
+            for j in parsed:
+                seen.add(j["id"].split(":")[-1])
+        if not parsed:
+            break
+        out.extend(parsed)
+    return out
+
+
+def brightermonday():  # BrighterMonday (East Africa)
+    return _listings_board("https://www.brightermonday.co.ke", "brightermonday", "Kenya")
+
+
+def jobberman():  # Jobberman (West Africa)
+    return _listings_board("https://www.jobberman.com", "jobberman", "Nigeria")
+
+
+def emploitic():  # Emploitic (North Africa)
+    r = S.get("https://www.emploitic.com/sitemap-jobs.xml", timeout=TIMEOUT)
+    r.raise_for_status()
+    root = ET.fromstring(r.content)
+    ns = {"s": "http://www.sitemaps.org/schemas/sitemap/0.9"}
+    out, seen = [], set()
+    for loc_el in root.findall(".//s:loc", ns)[:1000]:
+        url = (loc_el.text or "").strip()
+        if not url:
+            continue
+        jid = url.rstrip("/").split("/")[-1]
+        if jid in seen:
+            continue
+        seen.add(jid)
+        title = jid.replace("-", " ").title()
+        out.append(job("emploitic", "emploitic", jid, "Employer", title, url, location="Algeria"))
+    return out
+
+
+def jobs_cz():  # Jobs.cz (Czechia)
+    out, seen = [], set()
+    for page in range(1, 21):
+        r = S.get("https://www.jobs.cz/prace/", params={"page": page}, timeout=TIMEOUT)
+        if not r.ok:
+            break
+        soup = BeautifulSoup(r.text, "html.parser")
+        cards = soup.select("article.SearchResultCard")
+        if not cards:
+            break
+        for c in cards:
+            a = c.select_one("a.SearchResultCard__titleLink, h2 a")
+            if not a:
+                continue
+            href = (a.get("href") or "").strip()
+            m = re.search(r"/rpd/(\d+)", href)
+            jid = m.group(1) if m else href.rstrip("/").split("/")[-1]
+            title = a.get_text(" ", strip=True)
+            if not jid or not title or jid in seen:
+                continue
+            seen.add(jid)
+            out.append(job("jobs_cz", "jobs_cz", jid, "Employer", title, urllib.parse.urljoin("https://www.jobs.cz", href), location="Czechia"))
+    return out
+
+
+def infojobs_es():  # InfoJobs Spain (via stealth_get / browser_get)
+    r = stealth_get("https://www.infojobs.net/jobsearch/search-results/list.xhtml")
+    html_text = r.text if r.ok else browser_get("https://www.infojobs.net/jobsearch/search-results/list.xhtml")
+    return _extract_jsonld_jobs(html_text, "infojobs_es", "infojobs_es", "", "https://www.infojobs.net")
+
+
+def google():  # Google Careers (google.com/about/careers/applications/jobs/results)
+    out, seen = [], set()
+    for page in range(1, 21):
+        r = S.get("https://www.google.com/about/careers/applications/jobs/results", params={"page": page}, timeout=TIMEOUT)
+        if not r.ok:
+            break
+        soup = BeautifulSoup(r.text, "html.parser")
+        links = soup.select("a[href*='jobs/results/']")
+        new_found = 0
+        for a in links:
+            href = (a.get("href") or "").strip()
+            m = re.search(r"jobs/results/(\d+)", href)
+            title = a.get_text(" ", strip=True)
+            if not m or not title or m.group(1) in seen:
+                continue
+            seen.add(m.group(1))
+            new_found += 1
+            out.append(job("google", "google", m.group(1), "Google", title,
+                           urllib.parse.urljoin("https://www.google.com/about/careers/applications/", href)))
+        if not new_found:
+            break
+    return out
+
+
+def meta():  # Meta Careers (GraphQL XHR sniffer via Playwright)
+    payloads = browser_sniff("https://www.metacareers.com/jobs", "graphql")
+    out, seen = [], set()
+    for p in payloads:
+        search = ((p or {}).get("data") or {}).get("job_search") or ((p or {}).get("data") or {}).get("job_search_with_featured_jobs") or {}
+        for j in search.get("all_jobs") or search.get("results") or []:
+            jid = str(j.get("id") or "").strip()
+            title = (j.get("title") or "").strip()
+            if not jid or not title or jid in seen:
+                continue
+            seen.add(jid)
+            locs = j.get("locations") or []
+            loc = "; ".join(str(x) for x in locs if x) if isinstance(locs, list) else str(locs or "")
+            out.append(job("meta", "meta", jid, "Meta", title, f"https://www.metacareers.com/jobs/{jid}/",
+                           location=loc, remote="remote" in loc.lower(), team=", ".join(j.get("teams") or [])))
+    return out
+
+
+def tesla():  # Tesla Careers (stealth_get with Playwright browser_get fallback)
+    r = stealth_get("https://www.tesla.com/cua-api/apps/careers/state")
+    if r.ok and r.text.lstrip().startswith("{"):
+        d = r.json()
+    else:
+        html_text = browser_get("https://www.tesla.com/cua-api/apps/careers/state")
+        m = re.search(r"(\{.*\})", html_text, re.DOTALL)
+        d = json.loads(m.group(1)) if m else {}
+    out, seen = [], set()
+    for j in (d or {}).get("listings") or []:
+        jid = str(j.get("id") or "").strip()
+        title = (j.get("t") or j.get("title") or "").strip()
+        if not jid or not title or jid in seen:
+            continue
+        seen.add(jid)
+        loc = j.get("l") or j.get("location") or ""
+        out.append(job("tesla", "tesla", jid, "Tesla", title, f"https://www.tesla.com/careers/search/job/{jid}",
+                       location=str(loc), remote="remote" in str(loc).lower()))
+    return out
+
+
+def wellfound():  # Wellfound / AngelList (__NEXT_DATA__ via browser_get)
+    html_text = browser_get("https://wellfound.com/jobs")
+    m = re.search(r'<script id="__NEXT_DATA__"[^>]*>(.*?)</script>', html_text, re.DOTALL)
+    if not m:
+        return []
+    data = json.loads(m.group(1))
+    apollo = data.get("props", {}).get("pageProps", {}).get("apolloState", {}).get("data", {})
+    out, seen = [], set()
+    for k, v in apollo.items():
+        if not isinstance(v, dict) or not k.startswith("JobListing"):
+            continue
+        jid = str(v.get("id") or "").strip()
+        title = (v.get("title") or "").strip()
+        if not jid or not title or jid in seen:
+            continue
+        seen.add(jid)
+        loc = ", ".join(x for x in (v.get("locationNames") or []) if x) if isinstance(v.get("locationNames"), list) else ""
+        out.append(job("wellfound", "wellfound", jid, "Employer", title,
+                       f"https://wellfound.com/jobs/{jid}",
+                       location=loc, remote=bool(v.get("remote")), desc=text(v.get("description") or "")))
+    return out
+
+
 ATS = dict(greenhouse=greenhouse, lever=lever, ashby=ashby, smartrecruiters=smartrecruiters, workday=workday, microsoft=microsoft, eightfold=eightfold,
            amazon=amazon, apple=apple, teamtailor=teamtailor, personio=personio, recruitee=recruitee, oracle=oracle, workable=workable, phenom=phenom,
            pinpoint=pinpoint, breezy=breezy, bamboohr=bamboohr, rippling=rippling, join=join, adp=adp, jazzhr=jazzhr, jobvite=jobvite, trakstar_hire=trakstar_hire, jobscore=jobscore, zoho=zoho, icims=icims, ultipro=ultipro, dayforce=dayforce, paylocity=paylocity,
@@ -4316,10 +5942,24 @@ ATS = dict(greenhouse=greenhouse, lever=lever, ashby=ashby, smartrecruiters=smar
            crelate=crelate, clearcompany=clearcompany, pageup=pageup,
            catsone=catsone, talentlyft=talentlyft, jobadder=jobadder, jobsoid=jobsoid, tribepad=tribepad, applicantstack=applicantstack,
            factorial=factorial, hireology=hireology, feishu=feishu, moka=moka, beisen=beisen, tencent=tencent, bytedance=bytedance, netease=netease, jd=jd, unitree=unitree, baidu=baidu, yc=yc,
-           jibe=jibe, talentbrew=talentbrew)
+           jibe=jibe, talentbrew=talentbrew,
+           dover=dover, hibob=hibob, homerun=homerun, dvinci=dvinci, traffit=traffit,
+           softgarden=softgarden, darwinbox=darwinbox, keka=keka, gupy=gupy, tiktok=tiktok,
+           brassring=brassring, neogov=neogov, ukg=ukg, paycor=paycor, rexx=rexx,
+           varbi=varbi, jobylon=jobylon, umantis=umantis, talentsoft=talentsoft, jsonld=jsonld,
+           applitrack=applitrack, greeting=greeting, herp=herp, hiringthing=hiringthing, hrmos=hrmos,
+           ninehire=ninehire, onlyfy=onlyfy, pandape=pandape, peopleadmin=peopleadmin, talentio=talentio,
+           wantedly=wantedly, wintalent=wintalent)
 FEEDS = dict(remotive=remotive, remoteok=remoteok, arbeitnow=arbeitnow, himalayas=himalayas, jobicy=jobicy, weworkremotely=weworkremotely,
              getonbrd=getonbrd, workingnomads=workingnomads, jobtech=jobtech, cryptojobs=cryptojobs, themuse=themuse,
-             aidevboard=aidevboard, larajobs=larajobs, fourdayweek=fourdayweek, nodesk=nodesk, remotepython=remotepython, nofluffjobs=nofluffjobs, landingjobs=landingjobs, cryptocurrencyjobs=cryptocurrencyjobs, cryptojobslist=cryptojobslist, golangprojects=golangprojects, arbeitsagentur=arbeitsagentur, mycareersfuture=mycareersfuture, freehire=freehire, workatastartup=workatastartup)
+             aidevboard=aidevboard, larajobs=larajobs, fourdayweek=fourdayweek, nodesk=nodesk, remotepython=remotepython, nofluffjobs=nofluffjobs, landingjobs=landingjobs, cryptocurrencyjobs=cryptocurrencyjobs, cryptojobslist=cryptojobslist, golangprojects=golangprojects, arbeitsagentur=arbeitsagentur, mycareersfuture=mycareersfuture, freehire=freehire, workatastartup=workatastartup,
+             workable_marketplace=workable_marketplace, welcometothejungle=welcometothejungle, mercor=mercor,
+             eures=eures, seek=seek, bdjobs=bdjobs, pythonorg=pythonorg,
+             eightythousandhours=eightythousandhours, hnhiring=hnhiring,
+             uber=uber, builtin=builtin, naukri=naukri, bayt=bayt, hellowork=hellowork, jobbankca=jobbankca, googlejobs=googlejobs,
+             jobsch=jobsch, manfred=manfred, thehub=thehub, wanted=wanted, programathor=programathor,
+             brightermonday=brightermonday, jobberman=jobberman, emploitic=emploitic, jobs_cz=jobs_cz, infojobs_es=infojobs_es,
+             google=google, meta=meta, tesla=tesla, wellfound=wellfound)
 if os.environ.get("USAJOBS_API_KEY") and os.environ.get("USAJOBS_EMAIL"):  # optional: skipped (not failed) without a key
     FEEDS["usajobs"] = usajobs
 
@@ -4378,7 +6018,39 @@ URLS = dict(greenhouse="https://job-boards.greenhouse.io/{s}/jobs/{r}", lever="h
             mycareersfuture="https://www.mycareersfuture.gov.sg/job/{r}",
             yc="https://www.workatastartup.com/jobs/{r}",
             jibe="https://{s}.jibeapply.com/jobs/{r}",
-            talentbrew="https://{s}/job/{r}")
+            talentbrew="https://{s}/job/{r}",
+            dover="https://app.dover.com/apply/{s}/{r}",
+            hibob="https://{s}.careers.hibob.com/jobs/{r}",
+            homerun="https://{s}.homerun.co/{r}",
+            dvinci="https://{s}/jobPublication/{r}",
+            traffit="https://{s}.traffit.com/public/an/{r}",
+            softgarden="https://{s}.career.softgarden.de/job/{r}",
+            darwinbox="https://{s}.darwinbox.in/ms/candidate/careers/job/{r}",
+            keka="https://{s}.keka.com/careers/jobdetails/{r}",
+            gupy="https://{s}.gupy.io/jobs/{r}",
+            tiktok="https://lifeattiktok.com/search/{r}",
+            brassring="https://{s}/TGnewUI/Search/home/HomeWithPreLoad?PageType=JobDetail&jobId={r}",
+            neogov="https://www.governmentjobs.com/careers/{s}/jobs/{r}",
+            ukg="https://{s}/OpportunityDetail?opportunityId={r}",
+            paycor="https://recruitingbypaycor.com/career/JobIntroduction.action?clientId={s}&id={r}",
+            rexx="https://{s}/job/{r}",
+            varbi="https://{s}.varbi.com/en/what:job/jobID:{r}",
+            jobylon="https://emp.jobylon.com/jobs/{r}",
+            umantis="https://{s}/Vacancies/{r}/Description",
+            talentsoft="https://{s}.talent-soft.com/job/job_{r}.aspx",
+            jsonld="https://{s}/{r}",
+            applitrack="https://www.applitrack.com/{s}/onlineapp/default.aspx?AppliTrackJobId={r}",
+            greeting="https://{s}.career.greetinghr.com/o/{r}",
+            herp="https://herp.careers/v1/{s}/{r}",
+            hiringthing="https://{s}.hiringthing.com/job/{r}",
+            hrmos="https://hrmos.co/pages/{s}/jobs/{r}",
+            ninehire="https://{s}.ninehire.site/job_posting/{r}",
+            onlyfy="https://{s}.onlyfy.jobs/job/{r}",
+            pandape="https://{s}.pandape.infojobs.com.br/Detail/{r}",
+            peopleadmin="https://{s}.peopleadmin.com/postings/{r}",
+            talentio="https://open.talentio.com/r/1/c/{s}/pages/{r}",
+            wantedly="https://www.wantedly.com/projects/{r}",
+            wintalent="https://{s}/{r}")
 DEFAULTS = dict(company="", closed_at=None, location="", country="", team="", remote=False, years=None, skills=[], pay=None, employment="", posted=None, reposts=0)
 
 
@@ -4541,7 +6213,7 @@ def verdict(jobs, err, prev, strikes):
 # The number is how many boards of that provider are fetched at the same time (conservative defaults, not published limits); a provider not listed
 # here (Arbeitnow, every feed, Amazon, Microsoft...) gets one worker, i.e. one board at a time. Workable and Arbeitnow also pause a second between requests.
 LANE_OF = {"microsoft": "eightfold"}  # Microsoft's careers site is Eightfold-hosted: one lane, one site at a time, so their bot protection never sees a burst
-LANES = {"greenhouse": 24, "lever": 16, "ashby": 16, "smartrecruiters": 12, "workday": 16, "teamtailor": 4, "oracle": 12, "workable": 2, "personio": 12, "recruitee": 2, "phenom": 4, "apple": 1, "pinpoint": 8, "breezy": 8, "bamboohr": 16, "rippling": 8, "join": 16, "adp": 16, "jazzhr": 16, "jobvite": 8, "trakstar_hire": 8, "jobscore": 8, "zoho": 16, "icims": 8, "ultipro": 16, "dayforce": 16, "paylocity": 16, "paycom": 16, "applicantpro": 8, "isolved": 8, "betterteam": 8, "gohire": 8, "freshteam": 4, "gem": 4, "recooty": 4, "csod": 4, "taleo": 2, "bullhorn": 8, "successfactors": 8, "avature": 8, "recruiterflow": 8, "manatal": 8, "loxo": 8, "careerplug": 8, "comeet": 8, "crelate": 8, "clearcompany": 8, "pageup": 8, "catsone": 8, "talentlyft": 8, "jobadder": 8, "jobsoid": 8, "tribepad": 8, "applicantstack": 8, "factorial": 4, "hireology": 12, "feishu": 12, "moka": 12, "beisen": 8, "tencent": 4, "bytedance": 4, "netease": 4, "jd": 4, "unitree": 2, "baidu": 4, "arbeitsagentur": 4, "mycareersfuture": 4, "freehire": 4, "yc": 16, "workatastartup": 4, "jibe": 8, "talentbrew": 8, "aidevboard": 2, "larajobs": 2, "fourdayweek": 2, "nodesk": 2, "remotepython": 2, "nofluffjobs": 2, "landingjobs": 2, "cryptocurrencyjobs": 2, "cryptojobslist": 2, "golangprojects": 2}
+LANES = {"greenhouse": 24, "lever": 16, "ashby": 16, "smartrecruiters": 12, "workday": 16, "teamtailor": 4, "oracle": 12, "workable": 2, "personio": 12, "recruitee": 2, "phenom": 4, "apple": 1, "pinpoint": 8, "breezy": 8, "bamboohr": 16, "rippling": 8, "join": 16, "adp": 16, "jazzhr": 16, "jobvite": 8, "trakstar_hire": 8, "jobscore": 8, "zoho": 16, "icims": 8, "ultipro": 16, "dayforce": 16, "paylocity": 16, "paycom": 16, "applicantpro": 8, "isolved": 8, "betterteam": 8, "gohire": 8, "freshteam": 4, "gem": 4, "recooty": 4, "csod": 4, "taleo": 2, "bullhorn": 8, "successfactors": 8, "avature": 8, "recruiterflow": 8, "manatal": 8, "loxo": 8, "careerplug": 8, "comeet": 8, "crelate": 8, "clearcompany": 8, "pageup": 8, "catsone": 8, "talentlyft": 8, "jobadder": 8, "jobsoid": 8, "tribepad": 8, "applicantstack": 8, "factorial": 4, "hireology": 12, "feishu": 12, "moka": 12, "beisen": 8, "tencent": 4, "bytedance": 4, "netease": 4, "jd": 4, "unitree": 2, "baidu": 4, "arbeitsagentur": 4, "mycareersfuture": 4, "freehire": 4, "yc": 16, "workatastartup": 4, "jibe": 8, "talentbrew": 8, "aidevboard": 2, "larajobs": 2, "fourdayweek": 2, "nodesk": 2, "remotepython": 2, "nofluffjobs": 2, "landingjobs": 2, "cryptocurrencyjobs": 2, "cryptojobslist": 2, "golangprojects": 2, "dover": 8, "hibob": 12, "homerun": 8, "dvinci": 12, "traffit": 8, "softgarden": 12, "darwinbox": 8, "keka": 8, "gupy": 8, "tiktok": 2, "workable_marketplace": 1, "welcometothejungle": 2, "mercor": 2, "eures": 4, "seek": 2, "bdjobs": 2, "pythonorg": 2, "eightythousandhours": 2, "hnhiring": 2, "brassring": 4, "neogov": 4, "ukg": 8, "paycor": 8, "rexx": 8, "varbi": 8, "jobylon": 8, "umantis": 8, "talentsoft": 8, "jsonld": 4, "uber": 1, "builtin": 2, "naukri": 2, "bayt": 2, "hellowork": 2, "jobbankca": 2, "googlejobs": 1, "applitrack": 4, "greeting": 8, "herp": 8, "hiringthing": 8, "hrmos": 8, "ninehire": 8, "onlyfy": 8, "pandape": 8, "peopleadmin": 4, "talentio": 8, "wantedly": 4, "wintalent": 4, "jobsch": 2, "manfred": 2, "thehub": 2, "wanted": 2, "programathor": 2, "brightermonday": 2, "jobberman": 2, "emploitic": 2, "jobs_cz": 2, "infojobs_es": 1, "google": 1, "meta": 1, "tesla": 1, "wellfound": 1}
 RUN_BUDGET = 16 * 60  # seconds: graceful cutoff so in-flight tasks finish, disk saves, and shards exit cleanly within CI limits
 
 
