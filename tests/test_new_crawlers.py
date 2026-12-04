@@ -902,6 +902,13 @@ class TestNewCrawlers(unittest.TestCase):
             self.assertEqual(scraper.tesla()[0]["id"], "tesla:ts1")
             self.assertEqual(scraper.wellfound()[0]["id"], "wellfound:wf1")
 
+        import argus.discover
+        self.assertEqual(argus.discover.parse_cdx_slugs(
+            ["io,greenhouse,boards)/stripe/jobs/123 20261201 https://boards.greenhouse.io/stripe/jobs/123",
+             "io,greenhouse,boards)/embed/foo 20261201 https://boards.greenhouse.io/embed/foo"],
+            "greenhouse",
+        ), {"stripe"})
+
 
 if __name__ == "__main__":
     unittest.main()
