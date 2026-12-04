@@ -4,7 +4,7 @@
 {"company":"Menzies","employment":"full_time","first_seen":"2026-11-08","id":"pinpoint:menzies:0c128601-6831-4f80-9b33-f3148cc06593","location":"London Office","skills":["agile","ms_office"],"title":"Internal Auditor"}
 {"company":"Menzies","employment":"full_time","first_seen":"2026-11-08","id":"pinpoint:menzies:0dbccf92-a73d-4086-9407-17e6482618e4","location":"Manchester Office","title":"Corporate Tax Director"}
 {"company":"Menzies","employment":"full_time","first_seen":"2026-11-08","id":"pinpoint:menzies:0efb57e3-65cd-4101-b5fc-0052b1001f1f","location":"Manchester Office","skills":["agile"],"title":"Manager – Innovation and R&D"}
-{"company":"Menzies","first_seen":"2026-11-08","id":"pinpoint:menzies:0f15ec35-6021-4680-8729-6045b779fed7","location":"London Office","skills":["agile","ms_office"],"title":"Company Secretarial Administrator"}
+{"closed_at":"2026-12-04","company":"Menzies","first_seen":"2026-11-08","id":"pinpoint:menzies:0f15ec35-6021-4680-8729-6045b779fed7","location":"London Office","skills":["agile","ms_office"],"title":"Company Secretarial Administrator"}
 {"company":"Menzies","first_seen":"2026-10-30","id":"pinpoint:menzies:0f79af92-4ddb-40f1-b52b-479b928d69bc","location":"Solent Office","pay":[28000,28000,"GBP"],"title":"Graduate Programme 2027 - ACA Audit & Assurance"}
 {"company":"Menzies","first_seen":"2026-12-02","id":"pinpoint:menzies:0f952615-6cf1-4d0e-86a9-9897f5a2a3a0","location":"Heathrow Office","pay":[26230,26230,"GBP"],"title":"School Leaver Apprenticeship 2027 - AAT    Outsourced Accounting Services"}
 {"company":"Menzies","first_seen":"2026-11-08","id":"pinpoint:menzies:100e8840-8bd5-4b54-ad51-9a4c5808d74f","location":"Solent Office","pay":[26230,26230,"GBP"],"skills":["ms_office"],"title":"Company Secretarial - Placement Student 2027"}
@@ -12,6 +12,7 @@
 {"company":"Menzies","first_seen":"2026-10-30","id":"pinpoint:menzies:11a5fc84-c3b9-4696-b587-87484ce2da35","location":"Solent Office","skills":["agile","ms_office"],"title":"Company Secretarial Administrator"}
 {"company":"Menzies","first_seen":"2026-12-02","id":"pinpoint:menzies:1333ec94-81fd-4de9-9365-0dc1d0b61a03","location":"Gatwick Office","pay":[26230,26230,"GBP"],"title":"School Leaver Apprenticeship 2027 - AAT    Outsourced Accounting Services"}
 {"company":"Menzies","first_seen":"2026-11-08","id":"pinpoint:menzies:17c20e60-6746-40cc-beff-abb5b3011c17","location":"Cardiff Office","skills":["agile","gaap","ifrs","ms_office"],"title":"Audit Senior"}
+{"company":"Menzies","employment":"full_time","first_seen":"2026-12-04","id":"pinpoint:menzies:1bc8ea32-ca19-4593-a820-3bb78f34cd98","location":"London Office","title":"Tax Senior Manager LCI"}
 {"company":"Menzies","employment":"full_time","first_seen":"2026-11-08","id":"pinpoint:menzies:1f6f7ab4-19dc-41c1-96ac-e7277ab5dbd0","location":"Gatwick Office","skills":["agile","gaap","ms_office"],"title":"Audit Senior (Qualified / Part-Qualified)"}
 {"company":"Menzies","first_seen":"2026-12-02","id":"pinpoint:menzies:260b93ce-19f7-4d5e-b1b4-e931b0c80306","location":"Gatwick Office","pay":[26230,26230,"GBP"],"title":"School Leaver Apprenticeship - AAT Audit & Assurance"}
 {"company":"Menzies","first_seen":"2026-11-08","id":"pinpoint:menzies:268e3986-2688-4bc2-9179-ed323fa45e92","location":"Heathrow Office","title":"Graduate Programme 2027 - ACA Audit & Assurance"}
@@ -35,7 +36,7 @@
 {"company":"Menzies","first_seen":"2026-10-30","id":"pinpoint:menzies:620c8bcd-130b-4c32-a87f-3eeabf3c5b1c","location":"Cardiff Office","title":"Graduate Programme 2027 - ACA Audit & Assurance"}
 {"company":"Menzies","first_seen":"2026-10-30","id":"pinpoint:menzies:62a4f14e-34df-4d04-b0f8-a08459ded5ef","location":"Gatwick Office","pay":[29000,29000,"GBP"],"title":"Graduate Programme 2027 - ACA Audit & Assurance"}
 {"company":"Menzies","first_seen":"2026-10-30","id":"pinpoint:menzies:63debe0e-d928-4f54-89b9-b7b8803099ac","location":"Birmingham Office","pay":[26230,26230,"GBP"],"title":"Graduate Programme 2027 - ACCA / CIA - Risk Assurance and Advisory"}
-{"company":"Menzies","first_seen":"2026-11-08","id":"pinpoint:menzies:645782e3-e41e-47c4-950e-2ce9344a37d9","location":"Woking Office","skills":["sap","agile"],"title":"Accounts Senior","years":2}
+{"closed_at":"2026-12-04","company":"Menzies","first_seen":"2026-11-08","id":"pinpoint:menzies:645782e3-e41e-47c4-950e-2ce9344a37d9","location":"Woking Office","skills":["sap","agile"],"title":"Accounts Senior","years":2}
 {"company":"Menzies","first_seen":"2026-12-02","id":"pinpoint:menzies:67f3ef02-fd74-4dee-8179-9d4b3dcf7f0b","location":"Manchester Office","pay":[26230,26230,"GBP"],"title":"School Leaver Apprenticeship 2027 - AAT    Outsourced Accounting Services"}
 {"company":"Menzies","employment":"full_time","first_seen":"2026-11-08","id":"pinpoint:menzies:68f11550-4d80-4a08-a057-c8f6f804761f","location":"Solent Office","skills":["agile"],"title":"Private Client Tax Director"}
 {"company":"Menzies","first_seen":"2026-12-02","id":"pinpoint:menzies:6c81167a-5c26-4b31-b0b9-869fb5d49cdf","location":"Cardiff Office","pay":[26230,26230,"GBP"],"title":"School Leaver Apprenticeship 2027 - AAT    Outsourced Accounting Services"}

@@ -265,7 +265,7 @@
 {"company":"Juniper","first_seen":"2026-10-23","id":"paycom:4ED24484F39145874485C844F16A7BB0:226230","location":"Bradenton, FL 34208","title":"Foreman - Install (50983)"}
 {"company":"Juniper","first_seen":"2026-10-26","id":"paycom:4ED24484F39145874485C844F16A7BB0:226418","location":"Wimauma, FL 33598","title":"Crew Leader - Maintenance (50994)"}
 {"company":"Juniper","first_seen":"2026-10-26","id":"paycom:4ED24484F39145874485C844F16A7BB0:226432","location":"Davie, FL 33314","title":"Driver Crew Leader - Maintenance (50995)"}
-{"company":"Juniper","first_seen":"2026-10-28","id":"paycom:4ED24484F39145874485C844F16A7BB0:226539","location":"Hershey, PA 17033","title":"Crew Member - Maintenance (51001)"}
+{"closed_at":"2026-12-04","company":"Juniper","first_seen":"2026-10-28","id":"paycom:4ED24484F39145874485C844F16A7BB0:226539","location":"Hershey, PA 17033","title":"Crew Member - Maintenance (51001)"}
 {"company":"Juniper","first_seen":"2026-11-25","id":"paycom:4ED24484F39145874485C844F16A7BB0:226628","location":"Kissimmee, FL 34758-1801","title":"Driver Irrigation Technician - Maintenance (51009)"}
 {"closed_at":"2026-11-25","company":"Juniper","first_seen":"2026-11-25","id":"paycom:4ED24484F39145874485C844F16A7BB0:226746","location":"Wimauma, FL 33598","title":"Branch Admin (51015)"}
 {"company":"Juniper","first_seen":"2026-11-25","id":"paycom:4ED24484F39145874485C844F16A7BB0:226761","location":"Bradenton, FL 34208","title":"Lead Mechanic (51016)"}
@@ -337,3 +337,7 @@
 {"company":"Juniper","first_seen":"2026-12-04","id":"paycom:4ED24484F39145874485C844F16A7BB0:229878","location":"San Antonio, FL 33576","title":"Driver Agronomy Tech (51176)"}
 {"company":"Juniper","first_seen":"2026-12-04","id":"paycom:4ED24484F39145874485C844F16A7BB0:229906","location":"Raleigh, NC 27603","title":"Production Manager - Maintenance (51177)"}
 {"company":"Juniper","first_seen":"2026-12-04","id":"paycom:4ED24484F39145874485C844F16A7BB0:229925","location":"Davie, FL 33314","title":"Client Relations Manager - Maintenance (51178)"}
+{"company":"Juniper","first_seen":"2026-12-04","id":"paycom:4ED24484F39145874485C844F16A7BB0:229975","location":"San Antonio, FL 33576","title":"Crew Member - Install (51181)"}
+{"company":"Juniper","first_seen":"2026-12-04","id":"paycom:4ED24484F39145874485C844F16A7BB0:230000","location":"San Antonio, FL 33576","title":"Driver Crew Member - Install (51182)"}
+{"company":"Juniper","first_seen":"2026-12-04","id":"paycom:4ED24484F39145874485C844F16A7BB0:230039","location":"Saint Cloud, FL 34772","title":"Driver Boat Operator - Aquatics (51185)"}
+{"company":"Juniper","first_seen":"2026-12-04","id":"paycom:4ED24484F39145874485C844F16A7BB0:230044","location":"Winter Garden, FL 34787","title":"Client Relations Manager - Install (51187)"}

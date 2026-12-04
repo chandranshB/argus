@@ -7,7 +7,7 @@
 {"closed_at":"2026-11-25","company":"Mercy Community Healthcare","first_seen":"2026-10-01","id":"paycom:F89EEB90E13CD79A37642E52DF0594E7:65799","location":"United States","posted":"2025-05-12","title":"Nurse Manager"}
 {"company":"Mercy Community Healthcare","first_seen":"2026-09-02","id":"paycom:F89EEB90E13CD79A37642E52DF0594E7:65804","location":"Franklin, TN 37064-3968","title":"Psychiatrist"}
 {"company":"Mercy Community Healthcare","first_seen":"2026-10-01","id":"paycom:F89EEB90E13CD79A37642E52DF0594E7:65997","location":"Lewisburg, TN 37091","title":"Certified Nurse Midwife"}
-{"company":"Mercy Community Healthcare","first_seen":"2026-10-01","id":"paycom:F89EEB90E13CD79A37642E52DF0594E7:66338","location":"Franklin, TN 37064-3968","title":"RN/LPN"}
+{"company":"Mercy Community Healthcare","first_seen":"2026-10-01","id":"paycom:F89EEB90E13CD79A37642E52DF0594E7:66338","location":"Franklin, TN 37064-3968","title":"Primary Care LPN/RN"}
 {"company":"Mercy Community Healthcare","first_seen":"2026-10-01","id":"paycom:F89EEB90E13CD79A37642E52DF0594E7:66771","location":"Franklin, TN 37064-3968","title":"Certified Medical Assistant (Full-time & PRN)"}
 {"company":"Mercy Community Healthcare","first_seen":"2026-10-01","id":"paycom:F89EEB90E13CD79A37642E52DF0594E7:67641","location":"Franklin, TN 37064-3968","title":"School-Based Therapist - Maury County"}
 {"company":"Mercy Community Healthcare","first_seen":"2026-10-04","id":"paycom:F89EEB90E13CD79A37642E52DF0594E7:67877","location":"Lewisburg, TN 37091","title":"OB Ultrasound Technician"}
@@ -17,6 +17,7 @@
 {"company":"Mercy Community Healthcare","first_seen":"2026-11-25","id":"paycom:F89EEB90E13CD79A37642E52DF0594E7:70613","location":"Lewisburg, TN 37091","title":"Certified Medical Assistant - Lewisburg"}
 {"company":"Mercy Community Healthcare","first_seen":"2026-11-25","id":"paycom:F89EEB90E13CD79A37642E52DF0594E7:71373","location":"Lewisburg, TN 37091","title":"Family NP/PA"}
 {"company":"Mercy Community Healthcare","first_seen":"2026-12-01","id":"paycom:F89EEB90E13CD79A37642E52DF0594E7:71678","location":"Lewisburg, TN 37091","title":"Registered Dietitian"}
-{"company":"Mercy Community Healthcare","first_seen":"2026-12-03","id":"paycom:F89EEB90E13CD79A37642E52DF0594E7:71797","title":"Revenue Cycle & Patient Collections Specialist"}
-{"company":"Mercy Community Healthcare","first_seen":"2026-12-03","id":"paycom:F89EEB90E13CD79A37642E52DF0594E7:71803","location":"Franklin, TN 37064-3968; Lewisburg, TN 37091","title":"Billing Specialist"}
-{"company":"Mercy Community Healthcare","first_seen":"2026-12-03","id":"paycom:F89EEB90E13CD79A37642E52DF0594E7:71808","location":"Franklin, TN 37064-3968","title":"Psychiatric RN/LPN"}
+{"company":"Mercy Community Healthcare","first_seen":"2026-12-03","id":"paycom:F89EEB90E13CD79A37642E52DF0594E7:71797","remote":true,"title":"Revenue Cycle & Patient Collections Specialist (NOT REMOTE)"}
+{"company":"Mercy Community Healthcare","first_seen":"2026-12-03","id":"paycom:F89EEB90E13CD79A37642E52DF0594E7:71803","location":"Franklin, TN 37064-3968; Lewisburg, TN 37091","remote":true,"title":"Billing Specialist (NOT REMOTE)"}
+{"closed_at":"2026-12-04","company":"Mercy Community Healthcare","first_seen":"2026-12-03","id":"paycom:F89EEB90E13CD79A37642E52DF0594E7:71808","location":"Franklin, TN 37064-3968","title":"Psychiatric RN/LPN"}
+{"company":"Mercy Community Healthcare","first_seen":"2026-12-04","id":"paycom:F89EEB90E13CD79A37642E52DF0594E7:71945","location":"Franklin, TN 37064-3968","skills":["bilingual"],"title":"Bilingual Health Insurance Enrollment Specialist"}

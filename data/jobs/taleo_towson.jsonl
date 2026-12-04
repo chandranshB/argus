@@ -1,17 +1,18 @@
 {"closed_at":"2026-11-17","company":"Towson University","first_seen":"2026-11-17","id":"taleo:towson:176487","location":"2400010X","title":"High Voltage Electrician"}
 {"closed_at":"2026-11-17","company":"Towson University","first_seen":"2026-11-17","id":"taleo:towson:180827","location":"Main Campus","title":"Maintenance Mechanic Lead- Night Shift"}
 {"company":"Towson University","first_seen":"2026-11-25","id":"taleo:towson:186227","location":"Main Campus","skills":["cdl"],"title":"Shuttle Bus Driver Regular CDL-Full Time"}
-{"closed_at":"2026-12-02","company":"Towson University","first_seen":"2026-11-25","id":"taleo:towson:190447","location":"Main Campus","skills":["cdl"],"title":"If & When Shuttle Bus Driver, CDL"}
+{"company":"Towson University","first_seen":"2026-11-25","id":"taleo:towson:190447","location":"Main Campus","skills":["cdl"],"title":"If & When Shuttle Bus Driver, CDL"}
 {"closed_at":"2026-11-17","company":"Towson University","first_seen":"2026-11-17","id":"taleo:towson:191709","location":"Main Campus","title":"Assistant Football Coach"}
 {"company":"Towson University","first_seen":"2026-11-08","id":"taleo:towson:193048","location":"Main Campus","title":"University Police Officer III"}
 {"company":"Towson University","first_seen":"2026-11-08","id":"taleo:towson:194390","location":"Main Campus","title":"Postdoctoral Teaching Fellow"}
-{"company":"Towson University","first_seen":"2026-11-10","id":"taleo:towson:194530","location":"Main Campus","title":"Coordinator, New Student and Family Programs"}
+{"closed_at":"2026-12-04","company":"Towson University","first_seen":"2026-11-10","id":"taleo:towson:194530","location":"Main Campus","title":"Coordinator, New Student and Family Programs"}
 {"company":"Towson University","first_seen":"2026-11-10","id":"taleo:towson:194850","location":"Main Campus","title":"Steamfitter"}
 {"closed_at":"2026-11-18","company":"Towson University","first_seen":"2026-11-08","id":"taleo:towson:195210","location":"Main Campus","title":"Groundskeeper"}
 {"closed_at":"2026-12-04","company":"Towson University","first_seen":"2026-11-17","id":"taleo:towson:197899","location":"260000KD","title":"Electrician"}
-{"company":"Towson University","first_seen":"2026-11-10","id":"taleo:towson:198356","location":"Main Campus","skills":["payroll"],"title":"Senior Payroll Processing Supervisor"}
+{"closed_at":"2026-12-04","company":"Towson University","first_seen":"2026-11-10","id":"taleo:towson:198356","location":"Main Campus","skills":["payroll"],"title":"Senior Payroll Processing Supervisor"}
+{"company":"Towson University","first_seen":"2026-12-04","id":"taleo:towson:198819","location":"Main Campus","title":"Academic Program Specialist - Dean's Office"}
 {"closed_at":"2026-11-18","company":"Towson University","first_seen":"2026-11-08","id":"taleo:towson:199097","location":"Main Campus","title":"Lead Teacher"}
-{"company":"Towson University","first_seen":"2026-11-10","id":"taleo:towson:199137","location":"Main Campus","title":"Police Communications Operator"}
+{"closed_at":"2026-12-04","company":"Towson University","first_seen":"2026-11-10","id":"taleo:towson:199137","location":"Main Campus","title":"Police Communications Operator"}
 {"closed_at":"2026-11-10","company":"Towson University","first_seen":"2026-11-08","id":"taleo:towson:199339","location":"Main Campus","title":"Staff Psychologist"}
 {"company":"Towson University","first_seen":"2026-11-08","id":"taleo:towson:199559","location":"Main Campus","title":"Athletic Trainer"}
 {"closed_at":"2026-11-18","company":"Towson University","first_seen":"2026-11-17","id":"taleo:towson:199759","location":"Main Campus","title":"MT Multi Trades Chief II"}
@@ -51,7 +52,9 @@
 {"company":"Towson University","first_seen":"2026-11-20","id":"taleo:towson:200959","location":"Main Campus","title":"Program Administrator, Maryland Center for Community Schools (Contractual)"}
 {"company":"Towson University","first_seen":"2026-11-20","id":"taleo:towson:200961","location":"Main Campus","title":"Instructional Lab Manager"}
 {"company":"Towson University","first_seen":"2026-12-03","id":"taleo:towson:201020","location":"Main Campus","title":"Marketing & Communications Manager- COFAC"}
+{"company":"Towson University","first_seen":"2026-12-04","id":"taleo:towson:201039","location":"Main Campus","title":"Athletics Media Relations Assistant (Contractual)"}
 {"company":"Towson University","first_seen":"2026-12-01","id":"taleo:towson:201101","location":"Main Campus","title":"Dean of the College of Education"}
+{"company":"Towson University","first_seen":"2026-12-04","id":"taleo:towson:201120","location":"Main Campus","title":"Athletics Academic Advisor / Learning Specialist"}
 {"closed_at":"2026-11-08","company":"Towson University","first_seen":"2026-10-04","id":"taleo:towson:enterprise/ex/176487","title":"176487","url":"https://towson.taleo.net/careersection/ex/jobdetail.ftl?job=2400010X"}
 {"closed_at":"2026-11-08","company":"Towson University","first_seen":"2026-10-04","id":"taleo:towson:enterprise/ex/180827","title":"180827","url":"https://towson.taleo.net/careersection/ex/jobdetail.ftl?job=2500004Q"}
 {"closed_at":"2026-11-08","company":"Towson University","first_seen":"2026-10-04","id":"taleo:towson:enterprise/ex/186227","title":"186227","url":"https://towson.taleo.net/careersection/ex/jobdetail.ftl?job=250000EW"}

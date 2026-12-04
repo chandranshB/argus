@@ -17,30 +17,31 @@
 {"company":"QE Solar","first_seen":"2026-11-08","id":"rippling:qesolar:5b9c8ba3-1646-4f0c-b74f-47bfdc811275","location":"Bozeman, MT","team":"DG","title":"Journeyman Electrician - Bozeman, MT"}
 {"company":"QE Solar","first_seen":"2026-10-21","id":"rippling:qesolar:5fac07b2-ae33-4249-8300-c7debcc1d0c2","location":"Bozeman, MT","team":"DG","title":"Solar Field Technician - Bozeman, MT"}
 {"company":"QE Solar","first_seen":"2026-11-25","id":"rippling:qesolar:6303b357-f99e-47c4-9d32-2056f89dc05e","location":"Okeechobee, FL","team":"VEG","title":"Equipment Mechanic - FL"}
-{"company":"QE Solar","first_seen":"2026-10-26","id":"rippling:qesolar:6453b36c-16c0-4026-97be-95f17921ee24","location":"Buffalo,NY","team":"DG","title":"Solar Field Technician  - Buffalo, NY"}
+{"closed_at":"2026-12-04","company":"QE Solar","first_seen":"2026-10-26","id":"rippling:qesolar:6453b36c-16c0-4026-97be-95f17921ee24","location":"Buffalo,NY","team":"DG","title":"Solar Field Technician  - Buffalo, NY"}
 {"closed_at":"2026-11-08","company":"QE Solar","first_seen":"2026-10-29","id":"rippling:qesolar:70e689b5-4578-47b5-93de-5158e72df105","location":"Scottsdale, AZ","team":"CORP","title":"System Administrator II"}
 {"closed_at":"2026-10-24","company":"QE Solar","first_seen":"2026-10-19","id":"rippling:qesolar:7d7a457d-eb78-4f69-83fc-8269de241689","location":"Fresno, CA","team":"DG","title":"Journeyman Electrician - Fresno"}
-{"company":"QE Solar","first_seen":"2026-11-25","id":"rippling:qesolar:802efb61-920a-4918-b30e-8fbfa4ca4043","location":"Pittsburgh, PA","team":"DG","title":"Solar Field Technician - Pittsburgh, PA"}
-{"company":"QE Solar","first_seen":"2026-11-25","id":"rippling:qesolar:817d5586-0cad-454e-b846-bd76f63b7d46","location":"Arcadia, FL","team":"VEG","title":"Tractor Mower Operator"}
+{"closed_at":"2026-12-04","company":"QE Solar","first_seen":"2026-11-25","id":"rippling:qesolar:802efb61-920a-4918-b30e-8fbfa4ca4043","location":"Pittsburgh, PA","team":"DG","title":"Solar Field Technician - Pittsburgh, PA"}
+{"company":"QE Solar","first_seen":"2026-11-25","id":"rippling:qesolar:817d5586-0cad-454e-b846-bd76f63b7d46","location":"Okeechobee, FL","team":"VEG","title":"Tractor Mower Operator"}
 {"company":"QE Solar","first_seen":"2026-10-19","id":"rippling:qesolar:82b2e0e6-442c-4105-b80a-856427ab4ac9","location":"Philadelphia, PA","team":"DG","title":"Portfolio Lead"}
 {"company":"QE Solar","first_seen":"2026-11-25","id":"rippling:qesolar:8979754c-35c0-4c58-aae1-c3c899072bbb","location":"Boise, ID","team":"UTL","title":"Solar Field Technician - Boise, ID"}
 {"closed_at":"2026-11-25","company":"QE Solar","first_seen":"2026-10-19","id":"rippling:qesolar:9bfb9e4e-9187-4941-871e-dc318e5ce022","location":"Philadelphia, PA","team":"DG","title":"Portfolio Lead"}
 {"company":"QE Solar","first_seen":"2026-12-02","id":"rippling:qesolar:9c698b1c-6adb-4768-892c-2e4b8566cdf3","location":"Calipatria, CA","team":"UTL","title":"Solar Field Technician - CA"}
-{"company":"QE Solar","first_seen":"2026-11-25","id":"rippling:qesolar:a3f0ae06-ba3e-485b-9809-9df8b2893b19","location":"Tallahassee, FL","team":"VEG","title":"QA/QC Field Manager - FL"}
+{"company":"QE Solar","first_seen":"2026-11-25","id":"rippling:qesolar:a3f0ae06-ba3e-485b-9809-9df8b2893b19","location":"Okeechobee, FL","team":"VEG","title":"QA/QC Field Manager - FL"}
+{"company":"QE Solar","first_seen":"2026-12-04","id":"rippling:qesolar:a3fae8e0-6dd2-4985-892a-a24093423b6a","location":"Scottsdale, AZ","team":"DG","title":"DG Monitoring Center Manager"}
 {"company":"QE Solar","first_seen":"2026-11-25","id":"rippling:qesolar:b1d2b5c1-424d-41c5-b654-2d8c8f4684ed","location":"NJ","team":"DG","title":"Traveling Solar Field Technician - NJ"}
 {"company":"QE Solar","first_seen":"2026-11-25","id":"rippling:qesolar:b6b8400a-a743-4751-b431-ce894607bbeb","location":"Scottsdale, AZ","team":"UTL","title":"Control Center Operator - Scottsdale, AZ"}
-{"company":"QE Solar","first_seen":"2026-11-25","id":"rippling:qesolar:b6ffe286-4820-4f5c-b745-edef4cb38df3","location":"Los Angeles, CA","team":"DG","title":"Solar Field Technician - Los Angeles"}
-{"company":"QE Solar","first_seen":"2026-11-25","id":"rippling:qesolar:c3124d8a-620a-4cd1-ae9c-315d996c9b2f","location":"Glen Saint Mary, FL","team":"VEG","title":"Herbicide Applicators - FL"}
+{"closed_at":"2026-12-04","company":"QE Solar","first_seen":"2026-11-25","id":"rippling:qesolar:b6ffe286-4820-4f5c-b745-edef4cb38df3","location":"Los Angeles, CA","team":"DG","title":"Solar Field Technician - Los Angeles"}
+{"company":"QE Solar","first_seen":"2026-11-25","id":"rippling:qesolar:c3124d8a-620a-4cd1-ae9c-315d996c9b2f","location":"Vero Beach, FL","team":"VEG","title":"Herbicide Applicators - FL"}
 {"closed_at":"2026-10-21","company":"QE Solar","first_seen":"2026-10-19","id":"rippling:qesolar:c6ec5e5e-4551-43fd-a6f6-3b3f98be6185","location":"Los Angeles, CA","remote":true,"team":"DG","title":"Solar Field Engineer"}
 {"closed_at":"2026-11-25","company":"QE Solar","first_seen":"2026-11-25","id":"rippling:qesolar:cb15afc3-f57b-4a9b-8d50-bf3df3f87af5","location":"Arcadia, FL","team":"VEG","title":"QA/QC Lead Manager – FL"}
 {"company":"QE Solar","first_seen":"2026-11-25","id":"rippling:qesolar:ce568de7-6478-4170-bfbd-db2168f1a7f3","location":"Scottsdale, AZ","team":"UTL","title":"Control Center Supervisor - Scottsdale"}
 {"closed_at":"2026-12-03","company":"QE Solar","first_seen":"2026-11-08","id":"rippling:qesolar:dc188ae8-d3ab-4069-80a1-1d380ba9cdf9","location":"Austin, TX","team":"CORP","title":"Sales Analyst"}
 {"company":"QE Solar","first_seen":"2026-11-08","id":"rippling:qesolar:e11ea544-3b51-4131-b30a-7d12eef36ae3","location":"Oakland, CA","team":"DG","title":"Journeyman Electrician -Oakland, CA"}
-{"company":"QE Solar","first_seen":"2026-11-08","id":"rippling:qesolar:e3d92d52-f69b-469c-b4e8-605fee95501d","location":"CT","team":"DG","title":"O&M Field Operations Manager"}
+{"company":"QE Solar","first_seen":"2026-11-08","id":"rippling:qesolar:e3d92d52-f69b-469c-b4e8-605fee95501d","location":"New York, NY","team":"DG","title":"O&M Field Operations Manager"}
 {"closed_at":"2026-11-25","company":"QE Solar","first_seen":"2026-11-25","id":"rippling:qesolar:e4b2b425-86d1-4952-be9f-0b68ecb3f2ca","location":"Eagle Mountain, UT","team":"UTL","title":"Traveling Solar Field Technician - UT"}
 {"company":"QE Solar","first_seen":"2026-11-25","id":"rippling:qesolar:e999d541-3ee2-4371-94b7-936d1910aa4f","location":"Scottsdale, AZ","team":"UTL","title":"Control Center Supervisor - Scottsdale"}
 {"closed_at":"2026-11-08","company":"QE Solar","first_seen":"2026-10-27","id":"rippling:qesolar:f18559a7-af21-40a2-9b6e-51ff4894c2d3","location":"Scottsdale, AZ","team":"CORP","title":"Network Engineer: Control Center and Site Networks - Scottsdale, AZ"}
 {"company":"QE Solar","first_seen":"2026-12-04","id":"rippling:qesolar:f4899227-1fdb-44fe-a072-4ae4774c6938","location":"Springfield, NJ","team":"CORP","title":"Office Administrator"}
-{"company":"QE Solar","first_seen":"2026-11-08","id":"rippling:qesolar:f6c5b722-6acf-4f41-a2d4-148c1a7d9727","location":"Bakersfield, CA","team":"DG","title":"Journeyman Electrician - Bakersfield"}
+{"closed_at":"2026-12-04","company":"QE Solar","first_seen":"2026-11-08","id":"rippling:qesolar:f6c5b722-6acf-4f41-a2d4-148c1a7d9727","location":"Bakersfield, CA","team":"DG","title":"Journeyman Electrician - Bakersfield"}
 {"company":"QE Solar","first_seen":"2026-12-02","id":"rippling:qesolar:f7130805-ab25-48d1-bb90-20f4a1815792","location":"Calipatria, CA","team":"UTL","title":"Utility Scale Solar & BESS Plant Manager - CA"}
 {"closed_at":"2026-11-25","company":"QE Solar","first_seen":"2026-11-08","id":"rippling:qesolar:fb010311-8db6-4818-926f-4257908f38bc","location":"Peoria, IL","team":"DG","title":"Journeyman Electrician - Peoria, IL"}

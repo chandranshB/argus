@@ -1,5 +1,5 @@
 {"company":"BearCom","first_seen":"2026-10-01","id":"paycom:B4CAB40EE7D47F9BF358C76C2702C5BB:419888","location":"Denver CO - SEC - Lakewood, CO 80215","title":"Sales Account Manager Lakewood, CO"}
-{"company":"BearCom","first_seen":"2026-10-01","id":"paycom:B4CAB40EE7D47F9BF358C76C2702C5BB:426589","location":"Edmonton AB - Edmonton , AB T6B 3T8","title":"Account Executive Edmonton, AB"}
+{"closed_at":"2026-12-04","company":"BearCom","first_seen":"2026-10-01","id":"paycom:B4CAB40EE7D47F9BF358C76C2702C5BB:426589","location":"Edmonton AB - Edmonton , AB T6B 3T8","title":"Account Executive Edmonton, AB"}
 {"closed_at":"2026-11-09","company":"BearCom","first_seen":"2026-10-01","id":"paycom:B4CAB40EE7D47F9BF358C76C2702C5BB:430837","location":"United States","posted":"2025-06-02","title":"Stone - Project Technician - Apprentice Electrical Trainee"}
 {"closed_at":"2026-10-05","company":"BearCom","first_seen":"2026-10-01","id":"paycom:B4CAB40EE7D47F9BF358C76C2702C5BB:430970","location":"United States","posted":"2022-03-29","title":"Enterprise Field Service Manager (Construction)"}
 {"closed_at":"2026-09-09","company":"BearCom","first_seen":"2026-07-08","id":"paycom:B4CAB40EE7D47F9BF358C76C2702C5BB:431072","location":"United States","posted":"2025-06-02","remote":true,"title":"Stone - Project Foreman Ashburn/Dulles, VA"}
@@ -112,7 +112,7 @@
 {"closed_at":"2026-11-09","company":"BearCom","first_seen":"2026-10-21","id":"paycom:B4CAB40EE7D47F9BF358C76C2702C5BB:472516","location":"United States","posted":"2022-03-29","skills":["customer_service"],"title":"Customer Service Representative Wheeling, WV"}
 {"company":"BearCom","first_seen":"2026-10-21","id":"paycom:B4CAB40EE7D47F9BF358C76C2702C5BB:472539","location":"Phoenix - Tempe, AZ 85283","title":"Project Technician Phoenix, AZ"}
 {"closed_at":"2026-11-09","company":"BearCom","first_seen":"2026-10-23","id":"paycom:B4CAB40EE7D47F9BF358C76C2702C5BB:473115","location":"United States","posted":"2022-03-29","title":"Senior Field Service Technician Denver, CO (Evans)"}
-{"company":"BearCom","first_seen":"2026-10-23","id":"paycom:B4CAB40EE7D47F9BF358C76C2702C5BB:473150","location":"Work From Home - Home, TX 75041-7504","remote":true,"title":"Project Manager (Remote)"}
+{"company":"BearCom","first_seen":"2026-10-23","id":"paycom:B4CAB40EE7D47F9BF358C76C2702C5BB:473150","location":"Work From Home - Home, TX 75041-7504","title":"Physical Security Project Manager-Southbend, Indiana"}
 {"closed_at":"2026-11-09","company":"BearCom","first_seen":"2026-10-23","id":"paycom:B4CAB40EE7D47F9BF358C76C2702C5BB:473181","location":"United States","posted":"2022-03-29","title":"Stone - Project Technician II Dallas (Grand Prairie), TX"}
 {"company":"BearCom","first_seen":"2026-10-23","id":"paycom:B4CAB40EE7D47F9BF358C76C2702C5BB:473283","location":"Work From Home - Home, TX 75041-7504","title":"Senior Foreman South Bend, IN"}
 {"company":"BearCom","first_seen":"2026-10-23","id":"paycom:B4CAB40EE7D47F9BF358C76C2702C5BB:473300","location":"Dallas - SEC (DO NOT USE) - Grand Prairie, TX 75050","title":"Project Foreman Dallas (Grand Prairie), TX"}
@@ -157,12 +157,12 @@
 {"company":"BearCom","first_seen":"2026-12-01","id":"paycom:B4CAB40EE7D47F9BF358C76C2702C5BB:484975","location":"Portland OR - Portland, OR 97220","title":"Installation Technician Portland, OR"}
 {"company":"BearCom","first_seen":"2026-12-01","id":"paycom:B4CAB40EE7D47F9BF358C76C2702C5BB:484990","location":"Quincy MA - Quincy, MA 02169","title":"Senior Project Manager Boston (Quincy), MA"}
 {"company":"BearCom","first_seen":"2026-12-01","id":"paycom:B4CAB40EE7D47F9BF358C76C2702C5BB:485004","location":"New Jersey (Maywood) - Maywood, NJ 07607","title":"Rental Coordinator New Jersey (Maywood), NJ"}
-{"company":"BearCom","first_seen":"2026-12-02","id":"paycom:B4CAB40EE7D47F9BF358C76C2702C5BB:485218","location":"Chantilly - Combined - Chantilly, VA 20151","remote":true,"title":"Project Manager -  Remote"}
+{"company":"BearCom","first_seen":"2026-12-02","id":"paycom:B4CAB40EE7D47F9BF358C76C2702C5BB:485218","location":"Work From Home - Home, TX 75041-7504; Chantilly - Combined - Chantilly, VA 20151","remote":true,"title":"Project Manager -  Remote"}
 {"company":"BearCom","first_seen":"2026-12-02","id":"paycom:B4CAB40EE7D47F9BF358C76C2702C5BB:485234","location":"Anchorage AK - Anchorage, AK 99518","title":"Sales Account Manager Anchorage, AK"}
 {"company":"BearCom","first_seen":"2026-12-02","id":"paycom:B4CAB40EE7D47F9BF358C76C2702C5BB:485382","location":"Quincy MA - Quincy, MA 02169","title":"Field Service Technician Boston (Quincy), MA"}
 {"company":"BearCom","first_seen":"2026-12-03","id":"paycom:B4CAB40EE7D47F9BF358C76C2702C5BB:485411","location":"Quincy MA - Quincy, MA 02169","reposts":1,"title":"Field Service Technician II Boston (Quincy), MA"}
 {"company":"BearCom","first_seen":"2026-12-02","id":"paycom:B4CAB40EE7D47F9BF358C76C2702C5BB:485424","location":"Work From Home - Home, TX 75041-7504; Chicago IL - Elmhurst, IL 60126","remote":true,"title":"Program Technician, Global Remote"}
-{"company":"BearCom","first_seen":"2026-12-02","id":"paycom:B4CAB40EE7D47F9BF358C76C2702C5BB:485456","location":"Dallas - SEC (DO NOT USE) - Grand Prairie, TX 75050","remote":true,"title":"Project Technician - Remote"}
+{"closed_at":"2026-12-04","company":"BearCom","first_seen":"2026-12-02","id":"paycom:B4CAB40EE7D47F9BF358C76C2702C5BB:485456","location":"Dallas - SEC (DO NOT USE) - Grand Prairie, TX 75050","remote":true,"title":"Project Technician - Remote"}
 {"company":"BearCom","first_seen":"2026-12-03","id":"paycom:B4CAB40EE7D47F9BF358C76C2702C5BB:485643","location":"Plattsburgh NY - Plattsburgh, NY 12901","title":"Field Service Manager Plattsburgh, NY"}
 {"company":"BearCom","first_seen":"2026-12-03","id":"paycom:B4CAB40EE7D47F9BF358C76C2702C5BB:485733","location":"Plattsburgh NY - Plattsburgh, NY 12901","title":"Field Service Technician II Plattsburgh NY"}
 {"company":"BearCom","first_seen":"2026-12-03","id":"paycom:B4CAB40EE7D47F9BF358C76C2702C5BB:485861","location":"Greensburg PA - Greensburg, PA 15601","title":"Field Service Technician II Greensburg, PA"}
@@ -173,3 +173,7 @@
 {"company":"BearCom","first_seen":"2026-12-03","id":"paycom:B4CAB40EE7D47F9BF358C76C2702C5BB:486105","location":"Troy - Troy, NY 12180","title":"Field Service Technician II Syracuse, NY"}
 {"company":"BearCom","first_seen":"2026-12-03","id":"paycom:B4CAB40EE7D47F9BF358C76C2702C5BB:486133","location":"Chicago IL - Elmhurst, IL 60126","title":"Field Service Technician II Chicago (Elmhurst), IL"}
 {"company":"BearCom","first_seen":"2026-12-03","id":"paycom:B4CAB40EE7D47F9BF358C76C2702C5BB:486146","location":"Bearcom  Garland - Garland, TX 75041","title":"Senior Collections Analyst"}
+{"company":"BearCom","first_seen":"2026-12-04","id":"paycom:B4CAB40EE7D47F9BF358C76C2702C5BB:486511","location":"Quincy MA - Quincy, MA 02169","title":"Installation Technician Boston, MA (Quincy)"}
+{"company":"BearCom","first_seen":"2026-12-04","id":"paycom:B4CAB40EE7D47F9BF358C76C2702C5BB:486579","location":"Work From Home - Home, TX 75041-7504; Chantilly - Combined - Chantilly, VA 20151","remote":true,"title":"Project Technician - Remote"}
+{"company":"BearCom","first_seen":"2026-12-04","id":"paycom:B4CAB40EE7D47F9BF358C76C2702C5BB:486595","location":"Las Vegas NV - SEC - Las Vegas, NV 89119","title":"Project Technician, Las Vegas, NV"}
+{"company":"BearCom","first_seen":"2026-12-04","id":"paycom:B4CAB40EE7D47F9BF358C76C2702C5BB:486629","location":"Orlando - Lake Mary, FL 32746","title":"Project Technician Orlando, FL"}

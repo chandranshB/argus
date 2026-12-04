@@ -2,7 +2,7 @@
 {"closed_at":"2026-11-25","company":"MITY","employment":"full_time","first_seen":"2026-06-18","id":"paycom:9CAFE0B9E9A63840A7A5BBF7C294E6B6:352177","location":"United States","posted":"2025-05-12","team":"Manufacturing","title":"Machine Operator"}
 {"closed_at":"2026-10-16","company":"MITY","first_seen":"2026-06-20","id":"paycom:9CAFE0B9E9A63840A7A5BBF7C294E6B6:355796","location":"United States","posted":"2025-05-12","title":"Material Handler"}
 {"closed_at":"2026-11-25","company":"MITY","first_seen":"2026-06-23","id":"paycom:9CAFE0B9E9A63840A7A5BBF7C294E6B6:356855","location":"United States","posted":"2025-05-12","title":"Local Driver"}
-{"company":"MITY","first_seen":"2026-06-23","id":"paycom:9CAFE0B9E9A63840A7A5BBF7C294E6B6:356860","location":"Lindon Warehouse - Lindon, UT 84042","title":"Shipping Operator"}
+{"closed_at":"2026-12-04","company":"MITY","first_seen":"2026-06-23","id":"paycom:9CAFE0B9E9A63840A7A5BBF7C294E6B6:356860","location":"Lindon Warehouse - Lindon, UT 84042","title":"Shipping Operator"}
 {"closed_at":"2026-12-02","company":"MITY","first_seen":"2026-06-23","id":"paycom:9CAFE0B9E9A63840A7A5BBF7C294E6B6:356864","location":"Mity Lite Inc - Orem, UT 84057","title":"Production Team Member"}
 {"company":"MITY","employment":"full_time","first_seen":"2026-10-01","id":"paycom:9CAFE0B9E9A63840A7A5BBF7C294E6B6:356999","location":"Mity Lite Inc - Orem, UT 84057","title":"Stain Operator"}
 {"company":"MITY","first_seen":"2026-06-24","id":"paycom:9CAFE0B9E9A63840A7A5BBF7C294E6B6:357637","location":"Mity Lite Inc - Orem, UT 84057","title":"Sales Director"}
@@ -24,7 +24,7 @@
 {"closed_at":"2026-10-14","company":"MITY","first_seen":"2026-10-10","id":"paycom:9CAFE0B9E9A63840A7A5BBF7C294E6B6:500623","location":"United States","posted":"2025-05-12","title":"Maintenance Mechanic - Night Shift"}
 {"company":"MITY","first_seen":"2026-10-10","id":"paycom:9CAFE0B9E9A63840A7A5BBF7C294E6B6:500629","location":"Mity Lite Inc - Orem, UT 84057","pay":[100000,120000,"USD"],"title":"Master Scheduler"}
 {"company":"MITY","first_seen":"2026-10-14","id":"paycom:9CAFE0B9E9A63840A7A5BBF7C294E6B6:501183","location":"Mity Lite Inc - Orem, UT 84057","pay":[145000,155000,"USD"],"skills":["supply_chain"],"title":"Director of Supply Chain"}
-{"company":"MITY","first_seen":"2026-10-16","id":"paycom:9CAFE0B9E9A63840A7A5BBF7C294E6B6:502928","location":"Lindon Warehouse - Lindon, UT 84042","title":"Material Handler"}
+{"closed_at":"2026-12-04","company":"MITY","first_seen":"2026-10-16","id":"paycom:9CAFE0B9E9A63840A7A5BBF7C294E6B6:502928","location":"Lindon Warehouse - Lindon, UT 84042","title":"Material Handler"}
 {"closed_at":"2026-11-25","company":"MITY","first_seen":"2026-10-21","id":"paycom:9CAFE0B9E9A63840A7A5BBF7C294E6B6:503381","location":"United States","posted":"2025-05-12","title":"Supplier Quality Assurance Manager"}
 {"company":"MITY","first_seen":"2026-10-22","id":"paycom:9CAFE0B9E9A63840A7A5BBF7C294E6B6:504945","location":"Mity Lite Inc - Orem, UT 84057","title":"Upholsterer - Fabric Cutter"}
 {"company":"MITY","first_seen":"2026-10-27","id":"paycom:9CAFE0B9E9A63840A7A5BBF7C294E6B6:506816","title":"National Account Manager"}
@@ -33,3 +33,5 @@
 {"company":"MITY","first_seen":"2026-12-02","id":"paycom:9CAFE0B9E9A63840A7A5BBF7C294E6B6:535559","location":"Mity Lite Inc - Orem, UT 84057","title":"Production Team Lead"}
 {"company":"MITY","first_seen":"2026-12-02","id":"paycom:9CAFE0B9E9A63840A7A5BBF7C294E6B6:535564","location":"Mity Lite Inc - Orem, UT 84057","title":"Industrial Painter"}
 {"company":"MITY","first_seen":"2026-12-03","id":"paycom:9CAFE0B9E9A63840A7A5BBF7C294E6B6:535652","location":"Mity Lite Inc - Orem, UT 84057","title":"Maintenance Mechanic"}
+{"company":"MITY","first_seen":"2026-12-04","id":"paycom:9CAFE0B9E9A63840A7A5BBF7C294E6B6:538024","location":"Mity Lite Inc - Orem, UT 84057","title":"Shipping Operator"}
+{"company":"MITY","first_seen":"2026-12-04","id":"paycom:9CAFE0B9E9A63840A7A5BBF7C294E6B6:538033","location":"Lindon Warehouse - Lindon, UT 84042","title":"Material Handler Operator 1"}

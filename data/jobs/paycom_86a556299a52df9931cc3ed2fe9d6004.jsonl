@@ -540,7 +540,7 @@
 {"company":"Windsor","first_seen":"2026-11-25","id":"paycom:86a556299a52df9931cc3ed2fe9d6004:383966","location":"09 Orland Park - Orland Park, IL 60462","reposts":1,"title":"Assistant Manager"}
 {"company":"Windsor","first_seen":"2026-11-25","id":"paycom:86a556299a52df9931cc3ed2fe9d6004:384082","location":"09 Schaumburg - Schaumburg, IL 60173","reposts":1,"title":"Assistant Manager"}
 {"company":"Windsor","employment":"part_time","first_seen":"2026-11-25","id":"paycom:86a556299a52df9931cc3ed2fe9d6004:384964","location":"22 Jefferson - Louisville, KY 40219","reposts":1,"title":"Stylist"}
-{"company":"Windsor","first_seen":"2026-11-25","id":"paycom:86a556299a52df9931cc3ed2fe9d6004:385831","location":"07 Dallas - Dallas, TX 75240","reposts":1,"title":"Co-Manager"}
+{"closed_at":"2026-12-04","company":"Windsor","first_seen":"2026-11-25","id":"paycom:86a556299a52df9931cc3ed2fe9d6004:385831","location":"07 Dallas - Dallas, TX 75240","reposts":1,"title":"Co-Manager"}
 {"company":"Windsor","first_seen":"2026-11-25","id":"paycom:86a556299a52df9931cc3ed2fe9d6004:385835","location":"07 Dallas - Dallas, TX 75240","reposts":1,"title":"Assistant Manager"}
 {"company":"Windsor","first_seen":"2026-11-25","id":"paycom:86a556299a52df9931cc3ed2fe9d6004:385906","location":"11 West Tampa - Tampa, FL 33609","reposts":1,"title":"Assistant Manager"}
 {"company":"Windsor","employment":"part_time","first_seen":"2026-11-25","id":"paycom:86a556299a52df9931cc3ed2fe9d6004:385910","location":"11 West Tampa - Tampa, FL 33609","reposts":1,"title":"MIT"}
@@ -651,7 +651,7 @@
 {"closed_at":"2026-12-02","company":"Windsor","first_seen":"2026-11-25","id":"paycom:86a556299a52df9931cc3ed2fe9d6004:481031","location":"12 Natick - Natick, MA 01760","reposts":1,"title":"Assistant Manager"}
 {"company":"Windsor","first_seen":"2026-11-25","id":"paycom:86a556299a52df9931cc3ed2fe9d6004:482766","location":"14 Soho - New York, NY 10012","reposts":1,"title":"Co-Manager"}
 {"company":"Windsor","employment":"full_time","first_seen":"2026-11-25","id":"paycom:86a556299a52df9931cc3ed2fe9d6004:483474","location":"27 Longview - Longview, TX 75605","reposts":1,"title":"Store Manager"}
-{"company":"Windsor","first_seen":"2026-11-25","id":"paycom:86a556299a52df9931cc3ed2fe9d6004:484108","location":"13 Wolfchase - Memphis, TN 38133","reposts":1,"title":"Co-Manager"}
+{"closed_at":"2026-12-04","company":"Windsor","first_seen":"2026-11-25","id":"paycom:86a556299a52df9931cc3ed2fe9d6004:484108","location":"13 Wolfchase - Memphis, TN 38133","reposts":1,"title":"Co-Manager"}
 {"company":"Windsor","first_seen":"2026-11-25","id":"paycom:86a556299a52df9931cc3ed2fe9d6004:485845","location":"09 Mishawaka - Mishawaka, IN 46545","reposts":1,"title":"Assistant Manager"}
 {"company":"Windsor","employment":"full_time","first_seen":"2026-05-30","id":"paycom:86a556299a52df9931cc3ed2fe9d6004:487724","location":"34 Happy Valley - Happy Valley, OR 97086","title":"Co- Store Manager"}
 {"company":"Windsor","employment":"full_time","first_seen":"2026-11-25","id":"paycom:86a556299a52df9931cc3ed2fe9d6004:487728","location":"34 Happy Valley - Happy Valley, OR 97086","reposts":1,"title":"Assistant Manager"}
@@ -1006,6 +1006,7 @@
 {"company":"Windsor","employment":"full_time","first_seen":"2026-12-03","id":"paycom:86a556299a52df9931cc3ed2fe9d6004:556738","location":"999 Corporate in Santa Fe Springs - Santa Fe Springs, CA 90670","title":"Senior Merchandise Allocator"}
 {"company":"Windsor","first_seen":"2026-12-04","id":"paycom:86a556299a52df9931cc3ed2fe9d6004:556777","location":"07 Dallas - Dallas, TX 75240","reposts":17,"title":"Assistant Manager"}
 {"company":"Windsor","employment":"full_time","first_seen":"2026-12-04","id":"paycom:86a556299a52df9931cc3ed2fe9d6004:556844","location":"24 Whitehall - Whitehall, PA 18052","reposts":6,"title":"Store Manager"}
+{"company":"Windsor","employment":"part_time","first_seen":"2026-12-04","id":"paycom:86a556299a52df9931cc3ed2fe9d6004:556931","location":"22 Champaign - Champaign, IL 61820","reposts":1,"title":"MIT (Manager in Training)"}
 {"company":"Windsor","employment":"full_time","first_seen":"2026-11-25","id":"paycom:86a556299a52df9931cc3ed2fe9d6004:56509","location":"05 Vernon Hills - Vernon Hills, IL 60061","reposts":1,"title":"Assistant Manager"}
 {"company":"Windsor","employment":"full_time","first_seen":"2026-11-25","id":"paycom:86a556299a52df9931cc3ed2fe9d6004:59480","location":"05 Vernon Hills - Vernon Hills, IL 60061","reposts":1,"title":"Assistant Manager"}
 {"company":"Windsor","first_seen":"2026-11-25","id":"paycom:86a556299a52df9931cc3ed2fe9d6004:61205","location":"10 Douglasville - Douglasville, GA 30135","reposts":1,"title":"Assistant Manager"}

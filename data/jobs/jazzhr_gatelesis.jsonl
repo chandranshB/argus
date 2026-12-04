@@ -23,7 +23,7 @@
 {"company":"GA Telesis","first_seen":"2026-10-30","id":"jazzhr:gatelesis:G0DTQphSSk","title":"Pneumatic Technician, MRO"}
 {"closed_at":"2026-12-01","company":"GA Telesis","first_seen":"2026-11-19","id":"jazzhr:gatelesis:JVzBWcR2xG","title":"2nd Shift Shipping and Receiving Clerk"}
 {"closed_at":"2026-11-08","company":"GA Telesis","first_seen":"2026-10-30","id":"jazzhr:gatelesis:JkikbL1YLD","title":"Chief Quality Control Inspector"}
-{"company":"GA Telesis","first_seen":"2026-10-30","id":"jazzhr:gatelesis:JpWMJnG2I4","title":"Fuel Technician"}
+{"closed_at":"2026-12-04","company":"GA Telesis","first_seen":"2026-10-30","id":"jazzhr:gatelesis:JpWMJnG2I4","title":"Fuel Technician"}
 {"closed_at":"2026-11-18","company":"GA Telesis","first_seen":"2026-10-30","id":"jazzhr:gatelesis:KNNUy2lat7","title":"Business Analyst"}
 {"closed_at":"2026-11-24","company":"GA Telesis","first_seen":"2026-10-30","id":"jazzhr:gatelesis:KQPLNaef5o","title":"Senior Staff Accountant"}
 {"company":"GA Telesis","first_seen":"2026-10-30","id":"jazzhr:gatelesis:KWOQ8XLy4w","title":"Senior Corporate Counsel"}
@@ -40,9 +40,10 @@
 {"closed_at":"2026-11-09","company":"GA Telesis","first_seen":"2026-10-30","id":"jazzhr:gatelesis:QjlE24m7pW","title":"Receiving Inspector"}
 {"closed_at":"2026-11-10","company":"GA Telesis","first_seen":"2026-11-08","id":"jazzhr:gatelesis:RAewE2rxTh","skills":["customer_service"],"title":"Customer Service Representative"}
 {"closed_at":"2026-11-08","company":"GA Telesis","first_seen":"2026-10-30","id":"jazzhr:gatelesis:SsTj6Q9D0P","title":"Hydraulic Technician"}
+{"company":"GA Telesis","first_seen":"2026-12-04","id":"jazzhr:gatelesis:SvVEppUmIZ","title":"Landing Gear Technician - Plater"}
 {"company":"GA Telesis","first_seen":"2026-11-13","id":"jazzhr:gatelesis:TYoMSdrVKl","title":"Welder"}
 {"company":"GA Telesis","first_seen":"2026-12-04","id":"jazzhr:gatelesis:UnTdWESVS6","title":"Mechanic Helper"}
-{"company":"GA Telesis","first_seen":"2026-10-30","id":"jazzhr:gatelesis:Xhb22IDLVr","title":"Landing Gear Technician"}
+{"closed_at":"2026-12-04","company":"GA Telesis","first_seen":"2026-10-30","id":"jazzhr:gatelesis:Xhb22IDLVr","title":"Landing Gear Technician"}
 {"company":"GA Telesis","first_seen":"2026-10-30","id":"jazzhr:gatelesis:XjJzmDa79M","title":"Lead Aircraft Sheet Metal Technician"}
 {"company":"GA Telesis","first_seen":"2026-10-30","id":"jazzhr:gatelesis:XpJ5BrLRqF","title":"Senior Software Engineer"}
 {"closed_at":"2026-11-18","company":"GA Telesis","first_seen":"2026-10-30","id":"jazzhr:gatelesis:YzoqfgJIrN","title":"Quality Control Inspector- Unlicensed"}
@@ -58,6 +59,7 @@
 {"closed_at":"2026-11-08","company":"GA Telesis","first_seen":"2026-10-30","id":"jazzhr:gatelesis:dMyQhD6l61","title":"Warehouse Associate"}
 {"closed_at":"2026-11-13","company":"GA Telesis","first_seen":"2026-10-30","id":"jazzhr:gatelesis:edFR6Fqf60","skills":["accounts_payable"],"title":"Accounts Payable Administrator"}
 {"company":"GA Telesis","first_seen":"2026-10-30","id":"jazzhr:gatelesis:enw678Pak6","title":"Director of Fuel Systems"}
+{"company":"GA Telesis","first_seen":"2026-12-04","id":"jazzhr:gatelesis:gWG9bXsKaL","title":"Landing Gear Technician- Honer"}
 {"company":"GA Telesis","first_seen":"2026-10-30","id":"jazzhr:gatelesis:gvyBzPxsZR","title":"Senior Product Line Manager - Airframe"}
 {"company":"GA Telesis","first_seen":"2026-12-01","id":"jazzhr:gatelesis:hJ5BsJdtWI","reposts":1,"title":"Disassembler"}
 {"company":"GA Telesis","first_seen":"2026-10-30","id":"jazzhr:gatelesis:iJEZwmzMwv","title":"Senior Business Analyst"}
@@ -79,7 +81,7 @@
 {"company":"GA Telesis","first_seen":"2026-10-30","id":"jazzhr:gatelesis:rejqTlx8rl","skills":["customer_service"],"title":"Customer Service Representative"}
 {"company":"GA Telesis","first_seen":"2026-11-10","id":"jazzhr:gatelesis:s5ZRNZT17N","title":"Business Process Improvement Analyst"}
 {"company":"GA Telesis","employment":"internship","first_seen":"2026-10-30","id":"jazzhr:gatelesis:shQTJbExkS","title":"Summer Intern 2027 - Engineering"}
-{"company":"GA Telesis","first_seen":"2026-11-19","id":"jazzhr:gatelesis:sxLnvvHZ37","title":"Assembly Technician"}
+{"closed_at":"2026-12-04","company":"GA Telesis","first_seen":"2026-11-19","id":"jazzhr:gatelesis:sxLnvvHZ37","title":"Assembly Technician"}
 {"company":"GA Telesis","first_seen":"2026-10-30","id":"jazzhr:gatelesis:ua4wOauVis","title":"Landing Gear Technician - Polisher"}
 {"company":"GA Telesis","first_seen":"2026-11-10","id":"jazzhr:gatelesis:weLVwMDFrD","title":"Powerplant Asset Manager"}
 {"company":"GA Telesis","first_seen":"2026-11-11","id":"jazzhr:gatelesis:woyADsxg5y","title":"Receptionist, MRO"}

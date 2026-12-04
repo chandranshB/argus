@@ -89,7 +89,7 @@
 {"company":"Whatnot","employment":"full_time","first_seen":"2026-11-24","id":"yc:whatnot:110409","location":"Remote (US)","remote":true,"title":"Trust & Safety Agent"}
 {"company":"Whatnot","employment":"full_time","first_seen":"2026-11-24","id":"yc:whatnot:110410","location":"Remote (US)","remote":true,"title":"Trust & Safety Agent, 2025-27 New Grad"}
 {"company":"Whatnot","employment":"full_time","first_seen":"2026-11-24","id":"yc:whatnot:110411","location":"Phoenix, AZ / Remote (US)","remote":true,"title":"Warehouse Agent - FTC"}
-{"company":"Whatnot","employment":"full_time","first_seen":"2026-11-24","id":"yc:whatnot:110575","location":"San Francisco, CA / New York, NY / Los Angeles, CA / Seattle, WA","pay":[144000,190000,"USD"],"title":"Contracts Manager"}
+{"closed_at":"2026-12-04","company":"Whatnot","employment":"full_time","first_seen":"2026-11-24","id":"yc:whatnot:110575","location":"San Francisco, CA / New York, NY / Los Angeles, CA / Seattle, WA","pay":[144000,190000,"USD"],"title":"Contracts Manager"}
 {"company":"Whatnot","employment":"full_time","first_seen":"2026-11-24","id":"yc:whatnot:110576","location":"Remote (US)","remote":true,"title":"Trust & Risk Agent (Dutch Speaking)"}
 {"company":"Whatnot","employment":"full_time","first_seen":"2026-11-24","id":"yc:whatnot:110842","location":"New York, NY / San Francisco, CA / Los Angeles, CA / Seattle, WA","pay":[210000,300000,"USD"],"skills":["ml"],"title":"Sr/Staff Machine Learning Engineer, Applied AI"}
 {"company":"Whatnot","employment":"full_time","first_seen":"2026-11-24","id":"yc:whatnot:110843","location":"Remote (US)","remote":true,"title":"Software Engineer, Ads"}
@@ -133,3 +133,4 @@
 {"company":"Whatnot","employment":"full_time","first_seen":"2026-12-02","id":"yc:whatnot:126549","location":"New York, NY / San Francisco, CA / Los Angeles, CA / Seattle, WA","pay":[180000,200000,"USD"],"skills":["ml"],"title":"Machine Learning Engineer, Applied AI"}
 {"company":"Whatnot","employment":"full_time","first_seen":"2026-12-03","id":"yc:whatnot:127040","location":"London, UK","title":"Senior Marketing Manager"}
 {"company":"Whatnot","employment":"full_time","first_seen":"2026-12-03","id":"yc:whatnot:127041","location":"New York, NY / San Francisco, CA / Los Angeles, CA","pay":[140000,185000,"USD"],"title":"Strategic Partnerships Manager"}
+{"company":"Whatnot","employment":"contract","first_seen":"2026-12-04","id":"yc:whatnot:127908","location":"Remote (US)","pay":[128000,150000,"EUR"],"remote":true,"title":"Interim Senior Communications Manager, Germany (Fixed-Term)"}

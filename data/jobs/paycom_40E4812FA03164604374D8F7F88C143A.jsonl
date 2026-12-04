@@ -90,7 +90,7 @@
 {"closed_at":"2026-10-13","company":"Texas Pipe and Supply","first_seen":"2026-09-19","id":"paycom:40E4812FA03164604374D8F7F88C143A:224252","location":"United States","posted":"2023-08-07","title":"Helper Pipeyard"}
 {"company":"Texas Pipe and Supply","first_seen":"2026-11-25","id":"paycom:40E4812FA03164604374D8F7F88C143A:224282","location":"Tukwila, WA 98168","reposts":2,"title":"Warehouse"}
 {"company":"Texas Pipe and Supply","employment":"full_time","first_seen":"2026-09-22","id":"paycom:40E4812FA03164604374D8F7F88C143A:224427","location":"Houston, TX 77051","title":"Dispatcher"}
-{"company":"Texas Pipe and Supply","employment":"full_time","first_seen":"2026-11-25","id":"paycom:40E4812FA03164604374D8F7F88C143A:224652","location":"Houston, TX 77051","reposts":1,"title":"Order Puller - 2nd Shift"}
+{"closed_at":"2026-12-04","company":"Texas Pipe and Supply","employment":"full_time","first_seen":"2026-11-25","id":"paycom:40E4812FA03164604374D8F7F88C143A:224652","location":"Houston, TX 77051","reposts":1,"title":"Order Puller - 2nd Shift"}
 {"company":"Texas Pipe and Supply","first_seen":"2026-11-25","id":"paycom:40E4812FA03164604374D8F7F88C143A:224666","location":"Houston, TX 77051","reposts":2,"title":"Order Puller"}
 {"closed_at":"2026-10-18","company":"Texas Pipe and Supply","first_seen":"2026-09-25","id":"paycom:40E4812FA03164604374D8F7F88C143A:224698","location":"United States","posted":"2023-08-07","title":"Dispatcher"}
 {"company":"Texas Pipe and Supply","first_seen":"2026-11-25","id":"paycom:40E4812FA03164604374D8F7F88C143A:224702","location":"West Chester, OH 45014","reposts":2,"title":"Order Puller"}
@@ -214,3 +214,7 @@
 {"company":"Texas Pipe and Supply","first_seen":"2026-12-03","id":"paycom:40E4812FA03164604374D8F7F88C143A:231979","location":"Walker, LA 70785","reposts":1,"title":"Warehouse - MFG"}
 {"company":"Texas Pipe and Supply","first_seen":"2026-12-03","id":"paycom:40E4812FA03164604374D8F7F88C143A:231989","location":"West Chester, OH 45014","reposts":2,"title":"Receiving"}
 {"company":"Texas Pipe and Supply","employment":"full_time","first_seen":"2026-12-04","id":"paycom:40E4812FA03164604374D8F7F88C143A:232056","location":"Houston, TX 77051","reposts":1,"title":"Shipping Coordinator"}
+{"company":"Texas Pipe and Supply","first_seen":"2026-12-04","id":"paycom:40E4812FA03164604374D8F7F88C143A:232193","title":"Quality Control Inspector"}
+{"company":"Texas Pipe and Supply","first_seen":"2026-12-04","id":"paycom:40E4812FA03164604374D8F7F88C143A:232202","location":"Houston, TX 77051","skills":["procurement"],"title":"Category Manager - Indirects"}
+{"company":"Texas Pipe and Supply","first_seen":"2026-12-04","id":"paycom:40E4812FA03164604374D8F7F88C143A:232209","location":"Houston, TX 77051","title":"Valve Technician I"}
+{"company":"Texas Pipe and Supply","employment":"full_time","first_seen":"2026-12-04","id":"paycom:40E4812FA03164604374D8F7F88C143A:232226","location":"Houston, TX 77051","title":"Outbound Manager"}

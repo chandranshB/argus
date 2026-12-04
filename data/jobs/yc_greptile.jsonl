@@ -4,7 +4,7 @@
 {"company":"Greptile","employment":"full_time","first_seen":"2026-11-24","id":"yc:greptile:109459","location":"San Francisco","pay":[175000,250000,"USD"],"title":"PM, Core Product"}
 {"company":"Greptile","employment":"full_time","first_seen":"2026-11-24","id":"yc:greptile:109461","location":"San Francisco / New York City","pay":[140000,220000,"USD"],"title":"Field Engineering"}
 {"company":"Greptile","employment":"full_time","first_seen":"2026-11-24","id":"yc:greptile:109463","location":"San Francisco","pay":[130000,190000,"USD"],"title":"Growth Engineer"}
-{"company":"Greptile","employment":"full_time","first_seen":"2026-11-24","id":"yc:greptile:109464","location":"San Francisco / New York City","pay":[280000,400000,"USD"],"title":"Enterprise Account Executive"}
+{"company":"Greptile","employment":"full_time","first_seen":"2026-11-24","id":"yc:greptile:109464","location":"San Francisco / New York City / Remote","pay":[280000,400000,"USD"],"remote":true,"title":"Enterprise Account Executive"}
 {"company":"Greptile","employment":"full_time","first_seen":"2026-11-24","id":"yc:greptile:109465","location":"San Francisco / New York City","pay":[250000,340000,"USD"],"title":"Mid-Market Account Executive"}
 {"company":"Greptile","employment":"full_time","first_seen":"2026-11-24","id":"yc:greptile:109466","location":"San Francisco","pay":[170000,300000,"USD"],"title":"Engineering, Security"}
 {"company":"Greptile","employment":"full_time","first_seen":"2026-11-24","id":"yc:greptile:110239","location":"San Francisco","pay":[190000,240000,"USD"],"title":"Controller"}
@@ -16,3 +16,4 @@
 {"company":"Greptile","employment":"full_time","first_seen":"2026-11-24","id":"yc:greptile:123276","location":"San Francisco","pay":[175000,225000,"USD"],"title":"PM, Security"}
 {"company":"Greptile","employment":"full_time","first_seen":"2026-11-24","id":"yc:greptile:123277","location":"San Francisco","pay":[175000,225000,"USD"],"title":"PM, Enterprise"}
 {"company":"Greptile","employment":"full_time","first_seen":"2026-11-24","id":"yc:greptile:123278","location":"San Francisco","pay":[175000,225000,"USD"],"title":"PM, Growth"}
+{"company":"Greptile","employment":"full_time","first_seen":"2026-12-04","id":"yc:greptile:127897","location":"San Francisco","pay":[160000,200000,"USD"],"title":"Founding Product Marketing Manager"}

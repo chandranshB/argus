@@ -23,13 +23,13 @@
 {"company":"Nice-Pak","first_seen":"2026-10-23","id":"paycom:20AA6CA1C71C83A27BA97564F920FC4F:119861","location":"Mt Juliet, TN 37122","title":"MATERIAL HANDLER 1"}
 {"company":"Nice-Pak","first_seen":"2026-10-23","id":"paycom:20AA6CA1C71C83A27BA97564F920FC4F:119874","location":"Mt Juliet, TN 37122","skills":["data_entry"],"title":"INVENTORY CONTROL TECHNICIAN"}
 {"closed_at":"2026-12-02","company":"Nice-Pak","employment":"full_time","first_seen":"2026-11-25","id":"paycom:20AA6CA1C71C83A27BA97564F920FC4F:120370","location":"Mooresville, IN 46158","reposts":1,"title":"Machine Operator"}
-{"closed_at":"2026-12-02","company":"Nice-Pak","employment":"full_time","first_seen":"2026-11-25","id":"paycom:20AA6CA1C71C83A27BA97564F920FC4F:120383","location":"Mooresville, IN 46158","reposts":1,"title":"Machine Operator"}
+{"company":"Nice-Pak","employment":"full_time","first_seen":"2026-11-25","id":"paycom:20AA6CA1C71C83A27BA97564F920FC4F:120383","location":"Mooresville, IN 46158","reposts":1,"title":"Machine Operator"}
 {"closed_at":"2026-11-25","company":"Nice-Pak","employment":"full_time","first_seen":"2026-10-29","id":"paycom:20AA6CA1C71C83A27BA97564F920FC4F:120531","location":"United States","posted":"2025-10-11","title":"Truck Driver 2nd Shift"}
 {"company":"Nice-Pak","employment":"full_time","first_seen":"2026-11-25","id":"paycom:20AA6CA1C71C83A27BA97564F920FC4F:121210","location":"Smyrna, TN 37167","title":"MASTER PRODUCTION MECHANIC 2"}
 {"company":"Nice-Pak","employment":"full_time","first_seen":"2026-11-25","id":"paycom:20AA6CA1C71C83A27BA97564F920FC4F:121215","location":"Mooresville, IN 46158","title":"Technician Analytical Lab"}
 {"company":"Nice-Pak","employment":"full_time","first_seen":"2026-11-25","id":"paycom:20AA6CA1C71C83A27BA97564F920FC4F:121276","location":"Smyrna, TN 37167","reposts":1,"title":"COMPOUNDING 1"}
 {"company":"Nice-Pak","employment":"full_time","first_seen":"2026-11-25","id":"paycom:20AA6CA1C71C83A27BA97564F920FC4F:121342","location":"Smyrna, TN 37167","title":"SUPERVISOR MAINTENANCE"}
-{"company":"Nice-Pak","employment":"full_time","first_seen":"2026-12-01","id":"paycom:20AA6CA1C71C83A27BA97564F920FC4F:121868","location":"St Louis, MO 63114","title":"QA TECHNICIAN"}
+{"closed_at":"2026-12-04","company":"Nice-Pak","employment":"full_time","first_seen":"2026-12-01","id":"paycom:20AA6CA1C71C83A27BA97564F920FC4F:121868","location":"St Louis, MO 63114","title":"QA TECHNICIAN"}
 {"company":"Nice-Pak","first_seen":"2026-11-25","id":"paycom:20AA6CA1C71C83A27BA97564F920FC4F:121988","location":"Smyrna, TN 37167","reposts":1,"title":"COMPOUNDING 1"}
 {"company":"Nice-Pak","employment":"full_time","first_seen":"2026-11-25","id":"paycom:20AA6CA1C71C83A27BA97564F920FC4F:122005","location":"Smyrna, TN 37167","reposts":1,"title":"COMPOUNDING 1"}
 {"company":"Nice-Pak","employment":"full_time","first_seen":"2026-12-01","id":"paycom:20AA6CA1C71C83A27BA97564F920FC4F:122439","location":"Smyrna, TN 37167","reposts":1,"title":"SUPERVISOR MANUFACTURING"}
@@ -45,6 +45,7 @@
 {"company":"Nice-Pak","first_seen":"2026-12-03","id":"paycom:20AA6CA1C71C83A27BA97564F920FC4F:124672","reposts":1,"title":"SPECIALIST QUALITY"}
 {"company":"Nice-Pak","first_seen":"2026-12-03","id":"paycom:20AA6CA1C71C83A27BA97564F920FC4F:124704","location":"Smyrna, TN 37167","title":"Technician Lab"}
 {"company":"Nice-Pak","first_seen":"2026-12-04","id":"paycom:20AA6CA1C71C83A27BA97564F920FC4F:124767","location":"Mooresville, IN 46158","title":"QA TECHNICIAN 1"}
+{"company":"Nice-Pak","first_seen":"2026-12-04","id":"paycom:20AA6CA1C71C83A27BA97564F920FC4F:124945","location":"St Louis, MO 63114","title":"ATTORNEY"}
 {"closed_at":"2026-11-25","company":"Nice-Pak","first_seen":"2026-10-01","id":"paycom:20AA6CA1C71C83A27BA97564F920FC4F:36067","location":"United States","posted":"2025-05-05","title":"MARKETING MANAGER"}
 {"closed_at":"2026-11-25","company":"Nice-Pak","first_seen":"2026-10-01","id":"paycom:20AA6CA1C71C83A27BA97564F920FC4F:52873","location":"United States","posted":"2025-10-11","team":"Manufacturing","title":"UTILITY OPERATOR"}
 {"company":"Nice-Pak","employment":"full_time","first_seen":"2026-10-01","id":"paycom:20AA6CA1C71C83A27BA97564F920FC4F:60382","location":"Smyrna, TN 37167","title":"MAINTENANCE MECHANIC 1"}

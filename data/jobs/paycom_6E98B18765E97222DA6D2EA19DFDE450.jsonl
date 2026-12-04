@@ -28,7 +28,7 @@
 {"company":"American Advanced Management","employment":"part_time","first_seen":"2026-10-01","id":"paycom:6E98B18765E97222DA6D2EA19DFDE450:185083","location":"Stockton, CA 95203","title":"RN HOUSE SUPERVISOR"}
 {"company":"American Advanced Management","employment":"full_time","first_seen":"2026-10-01","id":"paycom:6E98B18765E97222DA6D2EA19DFDE450:188632","location":"Stockton, CA 95203","title":"RN STAFF 3 (CATH LAB)"}
 {"company":"American Advanced Management","first_seen":"2026-10-01","id":"paycom:6E98B18765E97222DA6D2EA19DFDE450:190395","location":"Baton Rouge, LA 70809","title":"Respiratory Therapist RRT/CRT (PRN)"}
-{"company":"American Advanced Management","employment":"full_time","first_seen":"2026-11-25","id":"paycom:6E98B18765E97222DA6D2EA19DFDE450:192295","location":"Murray, UT 84107","title":"Registered Nurse"}
+{"closed_at":"2026-12-04","company":"American Advanced Management","employment":"full_time","first_seen":"2026-11-25","id":"paycom:6E98B18765E97222DA6D2EA19DFDE450:192295","location":"Murray, UT 84107","title":"Registered Nurse"}
 {"company":"American Advanced Management","employment":"part_time","first_seen":"2026-11-25","id":"paycom:6E98B18765E97222DA6D2EA19DFDE450:194563","location":"Mesa, AZ 85203","title":"Cook"}
 {"closed_at":"2026-11-25","company":"American Advanced Management","employment":"full_time","first_seen":"2026-10-01","id":"paycom:6E98B18765E97222DA6D2EA19DFDE450:198366","location":"United States","posted":"2025-04-28","title":"Maintenance Skilled Craftsman"}
 {"company":"American Advanced Management","first_seen":"2026-10-01","id":"paycom:6E98B18765E97222DA6D2EA19DFDE450:199001","location":"Stockton, CA 95203","title":"RN STAFF 3 (ER) PD - NIGHTS"}
@@ -201,7 +201,7 @@
 {"closed_at":"2026-11-25","company":"American Advanced Management","first_seen":"2026-10-23","id":"paycom:6E98B18765E97222DA6D2EA19DFDE450:363867","location":"United States","posted":"2025-04-28","title":"Respiratory Therapst- PRN"}
 {"company":"American Advanced Management","first_seen":"2026-11-25","id":"paycom:6E98B18765E97222DA6D2EA19DFDE450:364150","location":"Mesa, AZ 85203","title":"PRACTITIONER - RESP (RRT)"}
 {"company":"American Advanced Management","employment":"full_time","first_seen":"2026-10-27","id":"paycom:6E98B18765E97222DA6D2EA19DFDE450:364922","location":"San Francisco, CA 94117-1019","title":"CASE MANAGER - LPN/LVN"}
-{"company":"American Advanced Management","first_seen":"2026-10-28","id":"paycom:6E98B18765E97222DA6D2EA19DFDE450:365551","location":"Murray, UT 84107","title":"CERTIFIED Nursing Assistant (Wound Care)"}
+{"closed_at":"2026-12-04","company":"American Advanced Management","first_seen":"2026-10-28","id":"paycom:6E98B18765E97222DA6D2EA19DFDE450:365551","location":"Murray, UT 84107","title":"CERTIFIED Nursing Assistant (Wound Care)"}
 {"company":"American Advanced Management","employment":"full_time","first_seen":"2026-10-28","id":"paycom:6E98B18765E97222DA6D2EA19DFDE450:365571","location":"Stockton, CA 95203","posted":"1 month ag","title":"PHYSICAL THERAPIST ASSISTANT (FT)"}
 {"company":"American Advanced Management","employment":"full_time","first_seen":"2026-11-25","id":"paycom:6E98B18765E97222DA6D2EA19DFDE450:365653","location":"Mesa, AZ 85203","title":"PHYSICAL THERAPIST (FT)"}
 {"company":"American Advanced Management","employment":"full_time","first_seen":"2026-10-28","id":"paycom:6E98B18765E97222DA6D2EA19DFDE450:365673","location":"Mesa, AZ 85203","title":"OCCUPATIONAL THERAPIST (FT)"}
@@ -248,6 +248,6 @@
 {"company":"American Advanced Management","employment":"full_time","first_seen":"2026-11-25","id":"paycom:6E98B18765E97222DA6D2EA19DFDE450:376983","location":"Stockton, CA 95203","title":"CARDIAC SONOGRAPHER (FT-DAYS)"}
 {"company":"American Advanced Management","employment":"full_time","first_seen":"2026-11-25","id":"paycom:6E98B18765E97222DA6D2EA19DFDE450:377006","location":"Stockton, CA 95203","title":"EXECUTIVE ASSISTANT"}
 {"company":"American Advanced Management","employment":"full_time","first_seen":"2026-11-26","id":"paycom:6E98B18765E97222DA6D2EA19DFDE450:377019","location":"Stockton, CA 95203","title":"CARDIOVASCULAR TECHNOLOGIST"}
-{"company":"American Advanced Management","first_seen":"2026-12-01","id":"paycom:6E98B18765E97222DA6D2EA19DFDE450:377481","location":"Murray, UT 84107","reposts":2,"title":"CNA"}
+{"closed_at":"2026-12-04","company":"American Advanced Management","first_seen":"2026-12-01","id":"paycom:6E98B18765E97222DA6D2EA19DFDE450:377481","location":"Murray, UT 84107","reposts":2,"title":"CNA"}
 {"company":"American Advanced Management","employment":"part_time","first_seen":"2026-12-02","id":"paycom:6E98B18765E97222DA6D2EA19DFDE450:378234","location":"Stockton, CA 95203","title":"PHARMACIST (PT)"}
 {"company":"American Advanced Management","first_seen":"2026-12-03","id":"paycom:6E98B18765E97222DA6D2EA19DFDE450:378621","location":"Stockton, CA 95203","title":"PHARMACIST (PD-DAYS)"}

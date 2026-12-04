@@ -23,7 +23,7 @@
 {"company":"PrimaryOne Health","first_seen":"2026-11-25","id":"paycom:8EDC38D6702488497FE05D50B30045B8:307265","location":"Circleville, OH 43113","reposts":1,"title":"Certified Nurse Practitioner"}
 {"company":"PrimaryOne Health","first_seen":"2026-11-25","id":"paycom:8EDC38D6702488497FE05D50B30045B8:307291","location":"Columbus, OH 43204","reposts":1,"title":"Family Practice Physician"}
 {"company":"PrimaryOne Health","first_seen":"2026-11-25","id":"paycom:8EDC38D6702488497FE05D50B30045B8:307311","location":"Circleville, OH 43113","reposts":1,"title":"Family Practice Physician"}
-{"company":"PrimaryOne Health","first_seen":"2026-10-09","id":"paycom:8EDC38D6702488497FE05D50B30045B8:313283","location":"Columbus, OH 43207","title":"Operations Manager"}
+{"closed_at":"2026-12-04","company":"PrimaryOne Health","first_seen":"2026-10-09","id":"paycom:8EDC38D6702488497FE05D50B30045B8:313283","location":"Columbus, OH 43207","title":"Operations Manager"}
 {"company":"PrimaryOne Health","first_seen":"2026-10-15","id":"paycom:8EDC38D6702488497FE05D50B30045B8:314875","location":"Columbus, OH 43219; Columbus, OH 43207","title":"Pediatric Nurse Practitioner"}
 {"company":"PrimaryOne Health","first_seen":"2026-10-23","id":"paycom:8EDC38D6702488497FE05D50B30045B8:319103","location":"Columbus, OH 43204","skills":["customer_service","patient_care"],"title":"Patient Navigation Specialist"}
 {"company":"PrimaryOne Health","first_seen":"2026-10-23","id":"paycom:8EDC38D6702488497FE05D50B30045B8:319140","location":"Columbus, OH 43232","title":"Medical Assistant"}
@@ -31,4 +31,4 @@
 {"company":"PrimaryOne Health","first_seen":"2026-11-25","id":"paycom:8EDC38D6702488497FE05D50B30045B8:327224","location":"Columbus, OH 43205","reposts":1,"title":"Clinical Care Coordinator"}
 {"company":"PrimaryOne Health","first_seen":"2026-11-25","id":"paycom:8EDC38D6702488497FE05D50B30045B8:327246","location":"Columbus, OH 43204","reposts":2,"title":"Medical Assistant"}
 {"company":"PrimaryOne Health","first_seen":"2026-11-25","id":"paycom:8EDC38D6702488497FE05D50B30045B8:330564","location":"Columbus, OH 43219; Columbus, OH 43219; Columbus, OH 43205; Columbus, OH 43204; Columbus, OH 43207; Columbus, OH 43232","reposts":2,"title":"Patient Support Specialist"}
-{"company":"PrimaryOne Health","first_seen":"2026-11-25","id":"paycom:8EDC38D6702488497FE05D50B30045B8:331289","location":"Columbus, OH 43207","skills":["customer_service","patient_care"],"title":"Clinical Lead"}
+{"company":"PrimaryOne Health","first_seen":"2026-11-25","id":"paycom:8EDC38D6702488497FE05D50B30045B8:331289","location":"Columbus, OH 43207; Columbus, OH 43219","skills":["customer_service","patient_care"],"title":"Clinical Lead"}

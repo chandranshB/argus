@@ -4,8 +4,8 @@
 {"company":"Asure","employment":"full_time","first_seen":"2026-11-08","id":"bamboohr:asuresoftware:1033","location":"Austin, Texas","team":"Operations","title":"Benefits Coordinator"}
 {"closed_at":"2026-11-19","company":"Asure","employment":"full_time","first_seen":"2026-11-08","id":"bamboohr:asuresoftware:1034","location":"Austin, Texas","team":"Sales & Marketing","title":"Retirement Sales Executive"}
 {"company":"Asure","employment":"full_time","first_seen":"2026-10-19","id":"bamboohr:asuresoftware:1035","location":"Burlington, Vermont","team":"Sales & Marketing","title":"Retirement Sales Executive"}
-{"company":"Asure","employment":"full_time","first_seen":"2026-11-08","id":"bamboohr:asuresoftware:1053","location":"Atlanta, Georgia","team":"R&D","title":"Associate Software Engineer"}
-{"company":"Asure","employment":"full_time","first_seen":"2026-11-08","id":"bamboohr:asuresoftware:1054","location":"Addison, Texas","skills":["terraform"],"team":"R&D","title":"Associate Software Engineer (.NET APIs & Terraform)"}
+{"closed_at":"2026-12-04","company":"Asure","employment":"full_time","first_seen":"2026-11-08","id":"bamboohr:asuresoftware:1053","location":"Atlanta, Georgia","team":"R&D","title":"Associate Software Engineer"}
+{"closed_at":"2026-12-04","company":"Asure","employment":"full_time","first_seen":"2026-11-08","id":"bamboohr:asuresoftware:1054","location":"Addison, Texas","skills":["terraform"],"team":"R&D","title":"Associate Software Engineer (.NET APIs & Terraform)"}
 {"company":"Asure","employment":"full_time","first_seen":"2026-11-08","id":"bamboohr:asuresoftware:1058","location":"Addison, Texas","team":"R&D","title":"Associate AI Software Engineer"}
 {"closed_at":"2026-12-04","company":"Asure","employment":"full_time","first_seen":"2026-11-08","id":"bamboohr:asuresoftware:1070","location":"Nashville, Tennessee","reposts":1,"team":"Sales & Marketing","title":"HCM Account Manager"}
 {"company":"Asure","employment":"full_time","first_seen":"2026-11-08","id":"bamboohr:asuresoftware:1082","location":"Tampa, Florida","team":"Sales & Marketing","title":"Director, Reseller Sales"}
@@ -65,6 +65,7 @@
 {"company":"Asure","employment":"full_time","first_seen":"2026-11-20","id":"bamboohr:asuresoftware:1191","location":"Santa Ana, California","skills":["payroll"],"team":"Operations","title":"Payroll Implementation Specialist I"}
 {"company":"Asure","employment":"full_time","first_seen":"2026-11-25","id":"bamboohr:asuresoftware:1192","location":"Rochester, New York","reposts":2,"team":"Sales & Marketing","title":"HCM Sales Executive"}
 {"company":"Asure","employment":"full_time","first_seen":"2026-12-03","id":"bamboohr:asuresoftware:1196","location":"Austin, Texas","team":"R&D","title":"Senior Information Security Analyst"}
+{"company":"Asure","employment":"full_time","first_seen":"2026-12-04","id":"bamboohr:asuresoftware:1197","remote":true,"team":"Sales & Marketing","title":"Benefits Producer"}
 {"company":"Asure","employment":"full_time","first_seen":"2026-10-19","id":"bamboohr:asuresoftware:774","remote":true,"team":"Sales & Marketing","title":"Director - HCM Sales"}
 {"company":"Asure","employment":"full_time","first_seen":"2026-10-19","id":"bamboohr:asuresoftware:823","location":"San Diego, California","team":"Sales & Marketing","title":"HCM Sales Executive"}
 {"company":"Asure","employment":"full_time","first_seen":"2026-11-08","id":"bamboohr:asuresoftware:909","location":"Austin, Texas","team":"R&D","title":"Software Engineer"}

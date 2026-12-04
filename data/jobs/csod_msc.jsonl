@@ -33,7 +33,7 @@
 {"closed_at":"2026-12-03","company":"Mediterranean Shipping Company","first_seen":"2026-11-25","id":"csod:msc:3753","location":"ANTWERP, BE","posted":"2026-11-04","title":"Booking Care Executive - Export"}
 {"company":"Mediterranean Shipping Company","first_seen":"2026-11-25","id":"csod:msc:3763","location":"PARANAGUA, BR","posted":"2026-09-01","title":"MECÂNICO REEFER SERVICE","url":"https://msc.csod.com/ux/ats/careersite/6/home/requisition/3763?c=msc"}
 {"company":"Mediterranean Shipping Company","first_seen":"2026-11-25","id":"csod:msc:3776","location":"Wien, AT","posted":"2026-01-26","title":"SPEDITIONSKAUFMANN/FRAU - LEHRLING"}
-{"company":"Mediterranean Shipping Company","first_seen":"2026-11-25","id":"csod:msc:3782","location":"Geneve, CH","posted":"2026-09-02","title":"Engineer - Cost & Planning","url":"https://msc.csod.com/ux/ats/careersite/5/home/requisition/3782?c=msc"}
+{"closed_at":"2026-12-04","company":"Mediterranean Shipping Company","first_seen":"2026-11-25","id":"csod:msc:3782","location":"Geneve, CH","posted":"2026-09-02","title":"Engineer - Cost & Planning","url":"https://msc.csod.com/ux/ats/careersite/5/home/requisition/3782?c=msc"}
 {"company":"Mediterranean Shipping Company","first_seen":"2026-11-25","id":"csod:msc:3803","location":"Geneve, CH","posted":"2026-09-02","title":"Equipment Engineering Manager","url":"https://msc.csod.com/ux/ats/careersite/5/home/requisition/3803?c=msc"}
 {"company":"Mediterranean Shipping Company","first_seen":"2026-11-25","id":"csod:msc:3826","location":"Navegantes, BR","posted":"2026-10-07","reposts":1,"title":"ASSISTENTE DE MANUTENÇÃO REEFER SERVICE","url":"https://msc.csod.com/ux/ats/careersite/6/home/requisition/3826?c=msc"}
 {"company":"Mediterranean Shipping Company","first_seen":"2026-11-25","id":"csod:msc:3827","location":"Warren NJ, US","posted":"2026-02-17","title":"Security Operations Specialist"}
@@ -360,7 +360,7 @@
 {"closed_at":"2026-12-01","company":"Mediterranean Shipping Company","first_seen":"2026-11-25","id":"csod:msc:4654","location":"ANTWERP, BE","posted":"2026-09-11","title":"Dangerous Goods Executive"}
 {"closed_at":"2026-12-02","company":"Mediterranean Shipping Company","first_seen":"2026-11-25","id":"csod:msc:4660","location":"Rotterdam, NL","posted":"2026-09-14","skills":["customer_service"],"title":"Export Customer Service - Back Office Employee"}
 {"company":"Mediterranean Shipping Company","first_seen":"2026-11-25","id":"csod:msc:4666","location":"Charleston, US","posted":"2026-09-15","reposts":1,"title":"Export VIP NVO Specialist"}
-{"company":"Mediterranean Shipping Company","first_seen":"2026-11-25","id":"csod:msc:4686","location":"ES","posted":"2026-09-21","title":"Chief Executive Officer","url":"https://msc.csod.com/ux/ats/careersite/5/home/requisition/4686?c=msc"}
+{"closed_at":"2026-12-04","company":"Mediterranean Shipping Company","first_seen":"2026-11-25","id":"csod:msc:4686","location":"ES","posted":"2026-09-21","title":"Chief Executive Officer","url":"https://msc.csod.com/ux/ats/careersite/5/home/requisition/4686?c=msc"}
 {"company":"Mediterranean Shipping Company","first_seen":"2026-11-25","id":"csod:msc:4702","location":"New Orleans, US","posted":"2026-11-24","title":"Logistics Coordinator - Intermodal"}
 {"company":"Mediterranean Shipping Company","first_seen":"2026-11-25","id":"csod:msc:4703","location":"Charleston, US","posted":"2026-09-22","title":"Cost Control"}
 {"company":"Mediterranean Shipping Company","first_seen":"2026-11-25","id":"csod:msc:4705","location":"Geneva, CH","posted":"2026-10-02","title":"Voyage Calculation Analyst"}
@@ -368,8 +368,8 @@
 {"company":"Mediterranean Shipping Company","first_seen":"2026-11-25","id":"csod:msc:4707","location":"Charleston, US","posted":"2026-09-24","title":"Accounting Reconciliation Accountant"}
 {"company":"Mediterranean Shipping Company","first_seen":"2026-11-25","id":"csod:msc:4710","location":"Wien, AT","posted":"2026-09-25","title":"FTL BUSINESS DEVELOPER (M/W/D)"}
 {"company":"Mediterranean Shipping Company","first_seen":"2026-11-25","id":"csod:msc:4716","location":"Geneva, CH","posted":"2026-09-28","title":"Director of Software Development & Engineering"}
-{"company":"Mediterranean Shipping Company","first_seen":"2026-11-25","id":"csod:msc:4722","location":"Rotterdam, NL","posted":"2026-09-29","title":"Intermodal Dispatcher (Rail/Barge)"}
-{"company":"Mediterranean Shipping Company","first_seen":"2026-11-25","id":"csod:msc:4723","location":"Rotterdam, NL","posted":"2026-09-29","title":"Intermodal Barge Planner"}
+{"closed_at":"2026-12-04","company":"Mediterranean Shipping Company","first_seen":"2026-11-25","id":"csod:msc:4722","location":"Rotterdam, NL","posted":"2026-09-29","title":"Intermodal Dispatcher (Rail/Barge)"}
+{"closed_at":"2026-12-04","company":"Mediterranean Shipping Company","first_seen":"2026-11-25","id":"csod:msc:4723","location":"Rotterdam, NL","posted":"2026-09-29","title":"Intermodal Barge Planner"}
 {"company":"Mediterranean Shipping Company","first_seen":"2026-11-25","id":"csod:msc:4724","location":"Charleston, US","posted":"2026-09-29","title":"Export Trade Analyst"}
 {"closed_at":"2026-12-01","company":"Mediterranean Shipping Company","first_seen":"2026-11-25","id":"csod:msc:4728","location":"Santos, BR","posted":"2026-09-30","title":"ANALISTA DE LOGISTICA","url":"https://msc.csod.com/ux/ats/careersite/6/home/requisition/4728?c=msc"}
 {"closed_at":"2026-11-29","company":"Mediterranean Shipping Company","first_seen":"2026-11-25","id":"csod:msc:4740","location":"SANTOS, BR","posted":"2026-10-02","title":"ANALISTA DE FALTAS E AVARIAS - CLAIMS (TEMPORÁRIA)"}
@@ -514,5 +514,6 @@
 {"company":"Mediterranean Shipping Company","first_seen":"2026-12-04","id":"csod:msc:5030","location":"Charleston, US","posted":"2026-12-03","title":"Digital Product Analyst"}
 {"company":"Mediterranean Shipping Company","first_seen":"2026-12-04","id":"csod:msc:5031","location":"Charleston, US","posted":"2026-12-03","title":"Import Bids Analyst"}
 {"company":"Mediterranean Shipping Company","first_seen":"2026-12-04","id":"csod:msc:5032","location":"ANTWERP, BE","posted":"2026-12-03","reposts":1,"title":"Operations Assistant (Temp)"}
+{"company":"Mediterranean Shipping Company","first_seen":"2026-12-04","id":"csod:msc:5033","location":"Curitiba, BR","posted":"2026-12-04","title":"ANALISTA COMERCIAL"}
 {"company":"Mediterranean Shipping Company","first_seen":"2026-11-25","id":"csod:msc:755","location":"Piraeus, GR","posted":"2024-02-16","title":"Global Business Support Associate"}
 {"company":"Mediterranean Shipping Company","first_seen":"2026-11-25","id":"csod:msc:888","location":"Piraeus, GR","posted":"2024-06-25","title":"Global Service Desk Agent"}

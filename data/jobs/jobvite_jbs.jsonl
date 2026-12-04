@@ -30,10 +30,10 @@
 {"closed_at":"2026-10-30","company":"JBS","first_seen":"2026-10-30","id":"jobvite:jbs:o16YAfwp","title":"Maintenance Hourly"}
 {"company":"JBS","first_seen":"2026-11-25","id":"jobvite:jbs:o17NAfwf","title":"VALUE ADDED MAINTENANCE SUPERVISOR A SHIFT"}
 {"company":"JBS","first_seen":"2026-11-08","id":"jobvite:jbs:o1G0Afw1","title":"RENDERING/WASTEWATER MAINTENANCE SUPERVISOR"}
-{"company":"JBS","first_seen":"2026-12-01","id":"jobvite:jbs:o1T9Bfwo","title":"ASSISTANT INDUSTRIAL ENGINEER"}
+{"company":"JBS","first_seen":"2026-12-01","id":"jobvite:jbs:o1T9Bfwo","title":"2ND SHIFT ASSISTANT INDUSTRIAL ENGINEER"}
 {"company":"JBS","first_seen":"2026-11-08","id":"jobvite:jbs:o1WOAfw5","title":"3RD SHIFT HUMANE HANDLING TECH"}
 {"closed_at":"2026-11-09","company":"JBS","first_seen":"2026-11-08","id":"jobvite:jbs:o1X4Afwm","title":"HARVEST SUPERVISOR"}
-{"company":"JBS","first_seen":"2026-12-02","id":"jobvite:jbs:o1XaBfwt","reposts":21,"title":"Production Hourly"}
+{"closed_at":"2026-12-04","company":"JBS","first_seen":"2026-12-02","id":"jobvite:jbs:o1XaBfwt","reposts":21,"title":"Production Hourly"}
 {"company":"JBS","first_seen":"2026-11-12","id":"jobvite:jbs:o1Z6Afwq","title":"HARVEST QA TECHNICIAN A-SHIFT"}
 {"company":"JBS","first_seen":"2026-12-02","id":"jobvite:jbs:o1ZaBfwv","reposts":21,"title":"PRODUCTION HOURLY"}
 {"company":"JBS","first_seen":"2026-11-25","id":"jobvite:jbs:o1a9BfwF","title":"Spotter or Shag Driver 3rd shift"}
@@ -93,10 +93,10 @@
 {"company":"JBS","first_seen":"2026-11-08","id":"jobvite:jbs:o4jWAfwD","title":"EMT: Prepared Foods Split Shift"}
 {"company":"JBS","first_seen":"2026-12-02","id":"jobvite:jbs:o4laBfwU","title":"Shipping Warehouse"}
 {"company":"JBS","first_seen":"2026-12-02","id":"jobvite:jbs:o4qaBfwZ","title":"Animal Caretaker III - Morrilton AR"}
-{"company":"JBS","first_seen":"2026-12-04","id":"jobvite:jbs:o54bBfwF","skills":["procurement"],"title":"PROCUREMENT ANALYST - CB1"}
+{"closed_at":"2026-12-04","company":"JBS","first_seen":"2026-12-04","id":"jobvite:jbs:o54bBfwF","skills":["procurement"],"title":"PROCUREMENT ANALYST - CB1"}
 {"company":"JBS","first_seen":"2026-11-25","id":"jobvite:jbs:o571Afwx","title":"SCALE TECHNICIAN 2ND SHIFT"}
 {"company":"JBS","first_seen":"2026-11-25","id":"jobvite:jbs:o5EMAfwP","title":"Case Ready Plant General Manager"}
-{"company":"JBS","first_seen":"2026-11-12","id":"jobvite:jbs:o5T5Afwn","title":"1st Shift PRODUCTION HOURLY"}
+{"closed_at":"2026-12-04","company":"JBS","first_seen":"2026-11-12","id":"jobvite:jbs:o5T5Afwn","title":"1st Shift PRODUCTION HOURLY"}
 {"closed_at":"2026-12-01","company":"JBS","first_seen":"2026-11-17","id":"jobvite:jbs:o5T6Afwo","reposts":1,"title":"Recogedor De Pollos Temporero"}
 {"company":"JBS","first_seen":"2026-12-02","id":"jobvite:jbs:o5WaBfww","reposts":21,"title":"Production Hourly"}
 {"company":"JBS","first_seen":"2026-11-25","id":"jobvite:jbs:o5fgzfwT","title":"Truck Shop Mechanic"}
@@ -118,7 +118,7 @@
 {"company":"JBS","first_seen":"2026-11-19","id":"jobvite:jbs:o6N7Afwk","title":"Store Team Lead"}
 {"company":"JBS","first_seen":"2026-11-25","id":"jobvite:jbs:o6RXAfwe","title":"EIG TECH"}
 {"company":"JBS","first_seen":"2026-11-08","id":"jobvite:jbs:o6SVAfwd","title":"Store Team Lead"}
-{"company":"JBS","first_seen":"2026-11-12","id":"jobvite:jbs:o6T5Afwo","title":"2nd Shift PRODUCTION HOURLY"}
+{"closed_at":"2026-12-04","company":"JBS","first_seen":"2026-11-12","id":"jobvite:jbs:o6T5Afwo","title":"2nd Shift PRODUCTION HOURLY"}
 {"closed_at":"2026-12-01","company":"JBS","first_seen":"2026-11-17","id":"jobvite:jbs:o6T6Afwp","reposts":1,"title":"CHOFER - DESPACHO (NOCTURNO)"}
 {"company":"JBS","first_seen":"2026-11-19","id":"jobvite:jbs:o6U7Afwr","title":"OPERATIONS MANAGER"}
 {"company":"JBS","first_seen":"2026-11-08","id":"jobvite:jbs:o6X4Afwr","title":"HARVEST MAINTENANCE SUPERVISOR 2nd Shift"}
@@ -191,6 +191,7 @@
 {"company":"JBS","first_seen":"2026-11-10","id":"jobvite:jbs:oAb5Afwa","title":"Feed Mill Utility"}
 {"company":"JBS","first_seen":"2026-12-02","id":"jobvite:jbs:oAbaBfwg","reposts":18,"title":"MAINTENANCE HOURLY"}
 {"closed_at":"2026-11-12","company":"JBS","first_seen":"2026-11-08","id":"jobvite:jbs:oAg4Afwe","title":"VARIETY MEATS SCALE OPERATOR A SHIFT"}
+{"company":"JBS","first_seen":"2026-12-04","id":"jobvite:jbs:oAjbBfwp","title":"Ergonomics Safety Supervisor"}
 {"company":"JBS","first_seen":"2026-11-14","id":"jobvite:jbs:oAq6Afwq","reposts":2,"title":"MAINTENANCE HOURLY"}
 {"company":"JBS","first_seen":"2026-11-08","id":"jobvite:jbs:oAv2Afwr","title":"Sanitation 3rd shift"}
 {"company":"JBS","first_seen":"2026-12-03","id":"jobvite:jbs:oAvaBfwA","reposts":4,"title":"SANITATION HOURLY 3RD SHIFT"}
@@ -224,6 +225,7 @@
 {"company":"JBS","first_seen":"2026-12-02","id":"jobvite:jbs:oCZaBfw6","reposts":2,"title":"Maintenance Hourly 2nd & 3rd"}
 {"company":"JBS","first_seen":"2026-11-08","id":"jobvite:jbs:oCb0Afw7","title":"Corporate Yield Manager"}
 {"company":"JBS","first_seen":"2026-11-25","id":"jobvite:jbs:oCe9Bfwk","title":"PRODUCTION PACKAGING SUPERINTENDENT"}
+{"company":"JBS","first_seen":"2026-12-04","id":"jobvite:jbs:oCfbBfwn","title":"RENDERING MAINTENANCE SUPERVISOR 3RD SHIFT"}
 {"closed_at":"2026-11-16","company":"JBS","first_seen":"2026-11-10","id":"jobvite:jbs:oCjNAfw2","title":"EXPENSE CONTROL AND CONTINUOUS IMPROVEMENT MANAGER"}
 {"closed_at":"2026-11-27","company":"JBS","first_seen":"2026-11-08","id":"jobvite:jbs:oCr1Afwo","title":"Accounting Manager Live Operations"}
 {"closed_at":"2026-11-10","company":"JBS","first_seen":"2026-11-08","id":"jobvite:jbs:oCs0Afwo","title":"SANITATION SAFETY SUPERVISOR - 3RD SHIFT"}
@@ -271,7 +273,7 @@
 {"company":"JBS","first_seen":"2026-11-08","id":"jobvite:jbs:oEs4Afwu","title":"Accounting Manager I"}
 {"closed_at":"2026-12-02","company":"JBS","first_seen":"2026-11-16","id":"jobvite:jbs:oEu6Afwy","title":"Hatchery - Labor"}
 {"closed_at":"2026-11-29","company":"JBS","first_seen":"2026-11-24","id":"jobvite:jbs:oEw8AfwC","title":"SHIPPING SUPERINTENDENT"}
-{"company":"JBS","first_seen":"2026-11-08","id":"jobvite:jbs:oEy1Afwx","title":"QA SUPERVISOR"}
+{"closed_at":"2026-12-04","company":"JBS","first_seen":"2026-11-08","id":"jobvite:jbs:oEy1Afwx","title":"QA SUPERVISOR"}
 {"closed_at":"2026-12-04","company":"JBS","first_seen":"2026-11-24","id":"jobvite:jbs:oEy8AfwE","reposts":1,"title":"MAINTENANCE TRAINER SUPERVISOR"}
 {"closed_at":"2026-12-01","company":"JBS","first_seen":"2026-11-19","id":"jobvite:jbs:oEz7AfwE","title":"Feed Mill Production Hourly - Lufkin Plant"}
 {"company":"JBS","first_seen":"2026-12-04","id":"jobvite:jbs:oF0bBfwb","skills":["cdl"],"title":"1ST & 2ND FEED DELIVERY DRIVER| CDL REQUIRED| Bushnell, IL"}
@@ -290,7 +292,7 @@
 {"closed_at":"2026-12-01","company":"JBS","first_seen":"2026-11-08","id":"jobvite:jbs:oFq3Afws","title":"3RD SHIFT MAINTENANCE SUPERVISOR"}
 {"company":"JBS","first_seen":"2026-11-08","id":"jobvite:jbs:oFs4Afwv","title":"Complex Environmental Manager"}
 {"closed_at":"2026-12-02","company":"JBS","first_seen":"2026-11-25","id":"jobvite:jbs:oFxRAfwn","title":"Evis Sorter - Nights"}
-{"company":"JBS","first_seen":"2026-11-08","id":"jobvite:jbs:oG14Afw5","title":"PRODUCTION HOURLY 1st SHIFT"}
+{"closed_at":"2026-12-04","company":"JBS","first_seen":"2026-11-08","id":"jobvite:jbs:oG14Afw5","title":"PRODUCTION HOURLY 1st SHIFT"}
 {"company":"JBS","first_seen":"2026-12-02","id":"jobvite:jbs:oG3aBfwe","title":"Quality Assurance Technician 3rd"}
 {"closed_at":"2026-11-21","company":"JBS","first_seen":"2026-11-20","id":"jobvite:jbs:oG48Afwc","title":"ACCOUNTING SUPERVISOR A"}
 {"closed_at":"2026-11-09","company":"JBS","first_seen":"2026-10-30","id":"jobvite:jbs:oG52Afw7","title":"Harvest Scale Operator - B Shift"}
@@ -402,7 +404,7 @@
 {"company":"JBS","first_seen":"2026-11-08","id":"jobvite:jbs:oKoyAfw0","title":"Occupational Health Specialist 3rd Shift"}
 {"closed_at":"2026-12-01","company":"JBS","first_seen":"2026-11-14","id":"jobvite:jbs:oKr6AfwB","title":"Refrigeration Hourly"}
 {"closed_at":"2026-12-02","company":"JBS","first_seen":"2026-11-24","id":"jobvite:jbs:oKt8AfwF","title":"Shipping Warehouse - Day Shift"}
-{"company":"JBS","first_seen":"2026-12-03","id":"jobvite:jbs:oKvaBfwK","title":"FINANCIAL ANALYST - CB2"}
+{"closed_at":"2026-12-04","company":"JBS","first_seen":"2026-12-03","id":"jobvite:jbs:oKvaBfwK","title":"FINANCIAL ANALYST - CB2"}
 {"closed_at":"2026-11-20","company":"JBS","first_seen":"2026-11-16","id":"jobvite:jbs:oKw6AfwG","reposts":2,"title":"Sanitation Hourly-3rd Shift"}
 {"closed_at":"2026-11-12","company":"JBS","first_seen":"2026-11-09","id":"jobvite:jbs:oKx4AfwF","title":"SANITATION"}
 {"closed_at":"2026-11-29","company":"JBS","first_seen":"2026-11-25","id":"jobvite:jbs:oKx6AfwH","reposts":21,"title":"PRODUCTION HOURLY"}
@@ -416,7 +418,7 @@
 {"company":"JBS","first_seen":"2026-12-03","id":"jobvite:jbs:oLMaBfw2","title":"Production Associate"}
 {"company":"JBS","employment":"part_time","first_seen":"2026-11-08","id":"jobvite:jbs:oLMvAfwm","title":"Part-time Chick Delivery Driver - Lufkin"}
 {"company":"JBS","first_seen":"2026-11-16","id":"jobvite:jbs:oLO6AfwZ","skills":["cdl"],"title":"Feed Haul - CDL DRIVER"}
-{"company":"JBS","first_seen":"2026-11-09","id":"jobvite:jbs:oLOeAfw7","skills":["cdl"],"title":"CDL Shipping Driver (3rd Shift)"}
+{"closed_at":"2026-12-04","company":"JBS","first_seen":"2026-11-09","id":"jobvite:jbs:oLOeAfw7","skills":["cdl"],"title":"CDL Shipping Driver (3rd Shift)"}
 {"company":"JBS","first_seen":"2026-11-08","id":"jobvite:jbs:oLR3AfwZ","title":"Production Superintendent - Dark Meat"}
 {"closed_at":"2026-12-04","company":"JBS","first_seen":"2026-11-20","id":"jobvite:jbs:oLX8Afwa","reposts":1,"title":"BOAR STUD DRIVER"}
 {"company":"JBS","first_seen":"2026-12-02","id":"jobvite:jbs:oLXaBfwd","reposts":2,"title":"Quality Control Technicians"}
@@ -429,7 +431,7 @@
 {"closed_at":"2026-12-01","company":"JBS","first_seen":"2026-11-25","id":"jobvite:jbs:oLx6AfwI","title":"SANITATION C SHIFT"}
 {"closed_at":"2026-11-16","company":"JBS","first_seen":"2026-11-08","id":"jobvite:jbs:oLxZAfwB","title":"PURCHASING ASSISTANT WAREHOUSE - AM 8 HOURS"}
 {"closed_at":"2026-11-24","company":"JBS","first_seen":"2026-11-08","id":"jobvite:jbs:oM5RAfw2","title":"Plant Scheduler"}
-{"company":"JBS","first_seen":"2026-11-25","id":"jobvite:jbs:oM83Afwh","title":"Protein Raw Receiving Attendant -RE"}
+{"closed_at":"2026-12-04","company":"JBS","first_seen":"2026-11-25","id":"jobvite:jbs:oM83Afwh","title":"Protein Raw Receiving Attendant -RE"}
 {"closed_at":"2026-11-13","company":"JBS","first_seen":"2026-11-12","id":"jobvite:jbs:oMA5AfwL","title":"SANITATION SAFETY SUPERVISOR"}
 {"company":"JBS","first_seen":"2026-11-25","id":"jobvite:jbs:oMHWAfwJ","title":"I&E SPECIALIST IV - East Plant"}
 {"company":"JBS","first_seen":"2026-11-08","id":"jobvite:jbs:oMJ2AfwR","title":"PRODUCT MANAGER 2ND SHIFT"}
@@ -487,6 +489,7 @@
 {"closed_at":"2026-12-01","company":"JBS","first_seen":"2026-11-08","id":"jobvite:jbs:oOd3Afwo","title":"Employment Manager"}
 {"company":"JBS","first_seen":"2026-11-26","id":"jobvite:jbs:oOj9BfwB","title":"QA SUPERVISOR COLD - 2ND SHIFT"}
 {"company":"JBS","first_seen":"2026-12-02","id":"jobvite:jbs:oOlaBfwE","title":"Breeder Generalist - Days"}
+{"company":"JBS","first_seen":"2026-12-04","id":"jobvite:jbs:oOlbBfwF","title":"SECURITY GUARD LEAD 1ST SHIFT (CB2)"}
 {"company":"JBS","first_seen":"2026-11-25","id":"jobvite:jbs:oOsYAfwy","title":"Rendering Maintenance Lead"}
 {"closed_at":"2026-12-01","company":"JBS","first_seen":"2026-11-16","id":"jobvite:jbs:oOu6AfwI","reposts":3,"title":"Production Hourly"}
 {"closed_at":"2026-11-16","company":"JBS","first_seen":"2026-11-08","id":"jobvite:jbs:oOx2AfwH","title":"Hatchery Production Hourly"}
@@ -508,6 +511,7 @@
 {"closed_at":"2026-11-16","company":"JBS","first_seen":"2026-11-08","id":"jobvite:jbs:oPZ0Afw8","title":"Production Supervisor - Deli Wog 3rd shift"}
 {"company":"JBS","first_seen":"2026-12-02","id":"jobvite:jbs:oPZaBfwj","reposts":21,"title":"PRODUCTION HOURLY"}
 {"company":"JBS","first_seen":"2026-11-25","id":"jobvite:jbs:oPaGAfwZ","reposts":5,"title":"Production Supervisor"}
+{"company":"JBS","first_seen":"2026-12-04","id":"jobvite:jbs:oPjbBfwE","title":"3RD SHIFT ACCOUNTING SPECIALIST-BILLING CLERK"}
 {"company":"JBS","first_seen":"2026-11-08","id":"jobvite:jbs:oPoKAfwh","title":"RN NURSE- 2ND SHIFT"}
 {"company":"JBS","first_seen":"2026-11-11","id":"jobvite:jbs:oPp5AfwD","title":"PRODUCTION SCHEDULER I"}
 {"closed_at":"2026-12-01","company":"JBS","first_seen":"2026-11-16","id":"jobvite:jbs:oPu6AfwJ","reposts":1,"title":"Quality Control Technicians"}
@@ -526,6 +530,7 @@
 {"closed_at":"2026-11-16","company":"JBS","first_seen":"2026-11-08","id":"jobvite:jbs:oQd3Afwq","title":"I&E Technician"}
 {"company":"JBS","first_seen":"2026-11-18","id":"jobvite:jbs:oQe7Afwv","title":"Production Superintendent - 1st Processing"}
 {"closed_at":"2026-11-11","company":"JBS","first_seen":"2026-11-08","id":"jobvite:jbs:oQiUAfwm","title":"SANITATION SUPERINTENDENT"}
+{"company":"JBS","first_seen":"2026-12-04","id":"jobvite:jbs:oQjbBfwF","title":"SUPERVISOR SHIPPING A SHIFT"}
 {"company":"JBS","first_seen":"2026-12-02","id":"jobvite:jbs:oQlaBfwG","title":"FSQA Technician - Nights"}
 {"company":"JBS","first_seen":"2026-11-08","id":"jobvite:jbs:oQoKAfwi","title":"RN NURSE (Shift to Be Determined)"}
 {"company":"JBS","first_seen":"2026-11-08","id":"jobvite:jbs:oQq4AfwE","title":"Production Supervisor"}
@@ -564,11 +569,12 @@
 {"closed_at":"2026-12-01","company":"JBS","first_seen":"2026-11-24","id":"jobvite:jbs:oRx8AfwQ","title":"KILL FLOOR PRODUCTION SUPERVISOR"}
 {"company":"JBS","first_seen":"2026-12-02","id":"jobvite:jbs:oS1aBfwo","title":"Pet Food / Protein Laborer"}
 {"company":"JBS","first_seen":"2026-11-20","id":"jobvite:jbs:oS48Afwo","title":"Coordinator of Operational Excellence"}
-{"company":"JBS","first_seen":"2026-12-02","id":"jobvite:jbs:oS5aBfws","reposts":2,"title":"TRANSFER LABORER- ATHENS HATCHERY"}
+{"closed_at":"2026-12-04","company":"JBS","first_seen":"2026-12-02","id":"jobvite:jbs:oS5aBfws","reposts":2,"title":"TRANSFER LABORER- ATHENS HATCHERY"}
 {"company":"JBS","first_seen":"2026-11-08","id":"jobvite:jbs:oSB1AfwO","title":"JBS SANITATION SUPERVISOR 3RD SHIFT (HARVEST)"}
 {"company":"JBS","first_seen":"2026-12-01","id":"jobvite:jbs:oSF9Bfw1","reposts":3,"title":"Retail Store Manager"}
 {"company":"JBS","first_seen":"2026-11-08","id":"jobvite:jbs:oSd1Afwq","title":"AP Clerk"}
 {"company":"JBS","first_seen":"2026-11-25","id":"jobvite:jbs:oSkMAfwi","title":"MAINTENANCE TECHNICIAN 2ND SHIFT"}
+{"company":"JBS","first_seen":"2026-12-04","id":"jobvite:jbs:oSkbBfwI","reposts":4,"title":"Quality Assurance Technician"}
 {"company":"JBS","first_seen":"2026-11-25","id":"jobvite:jbs:oSsYAfwC","title":"Rendering Maintenance Hourly"}
 {"closed_at":"2026-11-27","company":"JBS","first_seen":"2026-11-25","id":"jobvite:jbs:oSx6AfwP","reposts":21,"title":"PRODUCTION HOURLY"}
 {"company":"JBS","first_seen":"2026-11-25","id":"jobvite:jbs:oSzJAfwu","title":"FSQA MANAGER"}
@@ -606,7 +612,7 @@
 {"company":"JBS","first_seen":"2026-11-08","id":"jobvite:jbs:oUxsAfwd","title":"Retail Store Associate"}
 {"closed_at":"2026-12-01","company":"JBS","first_seen":"2026-11-08","id":"jobvite:jbs:oV24Afwl","title":"2ND SHIFT MAINTENANCE SUPERVISOR"}
 {"closed_at":"2026-12-02","company":"JBS","first_seen":"2026-11-25","id":"jobvite:jbs:oV7JAfw5","reposts":2,"title":"Utility Line - Nights"}
-{"closed_at":"2026-12-01","company":"JBS","first_seen":"2026-11-08","id":"jobvite:jbs:oVC0AfwR","title":"Retail Sales Associate"}
+{"company":"JBS","first_seen":"2026-11-08","id":"jobvite:jbs:oVC0AfwR","title":"Retail Sales Associate"}
 {"closed_at":"2026-11-12","company":"JBS","first_seen":"2026-11-11","id":"jobvite:jbs:oVC5AfwW","title":"RENDERING UTILITY"}
 {"closed_at":"2026-12-04","company":"JBS","first_seen":"2026-12-01","id":"jobvite:jbs:oVD9Bfw2","title":"SECURITY GUARD- 1ST SHIFT"}
 {"company":"JBS","first_seen":"2026-12-01","id":"jobvite:jbs:oVG9Bfw5","skills":["cdl"],"title":"CDL Driver - Live Haul Home Daily!"}
@@ -615,7 +621,7 @@
 {"closed_at":"2026-11-21","company":"JBS","first_seen":"2026-11-16","id":"jobvite:jbs:oVR6Afwc","title":"WASTEWATER OPERATOR 3RD SHIFT"}
 {"company":"JBS","first_seen":"2026-11-09","id":"jobvite:jbs:oVS4Afwb","title":"Retail Sales Associate - Coral Gables"}
 {"company":"JBS","first_seen":"2026-11-25","id":"jobvite:jbs:oVSRAfwY","title":"Maintenance Hourly 2nd & 3rd Shift"}
-{"company":"JBS","first_seen":"2026-11-08","id":"jobvite:jbs:oVY1Afwe","skills":["cdl"],"title":"Breeder Driver - CDL"}
+{"closed_at":"2026-12-04","company":"JBS","first_seen":"2026-11-08","id":"jobvite:jbs:oVY1Afwe","skills":["cdl"],"title":"Breeder Driver - CDL"}
 {"closed_at":"2026-11-18","company":"JBS","first_seen":"2026-11-08","id":"jobvite:jbs:oVfZAfwt","title":"3RD SHIFT SANITATION TEAM MEMBER $19.55/HR"}
 {"closed_at":"2026-12-01","company":"JBS","first_seen":"2026-11-13","id":"jobvite:jbs:oVg6AfwB","title":"Production Hourly - Night Shift"}
 {"company":"JBS","first_seen":"2026-12-02","id":"jobvite:jbs:oVlaBfwL","title":"Hatchery Chick Processor - Days"}
@@ -633,12 +639,14 @@
 {"company":"JBS","first_seen":"2026-11-25","id":"jobvite:jbs:oWa9BfwA","title":"VALUE ADDED MANAGER"}
 {"company":"JBS","first_seen":"2026-11-25","id":"jobvite:jbs:oWdDAfw6","title":"Maintenance Lead"}
 {"company":"JBS","first_seen":"2026-11-08","id":"jobvite:jbs:oWdUAfwn","title":"Occupational Health Manager-RN"}
+{"company":"JBS","first_seen":"2026-12-04","id":"jobvite:jbs:oWibBfwK","reposts":22,"title":"Maintenance Hourly"}
 {"company":"JBS","first_seen":"2026-11-08","id":"jobvite:jbs:oWj2AfwB","skills":["cdl"],"title":"CDL Driver - Feed Haul"}
+{"company":"JBS","first_seen":"2026-12-04","id":"jobvite:jbs:oWlbBfwN","reposts":1,"title":"3RD SHIFT MAINTENANCE SUPERVISOR"}
 {"closed_at":"2026-11-12","company":"JBS","first_seen":"2026-11-08","id":"jobvite:jbs:oWqqAfw6","title":"Occupational Health Specialist - LPN 2nd shift"}
 {"closed_at":"2026-11-14","company":"JBS","first_seen":"2026-11-08","id":"jobvite:jbs:oWv2AfwN","reposts":1,"title":"Maintenance Hourly"}
 {"company":"JBS","first_seen":"2026-11-08","id":"jobvite:jbs:oWvXAfwI","title":"Veterinarian"}
 {"closed_at":"2026-11-14","company":"JBS","first_seen":"2026-11-09","id":"jobvite:jbs:oX05Afwm","reposts":1,"title":"MAINTENANCE HOURLY"}
-{"closed_at":"2026-11-25","company":"JBS","first_seen":"2026-11-08","id":"jobvite:jbs:oX14Afwm","title":"Retail Sales Associate"}
+{"company":"JBS","first_seen":"2026-11-08","id":"jobvite:jbs:oX14Afwm","title":"Retail Sales Associate"}
 {"closed_at":"2026-12-03","company":"JBS","first_seen":"2026-12-02","id":"jobvite:jbs:oX1aBfwt","reposts":2,"title":"Sanitation Hourly - 2nd & 3rd Shift"}
 {"company":"JBS","first_seen":"2026-11-25","id":"jobvite:jbs:oX41Afwm","title":"Giblet Machine Operator"}
 {"closed_at":"2026-11-10","company":"JBS","first_seen":"2026-11-08","id":"jobvite:jbs:oX53Afwp","title":"Retail Sales Associate"}
@@ -691,6 +699,7 @@
 {"company":"JBS","first_seen":"2026-11-08","id":"jobvite:jbs:oZIYAfwZ","title":"2ND SHIFT HR COORDINATOR"}
 {"company":"JBS","first_seen":"2026-11-25","id":"jobvite:jbs:oZPMAfwU","reposts":5,"title":"Production Supervisor"}
 {"company":"JBS","first_seen":"2026-11-24","id":"jobvite:jbs:oZW9Bfwp","title":"Feed Mill Unloader"}
+{"company":"JBS","first_seen":"2026-12-04","id":"jobvite:jbs:oZdbBfwI","reposts":1,"title":"Stacker/Palletizer- Nights"}
 {"closed_at":"2026-11-20","company":"JBS","first_seen":"2026-11-08","id":"jobvite:jbs:oZf7zfwE","title":"HEAD OF CATEGORY STRATEGY, DEVELOPMENT AND ENABLEMENT"}
 {"closed_at":"2026-11-14","company":"JBS","first_seen":"2026-11-10","id":"jobvite:jbs:oZj5AfwH","title":"Hatchery Embrex Crew Sanitation 2nd Shift"}
 {"closed_at":"2026-12-04","company":"JBS","first_seen":"2026-12-03","id":"jobvite:jbs:oZkaBfwO","reposts":28,"title":"PRODUCTION HOURLY"}
@@ -705,7 +714,7 @@
 {"closed_at":"2026-11-08","company":"JBS","first_seen":"2026-10-30","id":"jobvite:jbs:oa92AfwF","title":"PRODUCTION HOURLY"}
 {"company":"JBS","first_seen":"2026-11-16","id":"jobvite:jbs:oaE6Afwe","title":"HUMAN RESOURCES GENERALIST - 2ND SHIFT"}
 {"closed_at":"2026-12-04","company":"JBS","first_seen":"2026-12-01","id":"jobvite:jbs:oaH9Bfwl","reposts":2,"title":"DRIVER MANAGER"}
-{"company":"JBS","first_seen":"2026-11-25","id":"jobvite:jbs:oaKZAfwd","title":"2ND SHIFT PRODUCTION LEAD- (BEEF) $24 PER HOUR PLUS $1 SHIFT DIFFERENTIAL"}
+{"closed_at":"2026-12-04","company":"JBS","first_seen":"2026-11-25","id":"jobvite:jbs:oaKZAfwd","title":"2ND SHIFT PRODUCTION LEAD- (BEEF) $24 PER HOUR PLUS $1 SHIFT DIFFERENTIAL"}
 {"company":"JBS","first_seen":"2026-11-25","id":"jobvite:jbs:oaPSAfwb","title":"Nightshift Maintenance Hourly"}
 {"company":"JBS","first_seen":"2026-11-25","id":"jobvite:jbs:oaQGAfw0","title":"FABRICATION PRODUCTION SUPERVISOR_A SHIFT"}
 {"company":"JBS","first_seen":"2026-12-02","id":"jobvite:jbs:oaWaBfwB","reposts":1,"title":"Electrical Maintenance Mechanic 1st Shift"}
@@ -729,6 +738,7 @@
 {"company":"JBS","first_seen":"2026-11-25","id":"jobvite:jbs:obPzAfwT","skills":["cdl"],"title":"CDL Live Haul Driver Trainee"}
 {"company":"JBS","first_seen":"2026-12-02","id":"jobvite:jbs:obVaBfwB","title":"Production Associate - Full Time Nights"}
 {"company":"JBS","first_seen":"2026-12-02","id":"jobvite:jbs:obgaBfwW","reposts":18,"title":"MAINTENANCE HOURLY"}
+{"company":"JBS","first_seen":"2026-12-04","id":"jobvite:jbs:obhbBfwY","title":"ASST SUPERINTENDENT FABRICATION - B SHIFT"}
 {"closed_at":"2026-11-24","company":"JBS","first_seen":"2026-11-13","id":"jobvite:jbs:obk6AfwV","title":"LIVESTOCK LOADING SUPERVISOR"}
 {"company":"JBS","first_seen":"2026-11-25","id":"jobvite:jbs:obmWAfwN","title":"Process Lead - Days"}
 {"company":"JBS","first_seen":"2026-11-08","id":"jobvite:jbs:obp0AfwU","title":"Retail Sales Associate - South Tampa"}
@@ -750,8 +760,10 @@
 {"company":"JBS","first_seen":"2026-12-02","id":"jobvite:jbs:ocWaBfwD","reposts":1,"title":"Garage Diesel Mechanic 2nd Shift"}
 {"company":"JBS","first_seen":"2026-12-02","id":"jobvite:jbs:ocXaBfwE","reposts":1,"title":"MAINTENANCE SUPERVISOR-2ND SHIFT"}
 {"company":"JBS","first_seen":"2026-12-04","id":"jobvite:jbs:ocabBfwS","skills":["supply_chain"],"title":"Supply Chain Operations Manager"}
+{"company":"JBS","first_seen":"2026-12-04","id":"jobvite:jbs:ocdbBfwV","reposts":1,"title":"Refrigeration Technician"}
 {"company":"JBS","first_seen":"2026-11-25","id":"jobvite:jbs:oci9BfwY","reposts":1,"title":"Production Superintendent"}
 {"company":"JBS","first_seen":"2026-11-25","id":"jobvite:jbs:ockSAfwI","title":"Bagger Operator"}
+{"company":"JBS","first_seen":"2026-12-04","id":"jobvite:jbs:oclbBfw3","title":"SECURITY GUARD 2ND SHIFT (CB2)"}
 {"company":"JBS","first_seen":"2026-11-25","id":"jobvite:jbs:ocoKAfwE","title":"MAINTENANCE SUPERVISOR 1ST SHIFT"}
 {"closed_at":"2026-12-01","company":"JBS","first_seen":"2026-11-14","id":"jobvite:jbs:ocp6Afw1","reposts":3,"title":"Production Hourly"}
 {"closed_at":"2026-12-01","company":"JBS","first_seen":"2026-11-15","id":"jobvite:jbs:oct6Afw5","title":"Production Hourly-Fresh Plant"}
@@ -762,7 +774,7 @@
 {"company":"JBS","first_seen":"2026-12-03","id":"jobvite:jbs:odAaBfwi","reposts":28,"title":"PRODUCTION HOURLY"}
 {"company":"JBS","first_seen":"2026-12-03","id":"jobvite:jbs:odCaBfwk","title":"QA TECH HOT - 2ND SHIFT"}
 {"closed_at":"2026-12-02","company":"JBS","first_seen":"2026-11-16","id":"jobvite:jbs:odE6Afwh","title":"BOILER & REFRIGERATION SUPERINTENDENT"}
-{"company":"JBS","first_seen":"2026-11-19","id":"jobvite:jbs:odH7Afwl","title":"JBS SANITATION SUPERINTENDENT"}
+{"closed_at":"2026-12-04","company":"JBS","first_seen":"2026-11-19","id":"jobvite:jbs:odH7Afwl","title":"JBS SANITATION SUPERINTENDENT"}
 {"closed_at":"2026-11-16","company":"JBS","first_seen":"2026-11-08","id":"jobvite:jbs:odI3Afwi","title":"PLANT MECHANIC - (Case Ready - Denver)"}
 {"closed_at":"2026-11-15","company":"JBS","first_seen":"2026-11-08","id":"jobvite:jbs:odJ3Afwj","title":"Occupational Nurse - LPN 2nd Shift"}
 {"closed_at":"2026-12-01","company":"JBS","first_seen":"2026-11-08","id":"jobvite:jbs:odNCAfwW","skills":["cdl"],"title":"CDL Shipping Driver"}
@@ -778,7 +790,7 @@
 {"closed_at":"2026-11-10","company":"JBS","first_seen":"2026-11-08","id":"jobvite:jbs:odx2Afw6","reposts":1,"title":"MAINTENANCE HOURLY"}
 {"company":"JBS","first_seen":"2026-11-16","id":"jobvite:jbs:odx6Afwa","title":"Retail Sales Associate - Boca Raton"}
 {"company":"JBS","first_seen":"2026-11-12","id":"jobvite:jbs:oe3WAfwx","title":"FIELD MANAGER I- NorthWest Iowa"}
-{"closed_at":"2026-12-03","company":"JBS","first_seen":"2026-12-01","id":"jobvite:jbs:oeA9Bfwi","reposts":3,"title":"SANITATION HOURLY"}
+{"company":"JBS","first_seen":"2026-12-01","id":"jobvite:jbs:oeA9Bfwi","reposts":3,"title":"SANITATION HOURLY"}
 {"company":"JBS","first_seen":"2026-11-25","id":"jobvite:jbs:oePXAfwk","title":"Hatchery Maintenance Hourly"}
 {"company":"JBS","first_seen":"2026-11-25","id":"jobvite:jbs:oeS8zfwx","title":"2nd Shift - Maintenance Electronic Technician (MET)"}
 {"company":"JBS","first_seen":"2026-11-12","id":"jobvite:jbs:oeW6AfwA","title":"Production Supervisor - DSI"}
@@ -817,23 +829,24 @@
 {"closed_at":"2026-11-24","company":"JBS","first_seen":"2026-11-12","id":"jobvite:jbs:ogR5Afww","title":"MAINTENANCE PLANNER SCHEDULER"}
 {"company":"JBS","first_seen":"2026-11-08","id":"jobvite:jbs:ogUZAfwt","title":"FSQA Director I - Prepared Foods"}
 {"company":"JBS","first_seen":"2026-11-12","id":"jobvite:jbs:ogX6AfwD","title":"PRODUCTION TECH LEAD- FARROWING"}
-{"company":"JBS","first_seen":"2026-12-02","id":"jobvite:jbs:ogXaBfwI","skills":["haccp"],"title":"HACCP Technician 2nd Shift"}
+{"closed_at":"2026-12-04","company":"JBS","first_seen":"2026-12-02","id":"jobvite:jbs:ogXaBfwI","skills":["haccp"],"title":"HACCP Technician 2nd Shift"}
 {"company":"JBS","first_seen":"2026-12-02","id":"jobvite:jbs:ogZaBfwK","reposts":21,"title":"Production Hourly"}
 {"closed_at":"2026-11-12","company":"JBS","first_seen":"2026-11-09","id":"jobvite:jbs:ogbxAfwi","title":"ZBB Specialist"}
 {"closed_at":"2026-12-01","company":"JBS","first_seen":"2026-11-25","id":"jobvite:jbs:ogd9BfwX","title":"Maintenance Commerce Hatchery"}
+{"company":"JBS","first_seen":"2026-12-04","id":"jobvite:jbs:ogobBfwa","title":"V MAG OPERATOR 1st SHIFT"}
 {"closed_at":"2026-11-28","company":"JBS","first_seen":"2026-11-08","id":"jobvite:jbs:ogpCAfwB","title":"Retail Store Associate"}
 {"company":"JBS","first_seen":"2026-11-18","id":"jobvite:jbs:ogq7Afw7","title":"RENDERING - PROTEIN OPERATOR"}
 {"closed_at":"2026-11-14","company":"JBS","first_seen":"2026-11-08","id":"jobvite:jbs:ogu2Afw6","title":"Garage Diesel Mechanic 2nd Shift"}
 {"closed_at":"2026-11-18","company":"JBS","first_seen":"2026-11-08","id":"jobvite:jbs:ogv3Afw8","title":"Production Supervisor - East Plant 2nd shift"}
 {"closed_at":"2026-11-12","company":"JBS","first_seen":"2026-11-08","id":"jobvite:jbs:ogx2Afw9","title":"SANITATION HOURLY-3RD SHIFT"}
 {"closed_at":"2026-11-27","company":"JBS","first_seen":"2026-11-24","id":"jobvite:jbs:ogx8Afwf","title":"1ST SHIFT CUT PRODUCTION SUPERVISOR"}
-{"company":"JBS","first_seen":"2026-11-25","id":"jobvite:jbs:oh01AfwC","title":"GL3 BIZERBA MACHINE OPERATOR (BEEF) 1ST SHIFT $20"}
+{"closed_at":"2026-12-04","company":"JBS","first_seen":"2026-11-25","id":"jobvite:jbs:oh01AfwC","title":"GL3 BIZERBA MACHINE OPERATOR (BEEF) 1ST SHIFT $20"}
 {"closed_at":"2026-11-08","company":"JBS","first_seen":"2026-10-30","id":"jobvite:jbs:oh12AfwE","title":"Live Hanger - Production"}
 {"company":"JBS","first_seen":"2026-11-08","id":"jobvite:jbs:oh4wAfwb","title":"Senior Brand Manager"}
 {"company":"JBS","first_seen":"2026-12-04","id":"jobvite:jbs:oh6bBfwT","title":"2ND SHIFT GL3 PACIFIC MACHINE OPERATOR (BEEF) $20 PER HOUR PLUS $1 SHIFT DIFFERENTIAL"}
 {"closed_at":"2026-12-02","company":"JBS","first_seen":"2026-11-08","id":"jobvite:jbs:ohJ3Afwn","title":"Production Generalist - Food Service Days"}
 {"company":"JBS","first_seen":"2026-11-09","id":"jobvite:jbs:ohP4Afwu","title":"Third Processing Manager - Day Shift"}
-{"company":"JBS","first_seen":"2026-11-08","id":"jobvite:jbs:ohQ9AfwA","title":"Refrigeration Engineer"}
+{"closed_at":"2026-12-04","company":"JBS","first_seen":"2026-11-08","id":"jobvite:jbs:ohQ9AfwA","title":"Refrigeration Engineer"}
 {"closed_at":"2026-11-18","company":"JBS","first_seen":"2026-11-08","id":"jobvite:jbs:ohR3Afwv","title":"2ND SHIFT MAINTENANCE SUPERINTENDENT"}
 {"company":"JBS","first_seen":"2026-11-08","id":"jobvite:jbs:ohTYAfws","title":"MAINTENANCE SUPERVISOR COLD - 3RD SHIFT"}
 {"closed_at":"2026-11-13","company":"JBS","first_seen":"2026-11-08","id":"jobvite:jbs:ohVNAfwj","title":"TECHNICAL TRAINING MANAGER"}
@@ -865,6 +878,7 @@
 {"closed_at":"2026-11-16","company":"JBS","first_seen":"2026-11-12","id":"jobvite:jbs:oiY6AfwG","title":"HARVEST QA TECHNICIAN"}
 {"company":"JBS","first_seen":"2026-11-20","id":"jobvite:jbs:oiY8AfwI","title":"Sales Account Representative - Hickman's"}
 {"closed_at":"2026-11-16","company":"JBS","first_seen":"2026-11-08","id":"jobvite:jbs:oiaVAfwH","title":"PURCHASING ASSISTANT WAREHOUSE - 12 HR ROTATING SHIFT 6AM - 6PM"}
+{"company":"JBS","first_seen":"2026-12-04","id":"jobvite:jbs:oidbBfw1","reposts":9,"title":"Sanitation"}
 {"closed_at":"2026-12-02","company":"JBS","first_seen":"2026-11-23","id":"jobvite:jbs:oim8Afw6","title":"Refrigeration Technician-2nd Shift"}
 {"company":"JBS","first_seen":"2026-11-08","id":"jobvite:jbs:oinCwfwx","title":"Retail Store Associate"}
 {"company":"JBS","first_seen":"2026-11-08","id":"jobvite:jbs:oio4Afw4","title":"Senior Project Manager"}
@@ -880,7 +894,7 @@
 {"company":"JBS","first_seen":"2026-11-19","id":"jobvite:jbs:ojA7Afwk","title":"Employment Counsel"}
 {"closed_at":"2026-12-02","company":"JBS","first_seen":"2026-11-16","id":"jobvite:jbs:ojC6Afwl","reposts":4,"title":"Production Hourly"}
 {"company":"JBS","first_seen":"2026-11-25","id":"jobvite:jbs:ojCNAfw2","title":"MAINTENANCE SAFETY AUDITOR"}
-{"company":"JBS","first_seen":"2026-11-11","id":"jobvite:jbs:ojD5Afwl","title":"EXPORT SUPERINTENDENT"}
+{"closed_at":"2026-12-04","company":"JBS","first_seen":"2026-11-11","id":"jobvite:jbs:ojD5Afwl","title":"EXPORT SUPERINTENDENT"}
 {"company":"JBS","first_seen":"2026-11-25","id":"jobvite:jbs:ojDOAfw4","title":"Shipping Manager"}
 {"closed_at":"2026-12-02","company":"JBS","first_seen":"2026-11-16","id":"jobvite:jbs:ojE6Afwn","title":"Line Operator Retail - Nights"}
 {"closed_at":"2026-11-13","company":"JBS","first_seen":"2026-11-08","id":"jobvite:jbs:ojK2Afwp","title":"Maintenance Superintendent I"}
@@ -906,7 +920,9 @@
 {"company":"JBS","first_seen":"2026-12-02","id":"jobvite:jbs:okZaBfwO","reposts":1,"title":"Sanitation-Laborer"}
 {"closed_at":"2026-11-18","company":"JBS","first_seen":"2026-11-08","id":"jobvite:jbs:okc4AfwU","title":"3RD SHIFT SANITATION SUPERVISOR"}
 {"closed_at":"2026-11-28","company":"JBS","first_seen":"2026-11-13","id":"jobvite:jbs:okc6AfwW","title":"Retail Sales Associate - Frisco"}
+{"company":"JBS","first_seen":"2026-12-04","id":"jobvite:jbs:oklbBfwb","title":"SECURITY GUARD 3RD SHIFT (CB2)"}
 {"company":"JBS","first_seen":"2026-12-02","id":"jobvite:jbs:oknaBfwc","title":"Shipping Lead"}
+{"company":"JBS","first_seen":"2026-12-04","id":"jobvite:jbs:okqbBfwg","title":"Complex Environmental Manager"}
 {"closed_at":"2026-12-01","company":"JBS","first_seen":"2026-11-25","id":"jobvite:jbs:okw6Afwg","title":"Night Shift Production Hourly"}
 {"closed_at":"2026-12-01","company":"JBS","first_seen":"2026-11-25","id":"jobvite:jbs:okx6Afwh","reposts":21,"title":"PRODUCTION HOURLY"}
 {"company":"JBS","first_seen":"2026-12-03","id":"jobvite:jbs:okzaBfwo","title":"Maintenance Hourly - Night Shift"}
@@ -1046,12 +1062,12 @@
 {"company":"JBS","first_seen":"2026-11-08","id":"jobvite:jbs:osVSAfwz","title":"HUMAN RESOURCES MANAGER (CB2)"}
 {"company":"JBS","first_seen":"2026-12-02","id":"jobvite:jbs:osYaBfwV","reposts":21,"title":"Production Hourly"}
 {"company":"JBS","first_seen":"2026-12-02","id":"jobvite:jbs:osZaBfwW","reposts":1,"title":"Night Shift Production Hourly"}
-{"company":"JBS","first_seen":"2026-11-08","id":"jobvite:jbs:osh3Afw6","title":"Security Guard"}
+{"closed_at":"2026-12-04","company":"JBS","first_seen":"2026-11-08","id":"jobvite:jbs:osh3Afw6","title":"Security Guard"}
 {"closed_at":"2026-12-04","company":"JBS","first_seen":"2026-12-02","id":"jobvite:jbs:osiaBfwf","reposts":2,"title":"Sanitation Worker 2nd Shift"}
 {"company":"JBS","first_seen":"2026-12-02","id":"jobvite:jbs:osqaBfwn","title":"Production Hourly - First Shift"}
 {"company":"JBS","first_seen":"2026-11-27","id":"jobvite:jbs:oss9Bfwo","title":"BILLING REPRESENTATIVE"}
 {"company":"JBS","first_seen":"2026-11-08","id":"jobvite:jbs:ost4Afwj","title":"Security Guard"}
-{"company":"JBS","first_seen":"2026-12-03","id":"jobvite:jbs:osxaBfwu","title":"PRODUCTION HOURLY 1st SHIFT (CB2)"}
+{"closed_at":"2026-12-04","company":"JBS","first_seen":"2026-12-03","id":"jobvite:jbs:osxaBfwu","title":"PRODUCTION HOURLY 1st SHIFT (CB2)"}
 {"closed_at":"2026-12-01","company":"JBS","first_seen":"2026-11-16","id":"jobvite:jbs:osy6Afwq","reposts":1,"title":"SANITATION"}
 {"company":"JBS","first_seen":"2026-12-02","id":"jobvite:jbs:ot4aBfw2","reposts":1,"title":"$20- 2ND SHIFT PRODUCTION"}
 {"closed_at":"2026-12-01","company":"JBS","first_seen":"2026-11-24","id":"jobvite:jbs:otD8Afwy","title":"Yard Jockey - Night Shift"}
@@ -1065,7 +1081,7 @@
 {"company":"JBS","first_seen":"2026-12-02","id":"jobvite:jbs:oteaBfwc","reposts":2,"title":"Recogedor De Pollos Temporero"}
 {"company":"JBS","first_seen":"2026-11-21","id":"jobvite:jbs:oth8Afwc","title":"TRUCK SHOP SUPERVISOR"}
 {"company":"JBS","first_seen":"2026-11-25","id":"jobvite:jbs:othyAfwC","title":"FABRICATION ASST SUPERINTENDENT - A SHIFT"}
-{"company":"JBS","first_seen":"2026-12-02","id":"jobvite:jbs:otiaBfwg","title":"Maintenance Technician 2nd and 3rd Shift"}
+{"closed_at":"2026-12-04","company":"JBS","first_seen":"2026-12-02","id":"jobvite:jbs:otiaBfwg","title":"Maintenance Technician 2nd and 3rd Shift"}
 {"company":"JBS","first_seen":"2026-12-02","id":"jobvite:jbs:otlaBfwj","title":"Production Generalist"}
 {"company":"JBS","first_seen":"2026-11-08","id":"jobvite:jbs:otnVAfw5","title":"Sustainability Manager"}
 {"company":"JBS","first_seen":"2026-11-25","id":"jobvite:jbs:otnezfwn","title":"IE Specialist II"}
@@ -1079,13 +1095,13 @@
 {"company":"JBS","first_seen":"2026-11-25","id":"jobvite:jbs:ouA0Afwo","reposts":2,"title":"Electrician Hourly"}
 {"closed_at":"2026-11-13","company":"JBS","first_seen":"2026-11-09","id":"jobvite:jbs:ouA4Afws","title":"Sanitation Laborer - 2nd shift"}
 {"closed_at":"2026-11-25","company":"JBS","first_seen":"2026-11-11","id":"jobvite:jbs:ouB5Afwu","title":"Spotter or Shag Driver 3rd shift"}
-{"company":"JBS","first_seen":"2026-11-08","id":"jobvite:jbs:ouD1Afws","title":"FAB QA TECHNICIAN A-SHIFT"}
+{"closed_at":"2026-12-04","company":"JBS","first_seen":"2026-11-08","id":"jobvite:jbs:ouD1Afws","title":"FAB QA TECHNICIAN A-SHIFT"}
 {"closed_at":"2026-11-09","company":"JBS","first_seen":"2026-11-08","id":"jobvite:jbs:ouH1Afww","title":"Shipping Shuttle Driver"}
 {"company":"JBS","first_seen":"2026-11-24","id":"jobvite:jbs:ouH8AfwD","title":"TRUCK MAINTENANCE MECHANIC"}
 {"closed_at":"2026-11-19","company":"JBS","first_seen":"2026-11-16","id":"jobvite:jbs:ouI6AfwC","title":"Warehouse Supervisor - Distibution Center"}
 {"closed_at":"2026-11-13","company":"JBS","first_seen":"2026-11-08","id":"jobvite:jbs:ouM2AfwC","title":"Recogedor De Pollos Temporero"}
 {"company":"JBS","first_seen":"2026-11-25","id":"jobvite:jbs:ouN4zfwE","title":"QA TECHNICIAN- B SHIFT"}
-{"company":"JBS","first_seen":"2026-11-08","id":"jobvite:jbs:ouO0AfwC","title":"MAINTENANCE ELECTRICAL TECHNICIAN-1ST SHIFT"}
+{"closed_at":"2026-12-04","company":"JBS","first_seen":"2026-11-08","id":"jobvite:jbs:ouO0AfwC","title":"MAINTENANCE ELECTRICAL TECHNICIAN-1ST SHIFT"}
 {"closed_at":"2026-12-02","company":"JBS","first_seen":"2026-11-17","id":"jobvite:jbs:ouX7AfwS","reposts":10,"title":"Maintenance Hourly"}
 {"company":"JBS","first_seen":"2026-12-02","id":"jobvite:jbs:ouZaBfwY","reposts":21,"title":"Production Hourly"}
 {"company":"JBS","first_seen":"2026-12-02","id":"jobvite:jbs:ouaaBfw9","reposts":21,"title":"Production Hourly"}
@@ -1130,6 +1146,7 @@
 {"closed_at":"2026-12-03","company":"JBS","first_seen":"2026-11-17","id":"jobvite:jbs:ow67Afw3","title":"Orientation Trainer 3rd shift"}
 {"company":"JBS","first_seen":"2026-12-01","id":"jobvite:jbs:owA9BfwA","reposts":1,"title":"SANITATION CLEAN UP 3RD SHIFT"}
 {"closed_at":"2026-12-02","company":"JBS","first_seen":"2026-11-25","id":"jobvite:jbs:owB6Afwx","title":"Whole Bird Prod Shift 3"}
+{"company":"JBS","first_seen":"2026-12-04","id":"jobvite:jbs:owJJAfwi","title":"Dayshift Live Haul Cage Repairer"}
 {"company":"JBS","first_seen":"2026-11-08","id":"jobvite:jbs:owUVAfwF","skills":["sap"],"title":"SAP Pricing Manager"}
 {"company":"JBS","first_seen":"2026-11-24","id":"jobvite:jbs:owV9BfwV","title":"Production Superintendent - Night Shift"}
 {"closed_at":"2026-11-16","company":"JBS","first_seen":"2026-11-08","id":"jobvite:jbs:owW0AfwM","title":"Sanitation Hourly"}
@@ -1154,6 +1171,7 @@
 {"company":"JBS","first_seen":"2026-11-08","id":"jobvite:jbs:oxoKAfwZ","title":"EMT 3RD SHIFT (EMERGENCY MEDICAL TECHNICIAN)"}
 {"company":"JBS","first_seen":"2026-11-08","id":"jobvite:jbs:oxoYAfwd","title":"Corporate Captain Pilot - Challenger 3500"}
 {"company":"JBS","first_seen":"2026-11-25","id":"jobvite:jbs:oxpEAfwU","title":"Process Lead - Live Receiving Nights"}
+{"company":"JBS","first_seen":"2026-12-04","id":"jobvite:jbs:oxqbBfwt","title":"Corporate Cafe Grill Cook"}
 {"closed_at":"2026-11-10","company":"JBS","first_seen":"2026-11-08","id":"jobvite:jbs:oxv2Afwo","title":"Quality Control Technicians"}
 {"company":"JBS","first_seen":"2026-11-25","id":"jobvite:jbs:oxyJAfw8","title":"FABRICATION PRODUCTION SUPERVISOR B SHIFT"}
 {"company":"JBS","first_seen":"2026-11-08","id":"jobvite:jbs:oy0bAfw3","title":"Retail Store Associate"}
@@ -1174,13 +1192,13 @@
 {"company":"JBS","first_seen":"2026-11-08","id":"jobvite:jbs:oytHAfw2","title":"CATEGORY DEVELOPMENT DIRECTOR"}
 {"closed_at":"2026-12-01","company":"JBS","first_seen":"2026-11-16","id":"jobvite:jbs:oyu6Afws","title":"Sanitation 3rd Shift"}
 {"closed_at":"2026-11-12","company":"JBS","first_seen":"2026-11-08","id":"jobvite:jbs:oyv2Afwp","title":"Sanitation Worker 2nd Shift"}
-{"company":"JBS","first_seen":"2026-11-08","id":"jobvite:jbs:oyvWAfwj","title":"Territory Transportation Manager - East Region"}
+{"closed_at":"2026-12-04","company":"JBS","first_seen":"2026-11-08","id":"jobvite:jbs:oyvWAfwj","title":"Territory Transportation Manager - East Region"}
 {"company":"JBS","first_seen":"2026-11-08","id":"jobvite:jbs:oywQAfwe","title":"Corporate Counsel - Real Estate and Construction"}
 {"company":"JBS","first_seen":"2026-11-24","id":"jobvite:jbs:oyy8Afwy","title":"HARVEST MAINTENANCE SUPERINTENDENT"}
 {"company":"JBS","first_seen":"2026-11-09","id":"jobvite:jbs:oz05AfwY","title":"Store Team Lead - Pensacola"}
 {"closed_at":"2026-12-01","company":"JBS","first_seen":"2026-11-25","id":"jobvite:jbs:oz23AfwY","title":"$20- 2ND SHIFT PRODUCTION"}
 {"company":"JBS","first_seen":"2026-12-02","id":"jobvite:jbs:oz2aBfw6","title":"MAINTENANCE TECH I - Day Shift"}
-{"company":"JBS","first_seen":"2026-12-02","id":"jobvite:jbs:oz3aBfw7","title":"Receiving/Clerk"}
+{"closed_at":"2026-12-04","company":"JBS","first_seen":"2026-12-02","id":"jobvite:jbs:oz3aBfw7","title":"Receiving/Clerk"}
 {"company":"JBS","first_seen":"2026-11-25","id":"jobvite:jbs:oz6IAfwH","title":"Production Supervisor - Wings and Marination"}
 {"closed_at":"2026-11-08","company":"JBS","first_seen":"2026-10-30","id":"jobvite:jbs:oz6YAfwX","title":"QA - QUALITY ASSURANCE PRODUCTION"}
 {"closed_at":"2026-12-02","company":"JBS","first_seen":"2026-11-25","id":"jobvite:jbs:oz89Bfwb","title":"1ST SHIFT BLENDER OPERATOR"}

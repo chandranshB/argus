@@ -11,7 +11,7 @@
 {"company":"Ansell","first_seen":"2026-11-25","id":"taleo:ansell:140387","location":"Germany-Germany-Germany","title":"Territory Sales Manager North-West Germany Healthcare"}
 {"company":"Ansell","first_seen":"2026-11-25","id":"taleo:ansell:140464","location":"India-Maharashtra-Navi Mumbai","title":"Territory Sales Manager - Medical - Jaipur"}
 {"company":"Ansell","first_seen":"2026-11-25","id":"taleo:ansell:140543","location":"China-Fujian-Fujian","title":"Sr Engineer, R&D"}
-{"closed_at":"2026-11-13","company":"Ansell","first_seen":"2026-11-09","id":"taleo:ansell:140684","location":"Brazil-Santo Andre-Santo Andre","title":"Aprendiz em Compras e Facilities"}
+{"company":"Ansell","first_seen":"2026-11-09","id":"taleo:ansell:140684","location":"Brazil-Santo Andre-Santo Andre","title":"Aprendiz em Compras e Facilities"}
 {"company":"Ansell","first_seen":"2026-11-25","id":"taleo:ansell:140988","location":"India-Maharashtra-Navi Mumbai","title":"Territory Sales Manager (Industrial) - Gujarat"}
 {"company":"Ansell","first_seen":"2026-11-25","id":"taleo:ansell:141268","location":"Italy-Italy-Italy","title":"Territory Sales Manager"}
 {"company":"Ansell","first_seen":"2026-11-25","id":"taleo:ansell:141269","location":"France-France-France","title":"Territory Sales Manager"}
@@ -32,7 +32,7 @@
 {"closed_at":"2026-12-03","company":"Ansell","first_seen":"2026-11-25","id":"taleo:ansell:143197","location":"Belgium-Brussels-Brussels","title":"Director, Finance Transformation"}
 {"closed_at":"2026-11-19","company":"Ansell","first_seen":"2026-11-09","id":"taleo:ansell:143216","location":"Canada-Quebec-Cowansville","skills":["customer_service"],"title":"Account Specialist, Customer Service"}
 {"company":"Ansell","first_seen":"2026-11-09","id":"taleo:ansell:143338","location":"Malaysia-Kedah-Kulim","title":"Associate Specialist, QA"}
-{"company":"Ansell","first_seen":"2026-11-25","id":"taleo:ansell:143476","location":"Poland-Krakow-Krakow, Poland-Poland-Poland, Belgium","title":"Specialist, Regulatory Compliance.Quality.Regulatory"}
+{"closed_at":"2026-12-04","company":"Ansell","first_seen":"2026-11-25","id":"taleo:ansell:143476","location":"Poland-Krakow-Krakow, Poland-Poland-Poland, Belgium","title":"Specialist, Regulatory Compliance.Quality.Regulatory"}
 {"closed_at":"2026-11-11","company":"Ansell","first_seen":"2026-11-09","id":"taleo:ansell:143496","location":"United States-Nevada-Reno","title":"Associate Analyst, Credit & Collections"}
 {"closed_at":"2026-11-30","company":"Ansell","first_seen":"2026-11-09","id":"taleo:ansell:143497","location":"Mexico-Queretaro-Queretaro","skills":["supply_chain","procurement"],"title":"IT Functional Sr. Analyst /Supply Chain/Procurement"}
 {"closed_at":"2026-11-25","company":"Ansell","first_seen":"2026-11-09","id":"taleo:ansell:143518","location":"Mexico-Queretaro-Queretaro","title":"IT Functional Sr. Analyst Finance"}
@@ -54,7 +54,7 @@
 {"closed_at":"2026-12-04","company":"Ansell","first_seen":"2026-11-09","id":"taleo:ansell:144118","location":"United States-New Jersey-Iselin","title":"Sr. Specialist, Replenishment"}
 {"company":"Ansell","first_seen":"2026-11-09","id":"taleo:ansell:144136","location":"United States-United States-United States","title":"Sr. Business Development Manager Scientific - MN, ND, SD, NE & KS"}
 {"closed_at":"2026-12-04","company":"Ansell","first_seen":"2026-11-09","id":"taleo:ansell:144199","location":"Malaysia-Selangor-Cyberjaya","title":"Quality Assurance (QA) Specialist"}
-{"company":"Ansell","first_seen":"2026-11-09","id":"taleo:ansell:144236","location":"Germany-Germany-Germany, Poland-Krakow-Krakow, Belgium-Brussels-Brussels","title":"Inside Sales Associate Specialist, Medical, DACH"}
+{"company":"Ansell","first_seen":"2026-11-09","id":"taleo:ansell:144236","location":"Belgium-Brussels-Brussels, Germany-Germany-Germany, Poland-Krakow-Krakow","title":"Inside Sales Associate Specialist, Medical, DACH"}
 {"company":"Ansell","first_seen":"2026-11-11","id":"taleo:ansell:144239","location":"United States","title":"Specialist, Inside Sales"}
 {"company":"Ansell","first_seen":"2026-11-09","id":"taleo:ansell:144297","location":"United States-New Jersey-Iselin","title":"Specialist, Channel Marketing - Industrial"}
 {"company":"Ansell","first_seen":"2026-11-16","id":"taleo:ansell:144299","location":"India-Maharashtra-Navi Mumbai","title":"Assoc Territory Sales Manager - Industrial Sales - Chennai"}
@@ -69,10 +69,13 @@
 {"closed_at":"2026-12-04","company":"Ansell","first_seen":"2026-11-18","id":"taleo:ansell:144516","location":"Portugal-Portugal-Portugal","title":"Senior Specialist Customs Compliance"}
 {"company":"Ansell","first_seen":"2026-11-25","id":"taleo:ansell:144636","location":"Mexico-Mexico-Mexico","title":"Channel Development Lead"}
 {"company":"Ansell","first_seen":"2026-11-24","id":"taleo:ansell:144637","location":"Poland-Krakow-Krakow","title":"Analyst, Financial.Finance & Accounting.Financial Control & Analysis"}
-{"company":"Ansell","first_seen":"2026-11-20","id":"taleo:ansell:144656","location":"Japan-Roppongi-Roppongi","title":"Assoc Specialist, Business Suppt"}
+{"closed_at":"2026-12-04","company":"Ansell","first_seen":"2026-11-20","id":"taleo:ansell:144656","location":"Japan-Roppongi-Roppongi","title":"Assoc Specialist, Business Suppt"}
+{"company":"Ansell","first_seen":"2026-12-04","id":"taleo:ansell:144697","location":"Europe, Middle East & Africa, North America","title":"Director, Global Category Management, Body Protection"}
 {"company":"Ansell","first_seen":"2026-12-04","id":"taleo:ansell:144698","location":"United States-New Jersey-Iselin","title":"Sr Specialist, Product Marketing - Scientific"}
 {"company":"Ansell","first_seen":"2026-12-04","id":"taleo:ansell:144699","location":"United States-New Jersey-Iselin","title":"Manager, Product & End-User Marketing"}
-{"company":"Ansell","first_seen":"2026-11-20","id":"taleo:ansell:144720","location":"Poland-Krakow-Krakow, Belgium-Brussels-Brussels","title":"Manager Customer Experience Medical"}
+{"company":"Ansell","first_seen":"2026-12-04","id":"taleo:ansell:144718","location":"Portugal-Portugal-Portugal","title":"Sr. Manager, Trainer"}
+{"closed_at":"2026-12-04","company":"Ansell","first_seen":"2026-11-20","id":"taleo:ansell:144720","location":"Poland-Krakow-Krakow, Belgium-Brussels-Brussels","title":"Manager Customer Experience Medical"}
+{"company":"Ansell","first_seen":"2026-12-04","id":"taleo:ansell:144737","location":"Belgium-Brussels-Brussels","title":"Assoc Director, AD RCM EMEA + Body Protection"}
 {"company":"Ansell","first_seen":"2026-12-02","id":"taleo:ansell:144742","location":"Sri Lanka-Biyagama-Biyagama","title":"Assoc Manager, Engineering- Maintanance Lead"}
 {"company":"Ansell","first_seen":"2026-11-19","id":"taleo:ansell:144743","location":"Poland-Krakow-Krakow","skills":["customer_service"],"title":"Customer Service Representative"}
 {"company":"Ansell","first_seen":"2026-11-18","id":"taleo:ansell:144744","location":"Poland-Krakow-Krakow, United Kingdom-United Kingdom-United Kingdom, Belgium-Brussels-Brussels","title":"Customer Experience Team Lead"}
@@ -85,6 +88,7 @@
 {"company":"Ansell","first_seen":"2026-12-03","id":"taleo:ansell:144936","location":"India-Maharashtra-Navi Mumbai","title":"Assoc Analyst, Credit & Collection.Finance & Accounting.Credit & Collections"}
 {"company":"Ansell","first_seen":"2026-12-03","id":"taleo:ansell:144937","location":"India-Maharashtra-Navi Mumbai","title":"Territory Sales Manager (Industrial) Delhi"}
 {"company":"Ansell","first_seen":"2026-12-02","id":"taleo:ansell:144976","location":"Sri Lanka-Biyagama-Biyagama","title":"Process Engineering"}
+{"company":"Ansell","first_seen":"2026-12-04","id":"taleo:ansell:144977","location":"Mexico-Chihuahua-Ciudad Juarez","title":"Territory Manager (Juárez)"}
 {"company":"Ansell","first_seen":"2026-12-04","id":"taleo:ansell:145058","location":"Poland-Krakow-Krakow","title":"Quality Assurance (QA) Analyst - Complaint Management"}
 {"company":"Ansell","first_seen":"2026-12-03","id":"taleo:ansell:145077","location":"Belgium-Brussels-Brussels","title":"HRBP - Global Medical, Legal & EMEA-APAC"}
 {"closed_at":"2026-11-09","company":"Ansell","first_seen":"2026-10-04","id":"taleo:ansell:enterprise/ex/104214","location":"India","title":"104214","url":"https://ansell.taleo.net/careersection/ex/jobdetail.ftl?job=30006903"}

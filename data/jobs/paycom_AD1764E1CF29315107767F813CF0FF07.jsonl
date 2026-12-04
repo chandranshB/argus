@@ -31,7 +31,7 @@
 {"company":"Brown Bottling Group","employment":"full_time","first_seen":"2026-10-21","id":"paycom:AD1764E1CF29315107767F813CF0FF07:361800","location":"Refresh North - Brandon, MS 39042","title":"Relief Driver - Brandon"}
 {"company":"Brown Bottling Group","employment":"full_time","first_seen":"2026-10-21","id":"paycom:AD1764E1CF29315107767F813CF0FF07:361842","location":"Corporate - Ridgeland, MS 39157","title":"HR Generalist"}
 {"company":"Brown Bottling Group","employment":"full_time","first_seen":"2026-11-25","id":"paycom:AD1764E1CF29315107767F813CF0FF07:364427","location":"BBG McComb - McComb, MS 39648","skills":["customer_service"],"title":"Delivery Driver - McComb"}
-{"company":"Brown Bottling Group","employment":"full_time","first_seen":"2026-11-25","id":"paycom:AD1764E1CF29315107767F813CF0FF07:365813","location":"BBG Brandon - Brandon, MS 39042","title":"Security Warehouse"}
+{"closed_at":"2026-12-04","company":"Brown Bottling Group","employment":"full_time","first_seen":"2026-11-25","id":"paycom:AD1764E1CF29315107767F813CF0FF07:365813","location":"BBG Brandon - Brandon, MS 39042","title":"Security Warehouse"}
 {"company":"Brown Bottling Group","employment":"full_time","first_seen":"2026-11-25","id":"paycom:AD1764E1CF29315107767F813CF0FF07:366453","location":"Refresh South - Hattiesburg, MS 39402","title":"Shuttle Driver"}
 {"company":"Brown Bottling Group","employment":"full_time","first_seen":"2026-11-25","id":"paycom:AD1764E1CF29315107767F813CF0FF07:366460","location":"Refresh North - Brandon, MS 39042","title":"Warehouse Relief Shuttle"}
 {"company":"Brown Bottling Group","employment":"full_time","first_seen":"2026-11-25","id":"paycom:AD1764E1CF29315107767F813CF0FF07:366701","location":"Refresh Northeast - Starkville, MS 39759","title":"Service Tech"}
@@ -42,3 +42,6 @@
 {"company":"Brown Bottling Group","employment":"full_time","first_seen":"2026-12-01","id":"paycom:AD1764E1CF29315107767F813CF0FF07:373141","location":"Refresh Northeast - Starkville, MS 39759","title":"Route Driver - Starkville"}
 {"company":"Brown Bottling Group","employment":"full_time","first_seen":"2026-12-01","id":"paycom:AD1764E1CF29315107767F813CF0FF07:373176","location":"Refresh Northeast - Starkville, MS 39759","title":"Relief Driver - Starkville"}
 {"company":"Brown Bottling Group","employment":"full_time","first_seen":"2026-12-02","id":"paycom:AD1764E1CF29315107767F813CF0FF07:373558","location":"BBG Meridian - Meridian, MS 39301","title":"Branch Manager"}
+{"company":"Brown Bottling Group","employment":"full_time","first_seen":"2026-12-04","id":"paycom:AD1764E1CF29315107767F813CF0FF07:374722","location":"Refresh South - Hattiesburg, MS 39402","title":"Shuttle Driver"}
+{"company":"Brown Bottling Group","employment":"full_time","first_seen":"2026-12-04","id":"paycom:AD1764E1CF29315107767F813CF0FF07:374732","location":"Refresh South - Hattiesburg, MS 39402","title":"Route Driver"}
+{"company":"Brown Bottling Group","employment":"full_time","first_seen":"2026-12-04","id":"paycom:AD1764E1CF29315107767F813CF0FF07:374739","location":"BBG Brandon - Brandon, MS 39042","skills":["forklift"],"title":"Forklift Driver"}

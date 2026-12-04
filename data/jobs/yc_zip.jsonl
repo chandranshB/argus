@@ -29,12 +29,12 @@
 {"company":"Zip","employment":"full_time","first_seen":"2026-11-24","id":"yc:zip:115074","location":"Toronto","skills":["procurement","salesforce"],"title":"Senior Technical Enablement Manager"}
 {"company":"Zip","employment":"full_time","first_seen":"2026-11-24","id":"yc:zip:115075","location":"New York City","skills":["procurement","salesforce"],"title":"Commercial Account Executive"}
 {"company":"Zip","employment":"full_time","first_seen":"2026-11-24","id":"yc:zip:115077","location":"Remote (US)","remote":true,"skills":["procurement","salesforce"],"title":"Senior Technical Enablement Manager"}
-{"company":"Zip","employment":"full_time","first_seen":"2026-11-24","id":"yc:zip:115078","location":"London","skills":["procurement","salesforce"],"title":"Senior Manager, Commercial Sales"}
+{"closed_at":"2026-12-04","company":"Zip","employment":"full_time","first_seen":"2026-11-24","id":"yc:zip:115078","location":"London","skills":["procurement","salesforce"],"title":"Senior Manager, Commercial Sales"}
 {"company":"Zip","employment":"full_time","first_seen":"2026-11-24","id":"yc:zip:115079","location":"San Francisco","skills":["procurement","salesforce"],"title":"Business Operations Manager"}
 {"company":"Zip","employment":"full_time","first_seen":"2026-11-24","id":"yc:zip:115080","location":"Remote (US)","remote":true,"skills":["erp","procurement","salesforce"],"title":"Senior ERP Solutions Consultant - German Fluency"}
 {"company":"Zip","employment":"full_time","first_seen":"2026-11-24","id":"yc:zip:115081","location":"Sydney","skills":["procurement","salesforce"],"title":"Technical Solutions Consultant - AUS"}
 {"company":"Zip","employment":"full_time","first_seen":"2026-11-24","id":"yc:zip:115082","location":"San Francisco","skills":["procurement","salesforce"],"title":"Senior Software Engineer, Developer Platform"}
-{"company":"Zip","employment":"full_time","first_seen":"2026-11-24","id":"yc:zip:115086","location":"London","skills":["procurement","salesforce"],"title":"Solutions Integration Architect - Ariba"}
+{"closed_at":"2026-12-04","company":"Zip","employment":"full_time","first_seen":"2026-11-24","id":"yc:zip:115086","location":"London","skills":["procurement","salesforce"],"title":"Solutions Integration Architect - Ariba"}
 {"company":"Zip","employment":"full_time","first_seen":"2026-11-24","id":"yc:zip:115087","location":"Toronto","skills":["procurement","salesforce"],"title":"Software Engineer, Core Infrastructure (Mid-Senior level)"}
 {"company":"Zip","employment":"full_time","first_seen":"2026-11-24","id":"yc:zip:115088","location":"Remote (US)","remote":true,"skills":["procurement","salesforce"],"title":"Enterprise Architect (Pre-Sales)"}
 {"company":"Zip","employment":"full_time","first_seen":"2026-11-24","id":"yc:zip:115089","location":"San Francisco","skills":["procurement","salesforce"],"title":"Principal Product Manager, AI"}
@@ -62,7 +62,7 @@
 {"closed_at":"2026-11-26","company":"Zip","employment":"full_time","first_seen":"2026-11-24","id":"yc:zip:115135","location":"London","skills":["procurement","salesforce"],"title":"Director of EMEA Field Marketing"}
 {"company":"Zip","employment":"full_time","first_seen":"2026-11-24","id":"yc:zip:115139","location":"San Francisco / New York City","skills":["procurement","salesforce"],"title":"GTM Engineer"}
 {"company":"Zip","employment":"full_time","first_seen":"2026-11-24","id":"yc:zip:115143","location":"San Francisco","skills":["procurement","salesforce"],"title":"Strategic Finance Associate/Sr. Associate - Product"}
-{"company":"Zip","employment":"full_time","first_seen":"2026-11-24","id":"yc:zip:115145","location":"Remote (US)","remote":true,"skills":["procurement","salesforce"],"title":"Solutions Integration Architect - Ariba"}
+{"closed_at":"2026-12-04","company":"Zip","employment":"full_time","first_seen":"2026-11-24","id":"yc:zip:115145","location":"Remote (US)","remote":true,"skills":["procurement","salesforce"],"title":"Solutions Integration Architect - Ariba"}
 {"company":"Zip","employment":"full_time","first_seen":"2026-11-24","id":"yc:zip:116452","location":"Remote - Canada / Remote (US)","remote":true,"skills":["procurement","salesforce"],"title":"Enterprise Architect (Pre-Sales)"}
 {"company":"Zip","employment":"full_time","first_seen":"2026-11-24","id":"yc:zip:116453","location":"San Francisco / New York City","skills":["procurement","salesforce"],"title":"Director, Solutions Consulting"}
 {"company":"Zip","employment":"full_time","first_seen":"2026-11-24","id":"yc:zip:116454","location":"Toronto","skills":["procurement","salesforce"],"title":"Director, Solutions Consulting"}
@@ -115,6 +115,8 @@
 {"company":"Zip","employment":"full_time","first_seen":"2026-12-02","id":"yc:zip:126546","location":"Remote (US)","remote":true,"skills":["procurement","salesforce"],"title":"Solutions Delivery Manager - German Fluency"}
 {"company":"Zip","employment":"full_time","first_seen":"2026-12-04","id":"yc:zip:127468","location":"Remote (US)","remote":true,"skills":["procurement","salesforce"],"title":"Manager, Enterprise Sales - Germany"}
 {"company":"Zip","employment":"full_time","first_seen":"2026-12-04","id":"yc:zip:127469","location":"London","skills":["procurement","salesforce"],"title":"Manager, Enterprise Sales - UK&I"}
+{"company":"Zip","employment":"full_time","first_seen":"2026-12-04","id":"yc:zip:127906","location":"San Francisco","skills":["procurement","salesforce"],"title":"Payment Operations Specialist"}
+{"company":"Zip","employment":"full_time","first_seen":"2026-12-04","id":"yc:zip:127907","location":"London","skills":["procurement","salesforce"],"title":"Manager, Commercial Sales - UK"}
 {"company":"Zip","employment":"full_time","first_seen":"2026-11-24","id":"yc:zip:49179","location":"San Francisco, CA","skills":["procurement","salesforce"],"title":"Software Engineer"}
 {"company":"Zip","employment":"full_time","first_seen":"2026-11-24","id":"yc:zip:65589","location":"San Francisco, CA, US","skills":["procurement","salesforce"],"title":"Senior Frontend Engineer"}
 {"company":"Zip","employment":"full_time","first_seen":"2026-11-24","id":"yc:zip:74111","location":"San Francisco, CA, US","skills":["procurement","salesforce"],"title":"Engineering Manager, Products"}

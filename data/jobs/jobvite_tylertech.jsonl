@@ -31,7 +31,7 @@
 {"company":"Tyler Technologies","first_seen":"2026-11-08","id":"jobvite:tylertech:o9ToAfwK","title":"Senior Cloud Ops Engineer"}
 {"company":"Tyler Technologies","first_seen":"2026-11-08","id":"jobvite:tylertech:o9cYAfwD","title":"Associate Product Manager"}
 {"company":"Tyler Technologies","first_seen":"2026-11-08","id":"jobvite:tylertech:o9eZAfwG","title":"Multimedia Designer"}
-{"company":"Tyler Technologies","first_seen":"2026-11-13","id":"jobvite:tylertech:o9i4AfwP","title":"Project Manager, Municipal Justice"}
+{"closed_at":"2026-12-04","company":"Tyler Technologies","first_seen":"2026-11-13","id":"jobvite:tylertech:o9i4AfwP","title":"Project Manager, Municipal Justice"}
 {"closed_at":"2026-11-09","company":"Tyler Technologies","first_seen":"2026-10-30","id":"jobvite:tylertech:oAS1AfwN","title":"Business Development Representative - Public Safety"}
 {"company":"Tyler Technologies","employment":"internship","first_seen":"2026-11-08","id":"jobvite:tylertech:oAVOAfwD","title":"Software Development Intern, Summer 2027"}
 {"closed_at":"2026-11-24","company":"Tyler Technologies","first_seen":"2026-11-08","id":"jobvite:tylertech:oAy0Afws","title":"Clerical Lead"}
@@ -58,7 +58,7 @@
 {"company":"Tyler Technologies","first_seen":"2026-11-08","id":"jobvite:tylertech:oImUAfwi","title":"Associate Project Manager"}
 {"closed_at":"2026-11-19","company":"Tyler Technologies","first_seen":"2026-11-08","id":"jobvite:tylertech:oIvOAfwl","title":"Software Support Specialist"}
 {"company":"Tyler Technologies","first_seen":"2026-11-08","id":"jobvite:tylertech:oIvTAfwq","title":"Senior Software Engineer, Payments"}
-{"company":"Tyler Technologies","first_seen":"2026-11-08","id":"jobvite:tylertech:oK0tAfwx","title":"Senior Data Architect"}
+{"closed_at":"2026-12-04","company":"Tyler Technologies","first_seen":"2026-11-08","id":"jobvite:tylertech:oK0tAfwx","title":"Senior Data Architect"}
 {"company":"Tyler Technologies","first_seen":"2026-11-24","id":"jobvite:tylertech:oKF6AfwP","title":"Systems Implementation Consultant"}
 {"closed_at":"2026-11-21","company":"Tyler Technologies","first_seen":"2026-11-08","id":"jobvite:tylertech:oKf2Afwl","title":"Technical Services Support Specialist"}
 {"company":"Tyler Technologies","first_seen":"2026-11-08","id":"jobvite:tylertech:oKgSAfwc","skills":["payroll"],"title":"Product Analyst - Payroll"}
@@ -96,7 +96,7 @@
 {"company":"Tyler Technologies","first_seen":"2026-11-24","id":"jobvite:tylertech:oU85Afwr","skills":["customer_service"],"title":"Customer Service Rep"}
 {"company":"Tyler Technologies","first_seen":"2026-12-04","id":"jobvite:tylertech:oUM8Afw8","skills":["sql","erp"],"title":"SQL Conversion Engineer, Enterprise ERP"}
 {"company":"Tyler Technologies","first_seen":"2026-11-08","id":"jobvite:tylertech:oUvrAfwa","title":"Associate Service Engineer"}
-{"company":"Tyler Technologies","first_seen":"2026-11-08","id":"jobvite:tylertech:oVoPAfws","title":"Software Support Specialist"}
+{"closed_at":"2026-12-04","company":"Tyler Technologies","first_seen":"2026-11-08","id":"jobvite:tylertech:oVoPAfws","title":"Software Support Specialist"}
 {"company":"Tyler Technologies","first_seen":"2026-11-12","id":"jobvite:tylertech:oWv3AfwO","title":"Support Services Representative"}
 {"company":"Tyler Technologies","employment":"internship","first_seen":"2026-11-25","id":"jobvite:tylertech:oXAPAfwG","title":"UX Content Strategist Intern, Summer 2027"}
 {"closed_at":"2026-11-19","company":"Tyler Technologies","first_seen":"2026-11-08","id":"jobvite:tylertech:oXwDAfwq","title":"Sr. Appraisal Analyst"}
@@ -104,7 +104,7 @@
 {"company":"Tyler Technologies","first_seen":"2026-12-02","id":"jobvite:tylertech:oZ2aBfww","title":"Lead Software Engineer"}
 {"company":"Tyler Technologies","first_seen":"2026-11-10","id":"jobvite:tylertech:oZIvzfwv","title":"Senior Software Engineer"}
 {"company":"Tyler Technologies","first_seen":"2026-11-25","id":"jobvite:tylertech:oZbNAfwh","title":"Web Developer, Drupal"}
-{"company":"Tyler Technologies","first_seen":"2026-12-03","id":"jobvite:tylertech:oZzQAfwI","title":"Associate Software Engineering"}
+{"closed_at":"2026-12-04","company":"Tyler Technologies","first_seen":"2026-12-03","id":"jobvite:tylertech:oZzQAfwI","title":"Associate Software Engineering"}
 {"company":"Tyler Technologies","first_seen":"2026-11-08","id":"jobvite:tylertech:oa9SAfwv","title":"Benefits Enrollment Specialist"}
 {"company":"Tyler Technologies","first_seen":"2026-11-10","id":"jobvite:tylertech:oaKQAfw4","skills":["erp"],"title":"Account Representative - ERP Pro"}
 {"company":"Tyler Technologies","first_seen":"2026-11-08","id":"jobvite:tylertech:oam2AfwS","title":"Business Development Manager"}
@@ -117,6 +117,7 @@
 {"company":"Tyler Technologies","first_seen":"2026-12-03","id":"jobvite:tylertech:oc1RAfwo","reposts":1,"title":"Sr. Appraisal Analyst"}
 {"company":"Tyler Technologies","employment":"internship","first_seen":"2026-11-08","id":"jobvite:tylertech:ocBPAfwW","title":"Technical Services Internship, Summer 2027"}
 {"closed_at":"2026-11-11","company":"Tyler Technologies","first_seen":"2026-11-08","id":"jobvite:tylertech:ocO3Afwn","title":"Associate Software Support Specialist"}
+{"company":"Tyler Technologies","first_seen":"2026-12-04","id":"jobvite:tylertech:occbBfwU","reposts":1,"title":"QA Engineer"}
 {"closed_at":"2026-11-18","company":"Tyler Technologies","first_seen":"2026-11-08","id":"jobvite:tylertech:octXAfwW","title":"Proposal Analyst - Justice Group"}
 {"closed_at":"2026-11-18","company":"Tyler Technologies","first_seen":"2026-11-08","id":"jobvite:tylertech:odCGAfwP","title":"Receptionist"}
 {"company":"Tyler Technologies","first_seen":"2026-11-08","id":"jobvite:tylertech:odUyAfwZ","title":"Professional Service Manager"}

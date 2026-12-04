@@ -482,7 +482,7 @@
 {"company":"OHB","first_seen":"2026-11-25","id":"csod:career-ohb:8809","location":"Augsburg, Bayern, DE","title":"Fachkraft zur technischen Raum- und Flächenplanung (m/w/d)"}
 {"company":"OHB","first_seen":"2026-11-25","id":"csod:career-ohb:8810","location":"Weßling bei München, Bayern, DE","title":"Systems Engineer Quantum Technologies (m/f/d)"}
 {"company":"OHB","first_seen":"2026-11-25","id":"csod:career-ohb:8813","location":"Bremen, Bremen, DE","title":"Qualitätssicherungsingenieur:in - Industrialisierung & Satellitenproduktion (m/w/d)"}
-{"company":"OHB","first_seen":"2026-11-25","id":"csod:career-ohb:8825","location":"Gilching, Bayern, DE","title":"Projektingenieur:in (w/m/d)"}
+{"closed_at":"2026-12-04","company":"OHB","first_seen":"2026-11-25","id":"csod:career-ohb:8825","location":"Gilching, Bayern, DE","title":"Projektingenieur:in (w/m/d)"}
 {"company":"OHB","first_seen":"2026-11-25","id":"csod:career-ohb:8827","location":"Bremen, Bremen, DE","title":"System Performance Engineer (m/f/d)"}
 {"closed_at":"2026-12-02","company":"OHB","employment":"internship","first_seen":"2026-11-25","id":"csod:career-ohb:8829","location":"Weßling bei München, DE","title":"Systems Engineer Intern - Image Simulation & Processing (m/f/d)"}
 {"company":"OHB","first_seen":"2026-11-25","id":"csod:career-ohb:8830","location":"Bremen, Bremen, DE","title":"Systems Engineering Manager (m/f/d) Space System Studies"}
@@ -541,7 +541,7 @@
 {"closed_at":"2026-11-26","company":"OHB","first_seen":"2026-11-25","id":"csod:career-ohb:8959","location":"Bremen, Bremen, DE","title":"Teilprojektleiter:in Raumsegment Plattform (m/w/d)"}
 {"closed_at":"2026-12-01","company":"OHB","first_seen":"2026-11-25","id":"csod:career-ohb:8962","location":"Bremen, Bremen, DE","title":"Teilprojektleiter:in Raumsegment Nutzlast (m/w/d)"}
 {"company":"OHB","first_seen":"2026-11-25","id":"csod:career-ohb:8963","location":"Bremen, Bremen, DE","title":"Projektleiter:in Startsegment und Frequenzkoordination (m/w/d)"}
-{"company":"OHB","first_seen":"2026-11-25","id":"csod:career-ohb:8965","location":"Bremen, Bremen, DE","title":"Dokumentationsmanager:in (m/w/d)"}
+{"company":"OHB","first_seen":"2026-11-25","id":"csod:career-ohb:8965","location":"Bremen, Bremen, DE","title":"Informationsmanager:in (m/w/d)"}
 {"company":"OHB","first_seen":"2026-11-25","id":"csod:career-ohb:8966","location":"Bremen, Bremen, DE","title":"Safety Manager:in (m/w/d)"}
 {"company":"OHB","first_seen":"2026-11-25","id":"csod:career-ohb:8967","location":"Augsburg, Bayern, DE","title":"Entwicklungsingenieur*in  Composites Manufacturing Technologies  (m/w/d)"}
 {"company":"OHB","first_seen":"2026-11-25","id":"csod:career-ohb:8970","location":"Augsburg, Bayern, DE","title":"Fluggerätbauer*in / Industriemechaniker*in (m/w/d)"}
@@ -586,6 +586,8 @@
 {"company":"OHB","first_seen":"2026-11-25","id":"csod:career-ohb:9063","location":"Brno-Medlánky, CZ","title":"Project Controller"}
 {"company":"OHB","employment":"internship","first_seen":"2026-11-25","id":"csod:career-ohb:9065","location":"DE","title":"Ausbildungsplatz: Fachinformatiker Fachrichtung Systemintegration (m/w/d)"}
 {"company":"OHB","employment":"internship","first_seen":"2026-11-25","id":"csod:career-ohb:9066","location":"DE","title":"Ausbildungsplatz: Fachinformatiker Fachrichtung Daten und Prozessanalyse(m/w/d)"}
+{"company":"OHB","first_seen":"2026-12-04","id":"csod:career-ohb:9068","location":"Bremen, Bremen, DE","title":"AI System Architect (m/w/d)"}
+{"company":"OHB","first_seen":"2026-12-04","id":"csod:career-ohb:9069","location":"Bremen, Bremen, DE","title":"AI Engineer (m/w/d)"}
 {"company":"OHB","first_seen":"2026-11-25","id":"csod:career-ohb:9071","location":"Bremen, Bremen, DE; Mainz, Rheinland-Pfalz, DE","skills":["agile"],"title":"Agile Coach:in (m/w/d) Satellitenbodensysteme"}
 {"company":"OHB","first_seen":"2026-12-03","id":"csod:career-ohb:9072","location":"Darmstadt, Hessen, DE","title":"Systemingenieur:in (m/w/d) Satellitenbetrieb"}
 {"company":"OHB","first_seen":"2026-12-03","id":"csod:career-ohb:9075","location":"Weßling bei München, Bayern, DE","title":"Systems Engineer - Instrument Performance & Calibration (m/f/d)"}
@@ -605,3 +607,5 @@
 {"company":"OHB","first_seen":"2026-12-04","id":"csod:career-ohb:9111","location":"Bremen, Bremen, DE","title":"PMO Manager:in (m/w/d)"}
 {"company":"OHB","employment":"internship","first_seen":"2026-12-02","id":"csod:career-ohb:9115","location":"Augsburg, Bayern, DE","title":"Praktikant*in Industrialisierung (m/w/d)"}
 {"company":"OHB","employment":"internship","first_seen":"2026-12-02","id":"csod:career-ohb:9116","location":"Augsburg, Bayern, DE","title":"Praktikant*in Digitalisierung (m/w/d)"}
+{"company":"OHB","first_seen":"2026-12-04","id":"csod:career-ohb:9120","location":"Bremen, Bremen, DE","title":"Recruiter:in / Active Sourcer:in (m/w/d)"}
+{"company":"OHB","first_seen":"2026-12-04","id":"csod:career-ohb:9134","location":"Augsburg, Bayern, DE","title":"Bachelorand*in/Materand*in (m/w/d) im Bereich Werkstoffwissenschaften und Umformtechnik"}

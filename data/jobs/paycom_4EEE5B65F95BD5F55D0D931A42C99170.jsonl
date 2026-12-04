@@ -128,8 +128,8 @@
 {"company":"Campbell Oil","employment":"full_time","first_seen":"2026-11-25","id":"paycom:4EEE5B65F95BD5F55D0D931A42C99170:164584","location":"Elizabethtown, NC 28337; Calabash, NC 28467; Leland, NC 28451; Myrtle Beach, SC 29579; Conway, SC 29527","title":"Maintenance Technician"}
 {"company":"Campbell Oil","employment":"full_time","first_seen":"2026-11-25","id":"paycom:4EEE5B65F95BD5F55D0D931A42C99170:164618","location":"Elizabethtown, NC 28337","skills":["cdl"],"title":"Driver, CDL Lubricants Bulk"}
 {"company":"Campbell Oil","employment":"full_time","first_seen":"2026-11-25","id":"paycom:4EEE5B65F95BD5F55D0D931A42C99170:164622","location":"Leland, NC 28451","reposts":1,"title":"Sales Associates"}
-{"company":"Campbell Oil","employment":"part_time","first_seen":"2026-11-25","id":"paycom:4EEE5B65F95BD5F55D0D931A42C99170:164626","location":"Whiteville, NC 28472","reposts":2,"title":"Sales Associate - PT"}
-{"company":"Campbell Oil","employment":"part_time","first_seen":"2026-11-25","id":"paycom:4EEE5B65F95BD5F55D0D931A42C99170:164630","location":"Whiteville, NC 28472","reposts":2,"title":"Team Member - PT"}
+{"closed_at":"2026-12-04","company":"Campbell Oil","employment":"part_time","first_seen":"2026-11-25","id":"paycom:4EEE5B65F95BD5F55D0D931A42C99170:164626","location":"Whiteville, NC 28472","reposts":2,"title":"Sales Associate - PT"}
+{"closed_at":"2026-12-04","company":"Campbell Oil","employment":"part_time","first_seen":"2026-11-25","id":"paycom:4EEE5B65F95BD5F55D0D931A42C99170:164630","location":"Whiteville, NC 28472","reposts":2,"title":"Team Member - PT"}
 {"company":"Campbell Oil","employment":"full_time","first_seen":"2026-11-25","id":"paycom:4EEE5B65F95BD5F55D0D931A42C99170:164634","location":"Whiteville, NC 28472","reposts":2,"title":"Sales Associate"}
 {"company":"Campbell Oil","employment":"part_time","first_seen":"2026-11-25","id":"paycom:4EEE5B65F95BD5F55D0D931A42C99170:164638","location":"Faison, NC 28341","reposts":2,"title":"Sales Associate - PT"}
 {"company":"Campbell Oil","employment":"part_time","first_seen":"2026-11-25","id":"paycom:4EEE5B65F95BD5F55D0D931A42C99170:164643","location":"Mt Olive, NC 28365","reposts":2,"title":"Sales Associate - PT"}
@@ -192,6 +192,7 @@
 {"company":"Campbell Oil","employment":"full_time","first_seen":"2026-12-04","id":"paycom:4EEE5B65F95BD5F55D0D931A42C99170:167328","location":"Seven Springs, NC 28578","title":"Manager, Multi-Unit - LCX"}
 {"company":"Campbell Oil","employment":"full_time","first_seen":"2026-12-04","id":"paycom:4EEE5B65F95BD5F55D0D931A42C99170:167333","location":"Seven Springs, NC 28578","reposts":4,"title":"Assistant Manager - MFM"}
 {"company":"Campbell Oil","employment":"full_time","first_seen":"2026-12-04","id":"paycom:4EEE5B65F95BD5F55D0D931A42C99170:167337","location":"Seven Springs, NC 28578","reposts":2,"title":"General Manager I"}
+{"company":"Campbell Oil","employment":"full_time","first_seen":"2026-12-04","id":"paycom:4EEE5B65F95BD5F55D0D931A42C99170:167394","location":"Elizabethtown, NC 28337","title":"District Manager"}
 {"company":"Campbell Oil","employment":"full_time","first_seen":"2026-11-25","id":"paycom:4EEE5B65F95BD5F55D0D931A42C99170:17917","location":"Dunn, NC 28504","reposts":2,"title":"Sales Associate"}
 {"closed_at":"2026-12-01","company":"Campbell Oil","employment":"full_time","first_seen":"2026-11-25","id":"paycom:4EEE5B65F95BD5F55D0D931A42C99170:18620","location":"Dunn, NC 28504","reposts":2,"title":"Sales Associate"}
 {"company":"Campbell Oil","employment":"full_time","first_seen":"2026-11-25","id":"paycom:4EEE5B65F95BD5F55D0D931A42C99170:18984","location":"Lumberton, NC 28358; Whiteville, NC 28472","reposts":1,"title":"General Manager II"}

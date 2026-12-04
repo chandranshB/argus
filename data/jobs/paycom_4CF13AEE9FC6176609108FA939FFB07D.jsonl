@@ -46,9 +46,9 @@
 {"company":"Livestock Nutrition Center","first_seen":"2026-10-22","id":"paycom:4CF13AEE9FC6176609108FA939FFB07D:582468","location":"Quanah, TX 79252","title":"Administrative Assistant"}
 {"company":"Livestock Nutrition Center","first_seen":"2026-10-23","id":"paycom:4CF13AEE9FC6176609108FA939FFB07D:583599","location":"Keota, OK 74941","title":"Boat Pilot"}
 {"closed_at":"2026-11-25","company":"Livestock Nutrition Center","employment":"full_time","first_seen":"2026-10-23","id":"paycom:4CF13AEE9FC6176609108FA939FFB07D:586140","location":"United States","posted":"2025-05-05","title":"Regional Compliance Coordinator"}
-{"company":"Livestock Nutrition Center","first_seen":"2026-11-25","id":"paycom:4CF13AEE9FC6176609108FA939FFB07D:586178","location":"Foreman, AR 71836","reposts":2,"title":"Production Laborer"}
+{"closed_at":"2026-12-04","company":"Livestock Nutrition Center","first_seen":"2026-11-25","id":"paycom:4CF13AEE9FC6176609108FA939FFB07D:586178","location":"Foreman, AR 71836","reposts":2,"title":"Production Laborer"}
 {"company":"Livestock Nutrition Center","first_seen":"2026-11-25","id":"paycom:4CF13AEE9FC6176609108FA939FFB07D:586189","location":"Cameron, TX 76520","reposts":2,"title":"Driver"}
-{"company":"Livestock Nutrition Center","first_seen":"2026-10-24","id":"paycom:4CF13AEE9FC6176609108FA939FFB07D:586401","location":"Chickasha, OK 73018","title":"Fleet Maintenance"}
+{"closed_at":"2026-12-04","company":"Livestock Nutrition Center","first_seen":"2026-10-24","id":"paycom:4CF13AEE9FC6176609108FA939FFB07D:586401","location":"Chickasha, OK 73018","title":"Fleet Maintenance"}
 {"company":"Livestock Nutrition Center","first_seen":"2026-11-25","id":"paycom:4CF13AEE9FC6176609108FA939FFB07D:587580","location":"Garden City, KS 67846","reposts":2,"title":"Sales Consultant"}
 {"company":"Livestock Nutrition Center","first_seen":"2026-11-25","id":"paycom:4CF13AEE9FC6176609108FA939FFB07D:587773","location":"Lexington, NE 68850","reposts":2,"title":"Sales Consultant"}
 {"company":"Livestock Nutrition Center","first_seen":"2026-10-24","id":"paycom:4CF13AEE9FC6176609108FA939FFB07D:587781","location":"Overland Park, KS 66210","title":"Logistics Specialist"}
@@ -77,3 +77,8 @@
 {"company":"Livestock Nutrition Center","first_seen":"2026-11-25","id":"paycom:4CF13AEE9FC6176609108FA939FFB07D:632000","location":"Cameron, TX 76520","reposts":1,"title":"Maintenance"}
 {"closed_at":"2026-12-02","company":"Livestock Nutrition Center","first_seen":"2026-11-26","id":"paycom:4CF13AEE9FC6176609108FA939FFB07D:632032","location":"Keota, OK 74941","reposts":3,"title":"Maintenance"}
 {"company":"Livestock Nutrition Center","first_seen":"2026-11-26","id":"paycom:4CF13AEE9FC6176609108FA939FFB07D:632039","location":"Keota, OK 74941","reposts":3,"title":"Sales Consultant"}
+{"company":"Livestock Nutrition Center","first_seen":"2026-12-04","id":"paycom:4CF13AEE9FC6176609108FA939FFB07D:636379","location":"Hereford, TX 79045","reposts":5,"title":"Production Laborer"}
+{"company":"Livestock Nutrition Center","first_seen":"2026-12-04","id":"paycom:4CF13AEE9FC6176609108FA939FFB07D:636390","location":"Foreman, AR 71836","reposts":5,"title":"Production Laborer"}
+{"company":"Livestock Nutrition Center","first_seen":"2026-12-04","id":"paycom:4CF13AEE9FC6176609108FA939FFB07D:636400","location":"Chickasha, OK 73018","title":"Fleet Maintenance"}
+{"company":"Livestock Nutrition Center","first_seen":"2026-12-04","id":"paycom:4CF13AEE9FC6176609108FA939FFB07D:636435","location":"Garden City, KS 67846","title":"Production Manager"}
+{"company":"Livestock Nutrition Center","first_seen":"2026-12-04","id":"paycom:4CF13AEE9FC6176609108FA939FFB07D:636442","location":"Overland Park, KS 66210","skills":["accounts_payable"],"title":"Accounts Payable Associate"}

@@ -43,11 +43,11 @@
 {"company":"Astranis","employment":"full_time","first_seen":"2026-11-24","id":"yc:astranis:111006","location":"San Francisco, California, United States","title":"Harness Manufacturing Intern (Summer 2027)"}
 {"company":"Astranis","employment":"full_time","first_seen":"2026-11-24","id":"yc:astranis:111007","location":"San Francisco, California, United States","title":"Network Planning Sales Engineer Associate (Winter 2027)"}
 {"company":"Astranis","employment":"full_time","first_seen":"2026-11-24","id":"yc:astranis:111008","location":"San Francisco, California, United States","title":"Network Planning Sales Engineer Intern (Winter 2027)"}
-{"company":"Astranis","employment":"full_time","first_seen":"2026-11-24","id":"yc:astranis:111010","location":"San Francisco, California, United States","title":"Production Quality Intern (Winter 2027)"}
+{"closed_at":"2026-12-04","company":"Astranis","employment":"full_time","first_seen":"2026-11-24","id":"yc:astranis:111010","location":"San Francisco, California, United States","title":"Production Quality Intern (Winter 2027)"}
 {"company":"Astranis","employment":"full_time","first_seen":"2026-11-24","id":"yc:astranis:111011","location":"San Francisco, California, United States","title":"Propulsion Manufacturing Intern (Summer 2027)"}
 {"company":"Astranis","employment":"full_time","first_seen":"2026-11-24","id":"yc:astranis:111012","location":"San Francisco, California, United States","title":"Propulsion Manufacturing Intern (Winter 2027)"}
 {"company":"Astranis","employment":"full_time","first_seen":"2026-11-24","id":"yc:astranis:111013","location":"San Francisco, California, United States","title":"Senior Avionics Engineer"}
-{"company":"Astranis","employment":"full_time","first_seen":"2026-11-24","id":"yc:astranis:111014","location":"San Francisco, California, United States","title":"Senior Data Platform Engineer - Enterprise Systems"}
+{"closed_at":"2026-12-04","company":"Astranis","employment":"full_time","first_seen":"2026-11-24","id":"yc:astranis:111014","location":"San Francisco, California, United States","title":"Senior Data Platform Engineer - Enterprise Systems"}
 {"company":"Astranis","employment":"full_time","first_seen":"2026-11-24","id":"yc:astranis:111015","location":"San Francisco, California, United States","title":"Senior Electrical Engineer"}
 {"company":"Astranis","employment":"full_time","first_seen":"2026-11-24","id":"yc:astranis:111395","location":"San Francisco, California, United States","title":"Assembly, Integration, and Test Intern (Summer 2027)"}
 {"company":"Astranis","employment":"full_time","first_seen":"2026-11-24","id":"yc:astranis:111396","location":"San Francisco, California, United States","title":"Assembly, Integration, and Test Intern (Winter 2027)"}
@@ -159,6 +159,9 @@
 {"company":"Astranis","employment":"full_time","first_seen":"2026-12-04","id":"yc:astranis:127470","location":"San Francisco, California, United States","title":"Avionics Engineer"}
 {"company":"Astranis","employment":"full_time","first_seen":"2026-12-04","id":"yc:astranis:127471","location":"San Francisco, California, United States","title":"Electrical Engineer"}
 {"company":"Astranis","employment":"full_time","first_seen":"2026-12-04","id":"yc:astranis:127472","location":"San Francisco, California, United States","title":"PCB Layout Team Lead"}
+{"company":"Astranis","employment":"full_time","first_seen":"2026-12-04","id":"yc:astranis:127909","location":"San Francisco, California, United States","title":"Guidance, Navigation, and Control Engineer"}
+{"company":"Astranis","employment":"full_time","first_seen":"2026-12-04","id":"yc:astranis:127910","location":"San Francisco, California, United States","title":"Harness Design Engineer"}
+{"company":"Astranis","employment":"full_time","first_seen":"2026-12-04","id":"yc:astranis:127911","location":"San Francisco, California, United States","title":"Supplier Quality Inspector"}
 {"company":"Astranis","employment":"full_time","first_seen":"2026-11-24","id":"yc:astranis:55894","location":"San Francisco, CA","pay":[200000,280000,"USD"],"title":"Senior Flight Software Engineer"}
 {"company":"Astranis","employment":"full_time","first_seen":"2026-11-24","id":"yc:astranis:55896","location":"San Francisco, CA","pay":[130000,175000,"USD"],"title":"Flight Software Engineer"}
 {"company":"Astranis","employment":"full_time","first_seen":"2026-11-24","id":"yc:astranis:56104","location":"San Francisco, CA","pay":[110000,140000,"USD"],"title":"Mechanical Engineer"}
