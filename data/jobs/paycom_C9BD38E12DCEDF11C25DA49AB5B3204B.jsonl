@@ -11,7 +11,7 @@
 {"company":"MMT Ambulance","first_seen":"2026-10-01","id":"paycom:C9BD38E12DCEDF11C25DA49AB5B3204B:433697","location":"Georgia Waycross - Waycross, GA 31501","title":"Paramedic - Waycross, GA"}
 {"company":"MMT Ambulance","first_seen":"2026-10-01","id":"paycom:C9BD38E12DCEDF11C25DA49AB5B3204B:434963","location":"Ohio Hamilton - Hamilton, OH 45011; Ohio Cincinnati - Blue Ash, OH 45242; Ohio Oxford - Oxford, OH 45056","title":"Paramedic - Hamilton, OH"}
 {"company":"MMT Ambulance","first_seen":"2026-10-01","id":"paycom:C9BD38E12DCEDF11C25DA49AB5B3204B:443323","location":"Ohio Cincinnati - Blue Ash, OH 45242","title":"AEMT - Cincinnati"}
-{"company":"MMT Ambulance","first_seen":"2026-10-01","id":"paycom:C9BD38E12DCEDF11C25DA49AB5B3204B:444467","location":"Ohio Cincinnati - Blue Ash, OH 45242","title":"Critical Care Transport Nurse - Cincinnati, OH"}
+{"closed_at":"2026-12-04","company":"MMT Ambulance","first_seen":"2026-10-01","id":"paycom:C9BD38E12DCEDF11C25DA49AB5B3204B:444467","location":"Ohio Cincinnati - Blue Ash, OH 45242","title":"Critical Care Transport Nurse - Cincinnati, OH"}
 {"closed_at":"2026-10-18","company":"MMT Ambulance","first_seen":"2026-10-01","id":"paycom:C9BD38E12DCEDF11C25DA49AB5B3204B:448180","location":"United States","posted":"2025-05-12","title":"Paramedic- Lincoln NE"}
 {"company":"MMT Ambulance","first_seen":"2026-10-01","id":"paycom:C9BD38E12DCEDF11C25DA49AB5B3204B:451053","location":"Ohio Clayton - Clayton, OH 45315","title":"Paramedic - Clayton, OH"}
 {"closed_at":"2026-10-14","company":"MMT Ambulance","first_seen":"2026-10-01","id":"paycom:C9BD38E12DCEDF11C25DA49AB5B3204B:452101","location":"United States","posted":"2025-05-12","title":"Paramedic - Dayton, OH"}
@@ -19,7 +19,6 @@
 {"closed_at":"2026-11-25","company":"MMT Ambulance","first_seen":"2026-10-04","id":"paycom:C9BD38E12DCEDF11C25DA49AB5B3204B:455832","location":"United States","posted":"2025-05-12","title":"Paramedic - Charleston, SC"}
 {"company":"MMT Ambulance","first_seen":"2026-10-01","id":"paycom:C9BD38E12DCEDF11C25DA49AB5B3204B:460656","location":"Ohio North New Philadelphia - New Philadelphia, OH 44663","title":"Operations Manager - New Philadelphia"}
 {"company":"MMT Ambulance","first_seen":"2026-10-01","id":"paycom:C9BD38E12DCEDF11C25DA49AB5B3204B:461331","location":"Ohio Oxford - Oxford, OH 45056","title":"EMT - Oxford"}
-{"closed_at":"2026-09-04","company":"MMT Ambulance","first_seen":"2026-06-06","id":"paycom:C9BD38E12DCEDF11C25DA49AB5B3204B:464975","location":"United States","posted":"2025-05-12","title":"Operations Supervisor - Paramedic Omaha"}
 {"company":"MMT Ambulance","first_seen":"2026-10-01","id":"paycom:C9BD38E12DCEDF11C25DA49AB5B3204B:465736","location":"Missouri Saint Louis - Saint Louis , MO 63134","title":"Operations Supervisor - Saint Louis"}
 {"company":"MMT Ambulance","first_seen":"2026-10-01","id":"paycom:C9BD38E12DCEDF11C25DA49AB5B3204B:467228","location":"Ohio Cincinnati - Blue Ash, OH 45242","title":"Paramedic - Cincinnati OH"}
 {"company":"MMT Ambulance","first_seen":"2026-06-10","id":"paycom:C9BD38E12DCEDF11C25DA49AB5B3204B:467249","location":"Ohio Oxford - Oxford, OH 45056","title":"Paramedic - McCullough Hyde Memorial Hospital"}
@@ -40,7 +39,6 @@
 {"company":"MMT Ambulance","employment":"part_time","first_seen":"2026-10-01","id":"paycom:C9BD38E12DCEDF11C25DA49AB5B3204B:479596","location":"North Carolina Raleigh - Raleigh, NC 27610","title":"Paramedic (Part Time) - Raleigh"}
 {"company":"MMT Ambulance","first_seen":"2026-07-03","id":"paycom:C9BD38E12DCEDF11C25DA49AB5B3204B:480950","location":"Ohio North Youngstown - Youngstown, OH 44512","title":"Paramedic - Youngstown, OH"}
 {"company":"MMT Ambulance","first_seen":"2026-07-03","id":"paycom:C9BD38E12DCEDF11C25DA49AB5B3204B:480959","location":"Ohio North Youngstown - Youngstown, OH 44512","title":"EMT - Youngstown, OH"}
-{"closed_at":"2026-09-04","company":"MMT Ambulance","first_seen":"2026-07-07","id":"paycom:C9BD38E12DCEDF11C25DA49AB5B3204B:482705","location":"United States","posted":"2025-05-12","title":"Paramedic - Indianapolis"}
 {"company":"MMT Ambulance","first_seen":"2026-10-01","id":"paycom:C9BD38E12DCEDF11C25DA49AB5B3204B:483409","location":"Florida Jacksonville - Jacksonville, FL 32216","title":"Full-Time EMT (Day Shift) - Jacksonville"}
 {"closed_at":"2026-11-25","company":"MMT Ambulance","employment":"part_time","first_seen":"2026-10-01","id":"paycom:C9BD38E12DCEDF11C25DA49AB5B3204B:483423","location":"United States","posted":"2025-05-12","title":"Part-Time EMT - Jacksonville"}
 {"company":"MMT Ambulance","first_seen":"2026-10-01","id":"paycom:C9BD38E12DCEDF11C25DA49AB5B3204B:483441","location":"Florida Jacksonville - Jacksonville, FL 32216","title":"Full-Time EMT (Night Shift) - Jacksonville"}
@@ -51,7 +49,6 @@
 {"closed_at":"2026-09-10","company":"MMT Ambulance","first_seen":"2026-07-25","id":"paycom:C9BD38E12DCEDF11C25DA49AB5B3204B:495279","location":"United States","posted":"2025-05-12","title":"EMT- Iowa City IA"}
 {"closed_at":"2026-11-25","company":"MMT Ambulance","first_seen":"2026-10-04","id":"paycom:C9BD38E12DCEDF11C25DA49AB5B3204B:495301","location":"United States","posted":"2025-05-12","title":"Paramedic-Iowa City 5,000 Sign-on Bonus!"}
 {"company":"MMT Ambulance","first_seen":"2026-10-01","id":"paycom:C9BD38E12DCEDF11C25DA49AB5B3204B:498044","location":"Florida Jacksonville - Jacksonville, FL 32216","title":"Paramedic (Night Shift) - Jacksonville"}
-{"closed_at":"2026-09-04","company":"MMT Ambulance","first_seen":"2026-07-30","id":"paycom:C9BD38E12DCEDF11C25DA49AB5B3204B:498603","location":"United States","posted":"2025-05-12","title":"EMT - Indianapolis"}
 {"closed_at":"2026-11-25","company":"MMT Ambulance","first_seen":"2026-10-04","id":"paycom:C9BD38E12DCEDF11C25DA49AB5B3204B:498808","location":"United States","posted":"2025-05-12","title":"EMT (Night Shift) - Charleston"}
 {"company":"MMT Ambulance","first_seen":"2026-10-01","id":"paycom:C9BD38E12DCEDF11C25DA49AB5B3204B:504328","location":"South Carolina Lexington - West Columbia, SC 29169","title":"Paramedic (Full Time) - Lexington, SC"}
 {"company":"MMT Ambulance","first_seen":"2026-10-01","id":"paycom:C9BD38E12DCEDF11C25DA49AB5B3204B:504776","location":"Virginia North - Lorton, VA 22079","title":"EMT- Northern Virginia"}
@@ -181,7 +178,7 @@
 {"company":"MMT Ambulance","first_seen":"2026-11-25","id":"paycom:C9BD38E12DCEDF11C25DA49AB5B3204B:549089","location":"South Carolina Greenville - Greenville, SC 29615","reposts":1,"title":"Full-Time Paramedic (Nights) - Greenville"}
 {"company":"MMT Ambulance","first_seen":"2026-11-25","id":"paycom:C9BD38E12DCEDF11C25DA49AB5B3204B:549096","location":"South Carolina Greenville - Greenville, SC 29615","title":"Full-Time EMT - Greenville"}
 {"company":"MMT Ambulance","first_seen":"2026-11-25","id":"paycom:C9BD38E12DCEDF11C25DA49AB5B3204B:549105","location":"North Carolina Henderson - Henderson, NC 27536","title":"Full-Time EMT (24/72s) - Henderson"}
-{"company":"MMT Ambulance","first_seen":"2026-11-25","id":"paycom:C9BD38E12DCEDF11C25DA49AB5B3204B:549143","location":"Nebraska Billing - Columbus, NE 68601","skills":["customer_service"],"title":"Billing Specialist - Columbus, NE"}
+{"closed_at":"2026-12-04","company":"MMT Ambulance","first_seen":"2026-11-25","id":"paycom:C9BD38E12DCEDF11C25DA49AB5B3204B:549143","location":"Nebraska Billing - Columbus, NE 68601","skills":["customer_service"],"title":"Billing Specialist - Columbus, NE"}
 {"company":"MMT Ambulance","first_seen":"2026-11-25","id":"paycom:C9BD38E12DCEDF11C25DA49AB5B3204B:549302","location":"Wisconsin Menomonee Falls - Menomonee Falls, WI 53051","title":"Fleet Mechanic - Menomonee Falls"}
 {"company":"MMT Ambulance","first_seen":"2026-11-25","id":"paycom:C9BD38E12DCEDF11C25DA49AB5B3204B:549306","location":"Wisconsin Menomonee Falls - Menomonee Falls, WI 53051","title":"Fleet Shop Foreman - Menomonee Falls"}
 {"company":"MMT Ambulance","first_seen":"2026-11-25","id":"paycom:C9BD38E12DCEDF11C25DA49AB5B3204B:549439","location":"Wisconsin Janesville - Janesville, WI 53545","title":"EMT (Days) - Janesville Medflight"}

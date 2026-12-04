@@ -2,7 +2,6 @@
 {"closed_at":"2026-11-25","company":"Gridworks","first_seen":"2026-07-31","id":"paycom:C88EDB0209C1D96ACD176CCAFB6C74BD:257706","location":"United States","posted":"2025-04-07","title":"Project Manager"}
 {"closed_at":"2026-11-25","company":"Gridworks","first_seen":"2026-07-31","id":"paycom:C88EDB0209C1D96ACD176CCAFB6C74BD:257710","location":"United States","posted":"2022-05-11","title":"Project Director"}
 {"closed_at":"2026-11-25","company":"Gridworks","first_seen":"2026-08-07","id":"paycom:C88EDB0209C1D96ACD176CCAFB6C74BD:258587","location":"United States","posted":"2022-05-11","remote":true,"title":"Project Engineer"}
-{"closed_at":"2026-09-04","company":"Gridworks","first_seen":"2026-08-21","id":"paycom:C88EDB0209C1D96ACD176CCAFB6C74BD:260491","location":"United States","posted":"2022-05-11","title":"Field Technician- Renewable Energy"}
 {"closed_at":"2026-11-25","company":"Gridworks","first_seen":"2026-09-04","id":"paycom:C88EDB0209C1D96ACD176CCAFB6C74BD:262315","location":"United States","posted":"2022-05-11","title":"Quality Inspector"}
 {"closed_at":"2026-11-25","company":"Gridworks","first_seen":"2026-09-17","id":"paycom:C88EDB0209C1D96ACD176CCAFB6C74BD:263860","location":"United States","posted":"2022-05-11","title":"Vice President of EHS"}
 {"closed_at":"2026-11-25","company":"Gridworks","first_seen":"2026-09-22","id":"paycom:C88EDB0209C1D96ACD176CCAFB6C74BD:264409","location":"United States","posted":"2022-05-11","title":"Journeyman Electrician"}
@@ -31,3 +30,5 @@
 {"closed_at":"2026-12-02","company":"Gridworks","first_seen":"2026-11-25","id":"paycom:C88EDB0209C1D96ACD176CCAFB6C74BD:271861","location":"Hatchbo - Clarksville, AR 72830","skills":["forklift"],"title":"Equipment Operator"}
 {"company":"Gridworks","first_seen":"2026-12-01","id":"paycom:C88EDB0209C1D96ACD176CCAFB6C74BD:272216","location":"San Antonio, TX - Ferdinand BESS - San Antonio, TX 78211; Dickinson, TX - Evelyn BESS - Galveston County, TX 77539; Edinburg, TX- ANEMUPS - Edinburg, TX 78541","title":"Electrician"}
 {"company":"Gridworks","first_seen":"2026-12-03","id":"paycom:C88EDB0209C1D96ACD176CCAFB6C74BD:272441","location":"Corazon - Albuquerque, NM 87121","title":"Electrician"}
+{"company":"Gridworks","first_seen":"2026-12-04","id":"paycom:C88EDB0209C1D96ACD176CCAFB6C74BD:272558","location":"Corazon - Albuquerque, NM 87121","reposts":1,"title":"Equipment Operator"}
+{"company":"Gridworks","first_seen":"2026-12-04","id":"paycom:C88EDB0209C1D96ACD176CCAFB6C74BD:272659","location":"Dickinson, TX - Evelyn BESS - Galveston County, TX 77539; Corazon - Albuquerque, NM 87121; Starbase - Brownsville, TX 78521","title":"Commissioning Manager"}

@@ -77,7 +77,7 @@
 {"company":"401 Group of Companies","employment":"full_time","first_seen":"2026-11-08","id":"bamboohr:401auto:2365","location":"Kitchener, Ontario","team":"Service","title":"Apprentice - Kitchener"}
 {"company":"401 Group of Companies","employment":"full_time","first_seen":"2026-11-08","id":"bamboohr:401auto:2366","location":"Hamilton, Ontario","team":"Sales","title":"General Manager - Hamilton"}
 {"company":"401 Group of Companies","employment":"full_time","first_seen":"2026-11-08","id":"bamboohr:401auto:2367","location":"Hamilton, Ontario","team":"Sales","title":"RV Sales Manager - Hamilton"}
-{"company":"401 Group of Companies","employment":"full_time","first_seen":"2026-11-08","id":"bamboohr:401auto:2372","location":"Cambridge, Ontario","team":"BDC","title":"Business Development Representative"}
+{"closed_at":"2026-12-04","company":"401 Group of Companies","employment":"full_time","first_seen":"2026-11-08","id":"bamboohr:401auto:2372","location":"Cambridge, Ontario","team":"BDC","title":"Business Development Representative"}
 {"company":"401 Group of Companies","employment":"full_time","first_seen":"2026-11-08","id":"bamboohr:401auto:2374","location":"Woodstock, Ontario","team":"Service","title":"310s Licensed Technician - Woodstock Volkswagen"}
 {"company":"401 Group of Companies","employment":"full_time","first_seen":"2026-11-08","id":"bamboohr:401auto:2375","location":"Sudbury, Ontario","team":"Service","title":"310s Licensed Technician - Sudbury Mitsubishi"}
 {"company":"401 Group of Companies","employment":"full_time","first_seen":"2026-11-08","id":"bamboohr:401auto:2377","location":"Stratford, Ontario","team":"Service","title":"Detailer - Stratford Hyundai"}
@@ -129,7 +129,7 @@
 {"company":"401 Group of Companies","employment":"full_time","first_seen":"2026-11-08","id":"bamboohr:401auto:2435","location":"Niagara Falls, Ontario","team":"Sales","title":"Product Sales Specialist - Niagara Automart"}
 {"company":"401 Group of Companies","employment":"full_time","first_seen":"2026-11-08","id":"bamboohr:401auto:2437","location":"Windsor, Ontario","team":"Service","title":"Service Manager"}
 {"closed_at":"2026-11-27","company":"401 Group of Companies","employment":"full_time","first_seen":"2026-11-08","id":"bamboohr:401auto:2438","location":"Owen Sound, Ontario","team":"Service","title":"Detailer - Owen Sound Volkswagen"}
-{"closed_at":"2026-11-09","company":"401 Group of Companies","employment":"full_time","first_seen":"2026-11-08","id":"bamboohr:401auto:2439","location":"London, Ontario","team":"Sales","title":"Lot Attendant - Automart London"}
+{"company":"401 Group of Companies","employment":"full_time","first_seen":"2026-11-08","id":"bamboohr:401auto:2439","location":"London, Ontario","team":"Sales","title":"Lot Attendant - London Automart"}
 {"company":"401 Group of Companies","employment":"full_time","first_seen":"2026-11-08","id":"bamboohr:401auto:2440","location":"Kanata, Ontario","team":"Sales","title":"Automotive Sales Person - Ottawa"}
 {"closed_at":"2026-11-26","company":"401 Group of Companies","employment":"full_time","first_seen":"2026-10-30","id":"bamboohr:401auto:2441","location":"Peterborough, Ontario","team":"Sales","title":"Lot Attendant - Peterborough Subaru"}
 {"closed_at":"2026-11-08","company":"401 Group of Companies","employment":"full_time","first_seen":"2026-10-30","id":"bamboohr:401auto:2442","location":"Pembroke, Ontario","team":"Reception","title":"Full Time Receptionist - Pembroke Honda"}
@@ -176,3 +176,4 @@
 {"company":"401 Group of Companies","employment":"full_time","first_seen":"2026-11-27","id":"bamboohr:401auto:2485","location":"Sudbury, Ontario","team":"Sales","title":"Product Sales Specialist - Mercedes-Benz Sudbury"}
 {"company":"401 Group of Companies","employment":"full_time","first_seen":"2026-12-01","id":"bamboohr:401auto:2486","location":"Cambridge, Ontario","skills":["accounts_payable"],"team":"Financial","title":"Accounts Payable Clerk"}
 {"company":"401 Group of Companies","employment":"full_time","first_seen":"2026-12-02","id":"bamboohr:401auto:2487","location":"Sudbury, Ontario","team":"Reception","title":"Delivery Coordinator - Subaru of Sudbury"}
+{"company":"401 Group of Companies","employment":"full_time","first_seen":"2026-12-04","id":"bamboohr:401auto:2488","location":"Kitchener, Ontario","team":"Sales","title":"Sales Manager - Kitchener Automart"}

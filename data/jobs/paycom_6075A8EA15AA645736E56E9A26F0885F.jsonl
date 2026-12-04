@@ -5,7 +5,7 @@
 {"company":"American Heritage Railways","first_seen":"2026-11-25","id":"paycom:6075A8EA15AA645736E56E9A26F0885F:49518","location":"DURANGO, CO 81301","title":"Welder I"}
 {"closed_at":"2026-11-25","company":"American Heritage Railways","first_seen":"2026-10-22","id":"paycom:6075A8EA15AA645736E56E9A26F0885F:49672","location":"United States","posted":"2025-05-13","title":"Public Safety Personnel"}
 {"closed_at":"2026-11-25","company":"American Heritage Railways","first_seen":"2026-10-01","id":"paycom:6075A8EA15AA645736E56E9A26F0885F:50641","location":"United States","posted":"2025-05-13","team":"Food & Beverage ","title":"Onboard Food and Beverage Attendant"}
-{"company":"American Heritage Railways","first_seen":"2026-11-25","id":"paycom:6075A8EA15AA645736E56E9A26F0885F:53951","location":"DURANGO, CO 81301","title":"Warehouse Associate"}
+{"closed_at":"2026-12-04","company":"American Heritage Railways","first_seen":"2026-11-25","id":"paycom:6075A8EA15AA645736E56E9A26F0885F:53951","location":"DURANGO, CO 81301","title":"Warehouse Associate"}
 {"closed_at":"2026-09-10","company":"American Heritage Railways","first_seen":"2026-05-24","id":"paycom:6075A8EA15AA645736E56E9A26F0885F:56289","location":"United States","posted":"2025-05-13","title":"REP Box Office Agent - Harry Potter: A Hogwarts Express Adventure"}
 {"company":"American Heritage Railways","first_seen":"2026-10-08","id":"paycom:6075A8EA15AA645736E56E9A26F0885F:59433","location":"BRYSON CITY, NC 28713","title":"GSMR Retail Sales Associate / Museum Attendant"}
 {"closed_at":"2026-11-25","company":"American Heritage Railways","first_seen":"2026-10-01","id":"paycom:6075A8EA15AA645736E56E9A26F0885F:61108","location":"United States","posted":"2025-05-13","title":"Sales Associate"}
@@ -73,6 +73,7 @@
 {"closed_at":"2026-10-08","company":"American Heritage Railways","first_seen":"2026-08-19","id":"paycom:6075A8EA15AA645736E56E9A26F0885F:78748","location":"United States","posted":"2025-05-13","title":"Props & Decor Supervisor - THE POLAR EXPRESS Train Ride Perris, CA"}
 {"closed_at":"2026-12-02","company":"American Heritage Railways","first_seen":"2026-08-25","id":"paycom:6075A8EA15AA645736E56E9A26F0885F:79932","location":"BRYSON CITY, NC 28713","skills":["cdl"],"title":"GSMR Laborer (CDL)"}
 {"closed_at":"2026-11-25","company":"American Heritage Railways","first_seen":"2026-08-26","id":"paycom:6075A8EA15AA645736E56E9A26F0885F:80250","location":"United States","posted":"2025-05-13","title":"GSMR Crowd Control"}
+{"company":"American Heritage Railways","first_seen":"2026-12-04","id":"paycom:6075A8EA15AA645736E56E9A26F0885F:80431","location":"BRANSON, MO 65616","title":"Parking Lot Attendant"}
 {"closed_at":"2026-11-25","company":"American Heritage Railways","first_seen":"2026-10-01","id":"paycom:6075A8EA15AA645736E56E9A26F0885F:80813","location":"United States","posted":"2025-05-13","title":"Parking Attendant - THE POLAR EXPRESS Train Ride OKC"}
 {"company":"American Heritage Railways","first_seen":"2026-08-29","id":"paycom:6075A8EA15AA645736E56E9A26F0885F:80859","location":"Oklahoma City, OK 73111","title":"Parking Supervisor - THE POLAR EXPRESS Train Ride OKC"}
 {"company":"American Heritage Railways","first_seen":"2026-08-29","id":"paycom:6075A8EA15AA645736E56E9A26F0885F:80864","location":"Whippany, NJ 07981","title":"Parking Attendant - THE POLAR EXPRESS Train Ride, Whippany NJ"}
@@ -115,7 +116,7 @@
 {"closed_at":"2026-12-02","company":"American Heritage Railways","first_seen":"2026-10-15","id":"paycom:6075A8EA15AA645736E56E9A26F0885F:87913","location":"BRANSON, MO 65616","title":"AHR MO Train Crew"}
 {"company":"American Heritage Railways","first_seen":"2026-10-22","id":"paycom:6075A8EA15AA645736E56E9A26F0885F:88629","location":"BRYSON CITY, NC 28713","title":"Cleaning Attendant"}
 {"company":"American Heritage Railways","first_seen":"2026-10-27","id":"paycom:6075A8EA15AA645736E56E9A26F0885F:89111","location":"TUCSON, AZ 85735","title":"Cast Member-Yuletide"}
-{"company":"American Heritage Railways","first_seen":"2026-11-25","id":"paycom:6075A8EA15AA645736E56E9A26F0885F:89490","location":"BRYSON CITY, NC 28713","title":"GSMR Cleaning Attendant Team Lead"}
+{"closed_at":"2026-12-04","company":"American Heritage Railways","first_seen":"2026-11-25","id":"paycom:6075A8EA15AA645736E56E9A26F0885F:89490","location":"BRYSON CITY, NC 28713","title":"GSMR Cleaning Attendant Team Lead"}
 {"company":"American Heritage Railways","first_seen":"2026-11-25","id":"paycom:6075A8EA15AA645736E56E9A26F0885F:89921","location":"TUCSON, AZ 85735","title":"Old Tucson Facilities Technician"}
 {"company":"American Heritage Railways","first_seen":"2026-11-25","id":"paycom:6075A8EA15AA645736E56E9A26F0885F:90166","location":"BRYSON CITY, NC 28713","title":"GSMR Group Sales Coordinator"}
 {"company":"American Heritage Railways","first_seen":"2026-11-25","id":"paycom:6075A8EA15AA645736E56E9A26F0885F:90488","location":"TUCSON, AZ 85735","title":"OTE Line Cook"}
@@ -126,3 +127,4 @@
 {"company":"American Heritage Railways","first_seen":"2026-11-25","id":"paycom:6075A8EA15AA645736E56E9A26F0885F:91947","location":"DURANGO, CO 81301","title":"Warehouse Lead"}
 {"company":"American Heritage Railways","first_seen":"2026-11-25","id":"paycom:6075A8EA15AA645736E56E9A26F0885F:91954","location":"Durango, CO 81301","remote":true,"title":"REP Scenic Supervisor Harry Potter: A Hogwarts Express Adventure"}
 {"company":"American Heritage Railways","first_seen":"2026-11-25","id":"paycom:6075A8EA15AA645736E56E9A26F0885F:92287","title":"REP Production Props & Puppet Supervisor  - Harry Potter: A Hogwarts Express Adventure"}
+{"company":"American Heritage Railways","first_seen":"2026-12-04","id":"paycom:6075A8EA15AA645736E56E9A26F0885F:93563","location":"BRYSON CITY, NC 28713","posted":"1 day ago","title":"GSMR Food & Beverage Supervisor"}

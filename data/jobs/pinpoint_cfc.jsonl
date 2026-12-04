@@ -3,7 +3,7 @@
 {"company":"CFC","first_seen":"2026-11-08","id":"pinpoint:cfc:07547fae-4b0e-478c-aac3-1df100b58713","location":"BE - Brussels","skills":["ml","crm","data_entry"],"title":"Senior Underwriter - Financial Lines"}
 {"company":"CFC","first_seen":"2026-11-08","id":"pinpoint:cfc:079f9588-1433-4a8d-a78f-d481c145e671","location":"UK - London","title":"Senior Professional Services Consultant"}
 {"closed_at":"2026-11-18","company":"CFC","first_seen":"2026-11-08","id":"pinpoint:cfc:083dc155-31d8-4dde-a64c-262671be29f3","location":"UK - London","skills":["negotiation"],"title":"Underwriter, International Technology"}
-{"company":"CFC","first_seen":"2026-11-08","id":"pinpoint:cfc:0908aa9b-3a12-42d9-ac1b-80ffc10de216","location":"ES - Madrid","title":"International Tax Underwriter"}
+{"closed_at":"2026-12-04","company":"CFC","first_seen":"2026-11-08","id":"pinpoint:cfc:0908aa9b-3a12-42d9-ac1b-80ffc10de216","location":"ES - Madrid","title":"International Tax Underwriter"}
 {"company":"CFC","first_seen":"2026-11-08","id":"pinpoint:cfc:09171b65-736e-4839-831b-f6f69b1d448c","location":"UK - London","skills":["time_management"],"title":"Underwriting Operations Specialist - 12 month FTC"}
 {"company":"CFC","first_seen":"2026-11-08","id":"pinpoint:cfc:097aa176-01d9-48e6-bdd0-f3b2f5c688f6","location":"UK - London","skills":["sql","python"],"title":"Systemic Risk Actuary"}
 {"company":"CFC","first_seen":"2026-11-08","id":"pinpoint:cfc:0a76a67b-2cc1-43d2-b448-33b9bdca8480","location":"UK - London","skills":["ml","llm","python","docker","azure"],"title":"Senior Machine Learning Engineer","years":6}
@@ -77,6 +77,7 @@
 {"company":"CFC","first_seen":"2026-11-12","id":"pinpoint:cfc:d0013fbb-45d3-4f7b-a798-559c75b5ac88","location":"US - New York","pay":[68000,90000,"USD"],"skills":["ms_office"],"title":"Transaction Liability Underwriting Assistant"}
 {"company":"CFC","first_seen":"2026-11-17","id":"pinpoint:cfc:d59f8e7f-8ff0-405e-979f-6566b012e090","location":"UK - London","skills":["databricks","snowflake","python","sql","tableau","azure"],"title":"Principal BI Architect & Engineer 12m FTC"}
 {"company":"CFC","first_seen":"2026-11-08","id":"pinpoint:cfc:d79607fb-62fc-4827-89eb-b544cd9c34ea","location":"US - New York","pay":[120000,160000,"USD"],"title":"Life Science Underwriter"}
+{"company":"CFC","first_seen":"2026-12-04","id":"pinpoint:cfc:da7c94b2-63e2-4506-bde6-0f62ad608d41","location":"UK - London","title":"Life Science Underwriter"}
 {"company":"CFC","first_seen":"2026-11-08","id":"pinpoint:cfc:dbcd3571-1a6b-4d18-9cc9-1ee629a9e4c8","location":"AU - Melbourne","skills":["customer_service"],"title":"Claims Specialist","years":3}
 {"company":"CFC","first_seen":"2026-11-08","id":"pinpoint:cfc:de43b1e1-b78c-463e-a755-0593c117db00","location":"US - New York","pay":[90000,100000,"USD"],"skills":["ms_office"],"title":"Cyber SME Underwriter"}
 {"company":"CFC","first_seen":"2026-11-08","id":"pinpoint:cfc:de609976-45d6-4fb1-b5b4-ca2a49f3a740","location":"UK - London","title":"Actuarial Analyst"}
@@ -86,6 +87,7 @@
 {"company":"CFC","first_seen":"2026-11-08","id":"pinpoint:cfc:ea820003-4f95-499a-9453-1ec66f6ddb79","location":"UK - London","title":"Skills Development Partner"}
 {"company":"CFC","first_seen":"2026-11-08","id":"pinpoint:cfc:ebed4854-3838-461c-912c-ab58e2eb5328","location":"UK - London","title":"Underwriter, Portfolio Partnerships"}
 {"company":"CFC","first_seen":"2026-11-08","id":"pinpoint:cfc:f1e906ba-a1c0-4129-8dfe-f323d86c4abc","location":"US - New York","pay":[110000,130000,"USD"],"title":"Insurance Paralegal, US Legal & Compliance"}
+{"company":"CFC","first_seen":"2026-12-04","id":"pinpoint:cfc:f1f69cfb-e286-4dd5-88ae-69eec4b418c1","location":"AU - Melbourne","title":"Project Manager"}
 {"company":"CFC","first_seen":"2026-11-08","id":"pinpoint:cfc:f2bac3d3-aa22-46e2-8219-dbb0df0e55dc","location":"UK - London","skills":["budgeting","forecasting","financial_modeling","excel"],"title":"Senior FP&A Manager"}
 {"closed_at":"2026-11-12","company":"CFC","first_seen":"2026-11-08","id":"pinpoint:cfc:f3aabe89-dd3f-40c0-9bfe-456e19f53a2b","location":"US - New York","pay":[125000,135000,"USD"],"skills":["customer_service","azure","jira"],"title":"End User Technology (EUT) – Services Engineer, US","years":7}
 {"company":"CFC","first_seen":"2026-11-08","id":"pinpoint:cfc:f5263bf0-ccef-4703-930b-4d2baa8fc782","location":"UK - London","skills":["ci/cd","supply_chain"],"title":"Principal Product Security Engineer"}

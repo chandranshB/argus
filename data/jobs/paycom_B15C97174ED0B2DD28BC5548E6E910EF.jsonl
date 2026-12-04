@@ -10,7 +10,7 @@
 {"closed_at":"2026-10-14","company":"Carson","first_seen":"2026-10-01","id":"paycom:B15C97174ED0B2DD28BC5548E6E910EF:271486","location":"United States","posted":"2022-10-26","title":"Truck Driver - Propane - Hermiston"}
 {"company":"Carson","first_seen":"2026-10-01","id":"paycom:B15C97174ED0B2DD28BC5548E6E910EF:271755","location":"Station - Sutherlin - Sutherlin, OR 97479","title":"Attendant - Sutherlin"}
 {"closed_at":"2026-11-20","company":"Carson","employment":"full_time","first_seen":"2026-10-01","id":"paycom:B15C97174ED0B2DD28BC5548E6E910EF:282076","location":"United States","posted":"2022-10-26","title":"Truck Driver - Truck & Trailer - Eugene"}
-{"company":"Carson","employment":"full_time","first_seen":"2026-10-01","id":"paycom:B15C97174ED0B2DD28BC5548E6E910EF:282180","location":"Corporate - Eugene - Eugene, OR 97402","title":"Dispatcher - Night Shift - Eugene"}
+{"closed_at":"2026-12-04","company":"Carson","employment":"full_time","first_seen":"2026-10-01","id":"paycom:B15C97174ED0B2DD28BC5548E6E910EF:282180","location":"Corporate - Eugene - Eugene, OR 97402","title":"Dispatcher - Night Shift - Eugene"}
 {"closed_at":"2026-11-20","company":"Carson","first_seen":"2026-10-01","id":"paycom:B15C97174ED0B2DD28BC5548E6E910EF:282283","location":"United States","posted":"2022-10-26","title":"Fuel Logistics Coordinator - Truck & Trailer PDX - Eugene"}
 {"closed_at":"2026-11-20","company":"Carson","first_seen":"2026-10-01","id":"paycom:B15C97174ED0B2DD28BC5548E6E910EF:282507","location":"United States","posted":"2022-10-26","title":"Assistant Manager - Convenience Store - Albany"}
 {"company":"Carson","first_seen":"2026-10-01","id":"paycom:B15C97174ED0B2DD28BC5548E6E910EF:282514","location":"Station - Coos Bay - Coos Bay, OR 97420","title":"Station Attendant - Coos Bay Shell"}
@@ -28,14 +28,11 @@
 {"closed_at":"2026-11-20","company":"Carson","first_seen":"2026-07-01","id":"paycom:B15C97174ED0B2DD28BC5548E6E910EF:290487","location":"United States","posted":"2022-10-26","title":"Tax & Regulatory Compliance Accountant"}
 {"company":"Carson","first_seen":"2026-07-02","id":"paycom:B15C97174ED0B2DD28BC5548E6E910EF:290658","location":"Branch - Albany - Albany, OR 97322","title":"Petroleum Services Technician - Albany"}
 {"closed_at":"2026-10-08","company":"Carson","first_seen":"2026-07-03","id":"paycom:B15C97174ED0B2DD28BC5548E6E910EF:290804","location":"United States","posted":"2022-10-26","title":"Regional Account Manager - Inside Sales - Ontario"}
-{"closed_at":"2026-09-04","company":"Carson","first_seen":"2026-07-09","id":"paycom:B15C97174ED0B2DD28BC5548E6E910EF:291867","location":"United States","posted":"2022-10-26","title":"Lubes Driver & Warehouse Specialist"}
 {"company":"Carson","first_seen":"2026-07-09","id":"paycom:B15C97174ED0B2DD28BC5548E6E910EF:291881","location":"Branch - Sutherlin - Sutherlin, OR 97479","title":"Truck Driver - Tank Wagon - Sutherlin"}
 {"closed_at":"2026-11-20","company":"Carson","employment":"full_time","first_seen":"2026-07-09","id":"paycom:B15C97174ED0B2DD28BC5548E6E910EF:291893","location":"United States","posted":"2022-10-26","title":"Truck Driver - Class A or B - Eugene"}
 {"company":"Carson","first_seen":"2026-07-14","id":"paycom:B15C97174ED0B2DD28BC5548E6E910EF:293005","location":"Station - Wolf Creek - Wolf Creek, OR 97497","title":"Attendant - Wolf Creek"}
 {"closed_at":"2026-09-10","company":"Carson","first_seen":"2026-07-21","id":"paycom:B15C97174ED0B2DD28BC5548E6E910EF:294284","location":"United States","posted":"2022-10-26","title":"Truck Driver -  Truck & Trailer - Portland"}
-{"closed_at":"2026-09-04","company":"Carson","first_seen":"2026-07-30","id":"paycom:B15C97174ED0B2DD28BC5548E6E910EF:295564","location":"United States","posted":"2022-10-26","title":"Area Co-Manager - C-Store - North Bend"}
 {"closed_at":"2026-11-26","company":"Carson","first_seen":"2026-08-07","id":"paycom:B15C97174ED0B2DD28BC5548E6E910EF:296981","location":"Branch - North Bend - North Bend, OR 97459","title":"Assistant Branch Manager - North Bend"}
-{"closed_at":"2026-09-04","company":"Carson","first_seen":"2026-08-07","id":"paycom:B15C97174ED0B2DD28BC5548E6E910EF:297010","location":"United States","posted":"2022-10-26","title":"Lead Service Technician - Propane - Hermiston"}
 {"company":"Carson","first_seen":"2026-08-11","id":"paycom:B15C97174ED0B2DD28BC5548E6E910EF:297544","location":"Station - Hood River - Hood River, OR 97031","title":"Lead Cashier - Hood River"}
 {"company":"Carson","first_seen":"2026-08-12","id":"paycom:B15C97174ED0B2DD28BC5548E6E910EF:297668","location":"Station - Hood River - Hood River, OR 97031","title":"Cashier - Hood River"}
 {"company":"Carson","first_seen":"2026-08-12","id":"paycom:B15C97174ED0B2DD28BC5548E6E910EF:297672","location":"Station - Cascade Locks - Cascade Locks, OR 97014","title":"Cashier - Cascade Locks"}
@@ -82,3 +79,4 @@
 {"company":"Carson","first_seen":"2026-11-27","id":"paycom:B15C97174ED0B2DD28BC5548E6E910EF:316219","location":"Branch - Newport - Toledo, OR 97391","title":"Driver - Lubricants / Tank Wagon - Toledo-Newport"}
 {"company":"Carson","first_seen":"2026-12-01","id":"paycom:B15C97174ED0B2DD28BC5548E6E910EF:316497","location":"Branch - Hood River Propane - Hood River, OR 97031","skills":["customer_service"],"title":"Office Support - Hood River - Seasonal"}
 {"company":"Carson","first_seen":"2026-12-03","id":"paycom:B15C97174ED0B2DD28BC5548E6E910EF:317080","location":"Branch - Central Point - Central Point, OR 97502","title":"Warehouse Specialist & Delivery Driver - Central Point"}
+{"company":"Carson","first_seen":"2026-12-04","id":"paycom:B15C97174ED0B2DD28BC5548E6E910EF:317157","location":"Corporate - Eugene - Eugene, OR 97402","title":"Fuel Logistics Coordinator - Night Dispatch"}

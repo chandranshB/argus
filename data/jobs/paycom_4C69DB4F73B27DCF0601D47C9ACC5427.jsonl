@@ -32,7 +32,7 @@
 {"closed_at":"2026-10-14","company":"One GI","first_seen":"2026-10-08","id":"paycom:4C69DB4F73B27DCF0601D47C9ACC5427:365389","location":"United States","posted":"2025-05-05","team":"Health Care","title":"Medical Assistant"}
 {"closed_at":"2026-10-09","company":"One GI","first_seen":"2026-10-05","id":"paycom:4C69DB4F73B27DCF0601D47C9ACC5427:365464","location":"United States","posted":"2025-05-05","team":"Health Care","title":"Histotech"}
 {"closed_at":"2026-10-10","company":"One GI","first_seen":"2026-10-05","id":"paycom:4C69DB4F73B27DCF0601D47C9ACC5427:365472","location":"United States","posted":"2025-05-05","team":"Admin - Clerical","title":"Patient Scheduling Representative"}
-{"company":"One GI","first_seen":"2026-11-25","id":"paycom:4C69DB4F73B27DCF0601D47C9ACC5427:365493","location":"TN 8000 Wolf River #200 0VQ48 - Germantown, TN 38138","reposts":1,"skills":["patient_care"],"title":"Nurse Practitioner"}
+{"company":"One GI","first_seen":"2026-11-25","id":"paycom:4C69DB4F73B27DCF0601D47C9ACC5427:365493","location":"TN 1324 Wolf Park Dr 0VQ48 - Germantown, TN 38138","reposts":1,"skills":["patient_care"],"title":"Nurse Practitioner"}
 {"closed_at":"2026-10-13","company":"One GI","first_seen":"2026-10-05","id":"paycom:4C69DB4F73B27DCF0601D47C9ACC5427:365500","location":"United States","posted":"2025-05-05","team":"Health Care","title":"Biologics Coordinator"}
 {"closed_at":"2026-10-15","company":"One GI","first_seen":"2026-10-08","id":"paycom:4C69DB4F73B27DCF0601D47C9ACC5427:365554","location":"United States","posted":"2025-05-05","team":"Health Care","title":"Supervisor, APP"}
 {"closed_at":"2026-11-25","company":"One GI","first_seen":"2026-10-08","id":"paycom:4C69DB4F73B27DCF0601D47C9ACC5427:365858","location":"United States","posted":"2025-05-05","team":"Health Care","title":"Medical Assistant/ Patient Scheduler"}
@@ -55,7 +55,7 @@
 {"company":"One GI","first_seen":"2026-11-25","id":"paycom:4C69DB4F73B27DCF0601D47C9ACC5427:368346","location":"TN 8000 Wolf River #200 0VQ48 - Germantown, TN 38138","title":"RN - Esophageal Manometry"}
 {"company":"One GI","first_seen":"2026-11-25","id":"paycom:4C69DB4F73B27DCF0601D47C9ACC5427:368395","location":"VA 19455 Deerfield Avenue, #201 0VQ53 - Lansdowne, VA 20176","reposts":1,"title":"Medical Office Assistant"}
 {"company":"One GI","first_seen":"2026-11-25","id":"paycom:4C69DB4F73B27DCF0601D47C9ACC5427:368442","location":"MS 1206 Office Park Drive 0VQ52 - Oxford, MS 38655","title":"Registered Nurse - PRN"}
-{"company":"One GI","first_seen":"2026-11-25","id":"paycom:4C69DB4F73B27DCF0601D47C9ACC5427:368449","location":"MS 1208 Office Park Drive 0VQ48 - Oxford, MS 38655","reposts":2,"title":"Medical Assistant"}
+{"closed_at":"2026-12-04","company":"One GI","first_seen":"2026-11-25","id":"paycom:4C69DB4F73B27DCF0601D47C9ACC5427:368449","location":"MS 1208 Office Park Drive 0VQ48 - Oxford, MS 38655","reposts":2,"title":"Medical Assistant"}
 {"company":"One GI","first_seen":"2026-11-25","id":"paycom:4C69DB4F73B27DCF0601D47C9ACC5427:368456","location":"MS 1208 Office Park Drive 0VQ48 - Oxford, MS 38655","title":"RN Infusion Nurse - PRN"}
 {"company":"One GI","first_seen":"2026-11-25","id":"paycom:4C69DB4F73B27DCF0601D47C9ACC5427:368571","location":"OH 8877 Mentor Ave, Mentor 0VQ49 - Mentor, OH 44060","title":"Clinical Research Coordinator - RN"}
 {"closed_at":"2026-12-02","company":"One GI","first_seen":"2026-11-25","id":"paycom:4C69DB4F73B27DCF0601D47C9ACC5427:368658","location":"TN 215 Centerview Drive #263 Brentwood TN 0VQ53 - Brentwood, TN 37027","remote":true,"title":"Financial Counselor"}
@@ -63,4 +63,7 @@
 {"company":"One GI","first_seen":"2026-11-25","id":"paycom:4C69DB4F73B27DCF0601D47C9ACC5427:368785","location":"TN 215 Centerview Drive #263 Brentwood TN 0VQ53 - Brentwood, TN 37027","remote":true,"title":"Benefit and Prior Authorization Manager"}
 {"company":"One GI","first_seen":"2026-11-25","id":"paycom:4C69DB4F73B27DCF0601D47C9ACC5427:368792","location":"KY 1941 Bishop Lane 0VQ53 - Louisville, KY 40218","reposts":2,"title":"Patient Scheduling Representative"}
 {"company":"One GI","first_seen":"2026-11-25","id":"paycom:4C69DB4F73B27DCF0601D47C9ACC5427:368999","location":"KY 1941 Bishop Lane 0VQ50 - Louisville, KY 40218","reposts":2,"title":"Medical Assistant"}
-{"company":"One GI","first_seen":"2026-12-01","id":"paycom:4C69DB4F73B27DCF0601D47C9ACC5427:369183","location":"TN 8000 Wolf River #200 0VQ48 - Germantown, TN 38138","title":"Medical Records Specialist"}
+{"closed_at":"2026-12-04","company":"One GI","first_seen":"2026-12-01","id":"paycom:4C69DB4F73B27DCF0601D47C9ACC5427:369183","location":"TN 8000 Wolf River #200 0VQ48 - Germantown, TN 38138","title":"Medical Records Specialist"}
+{"company":"One GI","first_seen":"2026-12-04","id":"paycom:4C69DB4F73B27DCF0601D47C9ACC5427:369373","location":"MS 1208 Office Park Drive 0VQ48 - Oxford, MS 38655","reposts":2,"title":"LPN"}
+{"company":"One GI","first_seen":"2026-12-04","id":"paycom:4C69DB4F73B27DCF0601D47C9ACC5427:369411","location":"TN 1324 Wolf Park Dr 0VQ48 - Germantown, TN 38138","reposts":1,"title":"Certified Medical Assistant - Float"}
+{"company":"One GI","first_seen":"2026-12-04","id":"paycom:4C69DB4F73B27DCF0601D47C9ACC5427:369418","location":"TN 51 Germantown Court 0VQ48 - Cordova, TN 38018","title":"Histotech - PRN"}

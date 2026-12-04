@@ -17,7 +17,7 @@
 {"company":"VON","employment":"part_time","first_seen":"2026-11-25","id":"jobvite:von:o2bFAfwc","title":"Personal Support Worker (PSW), Assisted Living - Part-time 0.4"}
 {"company":"VON","first_seen":"2026-11-25","id":"jobvite:von:o2e8AfwI","title":"Registered Nurse (RN), SANE - Casual"}
 {"company":"VON","first_seen":"2026-11-08","id":"jobvite:von:o3FYAfw0","title":"Administrative Assistant I, Meals on Wheels - Casual"}
-{"company":"VON","first_seen":"2026-11-25","id":"jobvite:von:o3FyAfwA","title":"Personal Support Worker (PSW), Home Support - Casual"}
+{"closed_at":"2026-12-04","company":"VON","first_seen":"2026-11-25","id":"jobvite:von:o3FyAfwA","title":"Personal Support Worker (PSW), Home Support - Casual"}
 {"company":"VON","employment":"part_time","first_seen":"2026-11-25","id":"jobvite:von:o3bgzfwN","title":"Registered Practical Nurse (RPN), Visiting Nursing - Part-time 0.4"}
 {"company":"VON","first_seen":"2026-11-08","id":"jobvite:von:o3q1AfwO","title":"Continuing Care Assistant (CCA)"}
 {"closed_at":"2026-11-24","company":"VON","first_seen":"2026-11-08","id":"jobvite:von:o3u3AfwU","title":"Client Service Associate (CSA) - Planning & Scheduling - Full-time"}
@@ -58,9 +58,9 @@
 {"company":"VON","first_seen":"2026-11-08","id":"jobvite:von:o95WAfwu","title":"Registered Nurse (RN) - Full-time"}
 {"company":"VON","employment":"part_time","first_seen":"2026-11-08","id":"jobvite:von:o9LyAfwM","title":"Client Service Associate (CSA) - Planning & Scheduling - Part-time 0.5"}
 {"company":"VON","first_seen":"2026-11-18","id":"jobvite:von:o9a7AfwK","title":"Nurse Practitioner (NP) - Casual"}
-{"company":"VON","first_seen":"2026-11-08","id":"jobvite:von:o9mNAfwC","title":"Registered Practical Nurse (RPN), Pediatric School Care - Casual"}
+{"closed_at":"2026-12-04","company":"VON","first_seen":"2026-11-08","id":"jobvite:von:o9mNAfwC","title":"Registered Practical Nurse (RPN), Pediatric School Care - Casual"}
 {"company":"VON","employment":"part_time","first_seen":"2026-11-08","id":"jobvite:von:o9wbAfwa","title":"Continuing Care Assistant (CCA) - Part-time 0.6"}
-{"company":"VON","employment":"part_time","first_seen":"2026-11-08","id":"jobvite:von:oA3QAfwN","title":"Licensed Practical Nurse (LPN) - Part-time 0.6"}
+{"closed_at":"2026-12-04","company":"VON","employment":"part_time","first_seen":"2026-11-08","id":"jobvite:von:oA3QAfwN","title":"Licensed Practical Nurse (LPN) - Part-time 0.6"}
 {"closed_at":"2026-12-02","company":"VON","first_seen":"2026-11-18","id":"jobvite:von:oA47Afw5","title":"Licensed Practical Nurse (LPN) - Casual"}
 {"closed_at":"2026-11-27","company":"VON","employment":"part_time","first_seen":"2026-11-25","id":"jobvite:von:oA57Afw6","title":"Registered Practical Nurse (RPN), Visiting Nursing - Part-time 0.4"}
 {"closed_at":"2026-11-18","company":"VON","employment":"contract","first_seen":"2026-11-08","id":"jobvite:von:oAK0AfwE","title":"Pension and Benefits Specialist - Temporary, Full-time"}
@@ -72,10 +72,11 @@
 {"company":"VON","first_seen":"2026-11-25","id":"jobvite:von:oBttAfwR","title":"Registered Practical Nurse (RPN), Visiting Nursing - Full-time"}
 {"closed_at":"2026-12-02","company":"VON","employment":"part_time","first_seen":"2026-11-25","id":"jobvite:von:oD6DAfwG","title":"Personal Support Worker (PSW), In-Home Respite - Part-time 0.4"}
 {"company":"VON","first_seen":"2026-11-25","id":"jobvite:von:oDD0AfwA","title":"Personal Support Worker (PSW), Home Support - Casual"}
+{"company":"VON","first_seen":"2026-12-04","id":"jobvite:von:oDQ8AfwV","title":"Medical Secretary, NP Program - Full-time"}
 {"company":"VON","employment":"part_time","first_seen":"2026-11-25","id":"jobvite:von:oE07Afw5","title":"Registered Practical Nurse (RPN), Visiting Nursing - Part-time 0.5"}
 {"closed_at":"2026-11-26","company":"VON","first_seen":"2026-11-08","id":"jobvite:von:oE6OAfwS","title":"Registered Practical Nurse (RPN), Sakura House - Casual"}
 {"closed_at":"2026-12-03","company":"VON","first_seen":"2026-10-30","id":"jobvite:von:oE6YAfw2","title":"Driver Client Transportation - Casual"}
-{"company":"VON","first_seen":"2026-11-25","id":"jobvite:von:oEDfzfwP","title":"Registered Nurse (RN), Visiting Nursing - Full-time"}
+{"closed_at":"2026-12-04","company":"VON","first_seen":"2026-11-25","id":"jobvite:von:oEDfzfwP","title":"Registered Nurse (RN), Visiting Nursing - Full-time"}
 {"company":"VON","first_seen":"2026-11-25","id":"jobvite:von:oEPJAfww","title":"Program Coordinator, Grief & Bereavement - Full-time"}
 {"company":"VON","first_seen":"2026-11-16","id":"jobvite:von:oEb6Afwf","title":"Registered Practical Nurse (RPN) Team Lead, Assisted Living - Full-time"}
 {"company":"VON","employment":"part_time","first_seen":"2026-11-25","id":"jobvite:von:oFN2AfwO","title":"Registered Practical Nurse (RPN), Visiting Nursing - Part-time 0.4"}
@@ -113,7 +114,7 @@
 {"closed_at":"2026-11-20","company":"VON","first_seen":"2026-11-08","id":"jobvite:von:oON3AfwY","title":"Personal Support Worker (PSW), Assisted Living - Casual"}
 {"closed_at":"2026-11-16","company":"VON","first_seen":"2026-11-08","id":"jobvite:von:oOTMAfwN","title":"Driver Client Transportation - Casual"}
 {"closed_at":"2026-12-02","company":"VON","employment":"contract","first_seen":"2026-11-08","id":"jobvite:von:oPC3AfwO","title":"Program Assistant, SMART Program - Temporary, Full-time"}
-{"company":"VON","first_seen":"2026-11-08","id":"jobvite:von:oPbPAfw9","title":"Personal Support Worker (PSW), Assisted Living - Casual"}
+{"closed_at":"2026-12-04","company":"VON","first_seen":"2026-11-08","id":"jobvite:von:oPbPAfw9","title":"Personal Support Worker (PSW), Assisted Living - Casual"}
 {"closed_at":"2026-11-25","company":"VON","first_seen":"2026-11-25","id":"jobvite:von:oPe4Afwr","title":"Program Coordinator, Community Support Services - Full-time"}
 {"company":"VON","employment":"part_time","first_seen":"2026-11-08","id":"jobvite:von:oPsTAfwu","title":"Licensed Practical Nurse (LPN) - Part-time 0.8"}
 {"company":"VON","employment":"part_time","first_seen":"2026-11-25","id":"jobvite:von:oQ0PAfwZ","reposts":2,"title":"Registered Nurse (RN) - Part-time 0.8"}
@@ -131,10 +132,11 @@
 {"closed_at":"2026-12-01","company":"VON","first_seen":"2026-11-14","id":"jobvite:von:oSY6Afwg","title":"Fund Development Officer - Full-time"}
 {"company":"VON","first_seen":"2026-11-24","id":"jobvite:von:oSw8AfwQ","title":"Manager Home and Community Care (RN) - Full-time"}
 {"company":"VON","employment":"part_time","first_seen":"2026-11-12","id":"jobvite:von:oT75Afwp","title":"Licensed Practical Nurse (LPN) - Part-time 0.8"}
-{"company":"VON","first_seen":"2026-12-02","id":"jobvite:von:oTF9Bfw2","reposts":1,"title":"Client Service Associate (CSA) - Planning & Scheduling - Full-time"}
+{"closed_at":"2026-12-04","company":"VON","first_seen":"2026-12-02","id":"jobvite:von:oTF9Bfw2","reposts":1,"title":"Client Service Associate (CSA) - Planning & Scheduling - Full-time"}
 {"closed_at":"2026-11-09","company":"VON","first_seen":"2026-11-08","id":"jobvite:von:oTO3Afw4","title":"Registered Practical Nurse (RPN), Hospice Services - Full-time"}
 {"company":"VON","first_seen":"2026-11-25","id":"jobvite:von:oTY1Afwc","title":"Home Helper - Casual"}
 {"company":"VON","employment":"part_time","first_seen":"2026-11-25","id":"jobvite:von:oTbNAfwb","title":"Personal Support Worker (PSW), Home Support - Part-time 0.6"}
+{"company":"VON","employment":"part_time","first_seen":"2026-12-04","id":"jobvite:von:oTg6Afwz","title":"Clinical Manager, eHomecare - Part-time 0.8"}
 {"company":"VON","first_seen":"2026-11-25","id":"jobvite:von:oTiJAfwe","title":"Program Coordinator, Community Support Services - Full-time"}
 {"company":"VON","employment":"part_time","first_seen":"2026-11-27","id":"jobvite:von:oTo9BfwL","title":"Clinical Manager, Visiting Nursing - Part-time 0.5"}
 {"closed_at":"2026-11-16","company":"VON","first_seen":"2026-11-08","id":"jobvite:von:oTr2AfwG","title":"Driver Client Transportation, Meals on Wheels - Casual"}
@@ -194,11 +196,11 @@
 {"company":"VON","employment":"part_time","first_seen":"2026-11-17","id":"jobvite:von:of4QAfwt","title":"Registered Nurse (RN) - Part-time 0.8"}
 {"company":"VON","first_seen":"2026-11-25","id":"jobvite:von:of75AfwL","title":"Registered Practical Nurse (RPN), Visiting Nursing - Full-time"}
 {"company":"VON","employment":"part_time","first_seen":"2026-11-08","id":"jobvite:von:ofFWzfw9","title":"Personal Support Worker 'HCT' eHomecare, Pediatric/Palliative, Days/Evenings/Weekends - Part-time 0.8"}
-{"company":"VON","employment":"part_time","first_seen":"2026-11-25","id":"jobvite:von:ofN6Afws","title":"Personal Support Worker (PSW), Assisted Living - Part-time 0.6"}
+{"closed_at":"2026-12-04","company":"VON","employment":"part_time","first_seen":"2026-11-25","id":"jobvite:von:ofN6Afws","title":"Personal Support Worker (PSW), Assisted Living - Part-time 0.6"}
 {"company":"VON","first_seen":"2026-11-26","id":"jobvite:von:ofg9BfwZ","reposts":1,"title":"Driver Client Transportation - Casual"}
 {"closed_at":"2026-12-03","company":"VON","first_seen":"2026-11-08","id":"jobvite:von:ofqTAfwS","title":"Case Coordinator, SMILE Program - Full-time"}
 {"company":"VON","employment":"part_time","first_seen":"2026-11-25","id":"jobvite:von:ogFzAfwO","title":"Registered Practical Nurse (RPN), Visiting Nursing - Part-time 0.5"}
-{"company":"VON","employment":"contract","first_seen":"2026-11-25","id":"jobvite:von:ogGPAfw5","title":"Personal Support Worker (PSW), Assisted Living - Temporary, Part-time 0.4"}
+{"closed_at":"2026-12-04","company":"VON","employment":"contract","first_seen":"2026-11-25","id":"jobvite:von:ogGPAfw5","title":"Personal Support Worker (PSW), Assisted Living - Temporary, Part-time 0.4"}
 {"company":"VON","employment":"part_time","first_seen":"2026-11-25","id":"jobvite:von:ogT5zfwx","title":"Personal Support Worker (PSW), Home Support - Part-time 0.6"}
 {"closed_at":"2026-11-25","company":"VON","first_seen":"2026-11-08","id":"jobvite:von:ogWVAfwr","title":"Directing Registered Nurse (DRN), eHomecare, Nights/Weekends - Full-time"}
 {"company":"VON","employment":"part_time","first_seen":"2026-11-18","id":"jobvite:von:ogX7AfwE","title":"Driver Client Transportation - Part-time 0.5"}
@@ -289,7 +291,8 @@
 {"closed_at":"2026-11-17","company":"VON","first_seen":"2026-10-30","id":"jobvite:von:owfPAfwU","title":"Nurse Practitioner (NP) - Full-time"}
 {"company":"VON","employment":"part_time","first_seen":"2026-11-08","id":"jobvite:von:ows1Afwj","title":"Continuing Care Assistant (CCA) - Part-time 0.5"}
 {"closed_at":"2026-12-02","company":"VON","first_seen":"2026-11-24","id":"jobvite:von:owy8Afww","title":"Administrative Assistant I, Hospice Services - Full-time"}
-{"company":"VON","employment":"part_time","first_seen":"2026-11-08","id":"jobvite:von:ox0YAfwP","title":"Personal Support Worker 'HCT' eHomecare, Pediatric/Palliative, Days/Evenings/Weekends - Part-time 0.8"}
+{"closed_at":"2026-12-04","company":"VON","employment":"part_time","first_seen":"2026-11-08","id":"jobvite:von:ox0YAfwP","title":"Personal Support Worker 'HCT' eHomecare, Pediatric/Palliative, Days/Evenings/Weekends - Part-time 0.8"}
+{"company":"VON","first_seen":"2026-12-04","id":"jobvite:von:oxJaBfwL","title":"Continuing Care Assistant (CCA) - Full time"}
 {"company":"VON","employment":"part_time","first_seen":"2026-11-25","id":"jobvite:von:oxawAfwx","reposts":2,"title":"Registered Nurse (RN) - Part-time 0.8"}
 {"company":"VON","employment":"part_time","first_seen":"2026-11-08","id":"jobvite:von:oxrOAfw6","title":"Personal Support Worker 'HCT' eHomecare, Pediatric/Palliative, Nights/Weekends - Part-time 0.8"}
 {"company":"VON","first_seen":"2026-11-08","id":"jobvite:von:oy2oAfwi","title":"Registered Practical Nurse (RPN), Foot Care - Casual"}

@@ -6,14 +6,14 @@
 {"closed_at":"2026-11-24","company":"Hunt Electric","employment":"full_time","first_seen":"2026-11-08","id":"bamboohr:huntelectric:1338","location":"Caldwell, Idaho","team":"Electrical","title":"Journeyman Electrician"}
 {"company":"Hunt Electric","employment":"full_time","first_seen":"2026-11-08","id":"bamboohr:huntelectric:1340","location":"Salt Lake City, Utah","team":"ICC","title":"Control House Journeyman Electrician"}
 {"closed_at":"2026-11-11","company":"Hunt Electric","employment":"full_time","first_seen":"2026-11-08","id":"bamboohr:huntelectric:1341","location":"Salt Lake City, Utah","team":"ICC","title":"Modular Assembly Technician"}
-{"company":"Hunt Electric","employment":"full_time","first_seen":"2026-11-08","id":"bamboohr:huntelectric:1344","location":"Salt Lake City, Utah","team":"Traffic","title":"Traffic Signal Technician"}
+{"closed_at":"2026-12-04","company":"Hunt Electric","employment":"full_time","first_seen":"2026-11-08","id":"bamboohr:huntelectric:1344","location":"Salt Lake City, Utah","team":"Traffic","title":"Traffic Signal Technician"}
 {"closed_at":"2026-12-02","company":"Hunt Electric","employment":"full_time","first_seen":"2026-11-08","id":"bamboohr:huntelectric:1345","location":"Salt Lake City, Utah","team":"Service","title":"Service Electrician"}
 {"closed_at":"2026-11-12","company":"Hunt Electric","employment":"full_time","first_seen":"2026-11-08","id":"bamboohr:huntelectric:1346","location":"Salt Lake City, Utah","team":"Electrical","title":"Large Scale Electrical Estimator"}
 {"company":"Hunt Electric","employment":"full_time","first_seen":"2026-11-08","id":"bamboohr:huntelectric:1349","location":"Highlands Ranch, Colorado","team":"Electrical","title":"Electrical Project Manager"}
 {"company":"Hunt Electric","employment":"full_time","first_seen":"2026-10-19","id":"bamboohr:huntelectric:1352","location":"Salt Lake City, Utah","team":"Service","title":"Low Voltage Service Technician"}
 {"closed_at":"2026-11-24","company":"Hunt Electric","employment":"full_time","first_seen":"2026-11-08","id":"bamboohr:huntelectric:1353","location":"Caldwell, Idaho","team":"Electrical","title":"Electrical Foreman"}
 {"closed_at":"2026-11-24","company":"Hunt Electric","employment":"full_time","first_seen":"2026-11-08","id":"bamboohr:huntelectric:1354","location":"Caldwell, Idaho","team":"Electrical","title":"Electrical Superintendent"}
-{"company":"Hunt Electric","employment":"full_time","first_seen":"2026-10-19","id":"bamboohr:huntelectric:1355","location":"Highlands Ranch, Colorado","team":"Electrical","title":"Journeyman Electrician"}
+{"closed_at":"2026-12-04","company":"Hunt Electric","employment":"full_time","first_seen":"2026-10-19","id":"bamboohr:huntelectric:1355","location":"Highlands Ranch, Colorado","team":"Electrical","title":"Journeyman Electrician"}
 {"closed_at":"2026-11-09","company":"Hunt Electric","employment":"full_time","first_seen":"2026-11-08","id":"bamboohr:huntelectric:1356","location":"St. George, Utah","team":"Service","title":"Electrical Service Apprentice"}
 {"closed_at":"2026-12-02","company":"Hunt Electric","employment":"full_time","first_seen":"2026-11-08","id":"bamboohr:huntelectric:1358","location":"Salt Lake City, Utah","team":"Electrical","title":"Electrical Assistant Project Manager"}
 {"closed_at":"2026-11-25","company":"Hunt Electric","employment":"full_time","first_seen":"2026-11-08","id":"bamboohr:huntelectric:1360","location":"Salt Lake City, Utah","team":"Electrical","title":"Senior Electrical Estimator"}
@@ -51,3 +51,4 @@
 {"company":"Hunt Electric","employment":"full_time","first_seen":"2026-12-02","id":"bamboohr:huntelectric:1401","location":"Salt Lake City, Utah","team":"Industrial","title":"Industrial Electrical Foreman"}
 {"company":"Hunt Electric","employment":"full_time","first_seen":"2026-12-03","id":"bamboohr:huntelectric:1402","location":"Salt Lake City, Utah","skills":["supply_chain"],"team":"ICC","title":"Supply Chain Manager"}
 {"company":"Hunt Electric","employment":"full_time","first_seen":"2026-12-03","id":"bamboohr:huntelectric:1403","location":"Salt Lake City, Utah","team":"BIM","title":"BIM Modeler"}
+{"company":"Hunt Electric","employment":"full_time","first_seen":"2026-12-04","id":"bamboohr:huntelectric:1404","location":"Highlands Ranch, Colorado","reposts":3,"team":"Electrical","title":"Journeyman Electrician"}

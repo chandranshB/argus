@@ -41,7 +41,7 @@
 {"company":"Imperial","first_seen":"2026-10-23","id":"paycom:72465EFF14F703339228C15570694B0E:583578","location":"Joplin - Joplin, MO 64801","title":"Warehouse - Joplin"}
 {"closed_at":"2026-12-01","company":"Imperial","employment":"full_time","first_seen":"2026-10-24","id":"paycom:72465EFF14F703339228C15570694B0E:586394","location":"Joplin - Joplin, MO 64801","title":"Merchandiser - Joplin"}
 {"company":"Imperial","employment":"full_time","first_seen":"2026-10-27","id":"paycom:72465EFF14F703339228C15570694B0E:594227","location":"Tulsa - Tulsa, OK 74116","title":"Tulsa - Merchandiser"}
-{"company":"Imperial","employment":"full_time","first_seen":"2026-10-28","id":"paycom:72465EFF14F703339228C15570694B0E:594634","location":"Muskogee - Muskogee, OK 74003","title":"Muskogee - Vending Machine Technician - Will Train"}
+{"closed_at":"2026-12-04","company":"Imperial","employment":"full_time","first_seen":"2026-10-28","id":"paycom:72465EFF14F703339228C15570694B0E:594634","location":"Muskogee - Muskogee, OK 74003","title":"Muskogee - Vending Machine Technician - Will Train"}
 {"company":"Imperial","employment":"full_time","first_seen":"2026-10-29","id":"paycom:72465EFF14F703339228C15570694B0E:595504","location":"Rogersville  (Springfield AREA) - Rogersville, MO 65742","title":"Will Train - Technician Vending Kiosks and Equipment - Rogersville"}
 {"company":"Imperial","employment":"full_time","first_seen":"2026-11-25","id":"paycom:72465EFF14F703339228C15570694B0E:600832","location":"Oklahoma City - Oklahoma City, OK 73149","reposts":1,"title":"Oklahoma City - Vending Machine Technician - Will Train"}
 {"closed_at":"2026-12-02","company":"Imperial","first_seen":"2026-11-25","id":"paycom:72465EFF14F703339228C15570694B0E:604043","location":"Russellville - Russellville, AR 72802","title":"Russellville Warehouse Picker"}
@@ -62,3 +62,4 @@
 {"company":"Imperial","employment":"full_time","first_seen":"2026-11-25","id":"paycom:72465EFF14F703339228C15570694B0E:632022","location":"El Paso - El Paso, TX 79907","title":"El Paso - Route Sales Delivery Driver"}
 {"company":"Imperial","employment":"full_time","first_seen":"2026-12-01","id":"paycom:72465EFF14F703339228C15570694B0E:634153","location":"Joplin - Joplin, MO 64801","title":"Joplin - Route Driver"}
 {"company":"Imperial","employment":"full_time","first_seen":"2026-12-02","id":"paycom:72465EFF14F703339228C15570694B0E:634556","location":"Oklahoma City - Oklahoma City, OK 73149","reposts":1,"title":"Route Delivery - Oklahoma City"}
+{"company":"Imperial","employment":"full_time","first_seen":"2026-12-04","id":"paycom:72465EFF14F703339228C15570694B0E:636293","location":"Oklahoma City - Oklahoma City, OK 73149","title":"Warehouse Manager - OKC"}

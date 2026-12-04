@@ -88,7 +88,7 @@
 {"closed_at":"2026-12-02","company":"Campbell Oil","employment":"full_time","first_seen":"2026-11-25","id":"paycom:4EEE5B65F95BD5F55D0D931A42C99170:161200","location":"Ocean Isle Beach, NC 28469","reposts":3,"title":"Assistant Manager - MFM"}
 {"closed_at":"2026-12-02","company":"Campbell Oil","employment":"full_time","first_seen":"2026-11-25","id":"paycom:4EEE5B65F95BD5F55D0D931A42C99170:161204","location":"Calabash, NC 28467","reposts":1,"title":"General Manager I"}
 {"company":"Campbell Oil","employment":"part_time","first_seen":"2026-11-25","id":"paycom:4EEE5B65F95BD5F55D0D931A42C99170:161212","location":"Supply, NC 28462","reposts":2,"title":"Sales Associate - PT"}
-{"company":"Campbell Oil","employment":"part_time","first_seen":"2026-11-25","id":"paycom:4EEE5B65F95BD5F55D0D931A42C99170:161216","location":"Whiteville, NC 28472","reposts":2,"title":"Sales Associate - PT"}
+{"closed_at":"2026-12-04","company":"Campbell Oil","employment":"part_time","first_seen":"2026-11-25","id":"paycom:4EEE5B65F95BD5F55D0D931A42C99170:161216","location":"Whiteville, NC 28472","reposts":2,"title":"Sales Associate - PT"}
 {"company":"Campbell Oil","employment":"full_time","first_seen":"2026-10-22","id":"paycom:4EEE5B65F95BD5F55D0D931A42C99170:161224","location":"Elizabethtown, NC 28337; Ocean Isle Beach, NC 28469; Supply, NC 28462; Shallotte, NC 28470; Leland, NC 28451; Myrtle Beach, SC 29579; Conway, SC 29526","title":"HVAC Refrigeration Technician"}
 {"closed_at":"2026-12-02","company":"Campbell Oil","employment":"full_time","first_seen":"2026-10-22","id":"paycom:4EEE5B65F95BD5F55D0D931A42C99170:161230","location":"Linwood, NC 27299","title":"Warehouse Team Member"}
 {"closed_at":"2026-12-02","company":"Campbell Oil","employment":"full_time","first_seen":"2026-10-24","id":"paycom:4EEE5B65F95BD5F55D0D931A42C99170:162177","location":"Bladenboro, NC 28320","title":"Driver, Propane Delivery"}
@@ -130,7 +130,7 @@
 {"company":"Campbell Oil","employment":"full_time","first_seen":"2026-11-25","id":"paycom:4EEE5B65F95BD5F55D0D931A42C99170:164622","location":"Leland, NC 28451","reposts":1,"title":"Sales Associates"}
 {"company":"Campbell Oil","employment":"part_time","first_seen":"2026-11-25","id":"paycom:4EEE5B65F95BD5F55D0D931A42C99170:164626","location":"Whiteville, NC 28472","reposts":2,"title":"Sales Associate - PT"}
 {"company":"Campbell Oil","employment":"part_time","first_seen":"2026-11-25","id":"paycom:4EEE5B65F95BD5F55D0D931A42C99170:164630","location":"Whiteville, NC 28472","reposts":2,"title":"Team Member - PT"}
-{"closed_at":"2026-12-01","company":"Campbell Oil","employment":"full_time","first_seen":"2026-11-25","id":"paycom:4EEE5B65F95BD5F55D0D931A42C99170:164634","location":"Whiteville, NC 28472","reposts":2,"title":"Sales Associate"}
+{"company":"Campbell Oil","employment":"full_time","first_seen":"2026-11-25","id":"paycom:4EEE5B65F95BD5F55D0D931A42C99170:164634","location":"Whiteville, NC 28472","reposts":2,"title":"Sales Associate"}
 {"company":"Campbell Oil","employment":"part_time","first_seen":"2026-11-25","id":"paycom:4EEE5B65F95BD5F55D0D931A42C99170:164638","location":"Faison, NC 28341","reposts":2,"title":"Sales Associate - PT"}
 {"company":"Campbell Oil","employment":"part_time","first_seen":"2026-11-25","id":"paycom:4EEE5B65F95BD5F55D0D931A42C99170:164643","location":"Mt Olive, NC 28365","reposts":2,"title":"Sales Associate - PT"}
 {"company":"Campbell Oil","employment":"part_time","first_seen":"2026-11-25","id":"paycom:4EEE5B65F95BD5F55D0D931A42C99170:164650","location":"Whiteville, NC 28472","reposts":2,"title":"Sales Associate - PT"}
@@ -181,6 +181,17 @@
 {"company":"Campbell Oil","employment":"part_time","first_seen":"2026-12-02","id":"paycom:4EEE5B65F95BD5F55D0D931A42C99170:167038","location":"Kinston, NC 28504","reposts":2,"title":"Sales Associate - LCX PT"}
 {"company":"Campbell Oil","employment":"part_time","first_seen":"2026-12-02","id":"paycom:4EEE5B65F95BD5F55D0D931A42C99170:167053","location":"Loris, SC 29569","reposts":2,"title":"Sales Associate - PT"}
 {"closed_at":"2026-12-03","company":"Campbell Oil","employment":"part_time","first_seen":"2026-12-02","id":"paycom:4EEE5B65F95BD5F55D0D931A42C99170:167115","location":"Jacksonville, NC 28540","reposts":2,"title":"Sales Associate - PT"}
+{"company":"Campbell Oil","employment":"part_time","first_seen":"2026-12-04","id":"paycom:4EEE5B65F95BD5F55D0D931A42C99170:167240","location":"Conway, SC 29527","reposts":1,"title":"Sales Associate - LCX PT"}
+{"company":"Campbell Oil","employment":"part_time","first_seen":"2026-12-04","id":"paycom:4EEE5B65F95BD5F55D0D931A42C99170:167249","location":"Myrtle Beach, SC 29572","reposts":9,"title":"Sales Associate - PT"}
+{"company":"Campbell Oil","employment":"part_time","first_seen":"2026-12-04","id":"paycom:4EEE5B65F95BD5F55D0D931A42C99170:167255","location":"Longs, SC 29568","reposts":1,"title":"Sales Associate - LCX PT"}
+{"company":"Campbell Oil","employment":"part_time","first_seen":"2026-12-04","id":"paycom:4EEE5B65F95BD5F55D0D931A42C99170:167260","location":"Aynor, SC 29511","reposts":1,"title":"Sales Associate - LCX PT"}
+{"company":"Campbell Oil","employment":"full_time","first_seen":"2026-12-04","id":"paycom:4EEE5B65F95BD5F55D0D931A42C99170:167309","location":"Pink Hill, NC 28572","reposts":1,"title":"Sales Associate - LCX"}
+{"company":"Campbell Oil","employment":"part_time","first_seen":"2026-12-04","id":"paycom:4EEE5B65F95BD5F55D0D931A42C99170:167313","location":"Pink Hill, NC 28572","reposts":9,"title":"Sales Associate - PT"}
+{"company":"Campbell Oil","employment":"full_time","first_seen":"2026-12-04","id":"paycom:4EEE5B65F95BD5F55D0D931A42C99170:167318","location":"Pink Hill, NC 28572","title":"Assistant Manager - LCX"}
+{"company":"Campbell Oil","employment":"full_time","first_seen":"2026-12-04","id":"paycom:4EEE5B65F95BD5F55D0D931A42C99170:167323","location":"Seven Springs, NC 28578","title":"Assistant Manager - LCX"}
+{"company":"Campbell Oil","employment":"full_time","first_seen":"2026-12-04","id":"paycom:4EEE5B65F95BD5F55D0D931A42C99170:167328","location":"Seven Springs, NC 28578","title":"Manager, Multi-Unit - LCX"}
+{"company":"Campbell Oil","employment":"full_time","first_seen":"2026-12-04","id":"paycom:4EEE5B65F95BD5F55D0D931A42C99170:167333","location":"Seven Springs, NC 28578","reposts":4,"title":"Assistant Manager - MFM"}
+{"company":"Campbell Oil","employment":"full_time","first_seen":"2026-12-04","id":"paycom:4EEE5B65F95BD5F55D0D931A42C99170:167337","location":"Seven Springs, NC 28578","reposts":2,"title":"General Manager I"}
 {"company":"Campbell Oil","employment":"full_time","first_seen":"2026-11-25","id":"paycom:4EEE5B65F95BD5F55D0D931A42C99170:17917","location":"Dunn, NC 28504","reposts":2,"title":"Sales Associate"}
 {"closed_at":"2026-12-01","company":"Campbell Oil","employment":"full_time","first_seen":"2026-11-25","id":"paycom:4EEE5B65F95BD5F55D0D931A42C99170:18620","location":"Dunn, NC 28504","reposts":2,"title":"Sales Associate"}
 {"company":"Campbell Oil","employment":"full_time","first_seen":"2026-11-25","id":"paycom:4EEE5B65F95BD5F55D0D931A42C99170:18984","location":"Lumberton, NC 28358; Whiteville, NC 28472","reposts":1,"title":"General Manager II"}
@@ -190,8 +201,8 @@
 {"company":"Campbell Oil","employment":"part_time","first_seen":"2026-11-25","id":"paycom:4EEE5B65F95BD5F55D0D931A42C99170:25384","location":"Myrtle Beach, SC 29588","reposts":2,"title":"Crew Member - PT"}
 {"company":"Campbell Oil","employment":"full_time","first_seen":"2026-10-01","id":"paycom:4EEE5B65F95BD5F55D0D931A42C99170:25531","location":"Myrtle Beach, SC 29588","title":"Assistant Manager - LC"}
 {"company":"Campbell Oil","employment":"part_time","first_seen":"2026-11-25","id":"paycom:4EEE5B65F95BD5F55D0D931A42C99170:27169","location":"Kinston, NC 28503","reposts":2,"title":"Crew Member - PT"}
-{"company":"Campbell Oil","employment":"part_time","first_seen":"2026-11-25","id":"paycom:4EEE5B65F95BD5F55D0D931A42C99170:68313","location":"Conway, SC 29527","reposts":2,"title":"Sales Associate - LCX PT"}
-{"company":"Campbell Oil","employment":"part_time","first_seen":"2026-11-25","id":"paycom:4EEE5B65F95BD5F55D0D931A42C99170:68317","location":"Conway, SC 29527","reposts":2,"title":"Sales Associate - PT"}
+{"closed_at":"2026-12-04","company":"Campbell Oil","employment":"part_time","first_seen":"2026-11-25","id":"paycom:4EEE5B65F95BD5F55D0D931A42C99170:68313","location":"Conway, SC 29527","reposts":2,"title":"Sales Associate - LCX PT"}
+{"closed_at":"2026-12-04","company":"Campbell Oil","employment":"part_time","first_seen":"2026-11-25","id":"paycom:4EEE5B65F95BD5F55D0D931A42C99170:68317","location":"Conway, SC 29527","reposts":2,"title":"Sales Associate - PT"}
 {"company":"Campbell Oil","employment":"part_time","first_seen":"2026-10-01","id":"paycom:4EEE5B65F95BD5F55D0D931A42C99170:71455","location":"Tar Heel, NC 28392","title":"Sales Associate - Kitchen PT"}
 {"company":"Campbell Oil","employment":"part_time","first_seen":"2026-11-25","id":"paycom:4EEE5B65F95BD5F55D0D931A42C99170:8521","location":"Ocean Isle Beach, NC 28469","reposts":2,"title":"Sales Associate - PT"}
 {"company":"Campbell Oil","employment":"part_time","first_seen":"2026-10-01","id":"paycom:4EEE5B65F95BD5F55D0D931A42C99170:8541","location":"Ocean Isle Beach, NC 28469","title":"Sales Associate - Little Caesars Express PT"}
