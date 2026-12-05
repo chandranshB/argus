@@ -6307,7 +6307,18 @@ def run_all(tasks, budget=RUN_BUDGET):
         lane = LANE_OF.get(lane, lane)
         pool = pools.get(lane) or pools.setdefault(lane, ThreadPoolExecutor(LANES.get(lane, 1)))
         futs[pool.submit(run, t)] = t[0]
-    done, pending = wait(futs, timeout=budget)
+    t0 = time.time()
+    deadline = t0 + budget
+    done, pending = set(), set(futs)
+    while pending:
+        rem = deadline - time.time()
+        if rem <= 0:
+            break
+        newly_done, pending = wait(pending, timeout=min(15.0, rem))
+        done.update(newly_done)
+        if pending and len(futs) > 20:
+            ok_n = sum(1 for f in done if f.result()[2] is None)
+            print(f"  progress: {len(done)}/{len(futs)} ({ok_n} ok, {len(done) - ok_n} err) | {time.time() - t0:.0f}s", flush=True)
     for ex in pools.values():
         ex.shutdown(wait=False, cancel_futures=True)
     return [f.result() for f in done] + [(futs[f], None, TimeoutError(f"still running after {budget}s"), budget) for f in pending], [futs[f] for f in pending]
@@ -6555,11 +6566,11 @@ def main():
         if args.total_shards > 1:
             tasks = [t for i, t in enumerate(tasks) if i % args.total_shards == args.shard]
         target_scopes = {t[0] for t in tasks}
-        print(f"Feeds shard {args.shard + 1}/{args.total_shards}: assigned {len(tasks)} feeds")
+        print(f"Feeds shard {args.shard + 1}/{args.total_shards}: assigned {len(tasks)} feeds", flush=True)
     elif args.total_shards > 1:
         tasks = [t for i, t in enumerate(tasks) if i % args.total_shards == args.shard]
         target_scopes = {t[0] for t in tasks}
-        print(f"Shard {args.shard + 1}/{args.total_shards}: assigned {len(tasks)} boards")
+        print(f"Shard {args.shard + 1}/{args.total_shards}: assigned {len(tasks)} boards", flush=True)
 
     db = load(target_scopes)
     open_n = {}
