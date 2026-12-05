@@ -845,12 +845,8 @@ class TestNewCrawlers(unittest.TestCase):
                 return MagicMock(ok=True, raise_for_status=lambda: None, text='<a href="/job/wt1">Java Dev</a>')
             if "jobs.ch/api" in url:
                 return MagicMock(ok=True, raise_for_status=lambda: None, json=lambda: {"documents": [{"job_id": "jc1", "title": "Architect", "company_name": "SBB"}]} if (params or {}).get("page") == 1 else {"documents": []})
-            if "getmanfred.com" in url:
-                return MagicMock(ok=True, raise_for_status=lambda: None, json=lambda: [{"id": "mf1", "position": "Rust Dev", "company": {"name": "Manfred"}}])
             if "thehub.io" in url:
                 return MagicMock(ok=True, raise_for_status=lambda: None, json=lambda: {"hasNextPage": False, "docs": [{"_id": "th1", "title": "CTO", "company": {"name": "Nordic"}}]})
-            if "wanted.co.kr" in url:
-                return MagicMock(ok=True, raise_for_status=lambda: None, json=lambda: {"data": [{"id": "wd1", "position": "Backend", "company": {"name": "Kakao"}}]})
             if "programathor.com.br" in url:
                 return MagicMock(ok=True, text='<a href="/jobs/55"><h3>Fullstack</h3></a>' if (params or {}).get("page") == 1 else "")
             if "brightermonday.co.ke" in url or "jobberman.com" in url:
@@ -869,6 +865,10 @@ class TestNewCrawlers(unittest.TestCase):
                 return MagicMock(ok=True, text='<script type="application/ld+json">{"@type":"JobPosting","identifier":"ij1","title":"DevOps"}</script>')
             if "tesla.com" in url:
                 return MagicMock(ok=True, text='{"listings":[{"id":"ts1","t":"Autopilot Eng","l":"Palo Alto"}]}', json=lambda: {"listings": [{"id": "ts1", "t": "Autopilot Eng", "l": "Palo Alto"}]})
+            if "getmanfred.com" in url:
+                return MagicMock(ok=True, raise_for_status=lambda: None, json=lambda: [{"id": "mf1", "position": "Rust Dev", "company": {"name": "Manfred"}}])
+            if "wanted.co.kr" in url:
+                return MagicMock(ok=True, raise_for_status=lambda: None, json=lambda: {"data": [{"id": "wd1", "position": "Backend", "company": {"name": "Kakao"}}]})
             raise AssertionError(f"unexpected stealth: {url}")
 
         with patch.object(scraper.S, "get", side_effect=fake_get), \

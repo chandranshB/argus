@@ -4856,11 +4856,16 @@ def eures():  # European Commission EURES job portal (country + schedule partiti
     def _pull(loc_codes, sched_codes=None):
         max_pages = max(1, min(200, EURES_CAP // page_size))
         for page in range(1, max_pages + 1):
-            d = body(lambda: S.post("https://europa.eu/eures/api/jv-searchengine/public/jv-search/search",
-                                    json={"resultsPerPage": page_size, "page": page, "sortSearch": "MOST_RECENT",
-                                          "keywords": [], "locationCodes": loc_codes,
-                                          "positionScheduleCodes": sched_codes or [], "sessionId": "argus"},
-                                    timeout=TIMEOUT))
+            try:
+                d = body(lambda: S.post("https://europa.eu/eures/api/jv-searchengine/public/jv-search/search",
+                                        json={"resultsPerPage": page_size, "page": page, "sortSearch": "MOST_RECENT",
+                                              "keywords": [], "locationCodes": loc_codes,
+                                              "positionScheduleCodes": sched_codes or [], "sessionId": "argus"},
+                                        timeout=TIMEOUT))
+            except requests.exceptions.HTTPError as e:
+                if e.response is not None and e.response.status_code == 400 and (loc_codes or page > 1):
+                    break
+                raise
             total = (d or {}).get("numberRecords", 0)
             if page == 1 and not loc_codes and total > 10000 and EURES_CAP > 10000:
                 for cc in ("AT", "BE", "BG", "HR", "CY", "CZ", "DK", "EE", "FI", "FR", "DE", "GR", "HU", "IS", "IE", "IT",
@@ -5321,10 +5326,16 @@ def naukri():  # Naukri.com search API (India's largest job portal, multi-keywor
                             headers={"appid": "109", "systemid": "Naukri", "nkparam": _naukri_nkparam("srp"), "Accept": "application/json"})
             if not r.ok:
                 break
-            rows = (r.json() or {}).get("jobDetails") or []
-            if not rows:
+            try:
+                payload = r.json()
+            except ValueError:
+                break
+            rows = (payload.get("jobDetails") if isinstance(payload, dict) else None) or []
+            if not isinstance(rows, list) or not rows:
                 break
             for j in rows:
+                if not isinstance(j, dict):
+                    continue
                 jid = str(j.get("jobId") or "").strip()
                 title = (j.get("title") or "").strip()
                 if not jid or not title or jid in seen:
@@ -5714,7 +5725,9 @@ def jobsch():  # jobs.ch public REST API (Switzerland)
 
 
 def manfred():  # Manfred public REST API (getmanfred.com)
-    d = get("https://www.getmanfred.com/api/v2/public/offers")
+    r = stealth_get("https://www.getmanfred.com/api/v2/public/offers", params={"lang": "EN"}, headers={"Accept": "application/json"})
+    r.raise_for_status()
+    d = r.json()
     rows = d if isinstance(d, list) else (d or {}).get("data") or (d or {}).get("offers") or []
     out = []
     for j in rows:
@@ -5756,7 +5769,11 @@ def thehub():  # The Hub Nordic startup jobs API (thehub.io/api/v2/jobs)
 def wanted():  # Wanted (wanted.co.kr/api/v4/jobs - Korea/Japan)
     out, seen, offset, limit = [], set(), 0, 100
     for _ in range(30):
-        d = get("https://www.wanted.co.kr/api/v4/jobs", params={"limit": limit, "offset": offset})
+        r = stealth_get("https://www.wanted.co.kr/api/v4/jobs",
+                        params={"country": "all", "limit": limit, "offset": offset},
+                        headers={"Referer": "https://www.wanted.co.kr/wdlist", "Accept": "application/json"})
+        r.raise_for_status()
+        d = r.json()
         rows = (d or {}).get("data") or []
         if not rows:
             break
