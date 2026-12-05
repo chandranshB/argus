@@ -947,6 +947,22 @@ class TestNewCrawlers(unittest.TestCase):
             self.assertEqual(len(db), 1)
             self.assertIn("json_errors=1", buf.getvalue())
 
+        import argus.consolidate
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            (root / "data" / "shards" / "shard-0").mkdir(parents=True)
+            (root / "data" / "jobs").mkdir(parents=True)
+            (root / "data" / "shards" / "shard-0" / "errors.jsonl").write_text('{"ts":"2026-12-05","scope":"workday:x","why":"error: 429"}\n', encoding="utf-8")
+            cwd = Path.cwd()
+            try:
+                os.chdir(root)
+                with patch("argus.consolidate.DIR", root / "data" / "jobs"), patch("argus.consolidate.HEALTH", root / "data" / "health.json"):
+                    argus.consolidate.consolidate_shards()
+                err_txt = (root / "data" / "errors.jsonl").read_text(encoding="utf-8")
+                self.assertIn("workday:x", err_txt)
+            finally:
+                os.chdir(cwd)
+
 
 if __name__ == "__main__":
     unittest.main()

@@ -6386,8 +6386,16 @@ def main():
             print(f"::warning title=consolidate health parse::Skipped {health_parse_errors} malformed health lines")
         if all_health:
             HEALTH.write_text("\n".join(json.dumps({"b": k, **v}, sort_keys=True) for k, v in sorted(all_health.items())) + "\n", encoding="utf-8", newline="\n")
+        err_records = []
+        for ef in sorted(shards_dir.glob("shard-*/errors.jsonl")) + sorted(Path("data").glob("errors-*.jsonl")):
+            try:
+                for line in ef.read_text(encoding="utf-8").splitlines():
+                    if line.strip():
+                        err_records.append(line.strip())
+            except (OSError, UnicodeDecodeError) as exc:
+                err_records.append(json.dumps({"ts": today, "scope": f"consolidate:{ef.name}", "why": f"read error: {exc}"}))
         shutil.rmtree(shards_dir, ignore_errors=True)
-        for hf in Path("data").glob("health-*.json"):
+        for hf in list(Path("data").glob("health-*.json")) + list(Path("data").glob("errors-*.jsonl")):
             hf.unlink(missing_ok=True)
         cutoff = (dt.date.fromisoformat(today) - dt.timedelta(KEEP_CLOSED_DAYS)).isoformat()
 
@@ -6548,7 +6556,12 @@ def main():
 
         if file_read_errors or json_line_errors:
             print(f"::warning title=consolidate errors::file_read_errors={file_read_errors} json_line_errors={json_line_errors}")
-        print(f"Consolidation complete: {tot_open:,} active jobs, {tot_closed:,} closed jobs | {time.time() - t_start:.1f}s")
+            err_records.append(json.dumps({"ts": today, "scope": "consolidate:boards", "why": f"file_read_errors={file_read_errors} json_line_errors={json_line_errors}"}))
+        if health_parse_errors:
+            err_records.append(json.dumps({"ts": today, "scope": "consolidate:health", "why": f"health_parse_errors={health_parse_errors}"}))
+        if err_records:
+            Path("data/errors.jsonl").write_text("\n".join(err_records) + "\n", encoding="utf-8", newline="\n")
+        print(f"Consolidation complete: {tot_open:,} active jobs, {tot_closed:,} closed jobs | {len(err_records)} errors logged | {time.time() - t_start:.1f}s")
         sys.stdout.flush()
         return
 
@@ -6607,16 +6620,18 @@ def main():
 
     results, unfinished = run_all(active_tasks, budget=args.budget)
 
-    fetched, ats_keys, failed = {}, set(), []
+    fetched, ats_keys, failed, err_rows = {}, set(), [], []
     norm = lambda j: re.sub(r"\W", "", clean_company(j["company"]) + j["title"]).lower()
     new_health = {}
-    for scope, jobs, err, _ in sorted(results, key=lambda r: r[0] in FEEDS):  # ATS first, so feed dupes of them get dropped
+    for scope, jobs, err, elapsed in sorted(results, key=lambda r: r[0] in FEEDS):  # ATS first, so feed dupes of them get dropped
         h = health.get(scope, {})
         why = verdict(jobs, err, open_n.get(scope, 0), h.get("strikes", 0))
         if why:
             failed.append((scope, why))
             perm = any(x in str(err or "") for x in ("404", "410", "NameResolutionError"))
-            new_health[scope] = {"strikes": h.get("strikes", 0) + (not err or perm), "last_ok": h.get("last_ok", ""), "last_try": today, "why": why}
+            strikes = h.get("strikes", 0) + (not err or perm)
+            new_health[scope] = {"strikes": strikes, "last_ok": h.get("last_ok", ""), "last_try": today, "why": why}
+            err_rows.append(json.dumps({"ts": today, "scope": scope, "why": why, "elapsed": round(elapsed, 2), "strikes": strikes}, sort_keys=True))
             continue
         new_health[scope] = {"strikes": 0, "last_ok": today, "last_try": today}
         if scope in FEEDS:
@@ -6668,6 +6683,10 @@ def main():
             chr(10).join(json.dumps({"b": k, **v}, sort_keys=True) for k, v in sorted(combined_health.items())) + chr(10),
             encoding="utf-8", newline=chr(10)
         )
+        if err_rows:
+            (shard_out / "errors.jsonl").write_text("\n".join(err_rows) + "\n", encoding="utf-8", newline="\n")
+    elif err_rows:
+        Path("data/errors.jsonl").write_text("\n".join(err_rows) + "\n", encoding="utf-8", newline="\n")
     if unfinished:  # everything is saved; threads stuck in a slow request must not keep the process (and the Actions job) alive
         print(f"::warning title=scrape timed out::{len(unfinished)} sources did not finish: {', '.join(unfinished[:10])}")
     sys.stdout.flush()

@@ -63,6 +63,12 @@ def main() -> None:
         print("Top failing (platform, reason):")
         for plat, cat, cnt in summary["top_failing"]:
             print(f"  {cnt:6,d}x [{plat:16s}] {cat}")
+    err_log = Path("data/errors.jsonl")
+    if err_log.exists():
+        err_lines = [line for line in err_log.read_text(encoding="utf-8").splitlines() if line.strip()]
+        print(f"\nLatest run errors ({err_log}): {len(err_lines):,} logged")
+        for sample in err_lines[:15]:
+            print(f"  {sample}")
 
 
 if __name__ == "__main__":

@@ -81,6 +81,15 @@ def consolidate_shards(today: str = None) -> None:
             encoding="utf-8", newline="\n"
         )
 
+    err_records = []
+    for ef in sorted(shards_dir.glob("shard-*/errors.jsonl")) + sorted(Path("data").glob("errors-*.jsonl")):
+        try:
+            for line in ef.read_text(encoding="utf-8").splitlines():
+                if line.strip():
+                    err_records.append(line.strip())
+        except (OSError, UnicodeDecodeError) as exc:
+            err_records.append(json.dumps({"ts": today, "scope": f"consolidate:{ef.name}", "why": f"read error: {exc}"}))
+
     shutil.rmtree(shards_dir, ignore_errors=True)
     for hf in Path("data").glob("health-*.json"):
         hf.unlink(missing_ok=True)
@@ -244,5 +253,10 @@ def consolidate_shards(today: str = None) -> None:
 
     if file_read_errors or json_line_errors:
         print(f"::warning title=consolidate errors::file_read_errors={file_read_errors} json_line_errors={json_line_errors}")
-    print(f"Consolidation complete: {tot_open:,} active jobs, {tot_closed:,} closed jobs | {time.time() - t_start:.1f}s")
+        err_records.append(json.dumps({"ts": today, "scope": "consolidate:boards", "why": f"file_read_errors={file_read_errors} json_line_errors={json_line_errors}"}))
+    if health_parse_errors:
+        err_records.append(json.dumps({"ts": today, "scope": "consolidate:health", "why": f"health_parse_errors={health_parse_errors}"}))
+    if err_records:
+        Path("data/errors.jsonl").write_text("\n".join(err_records) + "\n", encoding="utf-8", newline="\n")
+    print(f"Consolidation complete: {tot_open:,} active jobs, {tot_closed:,} closed jobs | {len(err_records)} errors logged | {time.time() - t_start:.1f}s")
     sys.stdout.flush()
