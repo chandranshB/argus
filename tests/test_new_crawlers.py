@@ -926,6 +926,14 @@ class TestNewCrawlers(unittest.TestCase):
             self.assertEqual(s["categories"]["timeout"], 1)
             self.assertEqual(s["categories"]["rate_limit_429"], 1)
 
+        import os
+
+        import argus.client
+        with patch.dict(os.environ, {"ARGUS_PROXIES": "http://p1:8080,http://p2:8080"}):
+            argus.client._PROXY_CYCLE = None
+            self.assertEqual(argus.client.rotate_ip(), "http://p1:8080")
+            self.assertEqual(argus.client.rotate_ip(), "http://p2:8080")
+
 
 if __name__ == "__main__":
     unittest.main()

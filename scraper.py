@@ -281,6 +281,12 @@ def body(call, tries=3):  # retries JSON decoding errors, rate-limits, and trans
             if i == tries - 1:
                 raise
             is_429 = isinstance(e, requests.exceptions.HTTPError) and e.response is not None and e.response.status_code == 429
+            if is_429:
+                try:
+                    from argus.client import rotate_ip
+                    rotate_ip()
+                except Exception:
+                    pass
             time.sleep(5 * (2 ** i) if is_429 else 2 * (i + 1))
 
 
@@ -690,25 +696,25 @@ def workday(s, name):  # s = "<tenant>.<pod>.myworkdayjobs.com/<site>"; the list
 
 CAPPED = {"workday", "eightfold", "himalayas", "jobicy", "jobtech", "usajobs", "oracle", "phenom", "apple", "themuse", "aidevboard", "nofluffjobs", "arbeitsagentur", "mycareersfuture", "freehire", "workatastartup", "talentbrew", "workable_marketplace", "welcometothejungle", "eures", "seek", "bdjobs", "eightythousandhours", "uber", "builtin", "naukri", "bayt", "hellowork", "jobbankca", "googlejobs", "jobsch", "wanted", "jobs_cz", "infojobs_es", "brightermonday", "jobberman", "programathor", "emploitic", "google", "meta", "tesla", "wellfound"}
 AIDEV_CAP = 50000  # AI Dev Jobs (~9k total)
-HIM_CAP = 25000  # newest N Himalayas jobs (cursor paging; 20/req)
-MUSE_CAP = 10000  # newest N jobs from The Muse
-ORA_CAP = 50000  # per Oracle career site (partitions via facets past 10k)
-USAJOBS_CAP = 50000  # federal postings
-JT_CAP = 100000  # Swedish public-employment ads (~43k, partitioned past 2k offset cap)
-EF_CAP = 100000  # per Eightfold site (Starbucks ~22k, Microsoft, etc.)
-APPLE_CAP = 50000  # all Apple jobs
-WORKABLE_MKT_CAP = 150000
-WTTJ_CAP = 80000
-EURES_CAP = 100000
-SEEK_CAP = 25000
-BDJOBS_CAP = 10000
-UBER_CAP = 10000
-BUILTIN_CAP = 15000
-NAUKRI_CAP = 10000
-BAYT_CAP = 5000
-HELLOWORK_CAP = 5000
-JOBBANK_CAP = 15000
-GOOGLEJOBS_CAP = 1000
+HIM_CAP = 10000000
+MUSE_CAP = 10000000
+ORA_CAP = 10000000
+USAJOBS_CAP = 10000000
+JT_CAP = 10000000
+EF_CAP = 10000000
+APPLE_CAP = 10000000
+WORKABLE_MKT_CAP = 10000000
+WTTJ_CAP = 10000000
+EURES_CAP = 10000000
+SEEK_CAP = 10000000
+BDJOBS_CAP = 10000000
+UBER_CAP = 10000000
+BUILTIN_CAP = 10000000
+NAUKRI_CAP = 10000000
+BAYT_CAP = 10000000
+HELLOWORK_CAP = 10000000
+JOBBANK_CAP = 10000000
+GOOGLEJOBS_CAP = 10000000
 
 
 def pcsx(host, domain, source, scope, name, cap=None):  # Eightfold "PCSX" search API behind a careers site; their robots.txt allows /api/pcsx
@@ -4759,8 +4765,8 @@ def welcometothejungle():  # Welcome to the Jungle public Algolia index (time-wi
     }
     out, seen = [], set()
     now_ts = int(time.time())
-    step = 7 * 86400  # 7-day buckets to stay well under Algolia's 1,000-hit traversal cap
-    windows = [(None, None)] if WTTJ_CAP <= 1000 else [(t - step, t) for t in range(now_ts, now_ts - 90 * 86400, -step)]
+    step = 3 * 86400  # 3-day buckets across 365 days to pull 100% of WTTJ past Algolia's 1,000-hit cap
+    windows = [(None, None)] if WTTJ_CAP <= 1000 else [(t - step, t) for t in range(now_ts, now_ts - 365 * 86400, -step)]
     for lo_ts, hi_ts in windows:
         if len(out) >= WTTJ_CAP:
             break
@@ -4823,21 +4829,30 @@ def mercor():  # Mercor explore listings API
     return out
 
 
-def eures():  # European Commission EURES job portal (country-partitioned when >10k)
+def eures():  # European Commission EURES job portal (country + schedule partitioned past 10k cap)
     out, seen, page_size = [], set(), 50
 
-    def _pull(loc_codes):
+    def _pull(loc_codes, sched_codes=None):
         max_pages = max(1, min(200, EURES_CAP // page_size))
         for page in range(1, max_pages + 1):
             d = body(lambda: S.post("https://europa.eu/eures/api/jv-searchengine/public/jv-search/search",
                                     json={"resultsPerPage": page_size, "page": page, "sortSearch": "MOST_RECENT",
-                                          "keywords": [], "locationCodes": loc_codes, "sessionId": "argus"},
+                                          "keywords": [], "locationCodes": loc_codes,
+                                          "positionScheduleCodes": sched_codes or [], "sessionId": "argus"},
                                     timeout=TIMEOUT))
-            if page == 1 and not loc_codes and (d or {}).get("numberRecords", 0) > 10000 and EURES_CAP > 10000:
-                for cc in ("DE", "FR", "NL", "BE", "SE", "ES", "IT", "PL", "AT", "DK", "FI", "NO", "CH", "IE", "PT", "CZ"):
+            total = (d or {}).get("numberRecords", 0)
+            if page == 1 and not loc_codes and total > 10000 and EURES_CAP > 10000:
+                for cc in ("AT", "BE", "BG", "HR", "CY", "CZ", "DK", "EE", "FI", "FR", "DE", "GR", "HU", "IS", "IE", "IT",
+                           "LV", "LI", "LT", "LU", "MT", "NL", "NO", "PL", "PT", "RO", "SK", "SI", "ES", "SE", "CH"):
                     if len(out) >= EURES_CAP:
                         break
                     _pull([cc])
+                return
+            if page == 1 and loc_codes and not sched_codes and total > 10000 and EURES_CAP > 10000:
+                for sc in ("fulltime", "parttime", "NS"):
+                    if len(out) >= EURES_CAP:
+                        break
+                    _pull(loc_codes, [sc])
                 return
             rows = (d or {}).get("jvs") or []
             if not rows:
@@ -4863,32 +4878,33 @@ def eures():  # European Commission EURES job portal (country-partitioned when >
     return out
 
 
-def seek():  # SEEK Australia/NZ job search API
+def seek():  # SEEK Australia & New Zealand job search API
     out, seen, page_size = [], set(), 50
-    for page in range(1, (SEEK_CAP // page_size) + 1):
-        d = get("https://www.seek.com.au/api/jobsearch/v5/search",
-                params={"siteKey": "AU-Main", "page": page, "pageSize": page_size})
-        rows = (d or {}).get("data") or []
-        if not rows:
-            break
-        for j in rows:
-            jid = str(j.get("id") or "").strip()
-            title = (j.get("title") or "").strip()
-            if not jid or not title or jid in seen:
-                continue
-            seen.add(jid)
-            comp = (j.get("advertiser") or {}).get("description") or j.get("companyName") or "Employer"
-            locs = [l.get("label") for l in j.get("locations") or [] if isinstance(l, dict) and l.get("label")]
-            loc = "; ".join(locs)
-            sal = j.get("salaryLabel") or ""
-            out.append(job("seek", "seek", jid, clean_company(comp), title,
-                           f"https://www.seek.com.au/job/{jid}",
-                           location=loc, remote="remote" in (loc + " " + title).lower(),
-                           emp=[w for w in (j.get("workTypes") or []) if w],
-                           pay=find_pay(sal) if sal else None,
-                           posted=day(j.get("listingDate")), desc=text(j.get("teaser") or "")))
-        if len(rows) < page_size or len(out) >= SEEK_CAP:
-            break
+    for site_key in ("AU-Main", "NZ-Main"):
+        for page in range(1, min(200, (SEEK_CAP // page_size)) + 1):
+            d = get("https://www.seek.com.au/api/jobsearch/v5/search",
+                    params={"siteKey": site_key, "page": page, "pageSize": page_size})
+            rows = (d or {}).get("data") or []
+            if not rows:
+                break
+            for j in rows:
+                jid = str(j.get("id") or "").strip()
+                title = (j.get("title") or "").strip()
+                if not jid or not title or jid in seen:
+                    continue
+                seen.add(jid)
+                comp = (j.get("advertiser") or {}).get("description") or j.get("companyName") or "Employer"
+                locs = [l.get("label") for l in j.get("locations") or [] if isinstance(l, dict) and l.get("label")]
+                loc = "; ".join(locs)
+                sal = j.get("salaryLabel") or ""
+                out.append(job("seek", "seek", jid, clean_company(comp), title,
+                               f"https://www.seek.com.au/job/{jid}",
+                               location=loc, remote="remote" in (loc + " " + title).lower(),
+                               emp=[w for w in (j.get("workTypes") or []) if w],
+                               pay=find_pay(sal) if sal else None,
+                               posted=day(j.get("listingDate")), desc=text(j.get("teaser") or "")))
+            if len(rows) < page_size or len(out) >= SEEK_CAP:
+                break
     return out
 
 
@@ -5275,31 +5291,32 @@ def _naukri_nkparam(page="srp"):
     return base64.b64encode(pow(int.from_bytes(block, "big"), exponent, modulus).to_bytes(size, "big")).decode()
 
 
-def naukri():  # Naukri.com search API (India's largest job portal)
+def naukri():  # Naukri.com search API (India's largest job portal, multi-keyword partitioned)
     out, seen = [], set()
-    for page in range(1, (NAUKRI_CAP // 20) + 1):
-        r = stealth_get("https://www.naukri.com/jobapi/v3/search",
-                        params={"noOfResults": 20, "urlType": "search_by_keyword", "searchType": "adv", "pageNo": page, "keyword": "software"},
-                        headers={"appid": "109", "systemid": "Naukri", "nkparam": _naukri_nkparam("srp"), "Accept": "application/json"})
-        if not r.ok:
-            break
-        rows = (r.json() or {}).get("jobDetails") or []
-        if not rows:
-            break
-        for j in rows:
-            jid = str(j.get("jobId") or "").strip()
-            title = (j.get("title") or "").strip()
-            if not jid or not title or jid in seen:
-                continue
-            seen.add(jid)
-            comp = j.get("companyName") or "Employer"
-            loc = ", ".join(p.get("label") for p in j.get("placeholders") or [] if isinstance(p, dict) and p.get("type") == "location" and p.get("label"))
-            url = urllib.parse.urljoin("https://www.naukri.com", j.get("jdURL") or f"/job-listings-{jid}")
-            out.append(job("naukri", "naukri", jid, clean_company(comp), title, url,
-                           location=loc or "India", remote="remote" in (loc + " " + title).lower(),
-                           posted=day(j.get("createdDate")), desc=text(j.get("jobDescription") or "")))
-        if len(rows) < 20 or len(out) >= NAUKRI_CAP:
-            break
+    for kw in ("software", "engineer", "data", "manager", "sales", "finance", "analyst", "marketing", "operations", "hr"):
+        for page in range(1, 51):
+            r = stealth_get("https://www.naukri.com/jobapi/v3/search",
+                            params={"noOfResults": 20, "urlType": "search_by_keyword", "searchType": "adv", "pageNo": page, "keyword": kw},
+                            headers={"appid": "109", "systemid": "Naukri", "nkparam": _naukri_nkparam("srp"), "Accept": "application/json"})
+            if not r.ok:
+                break
+            rows = (r.json() or {}).get("jobDetails") or []
+            if not rows:
+                break
+            for j in rows:
+                jid = str(j.get("jobId") or "").strip()
+                title = (j.get("title") or "").strip()
+                if not jid or not title or jid in seen:
+                    continue
+                seen.add(jid)
+                comp = j.get("companyName") or "Employer"
+                loc = ", ".join(p.get("label") for p in j.get("placeholders") or [] if isinstance(p, dict) and p.get("type") == "location" and p.get("label"))
+                url = urllib.parse.urljoin("https://www.naukri.com", j.get("jdURL") or f"/job-listings-{jid}")
+                out.append(job("naukri", "naukri", jid, clean_company(comp), title, url,
+                               location=loc or "India", remote="remote" in (loc + " " + title).lower(),
+                               posted=day(j.get("createdDate")), desc=text(j.get("jobDescription") or "")))
+            if len(rows) < 20 or len(out) >= NAUKRI_CAP:
+                return out
     return out
 
 
@@ -6215,7 +6232,7 @@ def verdict(jobs, err, prev, strikes):
 # here (Arbeitnow, every feed, Amazon, Microsoft...) gets one worker, i.e. one board at a time. Workable and Arbeitnow also pause a second between requests.
 LANE_OF = {"microsoft": "eightfold"}  # Microsoft's careers site is Eightfold-hosted: one lane, one site at a time, so their bot protection never sees a burst
 LANES = {"greenhouse": 24, "lever": 16, "ashby": 16, "smartrecruiters": 12, "workday": 10, "teamtailor": 4, "oracle": 16, "workable": 2, "personio": 12, "recruitee": 2, "phenom": 4, "apple": 1, "pinpoint": 8, "breezy": 8, "bamboohr": 16, "rippling": 8, "join": 16, "adp": 16, "jazzhr": 16, "jobvite": 8, "trakstar_hire": 8, "jobscore": 8, "zoho": 16, "icims": 8, "ultipro": 16, "dayforce": 16, "paylocity": 24, "paycom": 24, "applicantpro": 8, "isolved": 8, "betterteam": 8, "gohire": 8, "freshteam": 4, "gem": 4, "recooty": 4, "csod": 4, "taleo": 2, "bullhorn": 8, "successfactors": 8, "avature": 8, "recruiterflow": 8, "manatal": 8, "loxo": 8, "careerplug": 8, "comeet": 8, "crelate": 8, "clearcompany": 8, "pageup": 8, "catsone": 8, "talentlyft": 8, "jobadder": 8, "jobsoid": 8, "tribepad": 8, "applicantstack": 8, "factorial": 4, "hireology": 12, "feishu": 12, "moka": 12, "beisen": 8, "tencent": 4, "bytedance": 4, "netease": 4, "jd": 4, "unitree": 2, "baidu": 4, "arbeitsagentur": 4, "mycareersfuture": 4, "freehire": 4, "yc": 16, "workatastartup": 4, "jibe": 8, "talentbrew": 8, "aidevboard": 2, "larajobs": 2, "fourdayweek": 2, "nodesk": 2, "remotepython": 2, "nofluffjobs": 2, "landingjobs": 2, "cryptocurrencyjobs": 2, "cryptojobslist": 2, "golangprojects": 2, "dover": 8, "hibob": 12, "homerun": 8, "dvinci": 12, "traffit": 8, "softgarden": 12, "darwinbox": 8, "keka": 8, "gupy": 8, "tiktok": 2, "workable_marketplace": 1, "welcometothejungle": 2, "mercor": 2, "eures": 4, "seek": 2, "bdjobs": 2, "pythonorg": 2, "eightythousandhours": 2, "hnhiring": 2, "brassring": 4, "neogov": 4, "ukg": 8, "paycor": 8, "rexx": 8, "varbi": 8, "jobylon": 8, "umantis": 8, "talentsoft": 8, "jsonld": 4, "uber": 1, "builtin": 2, "naukri": 2, "bayt": 2, "hellowork": 2, "jobbankca": 2, "googlejobs": 1, "applitrack": 4, "greeting": 8, "herp": 8, "hiringthing": 8, "hrmos": 8, "ninehire": 8, "onlyfy": 8, "pandape": 8, "peopleadmin": 4, "talentio": 8, "wantedly": 4, "wintalent": 4, "jobsch": 2, "manfred": 2, "thehub": 2, "wanted": 2, "programathor": 2, "brightermonday": 2, "jobberman": 2, "emploitic": 2, "jobs_cz": 2, "infojobs_es": 1, "google": 1, "meta": 1, "tesla": 1, "wellfound": 1}
-RUN_BUDGET = 60 * 60  # seconds: graceful cutoff so in-flight tasks finish, disk saves, and shards exit cleanly within CI limits
+RUN_BUDGET = 150 * 60  # seconds: graceful cutoff so in-flight tasks finish, disk saves, and shards exit cleanly within CI limits
 
 
 def run_all(tasks, budget=RUN_BUDGET):
@@ -6461,8 +6478,10 @@ def main():
 
     target_scopes = None
     if args.feeds_only:
+        if args.total_shards > 1:
+            tasks = [t for i, t in enumerate(tasks) if i % args.total_shards == args.shard]
         target_scopes = {t[0] for t in tasks}
-        print(f"Feeds job: assigned {len(tasks)} feeds")
+        print(f"Feeds shard {args.shard + 1}/{args.total_shards}: assigned {len(tasks)} feeds")
     elif args.total_shards > 1:
         tasks = [t for i, t in enumerate(tasks) if i % args.total_shards == args.shard]
         target_scopes = {t[0] for t in tasks}
@@ -6547,10 +6566,10 @@ def main():
     if target_scopes is None:
         log_history(db, pruned, today)
     combined_health = {**health, **new_health}
-    health_file = Path("data/health-feeds.json") if args.feeds_only else (Path(f"data/health-{args.shard}.json") if args.total_shards > 1 else HEALTH)
+    health_file = Path(f"data/health-feeds-{args.shard}.json") if args.feeds_only else (Path(f"data/health-{args.shard}.json") if args.total_shards > 1 else HEALTH)
     health_file.write_text(chr(10).join(json.dumps({"b": k, **v}, sort_keys=True) for k, v in sorted(combined_health.items())) + chr(10), encoding="utf-8", newline=chr(10))  # one board per line
     if target_scopes is not None and (args.total_shards > 1 or args.feeds_only):
-        shard_out = Path("data/shards/shard-feeds") if args.feeds_only else Path(f"data/shards/shard-{args.shard}")
+        shard_out = Path(f"data/shards/shard-feeds-{args.shard}") if args.feeds_only else Path(f"data/shards/shard-{args.shard}")
         shard_out.mkdir(parents=True, exist_ok=True)
         modified_scopes = set(fetched.keys())
         target_names = {s.replace(":", "_").replace("/", "_") for s in modified_scopes}

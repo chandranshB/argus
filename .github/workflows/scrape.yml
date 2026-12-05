@@ -17,14 +17,14 @@ jobs:
       matrix:
         shard: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31]
         total: [32]
-    timeout-minutes: 90
+    timeout-minutes: 180
     steps:
       - uses: actions/checkout@v4
         with: { ref: main }
       - uses: actions/setup-python@v5
         with: { python-version: "3.12" }
       - run: pip install -r requirements.txt
-      - run: python test_scraper.py && python scraper.py --shard ${{ matrix.shard }} --total-shards ${{ matrix.total }} --ats-only --budget 3600
+      - run: python test_scraper.py && python scraper.py --shard ${{ matrix.shard }} --total-shards ${{ matrix.total }} --ats-only --budget 9000
       - name: Upload Shard Artifacts
         if: always()
         uses: actions/upload-artifact@v4
@@ -36,30 +36,38 @@ jobs:
   feeds:
     if: github.event_name != 'push'
     runs-on: ubuntu-latest
-    timeout-minutes: 90
+    strategy:
+      fail-fast: false
+      matrix:
+        shard: [0, 1, 2, 3, 4, 5, 6, 7]
+        total: [8]
+    timeout-minutes: 330
     steps:
       - uses: actions/checkout@v4
         with: { ref: main }
       - uses: actions/setup-python@v5
         with: { python-version: "3.12" }
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq tor && (tor --ControlPort 9051 --CookieAuthentication 0 &)
       - run: pip install -r requirements.txt playwright && python -m playwright install chromium --with-deps
       - env: # optional: US federal jobs; unset secrets arrive empty and the source is skipped
           USAJOBS_API_KEY: ${{ secrets.USAJOBS_API_KEY }}
           USAJOBS_EMAIL: ${{ secrets.USAJOBS_EMAIL }}
-        run: python scraper.py --feeds-only --budget 4500
+          TOR_PROXY: socks5h://127.0.0.1:9050
+          TOR_CONTROL_PORT: "9051"
+        run: python scraper.py --feeds-only --shard ${{ matrix.shard }} --total-shards ${{ matrix.total }} --budget 18000
       - name: Upload Feed Artifacts
         if: always()
         uses: actions/upload-artifact@v4
         with:
-          name: shard-feeds
-          path: data/shards/shard-feeds
+          name: shard-feeds-${{ matrix.shard }}
+          path: data/shards/shard-feeds-${{ matrix.shard }}
           retention-days: 1
 
   consolidate:
     needs: [scrape, feeds]
     if: ${{ always() && !cancelled() && github.event_name != 'push' }}
     runs-on: ubuntu-latest
-    timeout-minutes: 30
+    timeout-minutes: 60
     steps:
       - uses: actions/checkout@v4
         with: { ref: main }

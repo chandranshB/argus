@@ -1,8 +1,11 @@
 """Resilient HTTP client and request session manager with exponential backoff."""
 import datetime as dt
 import html
+import itertools
 import os
 import re
+import socket
+import threading
 import time
 from typing import Any, Callable, Optional
 
@@ -69,14 +72,45 @@ def get(url: str, **kw) -> Any:
 
 
 _STEALTH_SESSION = None
+_PROXY_LOCK = threading.Lock()
+_PROXY_CYCLE = None
+_LAST_NEWNYM = 0.0
+
+
+def _proxy_list() -> list[str]:
+    raw = os.environ.get("ARGUS_PROXIES") or os.environ.get("ARGUS_PROXY") or os.environ.get("HTTPS_PROXY") or ""
+    return [p.strip() for p in raw.split(",") if p.strip()]
+
+
+def rotate_ip() -> Optional[str]:
+    """Rotate proxy from ARGUS_PROXIES or request a new Tor circuit (SIGNAL NEWNYM) on TOR_CONTROL_PORT."""
+    global _PROXY_CYCLE, _LAST_NEWNYM
+    with _PROXY_LOCK:
+        ctrl_port = os.environ.get("TOR_CONTROL_PORT")
+        if ctrl_port and time.time() - _LAST_NEWNYM >= 5.0:
+            try:
+                host = os.environ.get("TOR_CONTROL_HOST", "127.0.0.1")
+                pwd = os.environ.get("TOR_CONTROL_PASSWORD", "")
+                with socket.create_connection((host, int(ctrl_port)), timeout=5) as sock:
+                    sock.sendall(f'AUTHENTICATE "{pwd}"\r\nSIGNAL NEWNYM\r\nQUIT\r\n'.encode())
+                _LAST_NEWNYM = time.time()
+            except OSError:
+                pass
+        proxies = _proxy_list()
+        if not proxies:
+            return os.environ.get("TOR_PROXY") or None
+        if _PROXY_CYCLE is None:
+            _PROXY_CYCLE = itertools.cycle(proxies)
+        return next(_PROXY_CYCLE)
 
 
 def stealth_session():
-    """Return a TLS-impersonating session (curl_cffi if installed, else requests.Session) with optional ARGUS_PROXY."""
+    """Return a TLS-impersonating session (curl_cffi if installed, else requests.Session) with optional proxy."""
     global _STEALTH_SESSION
     if _STEALTH_SESSION is not None:
         return _STEALTH_SESSION
-    proxy = os.environ.get("ARGUS_PROXY") or os.environ.get("HTTPS_PROXY") or os.environ.get("HTTP_PROXY")
+    proxies_list = _proxy_list()
+    proxy = proxies_list[0] if proxies_list else (os.environ.get("HTTP_PROXY") or None)
     proxies = {"http": proxy, "https": proxy} if proxy else None
     try:
         from curl_cffi import requests as cf_requests  # type: ignore
@@ -92,24 +126,30 @@ def stealth_session():
         return S
 
 
-def stealth_get(url: str, **kw):
-    """GET request using TLS-impersonating session with browser-like fallback headers."""
+def _stealth_req(method: str, url: str, **kw):
     kw.setdefault("timeout", TIMEOUT)
     headers = {"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"}
     if "headers" in kw and isinstance(kw["headers"], dict):
         headers.update(kw["headers"])
     kw["headers"] = headers
-    return stealth_session().get(url, **kw)
+    sess = stealth_session()
+    resp = sess.request(method, url, **kw)
+    if getattr(resp, "status_code", 200) in (403, 429):
+        rot = rotate_ip()
+        if rot:
+            kw["proxies"] = {"http": rot, "https": rot}
+            resp = sess.request(method, url, **kw)
+    return resp
+
+
+def stealth_get(url: str, **kw):
+    """GET request using TLS-impersonating session with automatic Tor/proxy rotation on 403/429."""
+    return _stealth_req("GET", url, **kw)
 
 
 def stealth_post(url: str, **kw):
-    """POST request using TLS-impersonating session with browser-like fallback headers."""
-    kw.setdefault("timeout", TIMEOUT)
-    headers = {"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"}
-    if "headers" in kw and isinstance(kw["headers"], dict):
-        headers.update(kw["headers"])
-    kw["headers"] = headers
-    return stealth_session().post(url, **kw)
+    """POST request using TLS-impersonating session with automatic Tor/proxy rotation on 403/429."""
+    return _stealth_req("POST", url, **kw)
 
 
 def browser_get(url: str, wait_ms: int = 2500) -> str:
