@@ -909,6 +909,23 @@ class TestNewCrawlers(unittest.TestCase):
             "greenhouse",
         ), {"stripe"})
 
+        import tempfile
+        from pathlib import Path
+
+        import argus.diagnose
+        with tempfile.TemporaryDirectory() as tmp:
+            hp = Path(tmp) / "health.json"
+            hp.write_text(
+                '{"b":"greenhouse:stripe","strikes":0,"last_ok":"2026-12-05"}\n'
+                '{"b":"workday:foo","strikes":1,"why":"still running after 3600s"}\n'
+                '{"b":"naukri","strikes":1,"why":"429 Too Many Requests"}\n',
+                encoding="utf-8",
+            )
+            s = argus.diagnose.summarize_health(hp)
+            self.assertEqual(s["ok"], 1)
+            self.assertEqual(s["categories"]["timeout"], 1)
+            self.assertEqual(s["categories"]["rate_limit_429"], 1)
+
 
 if __name__ == "__main__":
     unittest.main()

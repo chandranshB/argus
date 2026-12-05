@@ -280,7 +280,8 @@ def body(call, tries=3):  # retries JSON decoding errors, rate-limits, and trans
                 raise
             if i == tries - 1:
                 raise
-            time.sleep(2 * (i + 1))
+            is_429 = isinstance(e, requests.exceptions.HTTPError) and e.response is not None and e.response.status_code == 429
+            time.sleep(5 * (2 ** i) if is_429 else 2 * (i + 1))
 
 
 def get(url, **kw):
@@ -689,25 +690,25 @@ def workday(s, name):  # s = "<tenant>.<pod>.myworkdayjobs.com/<site>"; the list
 
 CAPPED = {"workday", "eightfold", "himalayas", "jobicy", "jobtech", "usajobs", "oracle", "phenom", "apple", "themuse", "aidevboard", "nofluffjobs", "arbeitsagentur", "mycareersfuture", "freehire", "workatastartup", "talentbrew", "workable_marketplace", "welcometothejungle", "eures", "seek", "bdjobs", "eightythousandhours", "uber", "builtin", "naukri", "bayt", "hellowork", "jobbankca", "googlejobs", "jobsch", "wanted", "jobs_cz", "infojobs_es", "brightermonday", "jobberman", "programathor", "emploitic", "google", "meta", "tesla", "wellfound"}
 AIDEV_CAP = 50000  # AI Dev Jobs (~9k total)
-HIM_CAP = 2000  # newest N Himalayas jobs (cursor paging; 20/req)
-MUSE_CAP = 1000  # newest N jobs from The Muse
+HIM_CAP = 25000  # newest N Himalayas jobs (cursor paging; 20/req)
+MUSE_CAP = 10000  # newest N jobs from The Muse
 ORA_CAP = 50000  # per Oracle career site (partitions via facets past 10k)
 USAJOBS_CAP = 50000  # federal postings
 JT_CAP = 100000  # Swedish public-employment ads (~43k, partitioned past 2k offset cap)
 EF_CAP = 100000  # per Eightfold site (Starbucks ~22k, Microsoft, etc.)
 APPLE_CAP = 50000  # all Apple jobs
-WORKABLE_MKT_CAP = 10000
-WTTJ_CAP = 20000
-EURES_CAP = 10000
-SEEK_CAP = 5000
-BDJOBS_CAP = 5000
-UBER_CAP = 5000
-BUILTIN_CAP = 5000
-NAUKRI_CAP = 2000
-BAYT_CAP = 2000
-HELLOWORK_CAP = 2000
-JOBBANK_CAP = 5000
-GOOGLEJOBS_CAP = 500
+WORKABLE_MKT_CAP = 150000
+WTTJ_CAP = 80000
+EURES_CAP = 100000
+SEEK_CAP = 25000
+BDJOBS_CAP = 10000
+UBER_CAP = 10000
+BUILTIN_CAP = 15000
+NAUKRI_CAP = 10000
+BAYT_CAP = 5000
+HELLOWORK_CAP = 5000
+JOBBANK_CAP = 15000
+GOOGLEJOBS_CAP = 1000
 
 
 def pcsx(host, domain, source, scope, name, cap=None):  # Eightfold "PCSX" search API behind a careers site; their robots.txt allows /api/pcsx
@@ -6213,8 +6214,8 @@ def verdict(jobs, err, prev, strikes):
 # The number is how many boards of that provider are fetched at the same time (conservative defaults, not published limits); a provider not listed
 # here (Arbeitnow, every feed, Amazon, Microsoft...) gets one worker, i.e. one board at a time. Workable and Arbeitnow also pause a second between requests.
 LANE_OF = {"microsoft": "eightfold"}  # Microsoft's careers site is Eightfold-hosted: one lane, one site at a time, so their bot protection never sees a burst
-LANES = {"greenhouse": 24, "lever": 16, "ashby": 16, "smartrecruiters": 12, "workday": 16, "teamtailor": 4, "oracle": 12, "workable": 2, "personio": 12, "recruitee": 2, "phenom": 4, "apple": 1, "pinpoint": 8, "breezy": 8, "bamboohr": 16, "rippling": 8, "join": 16, "adp": 16, "jazzhr": 16, "jobvite": 8, "trakstar_hire": 8, "jobscore": 8, "zoho": 16, "icims": 8, "ultipro": 16, "dayforce": 16, "paylocity": 16, "paycom": 16, "applicantpro": 8, "isolved": 8, "betterteam": 8, "gohire": 8, "freshteam": 4, "gem": 4, "recooty": 4, "csod": 4, "taleo": 2, "bullhorn": 8, "successfactors": 8, "avature": 8, "recruiterflow": 8, "manatal": 8, "loxo": 8, "careerplug": 8, "comeet": 8, "crelate": 8, "clearcompany": 8, "pageup": 8, "catsone": 8, "talentlyft": 8, "jobadder": 8, "jobsoid": 8, "tribepad": 8, "applicantstack": 8, "factorial": 4, "hireology": 12, "feishu": 12, "moka": 12, "beisen": 8, "tencent": 4, "bytedance": 4, "netease": 4, "jd": 4, "unitree": 2, "baidu": 4, "arbeitsagentur": 4, "mycareersfuture": 4, "freehire": 4, "yc": 16, "workatastartup": 4, "jibe": 8, "talentbrew": 8, "aidevboard": 2, "larajobs": 2, "fourdayweek": 2, "nodesk": 2, "remotepython": 2, "nofluffjobs": 2, "landingjobs": 2, "cryptocurrencyjobs": 2, "cryptojobslist": 2, "golangprojects": 2, "dover": 8, "hibob": 12, "homerun": 8, "dvinci": 12, "traffit": 8, "softgarden": 12, "darwinbox": 8, "keka": 8, "gupy": 8, "tiktok": 2, "workable_marketplace": 1, "welcometothejungle": 2, "mercor": 2, "eures": 4, "seek": 2, "bdjobs": 2, "pythonorg": 2, "eightythousandhours": 2, "hnhiring": 2, "brassring": 4, "neogov": 4, "ukg": 8, "paycor": 8, "rexx": 8, "varbi": 8, "jobylon": 8, "umantis": 8, "talentsoft": 8, "jsonld": 4, "uber": 1, "builtin": 2, "naukri": 2, "bayt": 2, "hellowork": 2, "jobbankca": 2, "googlejobs": 1, "applitrack": 4, "greeting": 8, "herp": 8, "hiringthing": 8, "hrmos": 8, "ninehire": 8, "onlyfy": 8, "pandape": 8, "peopleadmin": 4, "talentio": 8, "wantedly": 4, "wintalent": 4, "jobsch": 2, "manfred": 2, "thehub": 2, "wanted": 2, "programathor": 2, "brightermonday": 2, "jobberman": 2, "emploitic": 2, "jobs_cz": 2, "infojobs_es": 1, "google": 1, "meta": 1, "tesla": 1, "wellfound": 1}
-RUN_BUDGET = 16 * 60  # seconds: graceful cutoff so in-flight tasks finish, disk saves, and shards exit cleanly within CI limits
+LANES = {"greenhouse": 24, "lever": 16, "ashby": 16, "smartrecruiters": 12, "workday": 10, "teamtailor": 4, "oracle": 16, "workable": 2, "personio": 12, "recruitee": 2, "phenom": 4, "apple": 1, "pinpoint": 8, "breezy": 8, "bamboohr": 16, "rippling": 8, "join": 16, "adp": 16, "jazzhr": 16, "jobvite": 8, "trakstar_hire": 8, "jobscore": 8, "zoho": 16, "icims": 8, "ultipro": 16, "dayforce": 16, "paylocity": 24, "paycom": 24, "applicantpro": 8, "isolved": 8, "betterteam": 8, "gohire": 8, "freshteam": 4, "gem": 4, "recooty": 4, "csod": 4, "taleo": 2, "bullhorn": 8, "successfactors": 8, "avature": 8, "recruiterflow": 8, "manatal": 8, "loxo": 8, "careerplug": 8, "comeet": 8, "crelate": 8, "clearcompany": 8, "pageup": 8, "catsone": 8, "talentlyft": 8, "jobadder": 8, "jobsoid": 8, "tribepad": 8, "applicantstack": 8, "factorial": 4, "hireology": 12, "feishu": 12, "moka": 12, "beisen": 8, "tencent": 4, "bytedance": 4, "netease": 4, "jd": 4, "unitree": 2, "baidu": 4, "arbeitsagentur": 4, "mycareersfuture": 4, "freehire": 4, "yc": 16, "workatastartup": 4, "jibe": 8, "talentbrew": 8, "aidevboard": 2, "larajobs": 2, "fourdayweek": 2, "nodesk": 2, "remotepython": 2, "nofluffjobs": 2, "landingjobs": 2, "cryptocurrencyjobs": 2, "cryptojobslist": 2, "golangprojects": 2, "dover": 8, "hibob": 12, "homerun": 8, "dvinci": 12, "traffit": 8, "softgarden": 12, "darwinbox": 8, "keka": 8, "gupy": 8, "tiktok": 2, "workable_marketplace": 1, "welcometothejungle": 2, "mercor": 2, "eures": 4, "seek": 2, "bdjobs": 2, "pythonorg": 2, "eightythousandhours": 2, "hnhiring": 2, "brassring": 4, "neogov": 4, "ukg": 8, "paycor": 8, "rexx": 8, "varbi": 8, "jobylon": 8, "umantis": 8, "talentsoft": 8, "jsonld": 4, "uber": 1, "builtin": 2, "naukri": 2, "bayt": 2, "hellowork": 2, "jobbankca": 2, "googlejobs": 1, "applitrack": 4, "greeting": 8, "herp": 8, "hiringthing": 8, "hrmos": 8, "ninehire": 8, "onlyfy": 8, "pandape": 8, "peopleadmin": 4, "talentio": 8, "wantedly": 4, "wintalent": 4, "jobsch": 2, "manfred": 2, "thehub": 2, "wanted": 2, "programathor": 2, "brightermonday": 2, "jobberman": 2, "emploitic": 2, "jobs_cz": 2, "infojobs_es": 1, "google": 1, "meta": 1, "tesla": 1, "wellfound": 1}
+RUN_BUDGET = 60 * 60  # seconds: graceful cutoff so in-flight tasks finish, disk saves, and shards exit cleanly within CI limits
 
 
 def run_all(tasks, budget=RUN_BUDGET):
@@ -6256,6 +6257,8 @@ def main():
     parser.add_argument("--consolidate", action="store_true", help="Merge shards, prune, and log history")
     parser.add_argument("--export", "--parquet", action="store_true", dest="export_parquet", help="Export dataset to Parquet (Kaggle format)")
     parser.add_argument("--budget", type=int, default=RUN_BUDGET, help="Run budget in seconds")
+    parser.add_argument("--ats-only", action="store_true", help="Run only ATS boards from companies.json (skip FEEDS)")
+    parser.add_argument("--feeds-only", action="store_true", help="Run only FEEDS (skip companies.json ATS boards)")
     args, _ = parser.parse_known_args()
 
     if getattr(args, "export_parquet", False):
@@ -6448,10 +6451,19 @@ def main():
         return
 
     cfg = json.loads(COMPANIES.read_text(encoding="utf-8"))
-    tasks = [(f"{k}:{s}", lambda k=k, s=s, n=n: ATS[k](s, n)) for k, boards in cfg.items() for s, n in (boards.items() if isinstance(boards, dict) else [(x, "") for x in boards])] + list(FEEDS.items())
+    ats_tasks = [(f"{k}:{s}", lambda k=k, s=s, n=n: ATS[k](s, n)) for k, boards in cfg.items() for s, n in (boards.items() if isinstance(boards, dict) else [(x, "") for x in boards])]
+    if args.feeds_only:
+        tasks = list(FEEDS.items())
+    elif args.ats_only:
+        tasks = ats_tasks
+    else:
+        tasks = ats_tasks + list(FEEDS.items())
 
     target_scopes = None
-    if args.total_shards > 1:
+    if args.feeds_only:
+        target_scopes = {t[0] for t in tasks}
+        print(f"Feeds job: assigned {len(tasks)} feeds")
+    elif args.total_shards > 1:
         tasks = [t for i, t in enumerate(tasks) if i % args.total_shards == args.shard]
         target_scopes = {t[0] for t in tasks}
         print(f"Shard {args.shard + 1}/{args.total_shards}: assigned {len(tasks)} boards")
@@ -6474,7 +6486,21 @@ def main():
     lines = [l for l in HEALTH.read_text(encoding="utf-8").split(chr(10)) if l] if HEALTH.exists() else []
     health = {r.pop("b"): r for r in map(json.loads, lines)}
 
-    results, unfinished = run_all(tasks, budget=args.budget)
+    week_ago = (dt.date.fromisoformat(today) - dt.timedelta(days=7)).isoformat()
+    quarantined = 0
+    active_tasks = []
+    for t in tasks:
+        h = health.get(t[0])
+        if h and h.get("strikes", 0) >= 5 and ("404" in str(h.get("why", "")) or "NameResolutionError" in str(h.get("why", ""))):
+            last_try = h.get("last_try") or h.get("last_ok") or ""
+            if last_try >= week_ago:
+                quarantined += 1
+                continue
+        active_tasks.append(t)
+    if quarantined:
+        print(f"Quarantined {quarantined} dead 404/DNS boards (weekly backoff)")
+
+    results, unfinished = run_all(active_tasks, budget=args.budget)
 
     fetched, ats_keys, failed = {}, set(), []
     norm = lambda j: re.sub(r"\W", "", clean_company(j["company"]) + j["title"]).lower()
@@ -6484,9 +6510,9 @@ def main():
         why = verdict(jobs, err, open_n.get(scope, 0), h.get("strikes", 0))
         if why:
             failed.append((scope, why))
-            new_health[scope] = {"strikes": h.get("strikes", 0) + (not err), "last_ok": h.get("last_ok", ""), "why": why}
+            new_health[scope] = {"strikes": h.get("strikes", 0) + (not err or "404" in str(err) or "NameResolutionError" in str(err)), "last_ok": h.get("last_ok", ""), "last_try": today, "why": why}
             continue
-        new_health[scope] = {"strikes": 0, "last_ok": today}
+        new_health[scope] = {"strikes": 0, "last_ok": today, "last_try": today}
         if scope in FEEDS:
             jobs = [j for j in jobs if norm(j) not in ats_keys]
         else:
@@ -6521,10 +6547,10 @@ def main():
     if target_scopes is None:
         log_history(db, pruned, today)
     combined_health = {**health, **new_health}
-    health_file = Path(f"data/health-{args.shard}.json") if args.total_shards > 1 else HEALTH
+    health_file = Path("data/health-feeds.json") if args.feeds_only else (Path(f"data/health-{args.shard}.json") if args.total_shards > 1 else HEALTH)
     health_file.write_text(chr(10).join(json.dumps({"b": k, **v}, sort_keys=True) for k, v in sorted(combined_health.items())) + chr(10), encoding="utf-8", newline=chr(10))  # one board per line
-    if target_scopes is not None and args.total_shards > 1:
-        shard_out = Path(f"data/shards/shard-{args.shard}")
+    if target_scopes is not None and (args.total_shards > 1 or args.feeds_only):
+        shard_out = Path("data/shards/shard-feeds") if args.feeds_only else Path(f"data/shards/shard-{args.shard}")
         shard_out.mkdir(parents=True, exist_ok=True)
         modified_scopes = set(fetched.keys())
         target_names = {s.replace(":", "_").replace("/", "_") for s in modified_scopes}

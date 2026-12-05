@@ -275,10 +275,10 @@ SKIP = {"remotive", "remoteok", "himalayas", "jobicy", "weworkremotely", "getonb
 # Lane concurrency defaults (boards fetched in parallel per provider)
 LANE_OF = {"microsoft": "eightfold"}
 LANES = {
-    "greenhouse": 24, "lever": 16, "ashby": 16, "smartrecruiters": 12, "workday": 16, "teamtailor": 4, "oracle": 12, "workable": 2,
+    "greenhouse": 24, "lever": 16, "ashby": 16, "smartrecruiters": 12, "workday": 10, "teamtailor": 4, "oracle": 16, "workable": 2,
     "personio": 12, "recruitee": 2, "phenom": 4, "apple": 1, "pinpoint": 8, "breezy": 8, "bamboohr": 16, "rippling": 8, "join": 16,
     "adp": 16, "jazzhr": 16, "jobvite": 8, "trakstar_hire": 8, "jobscore": 8, "zoho": 16, "icims": 8, "ultipro": 16, "dayforce": 16,
-    "paylocity": 16, "paycom": 16, "applicantpro": 8, "isolved": 8, "betterteam": 8, "gohire": 8, "freshteam": 4, "gem": 4,
+    "paylocity": 24, "paycom": 24, "applicantpro": 8, "isolved": 8, "betterteam": 8, "gohire": 8, "freshteam": 4, "gem": 4,
     "recooty": 4, "csod": 4, "taleo": 2, "bullhorn": 8, "successfactors": 8, "avature": 8, "recruiterflow": 8, "manatal": 8,
     "loxo": 8, "careerplug": 8, "comeet": 8, "crelate": 8, "clearcompany": 8, "pageup": 8,
     "catsone": 8, "talentlyft": 8, "jobadder": 8, "jobsoid": 8, "tribepad": 8, "applicantstack": 8,
@@ -307,25 +307,25 @@ WD_CAP = 50000
 PH_CAP = 50000
 EF_CAP = 100000
 ORA_CAP = 50000
-HIM_CAP = 2000
-MUSE_CAP = 1000
+HIM_CAP = 25000
+MUSE_CAP = 10000
 APPLE_CAP = 50000
 JT_CAP = 100000
 AIDEV_CAP = 50000
 NFJ_CAP = 50000
 USAJOBS_CAP = 50000
-WORKABLE_MKT_CAP = 10000
-WTTJ_CAP = 20000
-EURES_CAP = 10000
-SEEK_CAP = 5000
-BDJOBS_CAP = 5000
-UBER_CAP = 5000
-BUILTIN_CAP = 5000
-NAUKRI_CAP = 2000
-BAYT_CAP = 2000
-HELLOWORK_CAP = 2000
-JOBBANK_CAP = 5000
-GOOGLEJOBS_CAP = 500
+WORKABLE_MKT_CAP = 150000
+WTTJ_CAP = 80000
+EURES_CAP = 100000
+SEEK_CAP = 25000
+BDJOBS_CAP = 10000
+UBER_CAP = 10000
+BUILTIN_CAP = 15000
+NAUKRI_CAP = 10000
+BAYT_CAP = 5000
+HELLOWORK_CAP = 5000
+JOBBANK_CAP = 15000
+GOOGLEJOBS_CAP = 1000
 
 PERSONIO_LEVEL = {
     "entry-level": "junior", "trainee": "junior", "working student": "intern",
