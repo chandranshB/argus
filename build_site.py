@@ -57,7 +57,7 @@ def process_board_file(fpath):
             j = json.loads(line)
         except Exception:
             continue
-        if j.get("closed_at") is not None:
+        if not isinstance(j, dict) or not j.get("id") or not j.get("title") or j.get("closed_at") is not None:
             continue
         board_jobs.append(j)
 
