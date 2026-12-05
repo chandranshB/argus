@@ -21,9 +21,18 @@ class Client(requests.Session):
     waits = (1, 3)  # seconds before 2nd and 3rd retry
 
     def request(self, *a, **kw):
-        for w in (*self.waits, None):
+        for attempt, w in enumerate((*self.waits, None)):
             try:
-                return super().request(*a, **kw)
+                r = super().request(*a, **kw)
+                if getattr(r, "status_code", None) == 429 and w is not None:
+                    rot = rotate_ip()
+                    if rot:
+                        kw["proxies"] = {"http": rot, "https": rot}
+                    ra = r.headers.get("Retry-After")
+                    wait_s = min(60, int(ra)) if ra and ra.isdigit() else 5 * (2 ** attempt)
+                    time.sleep(wait_s)
+                    continue
+                return r
             except (requests.exceptions.ChunkedEncodingError,
                     requests.exceptions.ConnectionError,
                     requests.exceptions.ReadTimeout) as exc:
@@ -44,7 +53,7 @@ S.mount(
         max_retries=Retry(
             total=2,
             backoff_factor=1,
-            status_forcelist=[429, 500, 502, 503, 504],
+            status_forcelist=[500, 502, 503, 504],
             allowed_methods=None  # Retry POST requests as well (e.g., read-only Workday queries)
         ),
     ),

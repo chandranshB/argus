@@ -36,10 +36,22 @@ KEEP_CLOSED_DAYS = 90  # closed jobs older than this are pruned (git history sti
 class Client(requests.Session):
     waits = (1, 3)  # seconds before the 2nd and 3rd try
 
-    def request(self, *a, **kw):  # urllib3's Retry stops once the response starts, so connection cuts / timeouts mid-body are retried here
-        for w in (*self.waits, None):
+    def request(self, *a, **kw):  # urllib3's Retry stops once the response starts, so connection cuts / timeouts / 429s are retried here
+        for attempt, w in enumerate((*self.waits, None)):
             try:
-                return super().request(*a, **kw)
+                r = super().request(*a, **kw)
+                if getattr(r, "status_code", None) == 429 and w is not None:
+                    try:
+                        from argus.client import rotate_ip
+                        rot = rotate_ip()
+                        if rot:
+                            kw["proxies"] = {"http": rot, "https": rot}
+                    except Exception:
+                        pass
+                    ra = r.headers.get("Retry-After")
+                    time.sleep(min(60, int(ra)) if ra and ra.isdigit() else 5 * (2 ** attempt))
+                    continue
+                return r
             except (requests.exceptions.ChunkedEncodingError, requests.exceptions.ConnectionError, requests.exceptions.ReadTimeout) as exc:
                 msg = str(exc)
                 if "NameResolutionError" in msg or "Failed to resolve" in msg or w is None:
@@ -50,7 +62,7 @@ class Client(requests.Session):
 S = Client()
 S.headers["User-Agent"] = "argus-job-scraper"
 S.headers["Accept-Encoding"] = "gzip, deflate"
-S.mount("https://", HTTPAdapter(pool_maxsize=128, max_retries=Retry(total=2, backoff_factor=1, status_forcelist=[429, 500, 502, 503, 504],
+S.mount("https://", HTTPAdapter(pool_maxsize=128, max_retries=Retry(total=2, backoff_factor=1, status_forcelist=[500, 502, 503, 504],
                                                                     allowed_methods=None)))  # None = retry POST too (Workday searches are read-only)
 TIMEOUT = (10, 45)  # connect, read
 
@@ -1788,8 +1800,17 @@ def dayforce(s, name):  # s = "{client}/{board_code}"
     parts = s.split("/")
     client = parts[0]
     board_code = parts[1] if len(parts) > 1 else "candidateportal"
-    data = get(f"https://www.dayforcehcm.com/api/{client}/V1/JobFeeds",
-               params=dict(internalJobBoardCode=board_code, includeActivePostingOnly="true"))
+    url = f"https://www.dayforcehcm.com/api/{client}/V1/JobFeeds"
+    params = dict(internalJobBoardCode=board_code, includeActivePostingOnly="true")
+    try:
+        data = get(url, params=params)
+    except requests.exceptions.HTTPError as e:
+        if e.response is not None and e.response.status_code == 403:
+            r = stealth_get(url, params=params, headers={"Accept": "application/json"})
+            r.raise_for_status()
+            data = r.json()
+        else:
+            raise
     out = []
     for j in (data if isinstance(data, list) else []):
         rid = str(j.get("ReferenceNumber") or "")
@@ -6231,7 +6252,7 @@ def verdict(jobs, err, prev, strikes):
 # The number is how many boards of that provider are fetched at the same time (conservative defaults, not published limits); a provider not listed
 # here (Arbeitnow, every feed, Amazon, Microsoft...) gets one worker, i.e. one board at a time. Workable and Arbeitnow also pause a second between requests.
 LANE_OF = {"microsoft": "eightfold"}  # Microsoft's careers site is Eightfold-hosted: one lane, one site at a time, so their bot protection never sees a burst
-LANES = {"greenhouse": 24, "lever": 16, "ashby": 16, "smartrecruiters": 12, "workday": 10, "teamtailor": 4, "oracle": 16, "workable": 2, "personio": 12, "recruitee": 2, "phenom": 4, "apple": 1, "pinpoint": 8, "breezy": 8, "bamboohr": 16, "rippling": 8, "join": 16, "adp": 16, "jazzhr": 16, "jobvite": 8, "trakstar_hire": 8, "jobscore": 8, "zoho": 16, "icims": 8, "ultipro": 16, "dayforce": 16, "paylocity": 24, "paycom": 24, "applicantpro": 8, "isolved": 8, "betterteam": 8, "gohire": 8, "freshteam": 4, "gem": 4, "recooty": 4, "csod": 4, "taleo": 2, "bullhorn": 8, "successfactors": 8, "avature": 8, "recruiterflow": 8, "manatal": 8, "loxo": 8, "careerplug": 8, "comeet": 8, "crelate": 8, "clearcompany": 8, "pageup": 8, "catsone": 8, "talentlyft": 8, "jobadder": 8, "jobsoid": 8, "tribepad": 8, "applicantstack": 8, "factorial": 4, "hireology": 12, "feishu": 12, "moka": 12, "beisen": 8, "tencent": 4, "bytedance": 4, "netease": 4, "jd": 4, "unitree": 2, "baidu": 4, "arbeitsagentur": 4, "mycareersfuture": 4, "freehire": 4, "yc": 16, "workatastartup": 4, "jibe": 8, "talentbrew": 8, "aidevboard": 2, "larajobs": 2, "fourdayweek": 2, "nodesk": 2, "remotepython": 2, "nofluffjobs": 2, "landingjobs": 2, "cryptocurrencyjobs": 2, "cryptojobslist": 2, "golangprojects": 2, "dover": 8, "hibob": 12, "homerun": 8, "dvinci": 12, "traffit": 8, "softgarden": 12, "darwinbox": 8, "keka": 8, "gupy": 8, "tiktok": 2, "workable_marketplace": 1, "welcometothejungle": 2, "mercor": 2, "eures": 4, "seek": 2, "bdjobs": 2, "pythonorg": 2, "eightythousandhours": 2, "hnhiring": 2, "brassring": 4, "neogov": 4, "ukg": 8, "paycor": 8, "rexx": 8, "varbi": 8, "jobylon": 8, "umantis": 8, "talentsoft": 8, "jsonld": 4, "uber": 1, "builtin": 2, "naukri": 2, "bayt": 2, "hellowork": 2, "jobbankca": 2, "googlejobs": 1, "applitrack": 4, "greeting": 8, "herp": 8, "hiringthing": 8, "hrmos": 8, "ninehire": 8, "onlyfy": 8, "pandape": 8, "peopleadmin": 4, "talentio": 8, "wantedly": 4, "wintalent": 4, "jobsch": 2, "manfred": 2, "thehub": 2, "wanted": 2, "programathor": 2, "brightermonday": 2, "jobberman": 2, "emploitic": 2, "jobs_cz": 2, "infojobs_es": 1, "google": 1, "meta": 1, "tesla": 1, "wellfound": 1}
+LANES = {"greenhouse": 24, "lever": 16, "ashby": 16, "smartrecruiters": 12, "workday": 4, "teamtailor": 4, "oracle": 16, "workable": 2, "personio": 12, "recruitee": 2, "phenom": 4, "apple": 1, "pinpoint": 8, "breezy": 8, "bamboohr": 16, "rippling": 8, "join": 16, "adp": 16, "jazzhr": 16, "jobvite": 8, "trakstar_hire": 8, "jobscore": 8, "zoho": 16, "icims": 8, "ultipro": 16, "dayforce": 16, "paylocity": 24, "paycom": 24, "applicantpro": 8, "isolved": 8, "betterteam": 8, "gohire": 8, "freshteam": 4, "gem": 4, "recooty": 4, "csod": 4, "taleo": 2, "bullhorn": 8, "successfactors": 8, "avature": 8, "recruiterflow": 8, "manatal": 8, "loxo": 8, "careerplug": 8, "comeet": 8, "crelate": 8, "clearcompany": 8, "pageup": 8, "catsone": 8, "talentlyft": 8, "jobadder": 8, "jobsoid": 8, "tribepad": 8, "applicantstack": 8, "factorial": 4, "hireology": 12, "feishu": 12, "moka": 12, "beisen": 8, "tencent": 4, "bytedance": 4, "netease": 4, "jd": 4, "unitree": 2, "baidu": 4, "arbeitsagentur": 4, "mycareersfuture": 4, "freehire": 4, "yc": 16, "workatastartup": 4, "jibe": 8, "talentbrew": 8, "aidevboard": 2, "larajobs": 2, "fourdayweek": 2, "nodesk": 2, "remotepython": 2, "nofluffjobs": 2, "landingjobs": 2, "cryptocurrencyjobs": 2, "cryptojobslist": 2, "golangprojects": 2, "dover": 8, "hibob": 12, "homerun": 8, "dvinci": 12, "traffit": 8, "softgarden": 12, "darwinbox": 8, "keka": 8, "gupy": 8, "tiktok": 2, "workable_marketplace": 1, "welcometothejungle": 2, "mercor": 2, "eures": 4, "seek": 2, "bdjobs": 2, "pythonorg": 2, "eightythousandhours": 2, "hnhiring": 2, "brassring": 4, "neogov": 4, "ukg": 8, "paycor": 8, "rexx": 8, "varbi": 8, "jobylon": 8, "umantis": 8, "talentsoft": 8, "jsonld": 4, "uber": 1, "builtin": 2, "naukri": 2, "bayt": 2, "hellowork": 2, "jobbankca": 2, "googlejobs": 1, "applitrack": 4, "greeting": 8, "herp": 8, "hiringthing": 8, "hrmos": 8, "ninehire": 8, "onlyfy": 8, "pandape": 8, "peopleadmin": 4, "talentio": 8, "wantedly": 4, "wintalent": 4, "jobsch": 2, "manfred": 2, "thehub": 2, "wanted": 2, "programathor": 2, "brightermonday": 2, "jobberman": 2, "emploitic": 2, "jobs_cz": 2, "infojobs_es": 1, "google": 1, "meta": 1, "tesla": 1, "wellfound": 1}
 RUN_BUDGET = 150 * 60  # seconds: graceful cutoff so in-flight tasks finish, disk saves, and shards exit cleanly within CI limits
 
 
@@ -6510,7 +6531,8 @@ def main():
     active_tasks = []
     for t in tasks:
         h = health.get(t[0])
-        if h and h.get("strikes", 0) >= 5 and ("404" in str(h.get("why", "")) or "NameResolutionError" in str(h.get("why", ""))):
+        why_str = str(h.get("why", "")) if h else ""
+        if h and h.get("strikes", 0) >= 2 and any(x in why_str for x in ("404", "410", "NameResolutionError")):
             last_try = h.get("last_try") or h.get("last_ok") or ""
             if last_try >= week_ago:
                 quarantined += 1
@@ -6529,7 +6551,8 @@ def main():
         why = verdict(jobs, err, open_n.get(scope, 0), h.get("strikes", 0))
         if why:
             failed.append((scope, why))
-            new_health[scope] = {"strikes": h.get("strikes", 0) + (not err or "404" in str(err) or "NameResolutionError" in str(err)), "last_ok": h.get("last_ok", ""), "last_try": today, "why": why}
+            perm = any(x in str(err or "") for x in ("404", "410", "NameResolutionError"))
+            new_health[scope] = {"strikes": h.get("strikes", 0) + (not err or perm), "last_ok": h.get("last_ok", ""), "last_try": today, "why": why}
             continue
         new_health[scope] = {"strikes": 0, "last_ok": today, "last_try": today}
         if scope in FEEDS:

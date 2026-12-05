@@ -275,7 +275,7 @@ SKIP = {"remotive", "remoteok", "himalayas", "jobicy", "weworkremotely", "getonb
 # Lane concurrency defaults (boards fetched in parallel per provider)
 LANE_OF = {"microsoft": "eightfold"}
 LANES = {
-    "greenhouse": 24, "lever": 16, "ashby": 16, "smartrecruiters": 12, "workday": 10, "teamtailor": 4, "oracle": 16, "workable": 2,
+    "greenhouse": 24, "lever": 16, "ashby": 16, "smartrecruiters": 12, "workday": 4, "teamtailor": 4, "oracle": 16, "workable": 2,
     "personio": 12, "recruitee": 2, "phenom": 4, "apple": 1, "pinpoint": 8, "breezy": 8, "bamboohr": 16, "rippling": 8, "join": 16,
     "adp": 16, "jazzhr": 16, "jobvite": 8, "trakstar_hire": 8, "jobscore": 8, "zoho": 16, "icims": 8, "ultipro": 16, "dayforce": 16,
     "paylocity": 24, "paycom": 24, "applicantpro": 8, "isolved": 8, "betterteam": 8, "gohire": 8, "freshteam": 4, "gem": 4,
