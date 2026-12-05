@@ -17,6 +17,7 @@ import re
 import secrets
 import shutil
 import sys
+import threading
 import time
 import urllib.parse
 import xml.etree.ElementTree as ET
@@ -37,10 +38,11 @@ class Client(requests.Session):
     waits = (1, 3)  # seconds before the 2nd and 3rd try
 
     def request(self, *a, **kw):  # urllib3's Retry stops once the response starts, so connection cuts / timeouts / 429s are retried here
-        for attempt, w in enumerate((*self.waits, None)):
+        for attempt in range(4):
+            w = self.waits[attempt] if attempt < len(self.waits) else None
             try:
                 r = super().request(*a, **kw)
-                if getattr(r, "status_code", None) == 429 and w is not None:
+                if getattr(r, "status_code", None) == 429 and attempt < 3:
                     try:
                         from argus.client import rotate_ip
                         rot = rotate_ip()
@@ -653,15 +655,32 @@ def pmap(fn, xs, workers=4):  # a few pages at a time: fast, but polite to one h
         return list(ex.map(fn, xs))
 
 
+_WD_LOCKS_GUARD = threading.Lock()
+_WD_HOST_LOCKS = {}
+
+
+def _wd_host_lock(host):
+    with _WD_LOCKS_GUARD:
+        lk = _WD_HOST_LOCKS.get(host)
+        if lk is None:
+            lk = threading.Lock()
+            _WD_HOST_LOCKS[host] = lk
+        return lk
+
+
 def workday(s, name):  # s = "<tenant>.<pod>.myworkdayjobs.com/<site>"; the list has no description, so years/skills/pay stay empty
     host, site = s.split("/", 1)
     url = f"https://{host}/wday/cxs/{host.split('.')[0]}/{site}/jobs"
+    host_lock = _wd_host_lock(host)
 
     def page(off, facets=None):
         payload = {"limit": 20, "offset": off, "searchText": ""}
         if facets:
             payload["appliedFacets"] = facets
-        return body(lambda: S.post(url, json=payload, timeout=TIMEOUT))
+        with host_lock:
+            res = body(lambda: S.post(url, json=payload, timeout=TIMEOUT))
+            time.sleep(0.1)
+            return res
 
     def collect_query(first_d, facets=None):
         tot = min(first_d.get("total", 0) or 0, WD_CAP)
@@ -1812,10 +1831,16 @@ def dayforce(s, name):  # s = "{client}/{board_code}"
     try:
         data = get(url, params=params)
     except requests.exceptions.HTTPError as e:
-        if e.response is not None and e.response.status_code == 403:
+        code = e.response.status_code if e.response is not None else 0
+        if code == 403:
             r = stealth_get(url, params=params, headers={"Accept": "application/json"})
             r.raise_for_status()
             data = r.json()
+        elif code == 400:
+            r = S.get(f"https://jobs.dayforcehcm.com/en-US/{client}/{board_code}", timeout=TIMEOUT)
+            if r.ok:
+                return _extract_jsonld_jobs(r.text, "dayforce", f"dayforce:{s}", name or client, "https://jobs.dayforcehcm.com")
+            raise
         else:
             raise
     out = []
@@ -6603,7 +6628,7 @@ def main():
     lines = [l for l in HEALTH.read_text(encoding="utf-8").split(chr(10)) if l] if HEALTH.exists() else []
     health = {r.pop("b"): r for r in map(json.loads, lines)}
 
-    week_ago = (dt.date.fromisoformat(today) - dt.timedelta(days=7)).isoformat()
+    month_ago = (dt.date.fromisoformat(today) - dt.timedelta(days=30)).isoformat()
     quarantined = 0
     active_tasks = []
     for t in tasks:
@@ -6611,12 +6636,12 @@ def main():
         why_str = str(h.get("why", "")) if h else ""
         if h and h.get("strikes", 0) >= 2 and any(x in why_str for x in ("404", "410", "NameResolutionError")):
             last_try = h.get("last_try") or h.get("last_ok") or ""
-            if last_try >= week_ago:
+            if last_try >= month_ago:
                 quarantined += 1
                 continue
         active_tasks.append(t)
     if quarantined:
-        print(f"Quarantined {quarantined} dead 404/DNS boards (weekly backoff)")
+        print(f"Quarantined {quarantined} dead 404/410/DNS boards (30d backoff)", flush=True)
 
     results, unfinished = run_all(active_tasks, budget=args.budget)
 

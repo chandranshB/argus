@@ -21,10 +21,11 @@ class Client(requests.Session):
     waits = (1, 3)  # seconds before 2nd and 3rd retry
 
     def request(self, *a, **kw):
-        for attempt, w in enumerate((*self.waits, None)):
+        for attempt in range(4):
+            w = self.waits[attempt] if attempt < len(self.waits) else None
             try:
                 r = super().request(*a, **kw)
-                if getattr(r, "status_code", None) == 429 and w is not None:
+                if getattr(r, "status_code", None) == 429 and attempt < 3:
                     rot = rotate_ip()
                     if rot:
                         kw["proxies"] = {"http": rot, "https": rot}
