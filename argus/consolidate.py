@@ -48,24 +48,32 @@ def consolidate_shards(today: str = None) -> None:
                 shutil.copy(jf, DIR / jf.name)
 
     all_health = {}
+    health_parse_errors = 0
     if HEALTH.exists():
         for line in HEALTH.read_text(encoding="utf-8").splitlines():
             if line.strip():
                 try:
                     r = json.loads(line)
                     all_health[r.pop("b")] = r
-                except Exception:
-                    pass
+                except (json.JSONDecodeError, KeyError, TypeError, ValueError):
+                    health_parse_errors += 1
 
     health_sources = list(shards_dir.glob("shard-*/health.json")) + list(Path("data").glob("health-*.json"))
     for hf in health_sources:
-        for line in hf.read_text(encoding="utf-8").splitlines():
+        try:
+            lines = hf.read_text(encoding="utf-8").splitlines()
+        except (OSError, UnicodeDecodeError) as exc:
+            print(f"::warning title=consolidate health read::{hf}: {exc}")
+            continue
+        for line in lines:
             if line.strip():
                 try:
                     r = json.loads(line)
                     all_health[r.pop("b")] = r
-                except Exception:
-                    pass
+                except (json.JSONDecodeError, KeyError, TypeError, ValueError):
+                    health_parse_errors += 1
+    if health_parse_errors:
+        print(f"::warning title=consolidate health parse::Skipped {health_parse_errors} malformed health lines")
 
     if all_health:
         HEALTH.write_text(
@@ -97,8 +105,8 @@ def consolidate_shards(today: str = None) -> None:
     def process_board_file(fpath: Path):
         try:
             content = fpath.read_text(encoding="utf-8")
-        except Exception:
-            return None
+        except (OSError, UnicodeDecodeError) as exc:
+            return ("__err__", fpath.name, str(exc))
         board = (f"trakstar_hire:{fpath.stem[len('trakstar_hire_'):]}"
                  if fpath.stem.startswith("trakstar_hire_")
                  else fpath.stem.replace("_", ":", 1))
@@ -116,6 +124,7 @@ def consolidate_shards(today: str = None) -> None:
         b_comp_years = Counter()
         b_skills = Counter()
         b_tagged = 0
+        b_json_errs = 0
 
         for line in content.split("\n"):
             line = line.strip()
@@ -123,7 +132,8 @@ def consolidate_shards(today: str = None) -> None:
                 continue
             try:
                 j = json.loads(line)
-            except Exception:
+            except (json.JSONDecodeError, TypeError, ValueError):
+                b_json_errs += 1
                 continue
 
             closed_at = j.get("closed_at")
@@ -170,15 +180,22 @@ def consolidate_shards(today: str = None) -> None:
             else:
                 fpath.unlink(missing_ok=True)
 
-        return (board, b_open, b_fresher, b_closed, b_pruned, b_levels, b_categories, b_companies, b_comp_fresh, b_comp_jr3, b_comp_years, b_skills, b_tagged)
+        return (board, b_open, b_fresher, b_closed, b_pruned, b_levels, b_categories, b_companies, b_comp_fresh, b_comp_jr3, b_comp_years, b_skills, b_tagged, b_json_errs)
 
     print(f"Processing {len(files)} boards for pruning, metrics, and charts...")
     sys.stdout.flush()
+    file_read_errors = 0
+    json_line_errors = 0
     with ThreadPoolExecutor(max_workers=8) as ex:
         for res in ex.map(process_board_file, files):
             if not res:
                 continue
-            board, b_open, b_fresher, b_closed, b_pruned, b_levels, b_categories, b_companies, b_comp_fresh, b_comp_jr3, b_comp_years, b_skills, b_tagged = res
+            if res[0] == "__err__":
+                file_read_errors += 1
+                print(f"::warning title=consolidate file read::{res[1]}: {res[2]}")
+                continue
+            board, b_open, b_fresher, b_closed, b_pruned, b_levels, b_categories, b_companies, b_comp_fresh, b_comp_jr3, b_comp_years, b_skills, b_tagged, b_json_errs = res
+            json_line_errors += b_json_errs
             tot_open += b_open
             tot_closed += b_closed
             all_levels.update(b_levels)
@@ -225,5 +242,7 @@ def consolidate_shards(today: str = None) -> None:
     }
     Path("data/charts_cache.json").write_text(json.dumps(charts_cache), encoding="utf-8")
 
+    if file_read_errors or json_line_errors:
+        print(f"::warning title=consolidate errors::file_read_errors={file_read_errors} json_line_errors={json_line_errors}")
     print(f"Consolidation complete: {tot_open:,} active jobs, {tot_closed:,} closed jobs | {time.time() - t_start:.1f}s")
     sys.stdout.flush()

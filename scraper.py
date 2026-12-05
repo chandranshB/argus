@@ -1048,9 +1048,16 @@ def cryptojobs():
 
 def themuse():  # public US & global jobs feed across healthcare, retail, finance, engineering: newest MUSE_CAP
     out = []
-    for p in range(1, MUSE_CAP // 20 + 1):
-        d = get("https://www.themuse.com/api/public/jobs", params={"page": p})
-        for j in d.get("results") or []:
+    for p in range(1, min(100, MUSE_CAP // 20) + 1):
+        r = stealth_get("https://www.themuse.com/api/public/jobs", params={"page": p}, headers={"Accept": "application/json"})
+        if r.status_code == 404:
+            break
+        r.raise_for_status()
+        d = r.json()
+        results = d.get("results") or []
+        if not results:
+            break
+        for j in results:
             if not j.get("id") or not j.get("name"):
                 continue
             co = (j.get("company") or {}).get("name") or "Unknown"
@@ -6127,10 +6134,11 @@ def load(scopes=None, open_only=False):
 
     def read_one(f):
         items = []
+        json_errs = 0
         try:
             content = f.read_text(encoding="utf-8")
-        except Exception:
-            return items
+        except (OSError, UnicodeDecodeError) as exc:
+            return items, 1, 0, f"{f.name}: {exc}"
         for l in content.split("\n"):
             l = l.strip()
             if not l:
@@ -6139,7 +6147,8 @@ def load(scopes=None, open_only=False):
                 continue
             try:
                 j = json.loads(l)
-            except Exception:
+            except (json.JSONDecodeError, TypeError, ValueError):
+                json_errs += 1
                 continue
             if open_only and j.get("closed_at") is not None:
                 continue
@@ -6151,12 +6160,20 @@ def load(scopes=None, open_only=False):
             for k, v in DEFAULTS.items():
                 j.setdefault(k, list(v) if isinstance(v, list) else v)
             items.append((j["id"], j))
-        return items
+        return items, 0, json_errs, None
 
+    read_errors = 0
+    json_errors = 0
     with ThreadPoolExecutor(max_workers=8) as ex:
-        for batch in ex.map(read_one, files):
+        for batch, r_err, j_err, err_msg in ex.map(read_one, files):
+            read_errors += r_err
+            json_errors += j_err
+            if err_msg:
+                print(f"::warning title=storage read error::{err_msg}")
             for jid, j in batch:
                 db[jid] = j
+    if read_errors or json_errors:
+        print(f"::warning title=storage load errors::read_errors={read_errors} json_errors={json_errors}")
     return db
 
 
@@ -6331,23 +6348,31 @@ def main():
                 for jf in sdir.glob("*.jsonl"):
                     shutil.copy(jf, DIR / jf.name)
         all_health = {}
+        health_parse_errors = 0
         if HEALTH.exists():
             for line in HEALTH.read_text(encoding="utf-8").splitlines():
                 if line.strip():
                     try:
                         r = json.loads(line)
                         all_health[r.pop("b")] = r
-                    except Exception:
-                        pass
+                    except (json.JSONDecodeError, KeyError, TypeError, ValueError):
+                        health_parse_errors += 1
         health_sources = list(shards_dir.glob("shard-*/health.json")) + list(Path("data").glob("health-*.json"))
         for hf in health_sources:
-            for line in hf.read_text(encoding="utf-8").splitlines():
+            try:
+                h_lines = hf.read_text(encoding="utf-8").splitlines()
+            except (OSError, UnicodeDecodeError) as exc:
+                print(f"::warning title=consolidate health read::{hf}: {exc}")
+                continue
+            for line in h_lines:
                 if line.strip():
                     try:
                         r = json.loads(line)
                         all_health[r.pop("b")] = r
-                    except Exception:
-                        pass
+                    except (json.JSONDecodeError, KeyError, TypeError, ValueError):
+                        health_parse_errors += 1
+        if health_parse_errors:
+            print(f"::warning title=consolidate health parse::Skipped {health_parse_errors} malformed health lines")
         if all_health:
             HEALTH.write_text("\n".join(json.dumps({"b": k, **v}, sort_keys=True) for k, v in sorted(all_health.items())) + "\n", encoding="utf-8", newline="\n")
         shutil.rmtree(shards_dir, ignore_errors=True)
@@ -6373,8 +6398,8 @@ def main():
         def process_board_file(fpath):
             try:
                 content = fpath.read_text(encoding="utf-8")
-            except Exception:
-                return None
+            except (OSError, UnicodeDecodeError) as exc:
+                return ("__err__", fpath.name, str(exc))
             board = (f"trakstar_hire:{fpath.stem[len('trakstar_hire_'):]}"
                      if fpath.stem.startswith("trakstar_hire_")
                      else fpath.stem.replace("_", ":", 1))
@@ -6392,6 +6417,7 @@ def main():
             b_comp_years = Counter()
             b_skills = Counter()
             b_tagged = 0
+            b_json_errs = 0
 
             for line in content.split("\n"):
                 line = line.strip()
@@ -6399,7 +6425,8 @@ def main():
                     continue
                 try:
                     j = json.loads(line)
-                except Exception:
+                except (json.JSONDecodeError, TypeError, ValueError):
+                    b_json_errs += 1
                     continue
 
                 closed_at = j.get("closed_at")
@@ -6446,15 +6473,22 @@ def main():
                 else:
                     fpath.unlink(missing_ok=True)
 
-            return (board, b_open, b_fresher, b_closed, b_pruned, b_levels, b_categories, b_companies, b_comp_fresh, b_comp_jr3, b_comp_years, b_skills, b_tagged)
+            return (board, b_open, b_fresher, b_closed, b_pruned, b_levels, b_categories, b_companies, b_comp_fresh, b_comp_jr3, b_comp_years, b_skills, b_tagged, b_json_errs)
 
         print(f"Processing {len(files)} boards for pruning, metrics, and charts...")
         sys.stdout.flush()
+        file_read_errors = 0
+        json_line_errors = 0
         with ThreadPoolExecutor(max_workers=8) as ex:
             for res in ex.map(process_board_file, files):
                 if not res:
                     continue
-                board, b_open, b_fresher, b_closed, b_pruned, b_levels, b_categories, b_companies, b_comp_fresh, b_comp_jr3, b_comp_years, b_skills, b_tagged = res
+                if res[0] == "__err__":
+                    file_read_errors += 1
+                    print(f"::warning title=consolidate file read::{res[1]}: {res[2]}")
+                    continue
+                board, b_open, b_fresher, b_closed, b_pruned, b_levels, b_categories, b_companies, b_comp_fresh, b_comp_jr3, b_comp_years, b_skills, b_tagged, b_json_errs = res
+                json_line_errors += b_json_errs
                 tot_open += b_open
                 tot_closed += b_closed
                 all_levels.update(b_levels)
@@ -6501,6 +6535,8 @@ def main():
         }
         Path("data/charts_cache.json").write_text(json.dumps(charts_cache), encoding="utf-8")
 
+        if file_read_errors or json_line_errors:
+            print(f"::warning title=consolidate errors::file_read_errors={file_read_errors} json_line_errors={json_line_errors}")
         print(f"Consolidation complete: {tot_open:,} active jobs, {tot_closed:,} closed jobs | {time.time() - t_start:.1f}s")
         sys.stdout.flush()
         return

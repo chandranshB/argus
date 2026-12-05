@@ -934,6 +934,19 @@ class TestNewCrawlers(unittest.TestCase):
             self.assertEqual(argus.client.rotate_ip(), "http://p1:8080")
             self.assertEqual(argus.client.rotate_ip(), "http://p2:8080")
 
+        import io
+        from contextlib import redirect_stdout
+
+        import argus.storage
+        with tempfile.TemporaryDirectory() as tmp:
+            jdir = Path(tmp)
+            (jdir / "greenhouse_acme.jsonl").write_text('{"id":"greenhouse:acme:1","title":"Eng","closed_at":null}\n{bad json\n', encoding="utf-8")
+            buf = io.StringIO()
+            with patch("argus.storage.DIR", jdir), redirect_stdout(buf):
+                db = argus.storage.load({"greenhouse:acme"})
+            self.assertEqual(len(db), 1)
+            self.assertIn("json_errors=1", buf.getvalue())
+
 
 if __name__ == "__main__":
     unittest.main()

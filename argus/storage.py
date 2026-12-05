@@ -22,12 +22,13 @@ def load(scopes: Optional[Set[str]] = None, open_only: bool = False) -> Dict[str
     else:
         files = [DIR / f for f in os.listdir(DIR) if f.endswith(".jsonl")] if DIR.exists() else []
 
-    def read_one(f: Path) -> List[tuple]:
+    def read_one(f: Path) -> tuple:
         items = []
+        json_errs = 0
         try:
             content = f.read_text(encoding="utf-8")
-        except Exception:
-            return items
+        except (OSError, UnicodeDecodeError) as exc:
+            return items, 1, 0, f"{f.name}: {exc}"
         for line in content.split("\n"):
             line = line.strip()
             if not line:
@@ -36,7 +37,8 @@ def load(scopes: Optional[Set[str]] = None, open_only: bool = False) -> Dict[str
                 continue
             try:
                 j = json.loads(line)
-            except Exception:
+            except (json.JSONDecodeError, TypeError, ValueError):
+                json_errs += 1
                 continue
             if open_only and j.get("closed_at") is not None:
                 continue
@@ -48,12 +50,20 @@ def load(scopes: Optional[Set[str]] = None, open_only: bool = False) -> Dict[str
             for k, v in DEFAULTS.items():
                 j.setdefault(k, list(v) if isinstance(v, list) else v)
             items.append((j["id"], j))
-        return items
+        return items, 0, json_errs, None
 
+    read_errors = 0
+    json_errors = 0
     with ThreadPoolExecutor(max_workers=8) as ex:
-        for batch in ex.map(read_one, files):
+        for batch, r_err, j_err, err_msg in ex.map(read_one, files):
+            read_errors += r_err
+            json_errors += j_err
+            if err_msg:
+                print(f"::warning title=storage read error::{err_msg}")
             for jid, j in batch:
                 db[jid] = j
+    if read_errors or json_errors:
+        print(f"::warning title=storage load errors::read_errors={read_errors} json_errors={json_errors}")
     return db
 
 
