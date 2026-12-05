@@ -19,10 +19,8 @@
 {"closed_at":"2026-11-25","company":"Flowco","employment":"full_time","first_seen":"2026-08-11","id":"paycom:A3C28DBDE153F37AE36EE874CCA58355:520911","location":"United States","posted":"2026-07-27","team":"Distribution - Shipping","title":"Shipping/Receiving Clerk"}
 {"company":"Flowco","employment":"full_time","first_seen":"2026-10-08","id":"paycom:A3C28DBDE153F37AE36EE874CCA58355:521069","location":"Field Shop Permian Midland - Midland, TX 79706","title":"Yard and Warehouse Associate"}
 {"closed_at":"2026-10-12","company":"Flowco","first_seen":"2026-08-12","id":"paycom:A3C28DBDE153F37AE36EE874CCA58355:521362","location":"United States","posted":"2026-07-27","title":"Structural Welder"}
-{"closed_at":"2026-09-05","company":"Flowco","first_seen":"2026-08-12","id":"paycom:A3C28DBDE153F37AE36EE874CCA58355:521468","location":"United States","posted":"2026-07-27","title":"Material Handler/Driver"}
 {"company":"Flowco","first_seen":"2026-10-01","id":"paycom:A3C28DBDE153F37AE36EE874CCA58355:523455","location":"Estis Midland Shop- PRO - Midland, TX 79707","title":"Major Service Technician Lead"}
 {"closed_at":"2026-11-28","company":"Flowco","first_seen":"2026-10-13","id":"paycom:A3C28DBDE153F37AE36EE874CCA58355:524509","location":"Field Shop East Texas - Boyd, TX 76023","title":"Field Service Tech TX (East)"}
-{"closed_at":"2026-09-05","company":"Flowco","first_seen":"2026-08-20","id":"paycom:A3C28DBDE153F37AE36EE874CCA58355:525591","location":"United States","posted":"2026-07-27","title":"Blaster/Painter"}
 {"company":"Flowco","first_seen":"2026-10-01","id":"paycom:A3C28DBDE153F37AE36EE874CCA58355:527039","location":"ENM-C & NWNM - Carlsbad, NM 88220","title":"Field Service Tech1 1320"}
 {"company":"Flowco","first_seen":"2026-11-25","id":"paycom:A3C28DBDE153F37AE36EE874CCA58355:528207","location":"WTXE-Big Spring - Midland, TX 79707","reposts":1,"title":"Field Service Tech 1321"}
 {"closed_at":"2026-10-18","company":"Flowco","employment":"full_time","first_seen":"2026-10-01","id":"paycom:A3C28DBDE153F37AE36EE874CCA58355:530136","location":"United States","posted":"2026-07-27","team":"Manufacturing","title":"Assembly"}
@@ -77,7 +75,7 @@
 {"closed_at":"2026-12-04","company":"Flowco","first_seen":"2026-11-25","id":"paycom:A3C28DBDE153F37AE36EE874CCA58355:548596","location":"McClung Management Legal Address (K1) - Kilgore, TX 75662","title":"Material Handler"}
 {"company":"Flowco","employment":"full_time","first_seen":"2026-11-25","id":"paycom:A3C28DBDE153F37AE36EE874CCA58355:548790","location":"WTXE-Big Spring - Midland, TX 79707","reposts":1,"title":"Field Service Tech 1321"}
 {"company":"Flowco","first_seen":"2026-11-25","id":"paycom:A3C28DBDE153F37AE36EE874CCA58355:548794","location":"WTXW-Pecos - Midland, TX 79707","title":"Parts Specialist"}
-{"company":"Flowco","first_seen":"2026-11-25","id":"paycom:A3C28DBDE153F37AE36EE874CCA58355:549338","location":"TX-CLEBURNE - Cleburne, TX 76033","title":"Administrative Assistant"}
+{"closed_at":"2026-12-05","company":"Flowco","first_seen":"2026-11-25","id":"paycom:A3C28DBDE153F37AE36EE874CCA58355:549338","location":"TX-CLEBURNE - Cleburne, TX 76033","title":"Administrative Assistant"}
 {"company":"Flowco","first_seen":"2026-11-25","id":"paycom:A3C28DBDE153F37AE36EE874CCA58355:550255","location":"McClung Management Legal Address (K1) - Kilgore, TX 75662; K2 - Kilgore, TX 75662","title":"Pipe Fitter"}
 {"company":"Flowco","first_seen":"2026-11-25","id":"paycom:A3C28DBDE153F37AE36EE874CCA58355:550259","location":"McClung Management Legal Address (K1) - Kilgore, TX 75662; K2 - Kilgore, TX 75662","reposts":1,"title":"Tuber"}
 {"company":"Flowco","first_seen":"2026-11-25","id":"paycom:A3C28DBDE153F37AE36EE874CCA58355:550397","location":"K2 - Kilgore, TX 75662","reposts":1,"title":"Electrician"}
@@ -102,5 +100,5 @@
 {"company":"Flowco","first_seen":"2026-12-04","id":"paycom:A3C28DBDE153F37AE36EE874CCA58355:556937","location":"McClung Management Legal Address (K1) - Kilgore, TX 75662","reposts":1,"title":"Material Handler"}
 {"company":"Flowco","first_seen":"2026-12-04","id":"paycom:A3C28DBDE153F37AE36EE874CCA58355:556955","location":"El Reno Manufacturing - El Reno, OK 73036","skills":["procurement"],"title":"Buyer"}
 {"company":"Flowco","first_seen":"2026-12-04","id":"paycom:A3C28DBDE153F37AE36EE874CCA58355:557005","location":"TX-CLEBMFG - Ft Worth, TX 76134","title":"Manufacturing Engineering Manager"}
-{"company":"Flowco","first_seen":"2026-12-04","id":"paycom:A3C28DBDE153F37AE36EE874CCA58355:557011","location":"Field Shop Permian Midland - Midland, TX 79706","reposts":1,"title":"EHS Manager"}
+{"closed_at":"2026-12-05","company":"Flowco","first_seen":"2026-12-04","id":"paycom:A3C28DBDE153F37AE36EE874CCA58355:557011","location":"Field Shop Permian Midland - Midland, TX 79706","reposts":1,"title":"EHS Manager"}
 {"company":"Flowco","first_seen":"2026-12-04","id":"paycom:A3C28DBDE153F37AE36EE874CCA58355:557015","location":"ALTEC Midland - Midland , TX 79706","title":"ALTEC Field Service Technician"}

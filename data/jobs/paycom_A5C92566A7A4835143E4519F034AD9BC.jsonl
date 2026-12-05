@@ -16,8 +16,8 @@
 {"company":"Pentagon Technologies","employment":"full_time","first_seen":"2026-10-01","id":"paycom:A5C92566A7A4835143E4519F034AD9BC:300284","location":"Chandler, AZ 85226","skills":["preventive_maintenance"],"title":"Preventive Maintenance Technician (30114)"}
 {"company":"Pentagon Technologies","employment":"full_time","first_seen":"2026-10-01","id":"paycom:A5C92566A7A4835143E4519F034AD9BC:303787","location":"Claude, TX 79019","title":"Cleaning Technician - Night Shift (30195)"}
 {"company":"Pentagon Technologies","employment":"full_time","first_seen":"2026-10-01","id":"paycom:A5C92566A7A4835143E4519F034AD9BC:305785","location":"Abilene, TX 79601","title":"Cleaning Technician - Night Shift  (30262)"}
-{"company":"Pentagon Technologies","employment":"full_time","first_seen":"2026-10-01","id":"paycom:A5C92566A7A4835143E4519F034AD9BC:306856","location":"Hayward, CA 94545","title":"Chemroom Operator (30294)"}
-{"company":"Pentagon Technologies","employment":"full_time","first_seen":"2026-10-01","id":"paycom:A5C92566A7A4835143E4519F034AD9BC:306904","location":"Hayward, CA 94545","title":"Cleanroom Operator (30298)"}
+{"closed_at":"2026-12-05","company":"Pentagon Technologies","employment":"full_time","first_seen":"2026-10-01","id":"paycom:A5C92566A7A4835143E4519F034AD9BC:306856","location":"Hayward, CA 94545","title":"Chemroom Operator (30294)"}
+{"closed_at":"2026-12-05","company":"Pentagon Technologies","employment":"full_time","first_seen":"2026-10-01","id":"paycom:A5C92566A7A4835143E4519F034AD9BC:306904","location":"Hayward, CA 94545","title":"Cleanroom Operator (30298)"}
 {"company":"Pentagon Technologies","employment":"full_time","first_seen":"2026-10-01","id":"paycom:A5C92566A7A4835143E4519F034AD9BC:306914","location":"Portland, OR 97220","title":"Cleanroom Operator (30299)"}
 {"company":"Pentagon Technologies","employment":"full_time","first_seen":"2026-10-01","id":"paycom:A5C92566A7A4835143E4519F034AD9BC:306926","location":"Portland, OR 97220","title":"Coating Operator (30301)"}
 {"company":"Pentagon Technologies","employment":"full_time","first_seen":"2026-10-01","id":"paycom:A5C92566A7A4835143E4519F034AD9BC:306933","location":"Hayward, CA 94545","title":"Coating Operator (30300)"}
@@ -96,3 +96,6 @@
 {"company":"Pentagon Technologies","employment":"full_time","first_seen":"2026-12-03","id":"paycom:A5C92566A7A4835143E4519F034AD9BC:363790","location":"Portland, OR 97220","skills":["customer_service"],"title":"Customer Service Representative (31294)"}
 {"company":"Pentagon Technologies","employment":"full_time","first_seen":"2026-12-04","id":"paycom:A5C92566A7A4835143E4519F034AD9BC:364181","location":"Hayward, CA 94545","title":"Process Engineer I/II (31307)"}
 {"company":"Pentagon Technologies","employment":"full_time","first_seen":"2026-12-04","id":"paycom:A5C92566A7A4835143E4519F034AD9BC:364192","location":"Hayward, CA 94545","title":"Engineering Technician I/II (31308)"}
+{"company":"Pentagon Technologies","employment":"full_time","first_seen":"2026-12-05","id":"paycom:A5C92566A7A4835143E4519F034AD9BC:364250","location":"Mesa, AZ 85212","title":"Coating Operator (31310)"}
+{"company":"Pentagon Technologies","employment":"full_time","first_seen":"2026-12-05","id":"paycom:A5C92566A7A4835143E4519F034AD9BC:364275","location":"Hayward, CA 94545","title":"Cleanroom Operator (31312)"}
+{"company":"Pentagon Technologies","employment":"full_time","first_seen":"2026-12-05","id":"paycom:A5C92566A7A4835143E4519F034AD9BC:364291","location":"Hayward, CA 94545","title":"Chemroom Operator (31313)"}

@@ -97,7 +97,7 @@
 {"company":"Optomi","first_seen":"2026-12-01","id":"bullhorn:41/DJVM1:46394","location":"Tahlequah, Oklahoma","posted":"2026-11-30","skills":["crm"],"team":"Tahlequah, OK","title":"Retention Specialist"}
 {"company":"Optomi","employment":"contract","first_seen":"2026-11-08","id":"bullhorn:41/DJVM1:464","location":"Dallas, Texas","skills":["sql","jira"],"title":".NET Developer","years":5}
 {"company":"Optomi","first_seen":"2026-12-01","id":"bullhorn:41/DJVM1:46404","location":"Tahlequah, Oklahoma","posted":"2026-11-30","skills":["crm","customer_service"],"team":"Tahlequah, OK","title":"Inbound Retention Representative","years":1}
-{"company":"Optomi","employment":"contract","first_seen":"2026-12-03","id":"bullhorn:41/DJVM1:46436","location":"Atlanta, Georgia","posted":"2026-12-03","skills":["salesforce"],"team":"Enterprise Platforms","title":"Salesforce Admin"}
+{"closed_at":"2026-12-05","company":"Optomi","employment":"contract","first_seen":"2026-12-03","id":"bullhorn:41/DJVM1:46436","location":"Atlanta, Georgia","posted":"2026-12-03","skills":["salesforce"],"team":"Enterprise Platforms","title":"Salesforce Admin"}
 {"company":"Optomi","employment":"contract","first_seen":"2026-11-08","id":"bullhorn:41/DJVM1:465","location":"Dallas, Texas","skills":["java","javascript","sql","linux"],"title":"Java Developer","years":1}
 {"company":"Optomi","employment":"contract","first_seen":"2026-11-08","id":"bullhorn:41/DJVM1:466","location":"Dallas, Texas","title":"Network Engineer","years":4}
 {"company":"Optomi","employment":"contract","first_seen":"2026-11-08","id":"bullhorn:41/DJVM1:468","location":"Dallas, Texas","skills":["agile","sql","ms_office","powerpoint"],"title":"Business Analyst","years":5}
