@@ -1,4 +1,4 @@
-{"company":"Ogroup","first_seen":"2026-12-04","id":"greenhouse:ogroup:7531955003","location":"深圳; 香港","posted":"2026-04-30","skills":["python","sql","java","rust","c++","mysql","postgres","redis"],"team":"Engineering","title":"资深交易策略开发工程师，流动性平台"}
+{"closed_at":"2026-12-07","company":"Ogroup","first_seen":"2026-12-04","id":"greenhouse:ogroup:7531955003","location":"深圳; 香港","posted":"2026-04-30","skills":["python","sql","java","rust","c++","mysql","postgres","redis"],"team":"Engineering","title":"资深交易策略开发工程师，流动性平台"}
 {"company":"Ogroup","first_seen":"2026-12-04","id":"greenhouse:ogroup:7665190003","location":"深圳","posted":"2026-05-31","skills":["java","c++","ci/cd","docker","kubernetes"],"team":"Engineering","title":"Staff Engineer-Exchange Middle Platform"}
 {"company":"Ogroup","first_seen":"2026-12-04","id":"greenhouse:ogroup:7679812003","location":"香港","posted":"2026-04-01","skills":["react","vue","ci/cd","node.js"],"team":"Engineering","title":"Senior Front-end Leader ( Business/ Infra)"}
 {"company":"Ogroup","first_seen":"2026-12-04","id":"greenhouse:ogroup:7699790003","location":"深圳","posted":"2026-06-10","skills":["java","python","llm","ci/cd","kubernetes"],"team":"Engineering","title":"AI Agent-Basic Platform"}
@@ -24,9 +24,9 @@
 {"company":"Ogroup","first_seen":"2026-12-04","id":"greenhouse:ogroup:7830555003","location":"深圳; 香港","posted":"2026-08-07","team":"Product Management","title":"Web3 | Growth PM"}
 {"company":"Ogroup","first_seen":"2026-12-04","id":"greenhouse:ogroup:7958708003","location":"深圳","posted":"2026-08-24","skills":["ml","llm","python","pytorch","tensorflow"],"team":"Engineering","title":"Machine Learning专家（AI Agent与风控）"}
 {"company":"Ogroup","first_seen":"2026-12-04","id":"greenhouse:ogroup:7990965003","location":"深圳","posted":"2026-09-10","skills":["aws","gcp"],"team":"Engineering","title":"安全合规与治理工程师"}
-{"company":"Ogroup","first_seen":"2026-12-04","id":"greenhouse:ogroup:7999406003","location":"深圳; 香港","posted":"2026-09-18","skills":["java"],"team":"Engineering","title":"资深后端工程师，结构化产品OTC，流动性平台"}
-{"company":"Ogroup","first_seen":"2026-12-04","id":"greenhouse:ogroup:7999415003","location":"深圳; 香港","posted":"2026-09-18","skills":["java","c++","rust","linux"],"team":"Engineering","title":"资深Java工程师，Trading Infra，流动性平台"}
-{"company":"Ogroup","first_seen":"2026-12-04","id":"greenhouse:ogroup:7999418003","location":"深圳; 香港","posted":"2026-09-18","skills":["java","rust","c++","linux","python"],"team":"Engineering","title":"资深后端工程师/专家，期权做市，流动性平台"}
+{"closed_at":"2026-12-07","company":"Ogroup","first_seen":"2026-12-04","id":"greenhouse:ogroup:7999406003","location":"深圳; 香港","posted":"2026-09-18","skills":["java"],"team":"Engineering","title":"资深后端工程师，结构化产品OTC，流动性平台"}
+{"closed_at":"2026-12-07","company":"Ogroup","first_seen":"2026-12-04","id":"greenhouse:ogroup:7999415003","location":"深圳; 香港","posted":"2026-09-18","skills":["java","c++","rust","linux"],"team":"Engineering","title":"资深Java工程师，Trading Infra，流动性平台"}
+{"closed_at":"2026-12-07","company":"Ogroup","first_seen":"2026-12-04","id":"greenhouse:ogroup:7999418003","location":"深圳; 香港","posted":"2026-09-18","skills":["java","rust","c++","linux","python"],"team":"Engineering","title":"资深后端工程师/专家，期权做市，流动性平台"}
 {"company":"Ogroup","first_seen":"2026-12-04","id":"greenhouse:ogroup:7999430003","location":"深圳; 香港","posted":"2026-09-18","skills":["java","kafka","python","kubernetes","sql","rust","ml"],"team":"Engineering","title":"资深JAVA工程师，市场与交易数据，流动性平台"}
 {"company":"Ogroup","first_seen":"2026-12-04","id":"greenhouse:ogroup:8025867003","location":"深圳; 香港","posted":"2026-10-11","team":"Product Management","title":"Senior/Principal Product Manager — Perp DEX Trading & API"}
 {"company":"Ogroup","first_seen":"2026-12-04","id":"greenhouse:ogroup:8097870003","location":"深圳","posted":"2026-10-30","skills":["ci/cd","linux","kubernetes","terraform","python"],"team":"Engineering","title":"区块链节点运维开发工程师"}
@@ -40,3 +40,4 @@
 {"company":"Ogroup","first_seen":"2026-12-04","id":"greenhouse:ogroup:8217520003","location":"深圳; 香港","posted":"2026-11-26","skills":["ml"],"team":"Product Management","title":"Web3 Security And Risk Control Product Manager","years":5}
 {"company":"Ogroup","first_seen":"2026-12-04","id":"greenhouse:ogroup:8221048003","location":"深圳","posted":"2026-12-01","skills":["llm","rust","python"],"team":"Engineering","title":"AI 安全技术专家"}
 {"company":"Ogroup","first_seen":"2026-12-04","id":"greenhouse:ogroup:8221053003","location":"深圳","posted":"2026-12-01","team":"Engineering","title":"高级应用安全专家"}
+{"company":"Ogroup","first_seen":"2026-12-07","id":"greenhouse:ogroup:8226388003","location":"深圳","posted":"2026-12-06","skills":["sql","java","c++"],"team":"AI-Native Product & Engineering Center","title":"应用安全开发专家/开发负责人"}
