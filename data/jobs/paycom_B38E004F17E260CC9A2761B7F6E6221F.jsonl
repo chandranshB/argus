@@ -67,7 +67,7 @@
 {"company":"Equipment Depot","first_seen":"2026-10-27","id":"paycom:B38E004F17E260CC9A2761B7F6E6221F:402916","location":"Itasca - Itasca, IL 60143","title":"Outside Sales Chicago (33465)"}
 {"company":"Equipment Depot","employment":"full_time","first_seen":"2026-10-27","id":"paycom:B38E004F17E260CC9A2761B7F6E6221F:402956","location":"Houston - Houston, TX 77032","title":"SALES DEVELOPMENT REPRESENTATIVE (33431)"}
 {"company":"Equipment Depot","first_seen":"2026-10-28","id":"paycom:B38E004F17E260CC9A2761B7F6E6221F:403057","location":"Cincinnati - Cincinnati, OH 45236","title":"ACCOUNT MANAGER MHP (33456)"}
-{"company":"Equipment Depot","employment":"full_time","first_seen":"2026-10-28","id":"paycom:B38E004F17E260CC9A2761B7F6E6221F:403071","location":"Louisville - Louisville, KY 40209","title":"ACCOUNT MANAGER CS (33348)"}
+{"closed_at":"2026-12-08","company":"Equipment Depot","employment":"full_time","first_seen":"2026-10-28","id":"paycom:B38E004F17E260CC9A2761B7F6E6221F:403071","location":"Louisville - Louisville, KY 40209","title":"ACCOUNT MANAGER CS (33348)"}
 {"closed_at":"2026-12-04","company":"Equipment Depot","employment":"full_time","first_seen":"2026-10-28","id":"paycom:B38E004F17E260CC9A2761B7F6E6221F:403144","location":"Baytown, TX - baytown , TX 77521","title":"Resident Technician (33429)"}
 {"closed_at":"2026-12-04","company":"Equipment Depot","employment":"full_time","first_seen":"2026-10-28","id":"paycom:B38E004F17E260CC9A2761B7F6E6221F:403156","location":"BILOXI  - BILOXI , MS 3953","title":"FIELD SERVICE TECHNICIAN (33484)"}
 {"closed_at":"2026-12-04","company":"Equipment Depot","employment":"full_time","first_seen":"2026-10-28","id":"paycom:B38E004F17E260CC9A2761B7F6E6221F:403177","location":"Mckinney - TX 75454","title":"FIELD SERVICE TECHNICIAN (33485)"}
@@ -133,3 +133,4 @@
 {"company":"Equipment Depot","employment":"full_time","first_seen":"2026-12-04","id":"paycom:B38E004F17E260CC9A2761B7F6E6221F:407497","location":"BILOXI  - BILOXI , MS 3953","title":"FIELD SERVICE TECHNICIAN (33765)"}
 {"company":"Equipment Depot","employment":"full_time","first_seen":"2026-12-04","id":"paycom:B38E004F17E260CC9A2761B7F6E6221F:407518","location":"Baytown, TX - baytown , TX 77521","title":"FIELD SERVICE TECHNICIAN (33766)"}
 {"company":"Equipment Depot","employment":"full_time","first_seen":"2026-12-04","id":"paycom:B38E004F17E260CC9A2761B7F6E6221F:407537","location":"New Orleans - Harahan, LA 70123","title":"FIELD SERVICE TECHNICIAN (33767)"}
+{"company":"Equipment Depot","employment":"full_time","first_seen":"2026-12-08","id":"paycom:B38E004F17E260CC9A2761B7F6E6221F:407807","location":"Waco - Waco, TX 76706","title":"SHOP SERVICE TECHNICIAN (33775)"}

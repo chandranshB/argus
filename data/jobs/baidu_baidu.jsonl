@@ -67,13 +67,13 @@
 {"company":"Baidu","first_seen":"2026-11-09","id":"baidu:baidu:053eb70f-2297-439d-8ae6-5c8d38b1637a","location":"北京市","posted":"2025-12-23","team":"PSIG","title":"用户研究团队负责人（J95919）"}
 {"company":"Baidu","first_seen":"2026-11-09","id":"baidu:baidu:0590bd16-3e2b-4780-97d3-c9181f5696bf","location":"澄迈县","posted":"2025-04-23","team":"MEG","title":"内容风控专员（J84495）"}
 {"company":"Baidu","first_seen":"2026-11-09","id":"baidu:baidu:05b03ccb-d475-484a-b33d-af51f9f6dfc3","location":"北京市","posted":"2025-10-15","team":"IDG","title":"百度地图打车B端供需策略运营（J94557）"}
-{"company":"Baidu","first_seen":"2026-11-25","id":"baidu:baidu:05b71fbc-8916-4537-a241-8eb370ef1ea8","location":"北京市","posted":"2026-02-24","skills":["llm"],"team":"ACG","title":"Agent算法实习生（J97505）"}
+{"company":"Baidu","first_seen":"2026-11-25","id":"baidu:baidu:05b71fbc-8916-4537-a241-8eb370ef1ea8","location":"北京市","posted":"2026-02-24","skills":["llm"],"team":"伐谋产品部","title":"Agent算法实习生（J97505）"}
 {"company":"Baidu","first_seen":"2026-11-09","id":"baidu:baidu:05f7e011-c78f-40bc-ad47-573eccce635b","location":"北京市","posted":"2026-06-15","team":"MEG","title":"海外用户增长产品经理（J100887）"}
 {"company":"Baidu","first_seen":"2026-11-09","id":"baidu:baidu:05fe4c1b-d069-442d-819a-9c6d497a55af","location":"北京市","posted":"2025-10-13","team":"IDG","title":"交互设计师（J94316）"}
 {"company":"Baidu","first_seen":"2026-11-09","id":"baidu:baidu:060ade45-2ec1-4cce-8d1d-33724faeeddd","location":"北京市","posted":"2024-05-09","team":"IDG","title":"无人车车身系统工程师（J71937）"}
 {"company":"Baidu","first_seen":"2026-11-09","id":"baidu:baidu:06499f22-3038-47f0-9a6e-ad905cf671fc","location":"深圳市","posted":"2026-07-23","team":"MEG","title":"广告后台开发工程师（J103605）"}
 {"company":"Baidu","first_seen":"2026-11-09","id":"baidu:baidu:0661ca9e-cd5d-4104-842c-e4f0371208a9","location":"北京市","posted":"2026-02-06","team":"IDG","title":"用户交易研发工程师（J97306）"}
-{"company":"Baidu","first_seen":"2026-11-25","id":"baidu:baidu:066f9984-1dd8-4108-a8c7-6f810791a365","location":"深圳市","posted":"2026-10-27","team":"MEG","title":"AI产品实习生（J106929）"}
+{"closed_at":"2026-12-08","company":"Baidu","first_seen":"2026-11-25","id":"baidu:baidu:066f9984-1dd8-4108-a8c7-6f810791a365","location":"深圳市","posted":"2026-10-27","team":"MEG","title":"AI产品实习生（J106929）"}
 {"company":"Baidu","first_seen":"2026-11-25","id":"baidu:baidu:067118e7-7ded-4fb6-9f6b-60d707c2470e","location":"北京市","posted":"2026-10-22","skills":["spark"],"team":"MEG","title":"AIGC数据仓库实习生（J106792）"}
 {"company":"Baidu","first_seen":"2026-11-25","id":"baidu:baidu:0684a3e2-04dd-4598-8750-4665506c5b42","location":"北京市,上海市,深圳市","posted":"2026-08-06","skills":["c++"],"team":"MEG","title":"数字人算法研发实习生（J104240）"}
 {"company":"Baidu","first_seen":"2026-11-25","id":"baidu:baidu:068d61d1-7843-406a-8bdc-17a39bb3f3f6","location":"北京市","posted":"2026-09-24","team":"ACG","title":"运营分析师（J106244）"}
@@ -82,7 +82,7 @@
 {"company":"Baidu","first_seen":"2026-11-09","id":"baidu:baidu:071280c6-fe0a-4189-8b0d-939b71a27e1a","location":"北京市","posted":"2026-10-29","skills":["java","c++","mysql"],"team":"PSIG","title":"后端研发Leader-百度网盘（J106834）"}
 {"company":"Baidu","first_seen":"2026-11-25","id":"baidu:baidu:0712b018-8ed6-4a6e-aae2-02236ab50b39","location":"北京市","posted":"2026-11-12","team":"MEG","title":"AI 产品经理实习生（J107298）"}
 {"company":"Baidu","first_seen":"2026-11-09","id":"baidu:baidu:074dd110-5536-4e90-8c29-050621b3b5b8","location":"北京市","posted":"2026-04-16","skills":["react"],"team":"PSIG","title":"iOS研发工程师（账号方向）（J99397）"}
-{"company":"Baidu","first_seen":"2026-11-25","id":"baidu:baidu:076e4cd6-d07f-40ac-882f-93dfddd84d91","location":"北京市","posted":"2024-07-22","team":"PSIG","title":"交互设计实习生（J77497）"}
+{"company":"Baidu","first_seen":"2026-11-25","id":"baidu:baidu:076e4cd6-d07f-40ac-882f-93dfddd84d91","location":"北京市","posted":"2024-07-22","team":"网盘用户体验组","title":"交互设计实习生（J77497）"}
 {"company":"Baidu","first_seen":"2026-11-09","id":"baidu:baidu:077856db-1541-496f-ae1b-bac2ff6c2add","location":"北京市","posted":"2026-03-13","skills":["spark","kafka"],"team":"ACG","title":"数据引擎和产品高级研发工程师/架构师（J98465）"}
 {"closed_at":"2026-11-19","company":"Baidu","first_seen":"2026-11-09","id":"baidu:baidu:078c2c47-df35-472a-8826-1ff298b27c30","location":"北京市","posted":"2026-10-15","team":"PSIG","title":"高级市场专员（J106042）"}
 {"company":"Baidu","first_seen":"2026-11-09","id":"baidu:baidu:07d2d830-242e-4660-8a48-9d73386f2ad9","location":"北京市","posted":"2023-10-12","skills":["c++","java","linux","python","javascript","mysql"],"team":"MEG","title":"高级测试开发工程师（J67933）"}
@@ -133,7 +133,7 @@
 {"company":"Baidu","first_seen":"2026-11-09","id":"baidu:baidu:0c1b782d-ab8c-4392-8266-943644136ee7","location":"北京市","posted":"2026-02-06","team":"IDG","title":"自动驾驶服务端资深工程师（J97305）"}
 {"company":"Baidu","first_seen":"2026-11-09","id":"baidu:baidu:0c448238-a4a6-4cc3-86a8-cdec622e2dbc","location":"北京市","posted":"2024-04-19","skills":["git","linux","javascript","node.js","react","vue"],"team":"PSIG","title":"前端工程师(AIGC 创新)（J72001）"}
 {"company":"Baidu","first_seen":"2026-11-09","id":"baidu:baidu:0c820d96-9a95-4ff8-a973-462fa381b79e","location":"北京市","posted":"2025-06-12","skills":["python","c++","tensorflow","mysql","mongodb"],"team":"IDG","title":"机器学习算法工程师（J85914）"}
-{"company":"Baidu","first_seen":"2026-11-25","id":"baidu:baidu:0c8c977f-c35e-4f2c-94b3-179a94710819","location":"北京市","posted":"2026-11-17","team":"MEG","title":"垂类运营实习生（情景剧/搞笑垂类）（J107317）"}
+{"closed_at":"2026-12-08","company":"Baidu","first_seen":"2026-11-25","id":"baidu:baidu:0c8c977f-c35e-4f2c-94b3-179a94710819","location":"北京市","posted":"2026-11-17","team":"MEG","title":"垂类运营实习生（情景剧/搞笑垂类）（J107317）"}
 {"company":"Baidu","first_seen":"2026-11-27","id":"baidu:baidu:0ce5fe21-df76-4789-bcf6-c1f25b58f209","location":"上海市","posted":"2026-11-27","team":"ACG","title":"采购运营中台（J107657）"}
 {"company":"Baidu","first_seen":"2026-11-09","id":"baidu:baidu:0d05e84b-f6ee-4d76-8a37-99b9cd0320aa","location":"北京市","posted":"2026-09-08","skills":["tensorflow","pytorch","spark"],"team":"IDG","title":"商业化算法工程师（J105636）"}
 {"company":"Baidu","first_seen":"2026-11-09","id":"baidu:baidu:0d50ab1c-362a-4fef-ae28-9eb9fb26bd4d","location":"北京市","posted":"2026-04-03","skills":["linux","redis","kafka"],"team":"PSIG","title":"服务端GO/PHP研发工程师（J99056）"}
@@ -141,7 +141,7 @@
 {"company":"Baidu","first_seen":"2026-11-09","id":"baidu:baidu:0d7c4256-6023-4009-872e-307fbf01229d","location":"深圳市","posted":"2026-09-17","team":"MEG","title":"海外社交产品经理（音乐社区）（J105894）"}
 {"company":"Baidu","first_seen":"2026-11-25","id":"baidu:baidu:0dc12d54-9560-448b-ad8a-f06846fee9b4","location":"北京市","posted":"2025-10-22","skills":["c++"],"team":"MEG","title":"推荐算法实习生（J94647）"}
 {"company":"Baidu","first_seen":"2026-11-09","id":"baidu:baidu:0de66bd5-3c25-4ab8-b138-00fd6be30cc4","location":"北京市","posted":"2023-12-14","team":"PSIG","title":"高级数据策略专家（J69677）"}
-{"company":"Baidu","first_seen":"2026-11-09","id":"baidu:baidu:0e2dda53-be1f-458a-bc2b-9459c68d4503","location":"北京市","posted":"2026-05-15","team":"MEG","title":"电商高级战略分析师（J100014）"}
+{"closed_at":"2026-12-08","company":"Baidu","first_seen":"2026-11-09","id":"baidu:baidu:0e2dda53-be1f-458a-bc2b-9459c68d4503","location":"北京市","posted":"2026-05-15","team":"MEG","title":"电商高级战略分析师（J100014）"}
 {"company":"Baidu","first_seen":"2026-11-09","id":"baidu:baidu:0e39fb13-a307-4ad8-8234-484145e6e303","location":"北京市","posted":"2026-01-26","team":"PSIG","title":"多模态大模型算法工程师（J96796）"}
 {"company":"Baidu","first_seen":"2026-11-09","id":"baidu:baidu:0e40b72e-705c-423e-ad03-43faa4a110fe","location":"北京市","posted":"2026-01-12","skills":["linux","redis","kafka"],"team":"PSIG","title":"在线编辑GO/PHP研发工程师（J96533）"}
 {"company":"Baidu","first_seen":"2026-11-18","id":"baidu:baidu:0e6533cc-e26d-4984-8d47-ab32541281e3","location":"北京市","posted":"2026-11-17","team":"MEG","title":"前沿部署工程师（Forward deployed engineer）（J107391）"}
@@ -194,13 +194,13 @@
 {"company":"Baidu","first_seen":"2026-11-25","id":"baidu:baidu:12f522c1-491e-4954-bc3c-9ae8bae6dbb8","location":"北京市","posted":"2026-07-08","title":"北京-数据中心电气/暖通/自控系统工程师(J100699)"}
 {"company":"Baidu","first_seen":"2026-11-25","id":"baidu:baidu:13148916-e047-4f02-9432-e36e2a76b604","location":"北京市","posted":"2026-10-30","team":"安全与企业效率平台","title":"移动安全测试工程师（渗透测试/安全攻防方向）（J107023）"}
 {"company":"Baidu","first_seen":"2026-11-09","id":"baidu:baidu:138e1c0b-f87b-4095-8fb2-3e6dcc69459a","location":"北京市","posted":"2026-10-15","team":"IDG","title":"车图产品经理（J106517）"}
-{"company":"Baidu","first_seen":"2026-11-25","id":"baidu:baidu:139e3bea-1454-4991-88b4-6e8e14958db9","location":"北京市","posted":"2024-05-15","skills":["node.js"],"team":"PSIG","title":"前端实习岗（J72414）"}
+{"company":"Baidu","first_seen":"2026-11-25","id":"baidu:baidu:139e3bea-1454-4991-88b4-6e8e14958db9","location":"北京市","posted":"2024-05-15","skills":["node.js"],"team":"PSIG应用研发部","title":"前端实习岗（J72414）"}
 {"company":"Baidu","first_seen":"2026-11-09","id":"baidu:baidu:13c34550-ff82-40cc-8c10-ec65330049bc","location":"北京市","posted":"2025-04-16","team":"ACG","title":"供应链计划管理工程师（J84355）"}
-{"company":"Baidu","first_seen":"2026-11-25","id":"baidu:baidu:13c8f6e4-d211-4e7c-84ae-f6ad6da40b62","location":"北京市","posted":"2024-06-06","team":"技术中台群组","title":"golang实习开发工程师（J72787）"}
+{"company":"Baidu","first_seen":"2026-11-25","id":"baidu:baidu:13c8f6e4-d211-4e7c-84ae-f6ad6da40b62","location":"北京市","posted":"2024-06-06","team":"平台与生态产品组","title":"golang实习开发工程师（J72787）"}
 {"company":"Baidu","first_seen":"2026-11-09","id":"baidu:baidu:143ce721-14a6-40a8-8094-96f611b57bf0","location":"北京市,深圳市","posted":"2026-10-14","team":"财务与投资体系","title":"服务器部件采购专家（J105870）"}
 {"company":"Baidu","first_seen":"2026-11-09","id":"baidu:baidu:1470df2e-8d33-4ca2-8f55-e5053c442218","location":"北京市,上海市","posted":"2024-09-11","skills":["c++"],"team":"MEG","title":"AIGC模型架构工程师（C++/Python方向）（J78787）"}
 {"company":"Baidu","first_seen":"2026-11-09","id":"baidu:baidu:1480ec96-d86a-4355-a476-2b0cf913329a","location":"东京","posted":"2026-01-27","skills":["linux","python","rust","aws","gcp"],"team":"MEG","title":"网络工程师（日本）（J97048）"}
-{"company":"Baidu","first_seen":"2026-11-25","id":"baidu:baidu:148bfc4f-db2c-4827-902f-cc0c053da783","location":"北京市","posted":"2024-09-10","team":"MEG","title":"数据分析师（J78722）"}
+{"company":"Baidu","first_seen":"2026-11-25","id":"baidu:baidu:148bfc4f-db2c-4827-902f-cc0c053da783","location":"北京市","posted":"2024-09-10","team":"大盘作者与泛垂类运营组","title":"数据分析师（J78722）"}
 {"company":"Baidu","first_seen":"2026-11-09","id":"baidu:baidu:14909900-e55a-4c41-88af-b4c65c42282c","location":"北京市,深圳市","posted":"2024-12-26","team":"ACG","title":"高级网络架构师（J81894）"}
 {"company":"Baidu","first_seen":"2026-11-09","id":"baidu:baidu:14a1dcab-77f2-403b-a379-558e8712492b","location":"香港特别行政区","posted":"2025-05-08","team":"IDG","title":"自动驾驶安全员（J84997）"}
 {"company":"Baidu","first_seen":"2026-11-09","id":"baidu:baidu:14cd59ec-fb0c-48e0-9502-1a137a688690","location":"北京市","posted":"2026-09-09","skills":["java"],"team":"PSIG","title":"基础策略组_推搜策略算法工程（J104638）"}
@@ -214,7 +214,7 @@
 {"company":"Baidu","first_seen":"2026-11-09","id":"baidu:baidu:15a5ac37-8020-4978-90f9-33879b9ba507","location":"北京市","posted":"2023-12-28","skills":["kubernetes"],"team":"ACG","title":"容器网络工程师（J69929）"}
 {"company":"Baidu","first_seen":"2026-11-09","id":"baidu:baidu:15ad4a9c-9965-4727-a8d1-d3676e980163","location":"北京市","posted":"2023-12-04","team":"IDG","title":"全国车辆管理（J69430）"}
 {"company":"Baidu","first_seen":"2026-11-25","id":"baidu:baidu:15f123ac-2755-4324-b5ba-25682d0f9b40","location":"上海市","posted":"2026-06-25","team":"ACG","title":"大模型应用后端研发实习生（GO/Python方向）（J101073）"}
-{"company":"Baidu","first_seen":"2026-11-09","id":"baidu:baidu:15f53d5a-a3b6-4fb1-9408-b128838f116f","location":"北京市","posted":"2026-08-10","team":"ACG","title":"解决方案架构师（J104291）"}
+{"closed_at":"2026-12-08","company":"Baidu","first_seen":"2026-11-09","id":"baidu:baidu:15f53d5a-a3b6-4fb1-9408-b128838f116f","location":"北京市","posted":"2026-08-10","team":"ACG","title":"解决方案架构师（J104291）"}
 {"company":"Baidu","first_seen":"2026-11-09","id":"baidu:baidu:162ac826-0a9d-4095-883d-a5d19e760110","location":"北京市","posted":"2026-02-10","team":"基础模型研发部","title":"大模型数据运营（创意短视频、直播视频方向）（J97264）"}
 {"company":"Baidu","first_seen":"2026-11-09","id":"baidu:baidu:162f3d57-d29e-4467-999d-89c121c01b3b","location":"北京市","posted":"2026-09-29","team":"MEG","title":"AI应用产品经理（医疗健康方向）（J106203）"}
 {"company":"Baidu","first_seen":"2026-11-09","id":"baidu:baidu:165f107f-abda-4dc4-8afb-d803bf3b53ce","location":"北京市","posted":"2024-09-23","team":"MEG","title":"数据分析师（J79693）"}
@@ -232,7 +232,7 @@
 {"company":"Baidu","first_seen":"2026-11-09","id":"baidu:baidu:1762dff9-3d79-4637-8963-5512f53aafb7","location":"北京市,上海市","posted":"2026-04-07","team":"MEG","title":"大客户销售经理（药企方向）（J97586）"}
 {"company":"Baidu","first_seen":"2026-11-09","id":"baidu:baidu:1763989d-f436-44f3-bf93-68b9f977c6a9","location":"北京市","posted":"2025-09-25","team":"MEG","title":"分布式计算研发工程师（J92917）"}
 {"closed_at":"2026-12-03","company":"Baidu","first_seen":"2026-11-25","id":"baidu:baidu:17717568-ad96-49db-9786-8217b5b1b354","location":"北京市","posted":"2026-09-09","skills":["python","rust","java","llm"],"team":"安全与企业效率平台","title":"AI 研发实习生 (Memory 方向)（J105645）"}
-{"company":"Baidu","first_seen":"2026-11-25","id":"baidu:baidu:17849d22-c609-40f8-8e38-488913bb6ddb","location":"上海市","posted":"2026-02-09","team":"MEG","title":"广告算法工程师实习生（J97403）"}
+{"company":"Baidu","first_seen":"2026-11-25","id":"baidu:baidu:17849d22-c609-40f8-8e38-488913bb6ddb","location":"上海市","posted":"2026-02-09","team":"联盟机制研发组","title":"广告算法工程师实习生（J97403）"}
 {"company":"Baidu","first_seen":"2026-11-25","id":"baidu:baidu:179ca572-c5bb-48fc-a7d8-8335235aa745","location":"北京市,上海市","posted":"2026-11-17","skills":["llm","react","pytorch"],"team":"ACG","title":"大模型&Agentic RL实习生（J107371）"}
 {"company":"Baidu","first_seen":"2026-11-09","id":"baidu:baidu:17a483da-1bbe-4e36-923d-2bf8bae3dbdd","location":"北京市","posted":"2024-03-15","team":"IDG","title":"数据标注算法工程师（J71372）"}
 {"company":"Baidu","first_seen":"2026-11-26","id":"baidu:baidu:17b5c23e-66ca-49e0-bcfd-d24c1a9113f8","location":"北京市","posted":"2026-11-26","team":"MEG","title":"要闻编辑（J107640）"}
@@ -260,7 +260,7 @@
 {"company":"Baidu","first_seen":"2026-11-09","id":"baidu:baidu:1b1fcda5-bb2f-4f3e-8ce7-ae1dd35d1567","location":"北京市","posted":"2026-02-02","team":"MEG","title":"医疗产品经理（J97134）"}
 {"company":"Baidu","first_seen":"2026-11-09","id":"baidu:baidu:1b2b5b71-c572-4d45-b34b-bc8a56caf42c","location":"北京市","posted":"2025-09-19","skills":["java"],"team":"IDG","title":"自动驾驶国际化安卓开发工程师（J93884）"}
 {"closed_at":"2026-11-13","company":"Baidu","first_seen":"2026-11-09","id":"baidu:baidu:1b3879a1-570c-41a4-828e-7e7bc67d6341","location":"北京市","posted":"2026-10-28","team":"ACG","title":"ai应用增长运营（J106420）"}
-{"company":"Baidu","first_seen":"2026-11-25","id":"baidu:baidu:1b6315ae-ea58-42ac-885e-204b0f6b6b03","location":"北京市","posted":"2026-11-23","team":"MEG","title":"多模搜索算法实习生（J107490）"}
+{"closed_at":"2026-12-08","company":"Baidu","first_seen":"2026-11-25","id":"baidu:baidu:1b6315ae-ea58-42ac-885e-204b0f6b6b03","location":"北京市","posted":"2026-11-23","team":"MEG","title":"多模搜索算法实习生（J107490）"}
 {"company":"Baidu","first_seen":"2026-11-09","id":"baidu:baidu:1b7b916e-1cd9-4a21-b9d4-87067d3d91f0","location":"河北省","posted":"2022-07-22","team":"行政部","title":"行政工程专员（J51017）"}
 {"company":"Baidu","first_seen":"2026-11-09","id":"baidu:baidu:1ba63fec-03fd-4bc7-bf61-ee44b66b8a15","location":"北京市","posted":"2026-10-19","team":"PSIG","title":"AI增长产品经理（J106609）"}
 {"company":"Baidu","first_seen":"2026-11-09","id":"baidu:baidu:1c09e3bf-739f-49d3-a83c-dd88dcb4ed2e","location":"北京市","posted":"2026-02-06","team":"IDG","title":"中台运营（J85766）"}
@@ -393,7 +393,7 @@
 {"company":"Baidu","first_seen":"2026-11-09","id":"baidu:baidu:28d78d8b-6b76-4a78-8b74-685d60b4df0b","location":"北京市,上海市","posted":"2026-03-16","team":"MEG","title":"网盟广告架构工程师岗（J98521）"}
 {"company":"Baidu","first_seen":"2026-11-09","id":"baidu:baidu:28dc594a-654f-4b06-96de-cbe6ecc2861c","location":"北京市","posted":"2025-08-05","team":"MEG","title":"流量策略运营（J91275）"}
 {"company":"Baidu","first_seen":"2026-11-09","id":"baidu:baidu:28dca75c-8c5b-4b5f-a6f7-475fee8bce60","location":"北京市,杭州市","posted":"2026-03-02","team":"MEG","title":"食品行业运营（J92140）"}
-{"company":"Baidu","first_seen":"2026-11-25","id":"baidu:baidu:28e01208-c0c3-4bb9-8fa6-88fe44c9e6d9","location":"北京市","posted":"2026-11-16","team":"MEG","title":"数据产品实习生（J107381）"}
+{"closed_at":"2026-12-08","company":"Baidu","first_seen":"2026-11-25","id":"baidu:baidu:28e01208-c0c3-4bb9-8fa6-88fe44c9e6d9","location":"北京市","posted":"2026-11-16","team":"MEG","title":"数据产品实习生（J107381）"}
 {"closed_at":"2026-11-17","company":"Baidu","first_seen":"2026-11-09","id":"baidu:baidu:2909ea1f-1e94-4f5b-bb93-2c31321a1e22","location":"北京市","posted":"2026-07-27","skills":["emr"],"team":"ACG","title":"医疗解决方案架构师（J99367）"}
 {"company":"Baidu","first_seen":"2026-11-09","id":"baidu:baidu:2918d11c-4ddf-4c50-9d5b-4fa11c3360e5","location":"北京市","posted":"2025-06-20","team":"IDG","title":"检索策略产品经理（J85059）"}
 {"company":"Baidu","first_seen":"2026-11-25","id":"baidu:baidu:291b5b2d-cbe3-4f5d-8435-a63ff55dd182","location":"北京市","posted":"2026-07-08","skills":["java"],"title":"北京-数据开发工程师(J100755)"}
@@ -401,7 +401,7 @@
 {"company":"Baidu","first_seen":"2026-11-09","id":"baidu:baidu:292eff08-bce5-48da-9904-6841cddf5bdb","location":"北京市","posted":"2023-08-04","team":"ACG","title":"零售行业解决方案架构师（J65448）"}
 {"company":"Baidu","first_seen":"2026-11-09","id":"baidu:baidu:29446770-2b69-4103-9635-2af3b9968c61","location":"北京市","posted":"2025-10-28","team":"ACG","title":"产品经理（J94969）"}
 {"company":"Baidu","first_seen":"2026-11-09","id":"baidu:baidu:296ee199-aa83-4c80-b1f0-8534fc24fe04","location":"深圳市","posted":"2026-04-08","team":"MEG","title":"程序化广告后端开发工程师（J99191）"}
-{"company":"Baidu","first_seen":"2026-11-25","id":"baidu:baidu:2979e889-b8b8-4cac-9f6f-d6aef591a6ba","location":"北京市","posted":"2026-03-24","team":"MEG","title":"星海计划-AI产品实习生（J98460）"}
+{"company":"Baidu","first_seen":"2026-11-25","id":"baidu:baidu:2979e889-b8b8-4cac-9f6f-d6aef591a6ba","location":"北京市","posted":"2026-03-24","team":"AI创新平台组","title":"星海计划-AI产品实习生（J98460）"}
 {"company":"Baidu","first_seen":"2026-11-09","id":"baidu:baidu:297fdff5-29ae-4aa7-87ca-8c8eb1d7e7c0","location":"北京市","posted":"2026-01-26","team":"PSIG","title":"海外增长策略产品（J96803）"}
 {"company":"Baidu","first_seen":"2026-11-09","id":"baidu:baidu:29891b2b-f65f-416e-818e-5a767454f8c6","location":"北京市","posted":"2023-12-11","team":"MEG","title":"大客户销售经理（机械电子）（J66075）"}
 {"company":"Baidu","first_seen":"2026-11-09","id":"baidu:baidu:29a9055b-e3a0-456c-bdcf-a4ede3a8714c","location":"北京市","posted":"2026-04-22","team":"ACG","title":"伐谋-产品解决方案架构师（J99558）"}
@@ -417,7 +417,7 @@
 {"company":"Baidu","first_seen":"2026-11-09","id":"baidu:baidu:2aada287-d29c-4d02-993f-a46c9501cc3f","location":"北京市","posted":"2026-01-26","skills":["vue","kotlin"],"team":"PSIG","title":"iOS 研发工程师（J96998）"}
 {"company":"Baidu","first_seen":"2026-11-09","id":"baidu:baidu:2ad405e7-a92e-4c9b-a5dc-3356bfb310b1","location":"北京市","posted":"2025-12-19","skills":["pytorch"],"team":"PSIG","title":"语音识别算法工程师（J90103）"}
 {"company":"Baidu","first_seen":"2026-11-09","id":"baidu:baidu:2ad4b8f8-fdeb-4670-bd04-88e710d2a8bc","location":"北京市","posted":"2024-11-01","skills":["go"],"team":"MEG","title":"百度APP后端研发工程师（J80689）"}
-{"company":"Baidu","first_seen":"2026-11-25","id":"baidu:baidu:2adca0f3-36e8-4a4d-87b1-e9e74c9f1292","location":"北京市","posted":"2024-03-22","skills":["python"],"team":"技术中台群组","title":"数据安全研发工程师（J71343）"}
+{"company":"Baidu","first_seen":"2026-11-25","id":"baidu:baidu:2adca0f3-36e8-4a4d-87b1-e9e74c9f1292","location":"北京市","posted":"2024-03-22","skills":["python"],"team":"安全平台","title":"数据安全研发工程师（J71343）"}
 {"company":"Baidu","first_seen":"2026-11-25","id":"baidu:baidu:2ae46f1f-801d-4dd1-9f00-0ed84b872b39","location":"北京市","posted":"2026-08-20","skills":["python","c++","java","linux","javascript"],"team":"ACG","title":"测试开发实习生（J104673）"}
 {"company":"Baidu","first_seen":"2026-11-09","id":"baidu:baidu:2ae4afaf-24a4-4615-8cdc-517f068dae92","location":"北京市","posted":"2026-10-09","skills":["sql"],"team":"财务与投资体系","title":"合规审计师（J106197）"}
 {"company":"Baidu","first_seen":"2026-11-09","id":"baidu:baidu:2aea0cd4-45d8-4c54-a040-084094459a55","location":"北京市","posted":"2026-02-03","team":"PSIG","title":"to手机厂商商务经理（J97211）"}
@@ -426,7 +426,7 @@
 {"company":"Baidu","first_seen":"2026-11-26","id":"baidu:baidu:2b28a62a-fbe9-41cb-92e2-526e3d39af04","location":"上海市","posted":"2026-11-26","team":"ACG","title":"金融解决方案架构师（J107578）"}
 {"company":"Baidu","first_seen":"2026-11-09","id":"baidu:baidu:2b3fae05-fe19-4c56-82bb-817fc97d0878","location":"北京市","posted":"2024-05-21","skills":["c++"],"team":"IDG","title":"计算机3D视觉算法工程师（J72373）"}
 {"company":"Baidu","first_seen":"2026-11-09","id":"baidu:baidu:2b43318a-fc89-4480-a738-9ccf24fa5079","location":"深圳市,广州市","posted":"2026-09-17","team":"ACG","title":"华南企业销售经理（J105892）"}
-{"company":"Baidu","first_seen":"2026-11-25","id":"baidu:baidu:2b49154c-b738-475e-80a7-536d7c6b88c3","location":"北京市","posted":"2026-11-09","skills":["react","typescript","javascript","node.js","git"],"team":"ACG","title":"全栈开发实习生（J107162）"}
+{"closed_at":"2026-12-08","company":"Baidu","first_seen":"2026-11-25","id":"baidu:baidu:2b49154c-b738-475e-80a7-536d7c6b88c3","location":"北京市","posted":"2026-11-09","skills":["react","typescript","javascript","node.js","git"],"team":"ACG","title":"全栈开发实习生（J107162）"}
 {"company":"Baidu","first_seen":"2026-11-25","id":"baidu:baidu:2b4ed3a2-7caf-4b57-8d03-a654eafce4e7","location":"北京市","posted":"2024-06-20","team":"ACG","title":"数据合成方向（实习）（J73333）"}
 {"company":"Baidu","first_seen":"2026-11-09","id":"baidu:baidu:2b5a83c6-7b41-4159-b938-2aa926aa4a5a","location":"北京市","posted":"2024-10-09","team":"MEG","title":"电商商家商品方向产品经理（J79868）"}
 {"company":"Baidu","first_seen":"2026-11-09","id":"baidu:baidu:2b610f4d-0443-436c-9dae-387d4db9b6f2","location":"北京市","posted":"2024-10-18","team":"ACG","title":"FPGA&ASIC研发验证工程师（J80091）"}
@@ -591,7 +591,7 @@
 {"company":"Baidu","first_seen":"2026-11-09","id":"baidu:baidu:3a9e63eb-3262-46a9-bb80-9a0bef4dfb1d","location":"新加坡共和国","posted":"2026-11-05","team":"MEG","title":"新媒体内容创作（J107156）"}
 {"company":"Baidu","first_seen":"2026-11-09","id":"baidu:baidu:3aaae69c-e654-4910-a6ac-1dd54516916f","location":"北京市,佛山市","posted":"2024-06-17","team":"IDG","title":"数据工艺（J73201）"}
 {"company":"Baidu","first_seen":"2026-11-09","id":"baidu:baidu:3ac3ca65-bb48-4aac-907e-f4e39f83f36d","location":"北京市","posted":"2026-08-10","team":"ACG","title":"千帆MaaS PDSA（J104382）"}
-{"company":"Baidu","first_seen":"2026-11-25","id":"baidu:baidu:3ace031f-5c9f-41a5-bc41-096099b4be37","location":"北京市","posted":"2026-10-09","skills":["llm","python","pytorch"],"team":"ACG","title":"算法实习生（J106373）"}
+{"closed_at":"2026-12-08","company":"Baidu","first_seen":"2026-11-25","id":"baidu:baidu:3ace031f-5c9f-41a5-bc41-096099b4be37","location":"北京市","posted":"2026-10-09","skills":["llm","python","pytorch"],"team":"ACG","title":"算法实习生（J106373）"}
 {"company":"Baidu","first_seen":"2026-11-09","id":"baidu:baidu:3acf2ada-decd-434f-851f-2f28f5a846a3","location":"北京市","posted":"2026-03-05","team":"PSIG","title":"AI产品经理（图像方向）（J97850）"}
 {"company":"Baidu","first_seen":"2026-11-09","id":"baidu:baidu:3aec4215-cdd7-4be0-a860-df969b953c7f","location":"北京市","posted":"2026-07-09","team":"MEG","title":"搜索策略产品经理（医院决策方向）（J100597）"}
 {"company":"Baidu","first_seen":"2026-11-09","id":"baidu:baidu:3b3435bb-ddb1-4cb2-bdb7-dab0f9c856b6","location":"北京市","posted":"2025-07-01","skills":["c++"],"team":"MEG","title":"视频推荐算法工程师（J81950）"}
@@ -659,7 +659,7 @@
 {"company":"Baidu","first_seen":"2026-11-09","id":"baidu:baidu:404aca32-df03-4929-bfd5-a503ca4d0a18","location":"北京市","posted":"2026-03-09","team":"PSIG","title":"多模态大模型算法工程师（J97994）"}
 {"company":"Baidu","first_seen":"2026-11-09","id":"baidu:baidu:405bb94f-cf0d-42ac-89bd-0d71177f1b8c","location":"深圳市","posted":"2025-12-12","team":"MEG","title":"sdk产品经理（J86727）"}
 {"company":"Baidu","first_seen":"2026-11-09","id":"baidu:baidu:40ae872a-0ca7-40a6-b989-8f6f9c7f98d9","location":"北京市","posted":"2025-10-27","team":"MEG","title":"商业广告平台产品经理（J94939）"}
-{"company":"Baidu","first_seen":"2026-11-25","id":"baidu:baidu:40bc82ef-1f77-459d-bb4b-9025768552c6","location":"北京市","posted":"2026-10-29","team":"MEG","title":"贴吧主端产品经理实习生（J106957）"}
+{"closed_at":"2026-12-08","company":"Baidu","first_seen":"2026-11-25","id":"baidu:baidu:40bc82ef-1f77-459d-bb4b-9025768552c6","location":"北京市","posted":"2026-10-29","team":"MEG","title":"贴吧主端产品经理实习生（J106957）"}
 {"company":"Baidu","first_seen":"2026-11-25","id":"baidu:baidu:40c5a0d7-1262-4473-975c-ed16315e87c3","location":"北京市","posted":"2024-11-06","team":"ACG","title":"政务产品部_人力资源实习生(J10678)"}
 {"company":"Baidu","first_seen":"2026-11-09","id":"baidu:baidu:40db44bd-04c0-4060-83e7-6938393cdd0f","location":"北京市","posted":"2025-08-13","team":"安全与企业效率平台","title":"数据平台产品经理（J91534）"}
 {"closed_at":"2026-12-03","company":"Baidu","first_seen":"2026-11-09","id":"baidu:baidu:40e5523f-7747-4678-bb3f-7e23c05fc258","location":"北京市","posted":"2026-08-06","team":"ACG","title":"百度智能云市场部 行业/生态市场营销专家（J104247）"}
@@ -712,7 +712,7 @@
 {"company":"Baidu","first_seen":"2026-11-09","id":"baidu:baidu:46c36adc-1046-4c47-a379-c8dacb1afffd","location":"北京市","posted":"2026-10-12","team":"MEG","title":"用户反馈资深\b运营（J106473）"}
 {"company":"Baidu","first_seen":"2026-11-25","id":"baidu:baidu:46cc7bf1-1d94-4d3b-a699-0322632eb43a","location":"北京市","posted":"2026-07-08","title":"北京-行政专员(J100832)"}
 {"company":"Baidu","first_seen":"2026-11-25","id":"baidu:baidu:46d47664-9e44-4a55-aff0-911b96cb4052","location":"北京市","posted":"2026-05-09","team":"ACG","title":"数据中心工程/研发实习工程师（J99858）"}
-{"company":"Baidu","first_seen":"2026-11-25","id":"baidu:baidu:46efcb09-9461-4401-925f-8aaf611994d8","location":"北京市","posted":"2026-02-09","skills":["go","c++","llm","spark"],"team":"MEG","title":"AI研发实习生（J97336）"}
+{"company":"Baidu","first_seen":"2026-11-25","id":"baidu:baidu:46efcb09-9461-4401-925f-8aaf611994d8","location":"北京市","posted":"2026-02-09","skills":["go","c++","llm","spark"],"team":"电商产品研发组","title":"AI研发实习生（J97336）"}
 {"company":"Baidu","first_seen":"2026-11-09","id":"baidu:baidu:4703de70-ac81-4036-a760-47efc77ff747","location":"北京市","posted":"2025-09-24","skills":["c++","redis","linux"],"team":"MEG","title":"分布式KV存储研发工程师（J93931）"}
 {"company":"Baidu","first_seen":"2026-11-09","id":"baidu:baidu:4733a527-5196-460f-9cb2-b7a5a8ceebba","location":"北京市","posted":"2025-05-15","team":"IDG","title":"百度地图内容消费增长运营（J85212）"}
 {"company":"Baidu","first_seen":"2026-11-09","id":"baidu:baidu:47412319-8909-4f25-a922-c52b1adca746","location":"北京市","posted":"2024-11-18","team":"MEG","title":"C++研发工程师（智能报表方向）（J81108）"}
@@ -733,7 +733,7 @@
 {"company":"Baidu","first_seen":"2026-11-09","id":"baidu:baidu:4846a4e8-8f66-4d6d-bd07-ce3ff5676e63","location":"北京市","posted":"2024-08-14","team":"ACG","title":"政务方向-接诉即办大模型产品经理（J78384）"}
 {"company":"Baidu","first_seen":"2026-11-09","id":"baidu:baidu:485ecd8c-97ba-4810-a5ae-8d3854f316cd","location":"深圳市","posted":"2026-08-25","team":"ACG","title":"云桂港澳琼业务拓展组政企销售（J104131）"}
 {"company":"Baidu","first_seen":"2026-11-09","id":"baidu:baidu:486cbd27-afc4-4f2c-998b-09df2882f662","location":"北京市","posted":"2024-03-14","team":"IDG","title":"仿真算法工程师（J71345）"}
-{"company":"Baidu","first_seen":"2026-11-25","id":"baidu:baidu:48b13c59-d1e7-4068-8869-445f518bb0fc","location":"北京市","posted":"2026-11-10","team":"MEG","title":"医疗行业产品经理（J107249）"}
+{"closed_at":"2026-12-08","company":"Baidu","first_seen":"2026-11-25","id":"baidu:baidu:48b13c59-d1e7-4068-8869-445f518bb0fc","location":"北京市","posted":"2026-11-10","team":"MEG","title":"医疗行业产品经理（J107249）"}
 {"company":"Baidu","first_seen":"2026-11-25","id":"baidu:baidu:48b3b420-6001-4950-89ae-161cbb03c8ae","location":"北京市","posted":"2026-11-13","team":"ACG","title":"百度百舸·机器学习平台产品经理（实习生）（J107133）"}
 {"company":"Baidu","first_seen":"2026-11-09","id":"baidu:baidu:48b6049f-cdfa-4fbd-970a-975c9d6dd5b3","location":"深圳市","posted":"2024-04-23","team":"小度科技","title":"海外电商运营(J30793)"}
 {"company":"Baidu","first_seen":"2026-11-25","id":"baidu:baidu:48d0f3a9-e643-41c6-849f-1d2a4fcd5772","location":"北京市","posted":"2026-11-06","skills":["python","sql"],"team":"MEG","title":"Agent工程师实习生（J107185）"}
@@ -793,7 +793,7 @@
 {"company":"Baidu","first_seen":"2026-11-25","id":"baidu:baidu:4cf35064-751d-45ff-86bc-75418ebc2690","location":"新加坡共和国","posted":"2026-10-27","team":"MEG","title":"产品实习生（J106933）"}
 {"company":"Baidu","first_seen":"2026-11-09","id":"baidu:baidu:4d1e1eaa-8480-4d49-ad17-08238a7b8bd6","location":"武汉市","posted":"2025-07-14","team":"技术中台群组","title":"百度AI技术生态区域运营专家（J86867）"}
 {"company":"Baidu","first_seen":"2026-11-25","id":"baidu:baidu:4d4c8ff7-aa68-40cf-8486-94ca4f206c94","location":"北京市","posted":"2024-12-20","team":"MEG","title":"发文产品实习生（J81840）"}
-{"company":"Baidu","first_seen":"2026-11-25","id":"baidu:baidu:4d6401b0-85c5-47c4-bd8d-2341417e68f3","location":"北京市","posted":"2026-03-11","skills":["redis","go"],"team":"IDG","title":"萝卜快跑供给系统后端服务开发实习（J98299）"}
+{"closed_at":"2026-12-08","company":"Baidu","first_seen":"2026-11-25","id":"baidu:baidu:4d6401b0-85c5-47c4-bd8d-2341417e68f3","location":"北京市","posted":"2026-03-11","skills":["redis","go"],"team":"IDG","title":"萝卜快跑供给系统后端服务开发实习（J98299）"}
 {"closed_at":"2026-11-24","company":"Baidu","first_seen":"2026-11-09","id":"baidu:baidu:4d8a0162-ee7a-4f1b-a323-95bf1b1e14ab","location":"北京市,上海市","posted":"2026-10-08","team":"ACG","title":"AI应用产品运营（J106356）"}
 {"company":"Baidu","first_seen":"2026-11-09","id":"baidu:baidu:4dbe4198-5986-424d-80b4-9fe9f2bd7d4e","location":"北京市","posted":"2026-09-09","team":"MEG","title":"资深商业分析师（J105662）"}
 {"company":"Baidu","first_seen":"2026-11-09","id":"baidu:baidu:4dc90d03-cd4b-4215-af56-6588075d6551","location":"北京市","posted":"2026-01-12","skills":["linux","redis","kafka"],"team":"PSIG","title":"服务端Go/PHP工程师（J96594）"}
@@ -807,7 +807,7 @@
 {"company":"Baidu","first_seen":"2026-11-09","id":"baidu:baidu:4eec385c-6347-40bd-96ce-b5a4bd9439bd","location":"上海市","posted":"2026-09-21","team":"ACG","title":"业务拓展经理-医疗与生命科学行业（J106122）"}
 {"company":"Baidu","first_seen":"2026-11-09","id":"baidu:baidu:4ef1b885-92a1-471e-b43d-cf53fb224b3d","location":"新加坡共和国","posted":"2026-09-18","skills":["ml"],"team":"MEG","title":"AI Solutions Pre-Sales Engineer（J105991）","years":3}
 {"company":"Baidu","first_seen":"2026-11-25","id":"baidu:baidu:4f1cbc80-8332-4a92-b8fa-c0132b17d47e","location":"北京市","posted":"2026-05-12","title":"2027AIDU-智能体算法工程师(J99969)"}
-{"company":"Baidu","first_seen":"2026-11-25","id":"baidu:baidu:4f363d8a-45b6-410d-be75-a2336911531f","location":"北京市","posted":"2026-11-17","team":"MEG","title":"百度娱乐热点运营实习生（J107363）"}
+{"closed_at":"2026-12-08","company":"Baidu","first_seen":"2026-11-25","id":"baidu:baidu:4f363d8a-45b6-410d-be75-a2336911531f","location":"北京市","posted":"2026-11-17","team":"MEG","title":"百度娱乐热点运营实习生（J107363）"}
 {"company":"Baidu","first_seen":"2026-11-09","id":"baidu:baidu:4fa40efc-dc39-4ca0-8d3f-f4dba0079579","location":"北京市","posted":"2025-10-21","skills":["react","typescript"],"team":"ACG","title":"资深前端工程师（J94718）"}
 {"company":"Baidu","first_seen":"2026-12-04","id":"baidu:baidu:4faf7956-f656-4b81-a740-5dcc2d791a26","location":"北京市","posted":"2026-12-03","team":"MEG","title":"图文产品实习生（J107701）"}
 {"company":"Baidu","first_seen":"2026-11-25","id":"baidu:baidu:4fc868ac-bba8-4c23-84e5-f28649b60da4","location":"北京市","posted":"2024-03-05","team":"ACG","title":"大模型高性能网络研究（J71048）"}
@@ -818,7 +818,7 @@
 {"company":"Baidu","first_seen":"2026-11-09","id":"baidu:baidu:50686b9f-38df-4e73-beb4-36b264ae89df","location":"北京市","posted":"2025-09-22","skills":["javascript","react","vue"],"team":"PSIG","title":"前端开发工程师（J91248）"}
 {"company":"Baidu","first_seen":"2026-11-09","id":"baidu:baidu:50c042fa-1e99-4a64-be9a-9cb3059b91ff","location":"北京市","posted":"2026-02-06","team":"安全与企业效率平台","title":"客户端组_Mac客户端研发工程师（J80490）"}
 {"company":"Baidu","first_seen":"2026-11-09","id":"baidu:baidu:50c93a38-c3f0-42fd-9dcb-3fef0e50cf86","location":"北京市","posted":"2026-09-08","skills":["sql","python","tableau"],"team":"ACG","title":"MaaS方向经营分析专家（J105430）"}
-{"company":"Baidu","first_seen":"2026-11-25","id":"baidu:baidu:50f177cc-59f7-4888-819a-47847f2ee973","location":"北京市","posted":"2024-07-24","team":"MEG","title":"百家号作者运营实习生（J77522）"}
+{"company":"Baidu","first_seen":"2026-11-25","id":"baidu:baidu:50f177cc-59f7-4888-819a-47847f2ee973","location":"北京市","posted":"2024-07-24","team":"信息流组","title":"百家号作者运营实习生（J77522）"}
 {"company":"Baidu","first_seen":"2026-11-09","id":"baidu:baidu:511a196a-a95b-4d4c-9e78-8c88f948d44e","location":"北京市","posted":"2025-10-27","skills":["c++"],"team":"MEG","title":"广告算法工程师（J94962）"}
 {"closed_at":"2026-11-10","company":"Baidu","first_seen":"2026-11-09","id":"baidu:baidu:511ce51a-dc7d-4ac0-951b-a24de6d3493c","location":"北京市","posted":"2026-09-03","team":"IDG","title":"AI产品经理（J105419）"}
 {"company":"Baidu","first_seen":"2026-11-25","id":"baidu:baidu:512c15e5-dfdf-4a06-857a-4e5c11d15da5","location":"北京市","posted":"2025-02-19","team":"MEG","title":"用户增长策略产品实习生（J82235）"}
@@ -833,7 +833,7 @@
 {"company":"Baidu","first_seen":"2026-11-25","id":"baidu:baidu:51a40545-ea21-4f16-91d9-bea6e1f47243","location":"深圳市","posted":"2026-10-21","team":"MEG","title":"日语输入法产品经理实习生（J106771）"}
 {"company":"Baidu","first_seen":"2026-11-09","id":"baidu:baidu:51a7ef03-c158-4266-9745-376a7c51ec67","location":"北京市","posted":"2025-09-30","team":"MEG","title":"AIGC视频生成模型产品（J94298）"}
 {"closed_at":"2026-12-03","company":"Baidu","first_seen":"2026-11-09","id":"baidu:baidu:51abbfb6-e347-4d1b-abe8-6bf9c65148a0","location":"北京市,深圳市","posted":"2026-04-07","team":"MEG","title":"媒体端客户经理（J99132）"}
-{"company":"Baidu","first_seen":"2026-11-25","id":"baidu:baidu:520472fa-81c9-462f-b603-b1e7ec4763e7","location":"深圳市","posted":"2026-04-14","skills":["kubernetes","python","c++","java","linux"],"team":"ACG","title":"IaaS研发实习生（J99325）"}
+{"company":"Baidu","first_seen":"2026-11-25","id":"baidu:baidu:520472fa-81c9-462f-b603-b1e7ec4763e7","location":"深圳市","posted":"2026-04-14","skills":["kubernetes","python","c++","java","linux"],"team":"边缘计算组","title":"IaaS研发实习生（J99325）"}
 {"company":"Baidu","first_seen":"2026-11-09","id":"baidu:baidu:52057a25-5a7d-45ac-b2db-d5b2ee4b7dae","location":"北京市","posted":"2026-09-18","skills":["python","rust","c++"],"team":"安全与企业效率平台","title":"安全研究员（J105979）"}
 {"company":"Baidu","first_seen":"2026-11-09","id":"baidu:baidu:520db5cf-8e1a-46e0-81c8-c295e2c10a62","location":"北京市","posted":"2025-05-08","team":"ACG","title":"数据中心柴发系统工程师（J84844）"}
 {"company":"Baidu","first_seen":"2026-11-09","id":"baidu:baidu:52187d13-281f-4823-ad6b-7cb1aacc78d6","location":"北京市","posted":"2026-10-27","team":"IDG","title":"导航交通算法工程师（J106768）"}
@@ -868,7 +868,7 @@
 {"company":"Baidu","first_seen":"2026-11-09","id":"baidu:baidu:561c8b0f-fba9-4ca6-b1f5-45b3ff80ff6a","location":"北京市","posted":"2026-10-22","skills":["crm","sql"],"team":"ACG","title":"经营分析 / 数据分析 / 策略分析（J106795）"}
 {"company":"Baidu","first_seen":"2026-11-09","id":"baidu:baidu:561f3f8e-8418-48d5-90af-018f8f0006a8","location":"北京市","posted":"2026-09-24","team":"PSIG","title":"AI产品经理（二次元方向）（J97939）"}
 {"closed_at":"2026-12-01","company":"Baidu","first_seen":"2026-11-25","id":"baidu:baidu:562bdf0b-43c1-4055-aaaf-e9a81e0ed165","location":"大连市","posted":"2026-10-20","skills":["python","java"],"team":"MEG","title":"AIGC算法实习生（J106713）"}
-{"company":"Baidu","first_seen":"2026-11-09","id":"baidu:baidu:5639c595-b85c-451e-b101-6a1a920ded73","location":"北京市","posted":"2026-07-07","team":"ACG","title":"合同商务（J102187）"}
+{"closed_at":"2026-12-08","company":"Baidu","first_seen":"2026-11-09","id":"baidu:baidu:5639c595-b85c-451e-b101-6a1a920ded73","location":"北京市","posted":"2026-07-07","team":"ACG","title":"合同商务（J102187）"}
 {"company":"Baidu","first_seen":"2026-11-09","id":"baidu:baidu:569316b9-a178-4de0-af99-9400285dd782","location":"北京市","posted":"2026-10-29","skills":["vue","kotlin","mysql","redis"],"team":"PSIG","title":"全栈研发工程师（J106765）"}
 {"company":"Baidu","first_seen":"2026-11-09","id":"baidu:baidu:56a9e6ef-3b54-463c-971f-7504d9d962c2","location":"北京市","posted":"2026-11-04","team":"PSIG","title":"资深硬件产品经理（J107102）"}
 {"company":"Baidu","first_seen":"2026-11-25","id":"baidu:baidu:56c70b4f-4de1-450c-989d-effcda8ba4a0","location":"北京市","posted":"2026-09-16","team":"MEG","title":"战略分析实习生（J105846）"}
@@ -931,7 +931,7 @@
 {"company":"Baidu","first_seen":"2026-11-25","id":"baidu:baidu:5ac74bce-f135-4e82-bedb-3439f0630c44","location":"北京市","posted":"2026-08-20","skills":["c++","python","linux"],"title":"北京-AI通信研发工程师(J104693)"}
 {"closed_at":"2026-11-27","company":"Baidu","first_seen":"2026-11-09","id":"baidu:baidu:5acb7181-ba70-4a2c-b68b-3670e0b47787","location":"北京市","posted":"2026-08-27","skills":["sql"],"team":"一部业务运营组","title":"经营分析-云和大模型业务制造/能源方向（J105089）"}
 {"company":"Baidu","first_seen":"2026-11-25","id":"baidu:baidu:5b15712e-383b-4f4f-b291-d50ee4e613c1","location":"北京市","posted":"2025-05-13","skills":["figma","photoshop","illustrator"],"team":"MEG","title":"产品设计实习生（J85017）"}
-{"company":"Baidu","first_seen":"2026-11-25","id":"baidu:baidu:5b2a76de-30be-492a-8328-e504f5a45d2e","location":"新加坡共和国","posted":"2026-03-19","team":"MEG","title":"程序化广告媒体运营实习生（J98641）"}
+{"company":"Baidu","first_seen":"2026-11-25","id":"baidu:baidu:5b2a76de-30be-492a-8328-e504f5a45d2e","location":"新加坡共和国","posted":"2026-03-19","team":"MediaGo广告产运组","title":"程序化广告媒体运营实习生（J98641）"}
 {"company":"Baidu","first_seen":"2026-11-25","id":"baidu:baidu:5b371815-b10a-4e8e-ba77-153b8ec78ec4","location":"北京市","posted":"2026-10-13","team":"ACG","title":"汽车解决方案台实习生（J106495）"}
 {"company":"Baidu","first_seen":"2026-12-07","id":"baidu:baidu:5b8a5435-1bcd-45c3-a2c7-cdda99407b91","location":"上海市","posted":"2026-12-07","skills":["crm"],"team":"ACG","title":"销售（J107130）"}
 {"company":"Baidu","first_seen":"2026-11-17","id":"baidu:baidu:5b97e131-b82a-4015-9da1-461018151e58","location":"北京市","posted":"2026-11-16","team":"MEG","title":"项目管理PMO（J107377）"}
@@ -968,7 +968,7 @@
 {"closed_at":"2026-12-03","company":"Baidu","first_seen":"2026-11-09","id":"baidu:baidu:5f50cecc-825a-4a1b-8ea2-b368a3cc1de4","location":"北京市","posted":"2026-10-29","team":"MEG","title":"经营分析师（J106798）"}
 {"company":"Baidu","first_seen":"2026-11-25","id":"baidu:baidu:5f6121d4-c917-4906-9f84-114ed0c00be7","location":"北京市","posted":"2026-10-21","team":"MEG","title":"AIGC算法实习生-视频生成方向（J106625）"}
 {"company":"Baidu","first_seen":"2026-11-09","id":"baidu:baidu:5f655db6-e839-48b6-9c5c-68a25939fb08","location":"深圳市","posted":"2026-10-23","team":"人力资源体系","title":"高级人力资源专员（J106604）"}
-{"company":"Baidu","first_seen":"2026-11-25","id":"baidu:baidu:5f860510-b775-400b-9cea-e5385dc7c9a2","location":"北京市","posted":"2026-10-28","team":"MEG","title":"数字人实习生（J106920）"}
+{"closed_at":"2026-12-08","company":"Baidu","first_seen":"2026-11-25","id":"baidu:baidu:5f860510-b775-400b-9cea-e5385dc7c9a2","location":"北京市","posted":"2026-10-28","team":"MEG","title":"数字人实习生（J106920）"}
 {"closed_at":"2026-11-14","company":"Baidu","first_seen":"2026-11-09","id":"baidu:baidu:5facbc52-a158-4668-93c4-eb8a445273c9","location":"北京市,上海市,深圳市","posted":"2024-08-09","skills":["tensorflow"],"team":"技术中台群组","title":"数字人研发工程师（J78151）"}
 {"company":"Baidu","first_seen":"2026-12-01","id":"baidu:baidu:5fd3922c-2f29-469f-975c-fd8f155c40e4","location":"北京市","posted":"2026-11-30","team":"财务与投资体系","title":"集团预算及规划分析（J107698）"}
 {"company":"Baidu","first_seen":"2026-11-09","id":"baidu:baidu:601ff475-9fd5-4bf9-8937-93bdf4666fbe","location":"北京市","posted":"2026-09-15","team":"PSIG","title":"渠道经理（教育方向）（J102210）"}
@@ -979,7 +979,7 @@
 {"company":"Baidu","first_seen":"2026-11-25","id":"baidu:baidu:6061be03-f92b-4430-a1b8-9168de0f91f6","location":"北京市","posted":"2026-07-08","skills":["java"],"title":"北京-AI测试开发工程师(J101055)"}
 {"closed_at":"2026-11-21","company":"Baidu","first_seen":"2026-11-09","id":"baidu:baidu:607c50ac-a4b9-4c2f-aeac-413b8410cca1","location":"北京市","posted":"2026-10-12","team":"应用模型研发部","title":"大模型AI产品经理（J106371）"}
 {"company":"Baidu","first_seen":"2026-11-09","id":"baidu:baidu:60a07495-6227-4d9b-b1bc-fb75480b0a0e","location":"北京市,上海市","posted":"2026-04-24","team":"MEG","title":"生成式推荐模型算法架构师（J98977）"}
-{"company":"Baidu","first_seen":"2026-11-09","id":"baidu:baidu:60ad8fff-472c-4ba5-9a7c-f756b7c13147","location":"北京市","posted":"2026-11-03","skills":["linux"],"team":"IDG","title":"嵌入式软件工程师（J105936）"}
+{"closed_at":"2026-12-08","company":"Baidu","first_seen":"2026-11-09","id":"baidu:baidu:60ad8fff-472c-4ba5-9a7c-f756b7c13147","location":"北京市","posted":"2026-11-03","skills":["linux"],"team":"IDG","title":"嵌入式软件工程师（J105936）"}
 {"company":"Baidu","first_seen":"2026-11-25","id":"baidu:baidu:60c33e57-89a3-441a-8fd1-132bbf3758ae","location":"大连市","posted":"2026-07-08","title":"大连-产品运营(J101097)"}
 {"company":"Baidu","first_seen":"2026-11-09","id":"baidu:baidu:60c85b29-7004-4067-a08f-010bf5c28b61","location":"北京市","posted":"2025-10-15","team":"IDG","title":"无人车整车信息安全工程师（J94061）"}
 {"company":"Baidu","first_seen":"2026-11-09","id":"baidu:baidu:60dfca98-e68d-4a93-98ab-f2d145b7a15e","location":"北京市","posted":"2026-09-20","team":"ACG","title":"能源电力解决方案架构师（J106073）"}
@@ -1070,7 +1070,7 @@
 {"company":"Baidu","first_seen":"2026-11-09","id":"baidu:baidu:6a8d74a3-d69c-4c52-a004-d98ac8e87c3c","location":"北京市","posted":"2026-11-09","team":"PSIG","title":"人机对抗工程师（J107078）"}
 {"company":"Baidu","first_seen":"2026-12-01","id":"baidu:baidu:6a9175ed-27b2-453b-bb17-ff0bb8ed1883","location":"北京市","posted":"2026-11-30","team":"MEG","title":"推荐策略产品（规模增长）（J100505）"}
 {"closed_at":"2026-11-17","company":"Baidu","first_seen":"2026-11-09","id":"baidu:baidu:6ac0cafe-c5bf-4243-8174-eaba23dcfcd6","location":"北京市","posted":"2026-09-15","skills":["c++"],"team":"PSIG","title":"服务端开发工程师（J104777）"}
-{"company":"Baidu","first_seen":"2026-11-25","id":"baidu:baidu:6ad745b1-f7fd-4e0e-8307-d221b6bf298c","location":"北京市","posted":"2024-07-08","team":"MEG","title":"数据分析师实习生（J75756）"}
+{"company":"Baidu","first_seen":"2026-11-25","id":"baidu:baidu:6ad745b1-f7fd-4e0e-8307-d221b6bf298c","location":"北京市","posted":"2024-07-08","team":"高商组","title":"数据分析师实习生（J75756）"}
 {"company":"Baidu","first_seen":"2026-11-24","id":"baidu:baidu:6ae76fdf-1db4-4ba2-b257-f9758c1ff619","location":"北京市","posted":"2026-11-23","team":"ACG","title":"战略规划岗（J107520）"}
 {"company":"Baidu","first_seen":"2026-11-09","id":"baidu:baidu:6ae97d3e-b513-4dbe-b1e1-a691dc17b2fe","location":"北京市","posted":"2026-09-07","skills":["llm"],"team":"MEG","title":"多模态算法工程师（J105498）"}
 {"company":"Baidu","first_seen":"2026-11-09","id":"baidu:baidu:6afabf20-9e5b-4e56-99fa-8f5fe45a2621","location":"上海市,深圳市","posted":"2026-09-22","skills":["crm","aws"],"team":"ACG","title":"大客户经理（J106138）"}
@@ -1086,7 +1086,7 @@
 {"company":"Baidu","first_seen":"2026-11-25","id":"baidu:baidu:6c2b8a7f-5f93-4ff2-97d4-ff9931f9b068","location":"深圳市","posted":"2025-05-29","team":"MEG","title":"语音合成算法实习工程师(TTS)（J85477）"}
 {"company":"Baidu","first_seen":"2026-11-25","id":"baidu:baidu:6c2e943b-ac8e-40b1-aa64-9787335d4b06","location":"深圳市","posted":"2026-07-08","skills":["pytorch"],"title":"深圳-多模态算法工程师(J100770)"}
 {"company":"Baidu","first_seen":"2026-11-25","id":"baidu:baidu:6c41e969-a197-4b4e-96c6-9e3e92efe25e","location":"北京市","posted":"2026-11-12","skills":["sql"],"team":"ACG","title":"百度搭子产品运营实习生（J107307）"}
-{"company":"Baidu","first_seen":"2026-11-25","id":"baidu:baidu:6c52d32f-203b-44f7-83c5-548edfcedc95","location":"北京市","posted":"2026-04-08","team":"安全与企业效率平台","title":"采购供应链实习产品经理（J81453）"}
+{"company":"Baidu","first_seen":"2026-11-25","id":"baidu:baidu:6c52d32f-203b-44f7-83c5-548edfcedc95","location":"北京市","posted":"2026-04-08","team":"财务供应链系统组","title":"采购供应链实习产品经理（J81453）"}
 {"company":"Baidu","first_seen":"2026-11-09","id":"baidu:baidu:6c7057c1-0481-44fd-bd24-7487735ad588","location":"北京市","posted":"2025-10-15","team":"IDG","title":"生态合作部中台管理（J94565）"}
 {"company":"Baidu","first_seen":"2026-11-09","id":"baidu:baidu:6cafaea2-8ca1-4f64-bab1-9b4d4327f056","location":"北京市","posted":"2024-11-05","team":"PSIG","title":"Android高级开发工程师（J80789）"}
 {"company":"Baidu","first_seen":"2026-11-09","id":"baidu:baidu:6ccd7ef9-de71-4d7c-b2d7-cf0cea275132","location":"北京市","posted":"2025-04-28","team":"IDG","title":"海外城市开拓经理（J84816）"}
@@ -1138,7 +1138,7 @@
 {"company":"Baidu","first_seen":"2026-11-09","id":"baidu:baidu:717aa1b0-4e94-4b23-b447-a472db5ac8b0","location":"深圳市,南宁市","posted":"2026-02-06","team":"IDG","title":"政府事务高级专家（J94314）"}
 {"company":"Baidu","first_seen":"2026-11-25","id":"baidu:baidu:71d54248-37aa-41a2-a208-001580042a39","location":"北京市","posted":"2026-11-17","team":"ACG","title":"算法研究员（J101312）"}
 {"company":"Baidu","first_seen":"2026-11-09","id":"baidu:baidu:71f2450d-eb83-414e-b840-c17e21a068e9","location":"北京市","posted":"2026-10-22","skills":["react","pytorch"],"team":"MEG","title":"Agent算法工程师（J106059）"}
-{"company":"Baidu","first_seen":"2026-11-25","id":"baidu:baidu:71f707d4-f95a-4409-bec4-97c0741db8ab","location":"北京市","posted":"2026-10-13","skills":["python"],"team":"MEG","title":"大模型智能标注与评测算法工程师（J106467）"}
+{"closed_at":"2026-12-08","company":"Baidu","first_seen":"2026-11-25","id":"baidu:baidu:71f707d4-f95a-4409-bec4-97c0741db8ab","location":"北京市","posted":"2026-10-13","skills":["python"],"team":"MEG","title":"大模型智能标注与评测算法工程师（J106467）"}
 {"company":"Baidu","first_seen":"2026-11-09","id":"baidu:baidu:71fe1fd8-df60-43f2-b699-f05d0d1af54d","location":"北京市","posted":"2026-03-11","team":"MEG","title":"创作者平台产品经理（J98306）"}
 {"company":"Baidu","first_seen":"2026-11-25","id":"baidu:baidu:720ab09c-f78c-4dda-80fa-10afd09b8094","location":"北京市","posted":"2026-07-08","title":"北京-大模型AI数据训练师(J100672)"}
 {"company":"Baidu","first_seen":"2026-11-25","id":"baidu:baidu:72145a13-5eb1-41ce-8853-d00aa7369281","location":"北京市","posted":"2026-07-08","skills":["c++"],"title":"北京-后端开发工程师(J100737)"}
@@ -1149,10 +1149,10 @@
 {"company":"Baidu","first_seen":"2026-11-09","id":"baidu:baidu:724c02ee-4c95-4e0f-9b38-de6961a7472a","location":"北京市","posted":"2024-09-11","team":"MEG","title":"AIGC平台Web前端研发工程师（J79327）"}
 {"company":"Baidu","first_seen":"2026-11-25","id":"baidu:baidu:7255dcd6-78c6-4592-b328-f5d3b09eef53","location":"北京市","posted":"2026-07-08","title":"北京-国际公关/传播(J101305)"}
 {"company":"Baidu","first_seen":"2026-11-25","id":"baidu:baidu:725dc4d3-dd16-4043-81a1-b3d6e4e95d26","location":"北京市","posted":"2025-04-17","team":"公关部","title":"社交媒体运营剪辑实习生（J83363）"}
-{"company":"Baidu","first_seen":"2026-11-25","id":"baidu:baidu:72646d0e-26cc-414b-8a11-59c875b291f5","location":"北京市","posted":"2026-10-22","team":"MEG","title":"商业搜索定向策略-算法实习生（J106788）"}
+{"closed_at":"2026-12-08","company":"Baidu","first_seen":"2026-11-25","id":"baidu:baidu:72646d0e-26cc-414b-8a11-59c875b291f5","location":"北京市","posted":"2026-10-22","team":"MEG","title":"商业搜索定向策略-算法实习生（J106788）"}
 {"company":"Baidu","first_seen":"2026-11-09","id":"baidu:baidu:72839397-e470-465f-b90d-9bb2cef42d36","location":"北京市","posted":"2024-12-06","team":"PSIG","title":"C端产品经理-百度网盘（J81005）"}
 {"company":"Baidu","first_seen":"2026-11-09","id":"baidu:baidu:728ee4cf-ff67-4b7e-b114-f034dcea9a7a","location":"北京市","posted":"2026-09-03","skills":["python","c++","linux","pytorch"],"team":"ACG","title":"大模型可观测/模型优化工程师（J105368）"}
-{"company":"Baidu","first_seen":"2026-11-09","id":"baidu:baidu:7290eaaa-a721-4852-81df-249bebd3dec7","location":"北京市","posted":"2025-05-08","team":"ACG","title":"数据中心电气工程师（J84842）"}
+{"closed_at":"2026-12-08","company":"Baidu","first_seen":"2026-11-09","id":"baidu:baidu:7290eaaa-a721-4852-81df-249bebd3dec7","location":"北京市","posted":"2025-05-08","team":"ACG","title":"数据中心电气工程师（J84842）"}
 {"company":"Baidu","first_seen":"2026-11-25","id":"baidu:baidu:72bb7ebe-4964-420e-be18-486aac47e63e","location":"北京市","posted":"2025-08-06","team":"MEG","title":"产品运营（J88850）"}
 {"company":"Baidu","first_seen":"2026-11-09","id":"baidu:baidu:72e8692c-78d6-4640-8c88-1d9d0e444c74","location":"北京市","posted":"2026-06-15","skills":["llm"],"team":"PSIG","title":"SaaS产品经理（J100859）"}
 {"company":"Baidu","first_seen":"2026-11-09","id":"baidu:baidu:72f0b7d2-f7ac-48af-82eb-f80f5f204217","location":"北京市","posted":"2025-10-22","skills":["c++","python"],"team":"MEG","title":"移动抓取与收录研发工程师（J92916）"}
@@ -1230,7 +1230,7 @@
 {"company":"Baidu","first_seen":"2026-11-09","id":"baidu:baidu:7afc5b82-5fac-42ab-8c7c-40e9f4437dca","location":"北京市","posted":"2025-04-10","team":"技术中台群组","title":"资深品牌设计师（J84180）"}
 {"company":"Baidu","first_seen":"2026-11-09","id":"baidu:baidu:7b0f8b8e-77e2-4683-9073-1e2176816c82","location":"北京市","posted":"2026-09-02","team":"ACG","title":"PM（J105356）"}
 {"company":"Baidu","first_seen":"2026-11-25","id":"baidu:baidu:7b111960-722f-42f0-89c2-30acaa13faee","location":"北京市","posted":"2022-07-01","team":"百度研究院","title":"认知计算实验室_语言学实习生(J10065)"}
-{"company":"Baidu","first_seen":"2026-11-09","id":"baidu:baidu:7b16a737-d909-4d35-92f9-d6c4aa95bd1f","location":"北京市","posted":"2026-11-09","skills":["sql","python"],"team":"PSIG","title":"文库内容中台产品-模型训练方向（J84585）"}
+{"closed_at":"2026-12-08","company":"Baidu","first_seen":"2026-11-09","id":"baidu:baidu:7b16a737-d909-4d35-92f9-d6c4aa95bd1f","location":"北京市","posted":"2026-11-09","skills":["sql","python"],"team":"PSIG","title":"文库内容中台产品-模型训练方向（J84585）"}
 {"closed_at":"2026-11-17","company":"Baidu","first_seen":"2026-11-09","id":"baidu:baidu:7b49bc9c-6516-4ee6-95d1-d7680852a6fa","location":"北京市","posted":"2026-03-17","team":"小度科技","title":"视觉设计师(J11393)"}
 {"closed_at":"2026-11-24","company":"Baidu","first_seen":"2026-11-09","id":"baidu:baidu:7b69e498-5d67-4bae-b5dd-4a3cb730935b","location":"北京市","posted":"2026-07-16","team":"安全与企业效率平台","title":"风险治理架构师/负责人（J103103）"}
 {"closed_at":"2026-11-27","company":"Baidu","first_seen":"2026-11-09","id":"baidu:baidu:7b910472-3e32-49b7-9519-65f11aaed8ee","location":"北京市,深圳市","posted":"2026-08-19","team":"ACG","title":"嵌入式软件工程师（J104748）"}
@@ -1245,7 +1245,7 @@
 {"company":"Baidu","first_seen":"2026-11-09","id":"baidu:baidu:7c049014-c7ee-422e-87be-a628df562cf9","location":"北京市","posted":"2026-10-29","team":"MEG","title":"增长运营（J106947）"}
 {"company":"Baidu","first_seen":"2026-11-25","id":"baidu:baidu:7c13be02-1c5b-4dcc-a620-43d3f268cdb5","location":"北京市","posted":"2026-07-08","title":"北京-资源运营工程师(J100788)"}
 {"company":"Baidu","first_seen":"2026-11-09","id":"baidu:baidu:7c2f4409-31f2-4b55-ba72-9b5f5f299162","location":"北京市","posted":"2026-08-31","team":"MEG","title":"搜推产品经理（J105169）"}
-{"company":"Baidu","first_seen":"2026-11-25","id":"baidu:baidu:7c67311c-f99f-4d18-8340-7e7ce66a763d","location":"北京市","posted":"2024-07-16","team":"MEG","title":"智能体搜索分发产品经理（J77000）"}
+{"company":"Baidu","first_seen":"2026-11-25","id":"baidu:baidu:7c67311c-f99f-4d18-8340-7e7ce66a763d","location":"北京市","posted":"2024-07-16","team":"智能搜索组","title":"智能体搜索分发产品经理（J77000）"}
 {"company":"Baidu","first_seen":"2026-11-09","id":"baidu:baidu:7c8a971f-e3dd-455e-a643-9372802fbd4f","location":"北京市,成都市","posted":"2026-04-16","skills":["pytorch","llm"],"team":"ACG","title":"大客户技术服务经理（大模型方向）（J99363）"}
 {"closed_at":"2026-11-23","company":"Baidu","first_seen":"2026-11-09","id":"baidu:baidu:7c9257ad-355e-4b10-8e5d-9512023fff47","location":"北京市","posted":"2026-10-15","skills":["docker","kubernetes"],"team":"ACG","title":"混合云智算解决方案架构师（J106598）"}
 {"company":"Baidu","first_seen":"2026-11-25","id":"baidu:baidu:7cc40652-08fa-4d32-b8c3-2a7922d931cd","location":"北京市","posted":"2026-09-07","skills":["java","python","c++"],"team":"ACG","title":"基础架构开发测试实习生（J105512）"}
@@ -1331,7 +1331,7 @@
 {"company":"Baidu","first_seen":"2026-11-09","id":"baidu:baidu:840f61e3-ad80-4404-ad64-74fb7ce12e31","location":"上海市","posted":"2025-08-19","team":"MEG","title":"资深后端研发架构师（J91999）"}
 {"company":"Baidu","first_seen":"2026-11-09","id":"baidu:baidu:84399aa9-92fc-41c5-8390-d9ec92881a58","location":"北京市","posted":"2025-04-30","team":"MEG","title":"摄影师创作者运营（J84893）"}
 {"closed_at":"2026-11-19","company":"Baidu","first_seen":"2026-11-09","id":"baidu:baidu:8455d153-05c5-476c-ae8f-7f0643656dc2","location":"深圳市","posted":"2026-09-11","team":"ACG","title":"金融业务组-华南金融行业大客户经理（J105666）"}
-{"company":"Baidu","first_seen":"2026-11-25","id":"baidu:baidu:847550bf-eb78-417f-ab5b-c0adb39b83f7","location":"北京市","posted":"2026-03-09","team":"MEG","title":"贴吧AI产品（实习生）/ 贴吧AI视觉设计（实习生）/贴吧AI运营（实习生）（J98000）"}
+{"company":"Baidu","first_seen":"2026-11-25","id":"baidu:baidu:847550bf-eb78-417f-ab5b-c0adb39b83f7","location":"北京市","posted":"2026-03-09","team":"贴吧基础产品组","title":"贴吧AI产品（实习生）/ 贴吧AI视觉设计（实习生）/贴吧AI运营（实习生）（J98000）"}
 {"closed_at":"2026-11-27","company":"Baidu","first_seen":"2026-11-09","id":"baidu:baidu:847607aa-7ba1-4a7e-a88a-f88bdb7e1a85","location":"深圳市","posted":"2026-10-27","team":"制造业务解决方案组","title":"大客户解决方案架构师（J106689）"}
 {"company":"Baidu","first_seen":"2026-11-09","id":"baidu:baidu:847ca298-6c13-441d-989d-4489f032dac8","location":"北京市","posted":"2024-06-17","skills":["go","python","c++","mongodb"],"team":"IDG","title":"后端研发工程师（J72747）"}
 {"company":"Baidu","first_seen":"2026-11-09","id":"baidu:baidu:847cc954-21de-40fc-9571-19f50961e1a8","location":"北京市","posted":"2023-06-27","team":"MEG","title":"开发测试工程师（模型方向）（J59782）"}
@@ -1424,7 +1424,7 @@
 {"company":"Baidu","first_seen":"2026-11-09","id":"baidu:baidu:8cd8adc7-cdb0-4ff2-8dcc-53056dc8d17b","location":"北京市","posted":"2026-08-28","team":"财务与投资体系","title":"ACG核算组_ACG核算组_AP会计（J104578）"}
 {"company":"Baidu","first_seen":"2026-11-25","id":"baidu:baidu:8ce32f53-4f8a-4873-a08e-be0f82e0466c","location":"北京市","posted":"2025-05-29","team":"MEG","title":"搜索产品经理实习生（旅游方向）（J85579）"}
 {"company":"Baidu","first_seen":"2026-11-25","id":"baidu:baidu:8ce3a913-0d86-401f-adb6-4a271a00367e","location":"北京市","posted":"2025-10-16","team":"MEG","title":"搜索产品经理实习生（旅游方向）（J94617）"}
-{"company":"Baidu","first_seen":"2026-11-25","id":"baidu:baidu:8cf0a847-c454-47b7-a36d-e2b83bbef2c9","location":"北京市","posted":"2024-08-01","team":"MEG","title":"百家号作者运营实习生（J73224）"}
+{"company":"Baidu","first_seen":"2026-11-25","id":"baidu:baidu:8cf0a847-c454-47b7-a36d-e2b83bbef2c9","location":"北京市","posted":"2024-08-01","team":"信息流组","title":"百家号作者运营实习生（J73224）"}
 {"company":"Baidu","first_seen":"2026-11-09","id":"baidu:baidu:8d12dd37-d886-47f9-9da8-7384b1242355","location":"北京市","posted":"2026-05-13","team":"IDG","title":"仿真世界模型工程师（J97892）"}
 {"company":"Baidu","first_seen":"2026-11-09","id":"baidu:baidu:8d19b578-dc46-4e29-a9bb-00c5d4a6e051","location":"北京市","posted":"2025-04-14","skills":["docker","kubernetes"],"team":"ACG","title":"前端工程师（J84392）"}
 {"company":"Baidu","first_seen":"2026-11-25","id":"baidu:baidu:8d2918ff-2a7e-4721-b94a-947d73d18bd9","location":"北京市","posted":"2026-11-13","team":"MEG","title":"AI Agent研究&开发 实习生（J107330）"}
@@ -1448,7 +1448,7 @@
 {"company":"Baidu","first_seen":"2026-11-09","id":"baidu:baidu:8e94df80-eb5e-4ad2-9a74-63ad92e36137","location":"北京市","posted":"2025-03-03","team":"IDG","title":"萝卜快跑市场营销经理（偏social）（J83027）"}
 {"company":"Baidu","first_seen":"2026-11-09","id":"baidu:baidu:8eb236ff-4d3d-4ec7-a928-01be15cf22cb","location":"北京市,上海市","posted":"2025-07-10","team":"MEG","title":"数字人视频B端产品（J89595）"}
 {"company":"Baidu","first_seen":"2026-11-09","id":"baidu:baidu:8ec3a08d-39e8-4b0f-9f12-44c513c2ded3","location":"北京市","posted":"2026-02-06","skills":["linux"],"team":"IDG","title":"测试开发工程师（J84347）"}
-{"company":"Baidu","first_seen":"2026-11-09","id":"baidu:baidu:8ecf9db9-8675-4cb7-88e8-67d82e32454f","location":"北京市","posted":"2026-09-08","team":"PSIG","title":"新媒体运营（营销号及整合营销方向）（J105203）"}
+{"closed_at":"2026-12-08","company":"Baidu","first_seen":"2026-11-09","id":"baidu:baidu:8ecf9db9-8675-4cb7-88e8-67d82e32454f","location":"北京市","posted":"2026-09-08","team":"PSIG","title":"新媒体运营（营销号及整合营销方向）（J105203）"}
 {"company":"Baidu","first_seen":"2026-11-09","id":"baidu:baidu:8f56b74b-5274-4b9c-9da2-19c1b437d662","location":"北京市,上海市,深圳市","posted":"2026-04-16","team":"ACG","title":"具身智能数据服务PDSA（J99380）"}
 {"company":"Baidu","first_seen":"2026-11-09","id":"baidu:baidu:8f65d54b-add6-4430-8e04-bd1f8436bee9","location":"北京市,上海市","posted":"2025-10-30","team":"ACG","title":"解决方案经理（J94377）"}
 {"company":"Baidu","first_seen":"2026-11-09","id":"baidu:baidu:8f70c21f-9bb9-409c-a8ac-37da83854453","location":"北京市","posted":"2026-05-28","team":"ACG","title":"医疗产品解决方案架构师（J100315）"}
@@ -1527,7 +1527,7 @@
 {"company":"Baidu","first_seen":"2026-11-09","id":"baidu:baidu:95cc4192-5ab0-4fa8-8f3f-86c464155506","location":"北京市","posted":"2024-07-01","team":"IDG","title":"BI高级开发工程师（J73498）"}
 {"company":"Baidu","first_seen":"2026-11-09","id":"baidu:baidu:95cfdfd0-f062-47b3-9308-e4bcca432020","location":"北京市,上海市,深圳市","posted":"2026-01-28","skills":["python","pytorch"],"team":"基础模型研发部","title":"大模型推理架构研发工程师（J95970）"}
 {"company":"Baidu","first_seen":"2026-11-25","id":"baidu:baidu:961fd57f-db07-43ac-97af-ee6cad6d0bb5","location":"北京市","posted":"2026-07-08","title":"北京-市场营销(J100739)"}
-{"company":"Baidu","first_seen":"2026-11-09","id":"baidu:baidu:96270d11-c696-4800-9c77-b00305859cf8","location":"北京市","posted":"2026-09-28","skills":["c++"],"team":"IDG","title":"打车车点算法工程师（J106273）"}
+{"closed_at":"2026-12-08","company":"Baidu","first_seen":"2026-11-09","id":"baidu:baidu:96270d11-c696-4800-9c77-b00305859cf8","location":"北京市","posted":"2026-09-28","skills":["c++"],"team":"IDG","title":"打车车点算法工程师（J106273）"}
 {"company":"Baidu","first_seen":"2026-11-09","id":"baidu:baidu:963bd847-7e03-4b21-af5a-62d2e09cd3c4","location":"上海市","posted":"2023-02-03","team":"行政部","title":"行政高级专员（J54922）"}
 {"company":"Baidu","first_seen":"2026-11-25","id":"baidu:baidu:964932f7-03dc-4423-a1a4-22d8948f52e7","location":"北京市","posted":"2026-07-08","skills":["photoshop"],"title":"北京-视觉设计师(J100692)"}
 {"company":"Baidu","first_seen":"2026-11-09","id":"baidu:baidu:9653d06f-40db-4d2a-b18a-7845260fa43e","location":"北京市","posted":"2026-10-21","team":"MEG","title":"直客销售（J106500）"}
@@ -1560,7 +1560,7 @@
 {"company":"Baidu","first_seen":"2026-11-09","id":"baidu:baidu:99d8db4b-c413-4253-8d30-7bef5d6f3f25","location":"北京市","posted":"2026-10-26","skills":["python"],"team":"MEG","title":"视频创作agent-算法工程师（J106866）"}
 {"closed_at":"2026-11-15","company":"Baidu","first_seen":"2026-11-09","id":"baidu:baidu:9a0a24fd-e2d0-4aae-be6f-7e66ce0a1c16","location":"北京市,上海市,深圳市","posted":"2025-12-24","skills":["c++","python"],"team":"应用模型研发部","title":"数字人&多模态生成算法工程师（J96193）"}
 {"company":"Baidu","first_seen":"2026-11-09","id":"baidu:baidu:9a461c40-949c-4ec2-8295-0865a609886f","location":"北京市","posted":"2026-09-07","team":"MEG","title":"海外达人营销专家（J105615）"}
-{"company":"Baidu","first_seen":"2026-11-25","id":"baidu:baidu:9a47b4a5-6726-464d-b4a8-e42471c8b0e6","location":"北京市","posted":"2026-08-20","team":"MEG","title":"文心助手任务方向实习生（J104741）"}
+{"closed_at":"2026-12-08","company":"Baidu","first_seen":"2026-11-25","id":"baidu:baidu:9a47b4a5-6726-464d-b4a8-e42471c8b0e6","location":"北京市","posted":"2026-08-20","team":"MEG","title":"文心助手任务方向实习生（J104741）"}
 {"closed_at":"2026-11-12","company":"Baidu","first_seen":"2026-11-09","id":"baidu:baidu:9a554876-7b48-4489-91ba-46bfa9cb36bf","location":"北京市","posted":"2026-10-23","team":"人力资源体系","title":"人才发展负责人（J106112）"}
 {"company":"Baidu","first_seen":"2026-11-19","id":"baidu:baidu:9a9c732e-77bc-466e-b8f9-b3c90a00a1c0","location":"北京市,深圳市,广州市,武汉市","posted":"2026-11-18","team":"ACG","title":"汽车行业销售（J107343）"}
 {"company":"Baidu","first_seen":"2026-11-09","id":"baidu:baidu:9ab50d89-0cb6-4539-b79f-7528f1f59181","location":"北京市","posted":"2026-09-15","team":"ACG","title":"战略投资高级经理（J105090）"}
@@ -1571,7 +1571,7 @@
 {"company":"Baidu","first_seen":"2026-11-25","id":"baidu:baidu:9b27d24c-657b-4212-8f57-5a219a8989ec","location":"北京市,上海市","posted":"2026-04-28","skills":["python","java"],"team":"ACG","title":"AI-Infra开发工程师（可观测/运维平台方向）（J99647）"}
 {"company":"Baidu","first_seen":"2026-11-09","id":"baidu:baidu:9b446626-dd7e-4e8d-851b-c1526ac78604","location":"北京市","posted":"2025-04-09","team":"MEG","title":"Java工程师（J84154）"}
 {"company":"Baidu","first_seen":"2026-11-12","id":"baidu:baidu:9b5c38a9-8cc7-4f15-891b-87ee16506048","location":"北京市","posted":"2026-11-12","team":"MEG","title":"策略产品（J107302）"}
-{"company":"Baidu","first_seen":"2026-11-25","id":"baidu:baidu:9b872080-84fe-45d6-8b26-de97397db5a2","location":"北京市","posted":"2024-09-05","team":"IDG","title":"策略产品实习生（J79094）"}
+{"company":"Baidu","first_seen":"2026-11-25","id":"baidu:baidu:9b872080-84fe-45d6-8b26-de97397db5a2","location":"北京市","posted":"2024-09-05","team":"基础技术产品组","title":"策略产品实习生（J79094）"}
 {"company":"Baidu","first_seen":"2026-11-09","id":"baidu:baidu:9bf8a051-f8a2-4448-a6d9-6c62d42f7938","location":"北京市","posted":"2026-10-29","skills":["redis"],"team":"IDG","title":"导航基础架构研发工程师（J106997）"}
 {"company":"Baidu","first_seen":"2026-11-25","id":"baidu:baidu:9c20ea8d-db12-4bea-8c69-292391ba31d4","location":"深圳市","posted":"2026-07-08","skills":["kubernetes","python","c++"],"title":"深圳-AI Infra 强化学习工程师（基座研发方向）(J101230)"}
 {"company":"Baidu","first_seen":"2026-11-25","id":"baidu:baidu:9c4a1f1b-4d02-454e-af7a-afe07ce4165b","location":"北京市","posted":"2026-03-25","skills":["c++","java","linux","python","php","javascript"],"team":"ACG","title":"测试开发工程师（实习生）（J98594）"}
@@ -1585,7 +1585,7 @@
 {"company":"Baidu","first_seen":"2026-11-09","id":"baidu:baidu:9d72d16e-7797-4b18-b2ad-aaea03d91d72","location":"北京市,杭州市","posted":"2025-08-21","team":"MEG","title":"食品行业运营（J92140）"}
 {"company":"Baidu","first_seen":"2026-11-09","id":"baidu:baidu:9d77b8d8-4d83-4d5b-8303-f3b7128deffe","location":"北京市","posted":"2025-05-20","team":"PSIG","title":"多模态大模型算法工程师（J83573）"}
 {"company":"Baidu","first_seen":"2026-11-09","id":"baidu:baidu:9d79a49d-a73a-4128-83b7-cb76740ade76","location":"北京市","posted":"2025-03-18","skills":["javascript","react","vue"],"team":"PSIG","title":"前端高级工程师（J83715）"}
-{"company":"Baidu","first_seen":"2026-11-25","id":"baidu:baidu:9db8335d-95ad-44b7-aaf8-36e3967fade9","location":"北京市","posted":"2026-03-16","skills":["javascript","react","vue","git"],"team":"ACG","title":"前端开发实习（J98493）"}
+{"company":"Baidu","first_seen":"2026-11-25","id":"baidu:baidu:9db8335d-95ad-44b7-aaf8-36e3967fade9","location":"北京市","posted":"2026-03-16","skills":["javascript","react","vue","git"],"team":"计算网络控制面研发组","title":"前端开发实习（J98493）"}
 {"company":"Baidu","first_seen":"2026-11-09","id":"baidu:baidu:9dbef114-d03b-4312-ba7b-16d9de5dd2e3","location":"北京市,上海市","posted":"2025-11-03","team":"昆仑芯-平台软件研发部","title":"AI芯片驱动开发工程师（J95057）"}
 {"company":"Baidu","first_seen":"2026-11-25","id":"baidu:baidu:9df8f118-b580-40ca-b0f2-06ee94167cfe","location":"北京市","posted":"2025-05-28","team":"MEG","title":"AIGC创意短片编剧（J85570）"}
 {"company":"Baidu","first_seen":"2026-11-25","id":"baidu:baidu:9e06256f-ed86-4daf-bfb4-a49f8529f620","location":"北京市","posted":"2026-10-21","skills":["c++"],"team":"MEG","title":"推荐算法实习生（J100373）"}
@@ -1604,7 +1604,7 @@
 {"company":"Baidu","first_seen":"2026-11-09","id":"baidu:baidu:9fa178ae-b42e-4fd4-a1df-b9ee12dbad0c","location":"北京市,上海市,深圳市","posted":"2025-11-05","team":"MEG","title":"海外电商联盟广告商务经理（J95218）"}
 {"company":"Baidu","first_seen":"2026-11-09","id":"baidu:baidu:9faae9a9-ff5e-4bf6-977c-e9771d13b353","location":"北京市","posted":"2025-02-06","team":"MEG","title":"服饰行业营销中台（J82345）"}
 {"closed_at":"2026-12-01","company":"Baidu","first_seen":"2026-11-09","id":"baidu:baidu:9fb10df2-6567-4219-b908-73e4571ec900","location":"北京市","posted":"2026-06-23","team":"MEG","title":"文心助手策略产品经理（J100993）"}
-{"company":"Baidu","first_seen":"2026-11-25","id":"baidu:baidu:9fda9a23-dfce-4230-bbad-6dffe04b4e2e","location":"北京市","posted":"2024-06-21","team":"技术中台群组","title":"数据分析实习生（J73307）"}
+{"closed_at":"2026-12-08","company":"Baidu","first_seen":"2026-11-25","id":"baidu:baidu:9fda9a23-dfce-4230-bbad-6dffe04b4e2e","location":"北京市","posted":"2024-06-21","team":"技术中台群组","title":"数据分析实习生（J73307）"}
 {"company":"Baidu","first_seen":"2026-11-25","id":"baidu:baidu:9fe0f63e-ab6d-41b5-8a74-8de2c9bea609","location":"北京市,上海市,深圳市,杭州市","posted":"2026-08-06","team":"ACG","title":"AI Native 商业工程师（实习生）（J104233）"}
 {"company":"Baidu","first_seen":"2026-11-25","id":"baidu:baidu:9ffd90f5-87ed-48c7-907d-2bb87e234f71","location":"北京市","posted":"2025-11-10","team":"MEG","title":"达人运营实习生（J95359）"}
 {"company":"Baidu","first_seen":"2026-11-09","id":"baidu:baidu:a0116f5a-bd7a-42c8-a43e-83c96fd7c334","location":"北京市,上海市","posted":"2026-03-03","team":"MEG","title":"搜索产品经理（J97654）"}
@@ -1618,11 +1618,11 @@
 {"company":"Baidu","first_seen":"2026-11-09","id":"baidu:baidu:a1767eea-df1a-4442-869c-80b0daf2fa33","location":"新加坡共和国","posted":"2025-09-22","skills":["ml","python"],"team":"MEG","title":"Ad Strategy Algorithm Engineer（J93906）"}
 {"company":"Baidu","first_seen":"2026-11-09","id":"baidu:baidu:a20c009e-7e87-4e38-98b0-7fab767752f5","location":"北京市,上海市,深圳市","posted":"2026-02-05","team":"ACG","title":"AI算力与大模型产品解决方案（J97266）"}
 {"company":"Baidu","first_seen":"2026-11-25","id":"baidu:baidu:a21243d4-3cfb-4160-ba2c-9988c39fb89c","location":"深圳市","posted":"2024-11-26","team":"MEG","title":"日语商业化运营实习生（J81353）"}
-{"company":"Baidu","first_seen":"2026-11-25","id":"baidu:baidu:a2148822-c416-4f60-b2ca-3904e70ee844","location":"北京市","posted":"2024-09-03","skills":["c++"],"team":"MEG","title":"机器学习/自然语言处理/多模态算法工程师（J79175）"}
+{"company":"Baidu","first_seen":"2026-11-25","id":"baidu:baidu:a2148822-c416-4f60-b2ca-3904e70ee844","location":"北京市","posted":"2024-09-03","skills":["c++"],"team":"商业风控策略组","title":"机器学习/自然语言处理/多模态算法工程师（J79175）"}
 {"company":"Baidu","first_seen":"2026-11-09","id":"baidu:baidu:a22c94a9-6863-42c4-a5b9-521909c6dae9","location":"北京市,上海市","posted":"2026-03-02","team":"IDG","title":"决策规划算法工程师（J93883）"}
 {"company":"Baidu","first_seen":"2026-11-09","id":"baidu:baidu:a2406389-7a16-4c2a-9c5b-58d596dee820","location":"北京市","posted":"2025-03-27","skills":["java","python"],"team":"ACG","title":"容器服务研发工程师（J83980）"}
 {"company":"Baidu","first_seen":"2026-11-09","id":"baidu:baidu:a2613b31-bf76-4d60-b942-fa073bd37560","location":"北京市,上海市","posted":"2026-05-06","team":"MEG","title":"国际化新业务用户增长策略产品（J99783）"}
-{"company":"Baidu","first_seen":"2026-11-25","id":"baidu:baidu:a27906fb-924d-44e2-bc87-98127d9dd86c","location":"北京市","posted":"2024-09-24","team":"ACG","title":"产品经理（J79748）"}
+{"company":"Baidu","first_seen":"2026-11-25","id":"baidu:baidu:a27906fb-924d-44e2-bc87-98127d9dd86c","location":"北京市","posted":"2024-09-24","team":"汽车产品组","title":"产品经理（J79748）"}
 {"company":"Baidu","first_seen":"2026-11-25","id":"baidu:baidu:a29561e1-1109-4b85-924d-b33cd2435ec7","location":"北京市","posted":"2026-11-25","skills":["seo"],"team":"IDG","title":"国际市场营销经理（J105800）"}
 {"company":"Baidu","first_seen":"2026-11-09","id":"baidu:baidu:a2994715-1c46-4e58-bc12-ea557fa20be3","location":"北京市","posted":"2024-03-19","team":"IDG","title":"服务端工程师（J71423）"}
 {"company":"Baidu","first_seen":"2026-11-25","id":"baidu:baidu:a2bb2e1c-f25d-4605-b271-cfa2f37dfa7a","location":"北京市","posted":"2026-11-09","team":"MEG","title":"Agent策略工程师（J107063）"}
@@ -1636,7 +1636,7 @@
 {"company":"Baidu","first_seen":"2026-11-09","id":"baidu:baidu:a3365fbd-7903-4e3f-af5e-9eeab289b224","location":"深圳市,广州市","posted":"2026-07-09","team":"ACG","title":"渠道经理（J102257）"}
 {"closed_at":"2026-11-26","company":"Baidu","first_seen":"2026-11-25","id":"baidu:baidu:a3431f5a-582d-4829-899b-a70a2882604a","location":"北京市","posted":"2026-09-24","skills":["java","spring-boot"],"team":"ACG","title":"Java工程师实习生（J106251）"}
 {"company":"Baidu","first_seen":"2026-11-09","id":"baidu:baidu:a3496738-4765-45a1-9b8f-11180f75b7ae","location":"北京市","posted":"2026-10-14","team":"MEG","title":"AIGC策略产品经理（J106581）"}
-{"company":"Baidu","first_seen":"2026-11-25","id":"baidu:baidu:a361b79c-86e5-4295-8bdd-a1f9c9988a5d","location":"北京市","posted":"2026-03-12","team":"MEG","title":"数据分析实习生（J98221）"}
+{"company":"Baidu","first_seen":"2026-11-25","id":"baidu:baidu:a361b79c-86e5-4295-8bdd-a1f9c9988a5d","location":"北京市","posted":"2026-03-12","team":"数据分析组","title":"数据分析实习生（J98221）"}
 {"company":"Baidu","first_seen":"2026-11-25","id":"baidu:baidu:a3ae93a6-014d-4049-9a23-50297499d5d9","location":"北京市","posted":"2026-07-24","skills":["python","sql"],"title":"北京-AI审计专家(J103164)"}
 {"company":"Baidu","first_seen":"2026-11-09","id":"baidu:baidu:a3b8af55-1cc7-4636-bcb3-dae45364880e","location":"北京市","posted":"2025-04-09","team":"MEG","title":"Java工程师（J84154）"}
 {"closed_at":"2026-11-12","company":"Baidu","first_seen":"2026-11-09","id":"baidu:baidu:a3cc9e9f-6cea-453d-8c44-e7790cdc9b83","location":"北京市","posted":"2026-08-05","skills":["python","mysql","redis","kafka"],"team":"ACG","title":"DuMate后端研发工程师（生态机制 / 增长运营方向）（J104121）"}
@@ -1733,14 +1733,14 @@
 {"company":"Baidu","first_seen":"2026-11-09","id":"baidu:baidu:ac4293e5-0c77-4b7f-a449-2e6ca0af21cc","location":"上海市","posted":"2025-05-14","team":"MEG","title":"资深算法工程师（J85105）"}
 {"company":"Baidu","first_seen":"2026-11-25","id":"baidu:baidu:ac539eb3-99f6-4b5d-88cc-23fecd9fca92","location":"北京市","posted":"2026-11-11","team":"MEG","title":"品牌内容运营实习生（J107223）"}
 {"company":"Baidu","first_seen":"2026-11-09","id":"baidu:baidu:ac550937-b56f-4345-8759-63be1e02300d","location":"北京市,上海市,深圳市","posted":"2025-10-23","team":"ACG","title":"大模型研发工程师（J94734）"}
-{"company":"Baidu","first_seen":"2026-11-09","id":"baidu:baidu:ac779e53-b33d-4627-a6d5-6d46611956a4","location":"北京市","posted":"2025-12-19","skills":["sql","python"],"team":"MEG","title":"高级商业分析师（J96060）"}
+{"closed_at":"2026-12-08","company":"Baidu","first_seen":"2026-11-09","id":"baidu:baidu:ac779e53-b33d-4627-a6d5-6d46611956a4","location":"北京市","posted":"2025-12-19","skills":["sql","python"],"team":"MEG","title":"高级商业分析师（J96060）"}
 {"company":"Baidu","first_seen":"2026-11-09","id":"baidu:baidu:ac981cb0-a3bf-4154-825b-dc4a9da7b29b","location":"北京市","posted":"2024-11-15","team":"MEG","title":"直播商业化产品经理（J80948）"}
 {"closed_at":"2026-12-01","company":"Baidu","first_seen":"2026-11-09","id":"baidu:baidu:ac9ef733-b95f-4f47-a68c-e754e61934c0","location":"北京市","posted":"2026-10-15","team":"MEG","title":"AI Agent产品经理（J106491）"}
 {"company":"Baidu","first_seen":"2026-11-25","id":"baidu:baidu:acaf1d25-70d5-48d0-86d5-c6d5f323cb72","location":"北京市","posted":"2026-07-06","team":"ACG","title":"COE实习生（OD、TD）（J101423）"}
 {"company":"Baidu","first_seen":"2026-11-25","id":"baidu:baidu:ad023edd-8729-488d-b899-cabd96796916","location":"北京市","posted":"2026-07-08","skills":["c++","linux"],"title":"北京-底层软硬件研发工程师(J100720)"}
 {"company":"Baidu","first_seen":"2026-11-09","id":"baidu:baidu:ad19a872-3581-47ca-a321-610fb9556a94","location":"北京市","posted":"2025-08-22","team":"MEG","title":"AIGC产品运营专家（J92347）"}
 {"company":"Baidu","first_seen":"2026-11-09","id":"baidu:baidu:ad1e8006-2e10-457a-8c6c-71eb423ed5fc","location":"深圳市,新加坡共和国","posted":"2025-09-22","skills":["java","kotlin"],"team":"MEG","title":"Android Software Engineer（J93907）","years":2}
-{"company":"Baidu","first_seen":"2026-11-25","id":"baidu:baidu:ad636793-c017-4188-89bf-16f897208880","location":"北京市","posted":"2026-04-14","team":"ACG","title":"CDN产品解决方案实习生（J99326）"}
+{"company":"Baidu","first_seen":"2026-11-25","id":"baidu:baidu:ad636793-c017-4188-89bf-16f897208880","location":"北京市","posted":"2026-04-14","team":"泛CDN组","title":"CDN产品解决方案实习生（J99326）"}
 {"company":"Baidu","first_seen":"2026-11-25","id":"baidu:baidu:adbd918c-f990-4d58-9e87-dc0e3bdb2e01","location":"北京市","posted":"2026-07-08","title":"北京-内容生态运营(J101050)"}
 {"company":"Baidu","first_seen":"2026-11-09","id":"baidu:baidu:adc1c97b-c5dd-4a06-b70b-a5d62d7fe24b","location":"北京市","posted":"2026-01-15","skills":["linux","redis"],"team":"PSIG","title":"服务端GO/PHP研发工程师（J96720）"}
 {"company":"Baidu","first_seen":"2026-11-09","id":"baidu:baidu:addb8f05-9812-4891-90d2-3d755db7239e","location":"上海市","posted":"2026-11-09","team":"ACG","title":"华东售前架构师（J107177）"}
@@ -1753,7 +1753,7 @@
 {"company":"Baidu","first_seen":"2026-11-09","id":"baidu:baidu:aee701f7-ac3c-4536-ad27-7eacb08f6ec2","location":"上海市","posted":"2025-07-03","team":"MEG","title":"高级社区产品经理（J85415）"}
 {"company":"Baidu","first_seen":"2026-11-09","id":"baidu:baidu:aefc087b-c713-4bb5-8c11-305859e22ede","location":"北京市","posted":"2025-10-20","team":"MEG","title":"百家号内容引入运营（J94091）"}
 {"company":"Baidu","first_seen":"2026-11-25","id":"baidu:baidu:af16d3b6-1432-41a1-8cf9-5dda7e2fa22b","location":"北京市","posted":"2026-07-08","title":"北京-运营设计师(J100801)"}
-{"company":"Baidu","first_seen":"2026-11-09","id":"baidu:baidu:af26efc0-9d38-4635-a00e-bbff8b358dfe","location":"北京市","posted":"2026-06-02","team":"MEG","title":"产品运营（J100377）"}
+{"closed_at":"2026-12-08","company":"Baidu","first_seen":"2026-11-09","id":"baidu:baidu:af26efc0-9d38-4635-a00e-bbff8b358dfe","location":"北京市","posted":"2026-06-02","team":"MEG","title":"产品运营（J100377）"}
 {"company":"Baidu","first_seen":"2026-11-09","id":"baidu:baidu:af2bb37b-4133-4bd1-83e5-dc38f5f7c28e","location":"北京市","posted":"2026-07-30","team":"PSIG","title":"服务端研发工程师（J100240）"}
 {"company":"Baidu","first_seen":"2026-11-09","id":"baidu:baidu:af643a89-3d7c-4152-8b94-16f8734e75db","location":"北京市","posted":"2026-01-26","team":"PSIG","title":"百度网盘APP-用户产品经理（IM及智能化方向）（J96912）"}
 {"company":"Baidu","first_seen":"2026-11-09","id":"baidu:baidu:afb5267a-1ac1-4210-8f9d-926db62335de","location":"北京市,上海市,深圳市,广州市,杭州市","posted":"2026-11-03","team":"ACG","title":"区域二部 算力&Token高级销售经理（J107086）"}
@@ -1784,7 +1784,7 @@
 {"closed_at":"2026-11-19","company":"Baidu","first_seen":"2026-11-09","id":"baidu:baidu:b2fdb37e-bdac-4e38-9c5f-3c3d52aabd0e","location":"北京市","posted":"2025-06-16","team":"MEG","title":"商业风控策略运营（大模型应用落地）（J86358）"}
 {"company":"Baidu","first_seen":"2026-11-09","id":"baidu:baidu:b30d5170-3d0e-4ed3-9939-db4d68c219b2","location":"北京市,上海市","posted":"2026-04-03","skills":["c++","linux"],"team":"ACG","title":"向量数据库研发工程师（J99080）"}
 {"closed_at":"2026-12-03","company":"Baidu","first_seen":"2026-11-25","id":"baidu:baidu:b30ff730-909f-4fba-b2c2-a21008a4be4b","location":"北京市","posted":"2026-10-30","skills":["pmp"],"team":"ACG","title":"助理项目经理（J107014）"}
-{"company":"Baidu","first_seen":"2026-11-25","id":"baidu:baidu:b318baa4-1b01-4a02-9fe3-74848913a73e","location":"北京市","posted":"2026-03-11","skills":["sql","python","tableau"],"team":"IDG","title":"萝卜快跑供给效率数据分析实习（J98298）"}
+{"company":"Baidu","first_seen":"2026-11-25","id":"baidu:baidu:b318baa4-1b01-4a02-9fe3-74848913a73e","location":"北京市","posted":"2026-03-11","skills":["sql","python","tableau"],"team":"运营效率研发组","title":"萝卜快跑供给效率数据分析实习（J98298）"}
 {"company":"Baidu","first_seen":"2026-11-09","id":"baidu:baidu:b3b81bbc-09b9-47f1-9ea3-03cf3c50f324","location":"北京市","posted":"2026-10-14","team":"MEG","title":"商业分析师（J106536）"}
 {"company":"Baidu","first_seen":"2026-11-09","id":"baidu:baidu:b3effe37-d95f-4b28-94ad-612f21a4e775","location":"北京市","posted":"2026-11-05","skills":["kubernetes","docker","linux"],"team":"IDG","title":"高级云平台工程师（自动驾驶仿真 / GPU 调度方向）（J107143）"}
 {"company":"Baidu","first_seen":"2026-11-09","id":"baidu:baidu:b3f76e14-a223-44ff-96ae-b3c8abe49c2d","location":"新加坡共和国","posted":"2026-03-13","skills":["ml","python"],"team":"MEG","title":"Ad Strategy Algorithm Engineer（J93906）"}
@@ -1801,7 +1801,7 @@
 {"company":"Baidu","first_seen":"2026-11-09","id":"baidu:baidu:b56025fb-12f6-4063-9fef-991b61cb68e7","location":"北京市","posted":"2026-11-09","team":"MEG","title":"AI产品经理（短剧/漫剧方向）（J107207）"}
 {"company":"Baidu","first_seen":"2026-11-09","id":"baidu:baidu:b58046b8-9086-433c-a93e-6ecb6facc4ff","location":"北京市","posted":"2025-07-18","skills":["kubernetes"],"team":"ACG","title":"云交付研发工程师（J90647）"}
 {"company":"Baidu","first_seen":"2026-11-09","id":"baidu:baidu:b5a3c140-e1fd-4f75-bd0d-e08938ae15ee","location":"北京市","posted":"2025-10-22","team":"MEG","title":"分布式计算研发工程师（J92917）"}
-{"company":"Baidu","first_seen":"2026-11-09","id":"baidu:baidu:b5bbc38c-19d0-42c3-af52-8fd806468272","location":"北京市","posted":"2026-10-09","team":"ACG","title":"供应链交付管理工程师（J106119）"}
+{"closed_at":"2026-12-08","company":"Baidu","first_seen":"2026-11-09","id":"baidu:baidu:b5bbc38c-19d0-42c3-af52-8fd806468272","location":"北京市","posted":"2026-10-09","team":"ACG","title":"供应链交付管理工程师（J106119）"}
 {"company":"Baidu","first_seen":"2026-11-25","id":"baidu:baidu:b5c2196d-4c5e-4f28-8716-879242ff5ba1","location":"北京市","posted":"2025-12-09","team":"MEG","title":"服务商运营实习生（J95843）"}
 {"company":"Baidu","first_seen":"2026-12-07","id":"baidu:baidu:b5ca7e59-a853-41fe-96fa-70ea2ded30cc","location":"北京市","posted":"2026-12-07","team":"MEG","title":"数据分析实习生（J107838）"}
 {"company":"Baidu","first_seen":"2026-11-09","id":"baidu:baidu:b6123638-043e-4084-8a0a-c63e923db207","location":"北京市","posted":"2025-07-14","skills":["kubernetes"],"team":"基础模型研发部","title":"Golang后端研发工程师（J89683）"}
@@ -1852,7 +1852,7 @@
 {"company":"Baidu","first_seen":"2026-11-09","id":"baidu:baidu:bab13ddf-1f9e-4ea6-a8b8-b8f232311d2f","location":"北京市","posted":"2026-02-24","team":"PSIG","title":"音视频编辑-渲染研发工程师（J97484）"}
 {"company":"Baidu","first_seen":"2026-11-09","id":"baidu:baidu:bac8b0ef-ca7e-46c9-a15f-2a81c776140f","location":"北京市","posted":"2026-10-12","skills":["erp","java","docker","kubernetes"],"team":"ACG","title":"FDE工程师（前沿部署工程师）（J106469）"}
 {"company":"Baidu","first_seen":"2026-11-09","id":"baidu:baidu:bad64741-a367-4ce2-9880-f315365aca3b","location":"北京市","posted":"2025-10-24","team":"MEG","title":"经营发展团队负责人（J94708）"}
-{"company":"Baidu","first_seen":"2026-11-25","id":"baidu:baidu:bae3eab6-a5af-4da9-95e7-316b8a042da8","location":"北京市","posted":"2024-03-14","skills":["c++","python","linux"],"team":"IDG","title":"实习路测工程师（J71352）"}
+{"company":"Baidu","first_seen":"2026-11-25","id":"baidu:baidu:bae3eab6-a5af-4da9-95e7-316b8a042da8","location":"北京市","posted":"2024-03-14","skills":["c++","python","linux"],"team":"智驾质量组","title":"实习路测工程师（J71352）"}
 {"company":"Baidu","first_seen":"2026-11-25","id":"baidu:baidu:bb0bc7f4-866e-44cf-8473-53e372eb95a2","location":"杭州市","posted":"2026-07-08","title":"杭州-云和大模型大客户销售(J100773)"}
 {"company":"Baidu","first_seen":"2026-11-09","id":"baidu:baidu:bb6ed95c-be74-4c79-b8ef-16f9e1a4abfa","location":"深圳市","posted":"2026-07-21","team":"ACG","title":"金融行业解决方案架构师（J100402）"}
 {"company":"Baidu","first_seen":"2026-11-25","id":"baidu:baidu:bbb82502-9ecc-4252-8cb2-eee4932db4fe","location":"深圳市","posted":"2026-10-27","team":"MEG","title":"海外AI产品增长实习生（J106930）"}
@@ -1926,11 +1926,11 @@
 {"company":"Baidu","first_seen":"2026-11-09","id":"baidu:baidu:c3377b69-9524-4a77-9ec2-cd27c527929f","location":"北京市","posted":"2025-05-06","team":"MEG","title":"摄影师创作者运营（J84893）"}
 {"company":"Baidu","first_seen":"2026-11-09","id":"baidu:baidu:c33989f7-2235-4b02-b63a-449d1b7ea8a6","location":"北京市","posted":"2022-10-12","team":"小度科技","title":"小度云平台部_战略分析师(J17908)"}
 {"company":"Baidu","first_seen":"2026-11-25","id":"baidu:baidu:c33d1ab9-f40b-4e8e-abba-037660adb4cf","location":"北京市","posted":"2026-07-08","skills":["llm"],"title":"北京-百度智能云项目经理(J100680)"}
-{"company":"Baidu","first_seen":"2026-11-25","id":"baidu:baidu:c351df3e-6f13-49d5-9252-8adaeff4a7be","location":"北京市","posted":"2024-04-28","team":"MEG","title":"运营实习生（J72203）"}
+{"company":"Baidu","first_seen":"2026-11-25","id":"baidu:baidu:c351df3e-6f13-49d5-9252-8adaeff4a7be","location":"北京市","posted":"2024-04-28","team":"信息流组","title":"运营实习生（J72203）"}
 {"company":"Baidu","first_seen":"2026-11-09","id":"baidu:baidu:c36b3e8c-3a87-4e41-aa06-880006a5f736","location":"北京市","posted":"2026-02-26","team":"安全与企业效率平台","title":"合规产品架构师（J97325）"}
 {"company":"Baidu","first_seen":"2026-11-09","id":"baidu:baidu:c38bf06a-d895-41cd-b0bb-e1cb7f1c73b5","location":"北京市","posted":"2026-10-16","skills":["sql"],"team":"MEG","title":"商业分析师（J106646）"}
 {"company":"Baidu","first_seen":"2026-11-25","id":"baidu:baidu:c3a69286-92d5-4abb-b861-1058ed1f2592","location":"深圳市","posted":"2026-07-08","title":"深圳-语音算法工程师(J101113)"}
-{"company":"Baidu","first_seen":"2026-11-09","id":"baidu:baidu:c3ba62f4-7642-46a8-93b5-2a2337b7a247","location":"北京市,成都市","posted":"2026-09-18","skills":["redis"],"team":"ACG","title":"Java开发工程师(售后工具平台)（J105738）"}
+{"closed_at":"2026-12-08","company":"Baidu","first_seen":"2026-11-09","id":"baidu:baidu:c3ba62f4-7642-46a8-93b5-2a2337b7a247","location":"北京市,成都市","posted":"2026-09-18","skills":["redis"],"team":"ACG","title":"Java开发工程师(售后工具平台)（J105738）"}
 {"company":"Baidu","first_seen":"2026-11-09","id":"baidu:baidu:c3e1f5d9-7ae6-4868-ae2d-acb94780bea8","location":"北京市","posted":"2025-09-23","skills":["scala","python","sql"],"team":"MEG","title":"大数据研发工程师（J92270）"}
 {"company":"Baidu","first_seen":"2026-11-09","id":"baidu:baidu:c44731e0-63fc-4339-adcb-f814764a378f","location":"北京市","posted":"2026-06-11","skills":["typescript","c++","rust","c#","llm"],"team":"ACG","title":"DuMate-Windows端沙箱开发工程师（J100634）"}
 {"company":"Baidu","first_seen":"2026-11-09","id":"baidu:baidu:c4498440-d91d-402a-9727-e88973e6ab71","location":"深圳市,广州市","posted":"2026-05-28","team":"ACG","title":"广东政企销售（J100306）"}
@@ -1948,6 +1948,7 @@
 {"company":"Baidu","first_seen":"2026-11-25","id":"baidu:baidu:c5caa9ac-86ed-43d9-a4b9-4119573943fc","location":"北京市","posted":"2024-03-14","team":"小度科技","title":"小度云平台部_大模型算法实习生(J38341)"}
 {"company":"Baidu","first_seen":"2026-11-09","id":"baidu:baidu:c5cc268a-112d-4ae2-b609-acad26ffb4be","location":"北京市,上海市","posted":"2026-07-29","skills":["spark"],"team":"ACG","title":"具身智能数据平台产品经理（J103895）"}
 {"company":"Baidu","first_seen":"2026-11-09","id":"baidu:baidu:c5d32c8f-841e-43e0-a8a7-150246eed239","location":"北京市,上海市","posted":"2026-09-08","skills":["python","c++","kubernetes","docker","pytorch"],"team":"ACG","title":"具身智能仿真评测研发工程师（J105511）"}
+{"company":"Baidu","first_seen":"2026-12-08","id":"baidu:baidu:c609c587-a4cd-453d-9768-f5a1f60852d0","location":"北京市","posted":"2026-12-07","skills":["python","llm"],"team":"ACG","title":"Agent算法实习生（J107845）"}
 {"closed_at":"2026-11-15","company":"Baidu","first_seen":"2026-11-09","id":"baidu:baidu:c634781c-f4bb-45d0-a08c-a8234455de1a","location":"北京市","posted":"2025-12-24","skills":["python","c++","pytorch"],"team":"应用模型研发部","title":"大模型算法工程师（J96030）"}
 {"company":"Baidu","first_seen":"2026-11-09","id":"baidu:baidu:c66a54be-afc3-4d17-9c04-9405ff25e8f2","location":"北京市","posted":"2026-01-07","team":"IDG","title":"交易中台产品经理（J96325）"}
 {"company":"Baidu","first_seen":"2026-11-09","id":"baidu:baidu:c6730a86-e173-47ff-b8ca-5e2410f15a2f","location":"北京市,上海市","posted":"2025-07-07","team":"昆仑芯-平台软件研发部","title":"芯片软件产品经理（J83963）"}
@@ -1967,13 +1968,13 @@
 {"company":"Baidu","first_seen":"2026-11-09","id":"baidu:baidu:c8821b51-c061-4652-8fad-61d8a49b9f52","location":"北京市","posted":"2026-04-03","skills":["llm"],"team":"PSIG","title":"AI Agent 算法工程师（J99071）"}
 {"company":"Baidu","first_seen":"2026-11-25","id":"baidu:baidu:c883333a-0667-4b81-a6ab-9f893218c6f8","location":"北京市","posted":"2026-11-17","team":"ACG","title":"R&D Pioneer 计划科研实习生（J107367）"}
 {"company":"Baidu","first_seen":"2026-11-09","id":"baidu:baidu:c8c36af5-a3b0-40b3-ba79-67673384e820","location":"北京市","posted":"2026-08-10","team":"ACG","title":"DuMate产品经理（J104048）"}
-{"company":"Baidu","first_seen":"2026-11-25","id":"baidu:baidu:c907055c-1311-494e-9d21-db58d14992ef","location":"北京市","posted":"2024-03-14","skills":["c++","php"],"team":"安全与企业效率平台","title":"C++/PHP/GO研发工程师-实习（J71212）"}
+{"company":"Baidu","first_seen":"2026-11-25","id":"baidu:baidu:c907055c-1311-494e-9d21-db58d14992ef","location":"北京市","posted":"2024-03-14","skills":["c++","php"],"team":"客户端组","title":"C++/PHP/GO研发工程师-实习（J71212）"}
 {"company":"Baidu","first_seen":"2026-11-09","id":"baidu:baidu:c90996fe-bcc8-4253-916b-94191bdf8146","location":"北京市","posted":"2026-01-26","team":"PSIG","title":"golang开发工程师（J97011）"}
 {"company":"Baidu","first_seen":"2026-11-09","id":"baidu:baidu:c91219a6-e665-45ab-97ac-1875e5b8cc2f","location":"北京市","posted":"2026-11-09","skills":["llm","python","c++","pytorch","tensorflow"],"team":"MEG","title":"AIAPI搜索策略（J107215）"}
 {"company":"Baidu","first_seen":"2026-11-09","id":"baidu:baidu:c930faf2-24d5-42e7-8ead-1b46161c4f0e","location":"北京市","posted":"2026-06-10","skills":["llm"],"team":"PSIG","title":"AI 产品经理（C 端影像 / 图像智能方向）（J100547）"}
 {"company":"Baidu","first_seen":"2026-11-09","id":"baidu:baidu:c9739a53-69b0-493e-8be0-1dc2f5a4f0c9","location":"北京市","posted":"2026-03-24","team":"MEG","title":"电商交易产品（J98785）"}
 {"company":"Baidu","first_seen":"2026-11-09","id":"baidu:baidu:c9838144-de68-45be-be5a-0a4b5516bfa9","location":"深圳市","posted":"2026-08-11","team":"MEG","title":"数据策略分析师（程序化广告方向）（J104398）"}
-{"company":"Baidu","first_seen":"2026-11-25","id":"baidu:baidu:c9a68717-0f82-4aed-ad51-611120e0272f","location":"北京市","posted":"2026-03-09","skills":["figma"],"team":"MEG","title":"搜索产品实习生（活动方向）（J98187）"}
+{"company":"Baidu","first_seen":"2026-11-25","id":"baidu:baidu:c9a68717-0f82-4aed-ad51-611120e0272f","location":"北京市","posted":"2026-03-09","skills":["figma"],"team":"教育C端业务组","title":"搜索产品实习生（活动方向）（J98187）"}
 {"company":"Baidu","first_seen":"2026-11-09","id":"baidu:baidu:c9bb90bd-df09-4534-b88c-c44f00530e27","location":"北京市","posted":"2025-02-14","team":"技术中台群组","title":"大模型评估产品经理（J82456）"}
 {"company":"Baidu","first_seen":"2026-11-09","id":"baidu:baidu:c9bc287d-829f-4f0e-968e-2ca82041ed3e","location":"北京市","posted":"2024-03-21","skills":["php","c++","mysql"],"team":"MEG","title":"测试开发工程师（J71477）"}
 {"company":"Baidu","first_seen":"2026-11-09","id":"baidu:baidu:c9c4ac78-24d9-468e-bbd2-d1a3fcd20e3a","location":"北京市","posted":"2026-01-09","team":"PSIG","title":"客户端开发工程师（J96495）"}
@@ -1990,7 +1991,7 @@
 {"company":"Baidu","first_seen":"2026-11-25","id":"baidu:baidu:cadd3159-4c7b-4d27-af33-6cd73d916954","location":"北京市,上海市","posted":"2026-11-06","skills":["pytorch"],"team":"ACG","title":"百度公有云大模型训练加速实习生（J107176）"}
 {"company":"Baidu","first_seen":"2026-12-03","id":"baidu:baidu:cb0aed4b-456b-4005-b939-5702ed7ea046","location":"北京市","posted":"2026-12-02","team":"MEG","title":"运营实习生（J107706）"}
 {"closed_at":"2026-11-12","company":"Baidu","first_seen":"2026-11-09","id":"baidu:baidu:cb3a8aef-0b37-4bfb-b818-ac1396422f69","location":"北京市","posted":"2026-09-04","team":"财务与投资体系","title":"市场服务-采购经理（J105339）"}
-{"company":"Baidu","first_seen":"2026-11-25","id":"baidu:baidu:cb4a32d5-0490-4a1e-9081-d7e435d0e0c3","location":"北京市","posted":"2024-07-23","team":"MEG","title":"策略产品实习生（J77587）"}
+{"company":"Baidu","first_seen":"2026-11-25","id":"baidu:baidu:cb4a32d5-0490-4a1e-9081-d7e435d0e0c3","location":"北京市","posted":"2024-07-23","team":"极速版产品组","title":"策略产品实习生（J77587）"}
 {"company":"Baidu","first_seen":"2026-11-25","id":"baidu:baidu:cb5f32fb-d509-4832-b3ff-1d15a18f6e77","location":"北京市","posted":"2026-10-19","skills":["llm"],"team":"ACG","title":"大模型评估PM实习生（J106665）"}
 {"company":"Baidu","first_seen":"2026-11-09","id":"baidu:baidu:cb740936-7299-45f0-a4a1-76d00ef049b9","location":"北京市","posted":"2025-04-10","team":"IDG","title":"策略产品经理（J84330）"}
 {"company":"Baidu","first_seen":"2026-11-09","id":"baidu:baidu:cb813c3a-f041-4bbe-b06f-8dc2c62e6aaf","location":"北京市","posted":"2026-03-11","team":"MEG","title":"AI产品经理（J98328）"}
@@ -2014,12 +2015,12 @@
 {"company":"Baidu","first_seen":"2026-11-25","id":"baidu:baidu:cd1d46ab-4ac8-46a2-93d0-9d63f861e2a6","location":"北京市","posted":"2025-03-12","team":"技术中台群组","title":"后端研发实习生（GO方向）（J82980）"}
 {"company":"Baidu","first_seen":"2026-11-09","id":"baidu:baidu:cd247ef2-eb4a-41be-8cb6-9ea9166ba1f4","location":"北京市","posted":"2025-05-09","team":"技术中台群组","title":"生态合作方案专家（J85042）"}
 {"company":"Baidu","first_seen":"2026-11-09","id":"baidu:baidu:cd2e9804-6efb-4a08-becb-c605dc90ffda","location":"北京市","posted":"2026-10-22","team":"ACG","title":"解决方案售前工程师-物理AI数据服务方向（J106810）"}
-{"company":"Baidu","first_seen":"2026-11-25","id":"baidu:baidu:cd423c1c-7a35-4672-b0a7-2857308efe43","location":"北京市","posted":"2026-02-25","skills":["llm"],"team":"ACG","title":"Agent算法实习生（J97505）"}
+{"company":"Baidu","first_seen":"2026-11-25","id":"baidu:baidu:cd423c1c-7a35-4672-b0a7-2857308efe43","location":"北京市","posted":"2026-02-25","skills":["llm"],"team":"伐谋产品部","title":"Agent算法实习生（J97505）"}
 {"closed_at":"2026-11-12","company":"Baidu","first_seen":"2026-11-09","id":"baidu:baidu:cd461e75-80c6-4b58-ac1a-01c8f8ef7927","location":"北京市","posted":"2026-09-14","skills":["spark","kafka"],"team":"ACG","title":"Java研发工程师（J105837）"}
 {"company":"Baidu","first_seen":"2026-12-04","id":"baidu:baidu:cd5e3575-ddb8-443c-89ec-2f1c43674021","location":"北京市","posted":"2026-12-03","team":"MEG","title":"用户增长产品实习生（J107699）"}
 {"company":"Baidu","first_seen":"2026-11-25","id":"baidu:baidu:cd7d5159-6779-4298-abe4-1a97ccdcea35","location":"北京市","posted":"2026-05-12","title":"2027AIDU-端到端系统架构师(J99978)"}
 {"company":"Baidu","first_seen":"2026-11-25","id":"baidu:baidu:cd92a87f-0faf-4d91-8fa3-b452ffb71a18","location":"北京市","posted":"2024-06-27","team":"ACG","title":"汽车仿真平台组_仿真算法方向（实习）（J73288）"}
-{"company":"Baidu","first_seen":"2026-11-25","id":"baidu:baidu:cd94ba0c-2419-4cb8-b796-3a07df50595e","location":"北京市","posted":"2026-03-24","skills":["figma"],"team":"MEG","title":"搜索产品实习生（活动方向）（J98187）"}
+{"company":"Baidu","first_seen":"2026-11-25","id":"baidu:baidu:cd94ba0c-2419-4cb8-b796-3a07df50595e","location":"北京市","posted":"2026-03-24","skills":["figma"],"team":"教育C端业务组","title":"搜索产品实习生（活动方向）（J98187）"}
 {"company":"Baidu","first_seen":"2026-11-09","id":"baidu:baidu:cda9bc35-badd-4a93-a65d-1ad1dad95d62","location":"北京市,杭州市","posted":"2025-08-14","team":"MEG","title":"电商行业运营（大服饰方向）（J91571）"}
 {"company":"Baidu","first_seen":"2026-11-09","id":"baidu:baidu:cdb4ac09-6ab8-4045-a71a-275af2900859","location":"北京市","posted":"2025-06-23","team":"MEG","title":"AI搜索产品经理（J86573）"}
 {"company":"Baidu","first_seen":"2026-11-09","id":"baidu:baidu:cdcb79d0-9879-4d08-8506-905b197264fb","location":"深圳市,新加坡共和国","posted":"2025-09-22","skills":["python","redis","kafka","kubernetes","spark"],"team":"MEG","title":"Backend Software Engineer（J93905）"}
@@ -2057,7 +2058,7 @@
 {"closed_at":"2026-11-12","company":"Baidu","first_seen":"2026-11-09","id":"baidu:baidu:d1267d6c-8748-44d6-a40f-84a51ba59b06","location":"北京市","posted":"2026-08-05","team":"PSIG","title":"海外内容消费产品经理（J103811）"}
 {"company":"Baidu","first_seen":"2026-11-25","id":"baidu:baidu:d14cfcce-7a24-42bd-85f4-3773cf6728f3","location":"北京市","posted":"2026-11-13","title":"北京-人力资源-薪酬方向(J100831)"}
 {"company":"Baidu","first_seen":"2026-11-09","id":"baidu:baidu:d15a7913-31cb-4eb8-a1a3-944b831d34cc","location":"深圳市,新加坡共和国","posted":"2025-09-22","skills":["llm","python"],"team":"MEG","title":"Agent Research and Development Engineer（J93903）"}
-{"company":"Baidu","first_seen":"2026-11-25","id":"baidu:baidu:d15c2fc9-86d8-4d55-a235-0dd17b103c2b","location":"北京市,上海市","posted":"2024-06-14","team":"MEG","title":"推荐策略实习生（J72891）"}
+{"company":"Baidu","first_seen":"2026-11-25","id":"baidu:baidu:d15c2fc9-86d8-4d55-a235-0dd17b103c2b","location":"北京市,上海市","posted":"2024-06-14","team":"视频产品与沉浸态推荐组","title":"推荐策略实习生（J72891）"}
 {"company":"Baidu","first_seen":"2026-11-09","id":"baidu:baidu:d16b195d-394e-44e1-9612-38d351f3ffa2","location":"北京市,上海市,深圳市","posted":"2025-07-15","skills":["c++","pytorch","tensorflow"],"team":"昆仑芯-平台软件研发部","title":"昆仑芯-深度学习高性能计算研发工程师（J90411）"}
 {"company":"Baidu","first_seen":"2026-11-09","id":"baidu:baidu:d16d9b60-63db-43c1-a72c-3c53b678a970","location":"北京市","posted":"2025-09-17","team":"IDG","title":"无人车车身网联域控系统工程师（J91956）"}
 {"company":"Baidu","first_seen":"2026-11-25","id":"baidu:baidu:d180874e-9997-491b-ad07-7ece08663377","location":"北京市","posted":"2025-03-27","skills":["scala"],"team":"MEG","title":"安全策略实习生（J83929）"}
@@ -2146,7 +2147,7 @@
 {"company":"Baidu","first_seen":"2026-11-09","id":"baidu:baidu:db85e2df-a2ce-4b72-a39b-40a130778601","location":"北京市","posted":"2026-06-18","skills":["azure"],"team":"ACG","title":"Iaas计算产品经理（J100956）"}
 {"company":"Baidu","first_seen":"2026-11-10","id":"baidu:baidu:db8a8c63-735d-438f-829a-a6dd4d123266","location":"北京市","posted":"2026-11-10","team":"MEG","title":"百度热点运营-兴趣热点方向（J106837）"}
 {"company":"Baidu","first_seen":"2026-11-09","id":"baidu:baidu:db995724-f0b7-4047-8c76-7cafa386004a","location":"北京市","posted":"2026-04-14","skills":["figma"],"team":"IDG","title":"云驾舱方向产品经理（J99295）"}
-{"company":"Baidu","first_seen":"2026-11-25","id":"baidu:baidu:db9ca469-d086-4a66-b6f1-4c8f2b9b804e","location":"北京市","posted":"2026-10-13","skills":["go","java"],"team":"ACG","title":"Java研发工程师（J105839）"}
+{"closed_at":"2026-12-08","company":"Baidu","first_seen":"2026-11-25","id":"baidu:baidu:db9ca469-d086-4a66-b6f1-4c8f2b9b804e","location":"北京市","posted":"2026-10-13","skills":["go","java"],"team":"ACG","title":"Java研发工程师（J105839）"}
 {"company":"Baidu","first_seen":"2026-11-09","id":"baidu:baidu:dbae3e75-a19a-411c-ab1e-075240b543cd","location":"北京市","posted":"2026-10-23","team":"人力资源体系","title":"外包管理专家（J106153）"}
 {"company":"Baidu","first_seen":"2026-11-09","id":"baidu:baidu:dbb60fbb-d596-4fb1-8880-0ca4176fe473","location":"上海市","posted":"2026-01-23","team":"MEG","title":"闭环电商广告策略产品经理（J96982）"}
 {"company":"Baidu","first_seen":"2026-11-25","id":"baidu:baidu:dbfd86e3-474e-4eb7-a637-2a887421fc6a","location":"北京市","posted":"2025-10-13","skills":["javascript","react"],"team":"基础模型研发部","title":"文心一言前端研发实习生（J93731）"}
@@ -2192,7 +2193,7 @@
 {"company":"Baidu","first_seen":"2026-11-09","id":"baidu:baidu:e0795cc0-e242-4f09-9145-488173e8f21b","location":"横琴粤澳深度合作区","posted":"2025-11-20","team":"MEG","title":"质检（J93011）"}
 {"company":"Baidu","first_seen":"2026-11-09","id":"baidu:baidu:e080adfc-d991-4647-aa44-24c2401eb708","location":"深圳市,北京市,新加坡共和国","posted":"2026-03-12","skills":["negotiation"],"team":"MEG","title":"Client Manager（J98365）","years":2}
 {"company":"Baidu","first_seen":"2026-11-09","id":"baidu:baidu:e0bd40b0-ea57-49dc-ad20-c08d5a33c42e","location":"北京市","posted":"2025-04-28","team":"MEG","title":"电商搜索数据产品经理（J84713）"}
-{"company":"Baidu","first_seen":"2026-11-25","id":"baidu:baidu:e0c5d573-11b1-4ff5-a83e-c1d67776e057","location":"北京市","posted":"2026-03-05","team":"PSIG","title":"商业算法工程师（J92971）"}
+{"company":"Baidu","first_seen":"2026-11-25","id":"baidu:baidu:e0c5d573-11b1-4ff5-a83e-c1d67776e057","location":"北京市","posted":"2026-03-05","team":"国内基础策略组","title":"商业算法工程师（J92971）"}
 {"company":"Baidu","first_seen":"2026-11-09","id":"baidu:baidu:e0dee014-82be-496b-bd57-69d620336b8d","location":"北京市,上海市","posted":"2025-10-24","skills":["c++"],"team":"MEG","title":"商业化测试开发（J94796）"}
 {"company":"Baidu","first_seen":"2026-11-09","id":"baidu:baidu:e1043aff-0a51-42a4-b3dd-79ac8f48582e","location":"北京市","posted":"2026-08-10","skills":["sql","python"],"team":"PSIG","title":"短剧投放优化师负责人（J101446）"}
 {"company":"Baidu","first_seen":"2026-12-04","id":"baidu:baidu:e1621c07-82ff-4160-8813-62d245b1e0f0","location":"北京市","posted":"2026-12-03","team":"MEG","title":"AI搜索产品实习生（J107766）"}
@@ -2233,16 +2234,16 @@
 {"company":"Baidu","first_seen":"2026-11-09","id":"baidu:baidu:e5a3f8ca-3f92-4a1e-9a3a-062725db88a4","location":"北京市","posted":"2026-09-17","skills":["linux"],"team":"IDG","title":"嵌入式软件工程师（J105750）"}
 {"company":"Baidu","first_seen":"2026-11-09","id":"baidu:baidu:e5a42722-62a9-4bf8-ae65-2fafa76e0c38","location":"北京市,上海市,深圳市","posted":"2026-02-12","team":"ACG","title":"大模型训练引擎研发工程师（J97120）"}
 {"closed_at":"2026-12-03","company":"Baidu","first_seen":"2026-11-25","id":"baidu:baidu:e5aee0cc-3619-4a70-be30-722a403445bd","location":"北京市","posted":"2026-11-05","team":"MEG","title":"漫剧制片实习生（J107115）"}
-{"company":"Baidu","first_seen":"2026-12-04","id":"baidu:baidu:e5baf094-16b3-401a-8399-bc1ecf678b78","location":"北京市","posted":"2026-12-03","team":"ACG","title":"合同商务支持（J107738）"}
+{"closed_at":"2026-12-08","company":"Baidu","first_seen":"2026-12-04","id":"baidu:baidu:e5baf094-16b3-401a-8399-bc1ecf678b78","location":"北京市","posted":"2026-12-03","team":"ACG","title":"合同商务支持（J107738）"}
 {"company":"Baidu","first_seen":"2026-11-09","id":"baidu:baidu:e62e3b1c-1821-4e68-955e-4f4a1649b79b","location":"北京市","posted":"2025-05-08","skills":["c++"],"team":"IDG","title":"服务端研发工程师（J84932）"}
 {"company":"Baidu","first_seen":"2026-11-09","id":"baidu:baidu:e6752ecd-e5ee-4a66-bfcb-6f51db4f17e9","location":"北京市","posted":"2026-11-03","team":"IDG","title":"海外自动驾驶产品经理（J106644）"}
 {"company":"Baidu","first_seen":"2026-11-09","id":"baidu:baidu:e68554fa-4871-48c3-9ae2-f7fc4d841841","location":"北京市","posted":"2026-05-07","team":"小度科技","title":"销售管理负责人（J99817）"}
-{"company":"Baidu","first_seen":"2026-11-25","id":"baidu:baidu:e6b24cb5-6d5f-43f7-8ba0-dfbf4ade16ba","location":"深圳市","posted":"2026-10-26","skills":["tensorflow","pytorch","spark"],"team":"MEG","title":"推荐算法工程师（J106848）"}
+{"closed_at":"2026-12-08","company":"Baidu","first_seen":"2026-11-25","id":"baidu:baidu:e6b24cb5-6d5f-43f7-8ba0-dfbf4ade16ba","location":"深圳市","posted":"2026-10-26","skills":["tensorflow","pytorch","spark"],"team":"MEG","title":"推荐算法工程师（J106848）"}
 {"company":"Baidu","first_seen":"2026-11-09","id":"baidu:baidu:e6cbe1d4-db20-47f9-ad9b-ecce2516c5d6","location":"北京市","posted":"2026-05-19","team":"ACG","title":"战略传播市场专家（J100113）"}
 {"company":"Baidu","first_seen":"2026-11-09","id":"baidu:baidu:e6f69cd7-d414-47d6-9a1b-12970193a1eb","location":"北京市","posted":"2026-01-26","team":"PSIG","title":"golang开发工程师（J97011）"}
 {"company":"Baidu","first_seen":"2026-11-09","id":"baidu:baidu:e71890d5-7b13-450c-9a6d-41c3b6842294","location":"北京市","posted":"2026-08-26","team":"ACG","title":"秒哒产品解决方案架构师（J104920）"}
 {"company":"Baidu","first_seen":"2026-11-25","id":"baidu:baidu:e71bed0a-e3d9-4707-927f-0a897e198df3","location":"深圳市","posted":"2025-07-14","team":"MEG","title":"程序化广告AI产品经理实习生（J89490）"}
-{"company":"Baidu","first_seen":"2026-11-25","id":"baidu:baidu:e72a60b3-e380-469c-a2ee-7bf2379d43dc","location":"北京市","posted":"2026-11-09","team":"MEG","title":"AI产品经理实习生（J107144）"}
+{"closed_at":"2026-12-08","company":"Baidu","first_seen":"2026-11-25","id":"baidu:baidu:e72a60b3-e380-469c-a2ee-7bf2379d43dc","location":"北京市","posted":"2026-11-09","team":"MEG","title":"AI产品经理实习生（J107144）"}
 {"company":"Baidu","first_seen":"2026-12-01","id":"baidu:baidu:e7730676-5186-4360-9678-0e9d47d8dc78","location":"北京市","posted":"2026-11-30","team":"MEG","title":"商单交付运营（J107700）"}
 {"company":"Baidu","first_seen":"2026-11-09","id":"baidu:baidu:e777aa25-0add-4719-a20b-209e875f6f3b","location":"北京市","posted":"2026-02-02","team":"MEG","title":"B端医疗AI产品经理（J97199）"}
 {"company":"Baidu","first_seen":"2026-11-09","id":"baidu:baidu:e77b03e2-1a1d-4a39-b211-29ce0be5332b","location":"上海市","posted":"2026-03-04","team":"MEG","title":"闭环电商广告策略产品经理（J96982）"}
@@ -2301,10 +2302,10 @@
 {"company":"Baidu","first_seen":"2026-11-09","id":"baidu:baidu:ed956507-0ab7-4c9d-b321-387722e309a2","location":"北京市","posted":"2025-09-03","team":"技术中台群组","title":"AI开源社区运营专家（J93105）"}
 {"company":"Baidu","first_seen":"2026-11-16","id":"baidu:baidu:edcab5de-074f-4815-81aa-73d8b4fcf41a","location":"北京市","posted":"2026-11-13","skills":["pmp"],"team":"MEG","title":"专项PMO（J107331）"}
 {"company":"Baidu","first_seen":"2026-11-09","id":"baidu:baidu:edde8dd1-48a1-4391-bed4-80e7dd53cddd","location":"上海市","posted":"2026-10-12","team":"ACG","title":"大模型及云计算大客户销售-华东游戏方向（J106161）"}
-{"company":"Baidu","first_seen":"2026-11-25","id":"baidu:baidu:ee085594-48e5-4028-8345-c4033cbe439d","location":"北京市","posted":"2024-07-08","team":"MEG","title":"创作者运营实习生（J75491）"}
+{"company":"Baidu","first_seen":"2026-11-25","id":"baidu:baidu:ee085594-48e5-4028-8345-c4033cbe439d","location":"北京市","posted":"2024-07-08","team":"高商组","title":"创作者运营实习生（J75491）"}
 {"company":"Baidu","first_seen":"2026-11-09","id":"baidu:baidu:ee2eb6d4-8f40-4742-bc1e-f80fea35d3da","location":"北京市","posted":"2025-04-10","skills":["docker","spark","scala","sql","nosql","kafka"],"team":"IDG","title":"自动驾驶AI基础平台-后端工程师（J84318）"}
 {"closed_at":"2026-11-17","company":"Baidu","first_seen":"2026-11-09","id":"baidu:baidu:ee442263-213d-45e5-9654-5e2e5dd058cb","location":"北京市","posted":"2025-09-24","team":"小度科技","title":"智能助手产品经理(内容与 IoT Agent 方向)(J39641)"}
-{"company":"Baidu","first_seen":"2026-11-09","id":"baidu:baidu:ee8972e9-21f3-4b97-aee3-ac87d110d613","location":"北京市","posted":"2026-09-17","team":"MEG","title":"Search API-AI产品经理（J105218）"}
+{"closed_at":"2026-12-08","company":"Baidu","first_seen":"2026-11-09","id":"baidu:baidu:ee8972e9-21f3-4b97-aee3-ac87d110d613","location":"北京市","posted":"2026-09-17","team":"MEG","title":"Search API-AI产品经理（J105218）"}
 {"closed_at":"2026-11-27","company":"Baidu","first_seen":"2026-11-09","id":"baidu:baidu:eea72e06-7173-4e32-98fd-6b9e66e0dd24","location":"北京市","posted":"2026-08-17","team":"游戏业务组","title":"游戏行业解决方案工程师（J104654）"}
 {"company":"Baidu","first_seen":"2026-11-09","id":"baidu:baidu:eef78020-9f4f-413d-8efb-c5ddef4464cd","location":"北京市,上海市","posted":"2025-09-30","skills":["tensorflow","spark"],"team":"MEG","title":"多模态算法工程师（J94257）"}
 {"company":"Baidu","first_seen":"2026-11-09","id":"baidu:baidu:ef4ae748-762b-4fd4-bc0c-66cd4384b1da","location":"四川省,贵州省,云南省","posted":"2022-10-19","team":"小度科技","title":"小度IOT渠道与运营组_全屋智能招商经理(J38806)"}
@@ -2336,12 +2337,12 @@
 {"company":"Baidu","first_seen":"2026-11-09","id":"baidu:baidu:f2310960-ba3d-4930-91c3-aa638a6ce3d7","location":"北京市","posted":"2026-01-12","skills":["typescript","javascript"],"team":"PSIG","title":"在线编辑前端工程师（J96550）"}
 {"company":"Baidu","first_seen":"2026-11-09","id":"baidu:baidu:f261d963-45f3-4f8b-b6eb-c4e5e1d5de55","location":"北京市,上海市","posted":"2026-08-20","skills":["python","java"],"team":"ACG","title":"AI Infra 研发工程师（J104808）"}
 {"company":"Baidu","first_seen":"2026-11-09","id":"baidu:baidu:f267f2d5-24ad-459e-9cb8-204892c5f3e3","location":"北京市","posted":"2026-07-24","team":"PSIG","title":"战略PMO（J103588）"}
-{"company":"Baidu","first_seen":"2026-11-09","id":"baidu:baidu:f27b218e-96c1-42eb-bfb8-b24c66b9d41e","location":"深圳市","posted":"2026-06-15","team":"MEG","title":"商务拓展经理（J100222）"}
+{"closed_at":"2026-12-08","company":"Baidu","first_seen":"2026-11-09","id":"baidu:baidu:f27b218e-96c1-42eb-bfb8-b24c66b9d41e","location":"深圳市","posted":"2026-06-15","team":"MEG","title":"商务拓展经理（J100222）"}
 {"company":"Baidu","first_seen":"2026-11-25","id":"baidu:baidu:f2884dc8-9a0f-48e2-9a71-767850c4ca9a","location":"北京市","posted":"2026-07-08","title":"北京-PI（百度学者）合作专员(J101193)"}
 {"company":"Baidu","first_seen":"2026-11-25","id":"baidu:baidu:f2a5e7e7-c9d2-4fb6-aec0-3ac79bb56582","location":"北京市,上海市","posted":"2026-11-18","team":"MEG","title":"推荐广告算法实习生（J107453）"}
 {"company":"Baidu","first_seen":"2026-11-09","id":"baidu:baidu:f2a9ffcc-8d17-4391-af14-c0765f3f347d","location":"北京市","posted":"2026-03-02","skills":["mysql","redis","python","c++","terraform","docker","kubernetes"],"team":"IDG","title":"平台开发及部署工程师（J88831）"}
 {"company":"Baidu","first_seen":"2026-11-09","id":"baidu:baidu:f2bc6e70-d94d-48d7-b17b-258a77f25505","location":"北京市","posted":"2026-08-14","skills":["python","java"],"team":"ACG","title":"云计算测试开发工程师（J104560）"}
-{"company":"Baidu","first_seen":"2026-11-25","id":"baidu:baidu:f2c18048-1a2b-45f3-b2d8-0e3a4e24f1c6","location":"北京市,上海市","posted":"2026-10-22","skills":["pytorch","tensorflow","kafka"],"team":"MEG","title":"搜广推算法工程师（J106791）"}
+{"closed_at":"2026-12-08","company":"Baidu","first_seen":"2026-11-25","id":"baidu:baidu:f2c18048-1a2b-45f3-b2d8-0e3a4e24f1c6","location":"北京市,上海市","posted":"2026-10-22","skills":["pytorch","tensorflow","kafka"],"team":"MEG","title":"搜广推算法工程师（J106791）"}
 {"closed_at":"2026-11-17","company":"Baidu","first_seen":"2026-11-09","id":"baidu:baidu:f2e1d809-7878-4b5c-aa53-649e07995c01","location":"北京市","posted":"2026-09-09","team":"IDG","title":"智能体研发工程师（J105654）"}
 {"company":"Baidu","first_seen":"2026-11-09","id":"baidu:baidu:f31f0aaf-2524-4440-85d3-444ef1bd6e3f","location":"上海市","posted":"2026-05-20","skills":["bls"],"team":"ACG","title":"Go研发工程师（J100115）"}
 {"company":"Baidu","first_seen":"2026-11-25","id":"baidu:baidu:f3310954-bcb5-40bc-a1e5-83c9cdb8162a","location":"北京市","posted":"2024-03-14","team":"ACG","title":"IAAS产品解决方案实习生（J71350）"}
@@ -2357,7 +2358,7 @@
 {"company":"Baidu","first_seen":"2026-11-17","id":"baidu:baidu:f41b94e3-e20f-4a4e-b4f6-5d54bd20ac51","location":"广州市","posted":"2026-11-16","team":"MEG","title":"客户成功经理-（B 端 / AI 出海方向）（J107376）"}
 {"company":"Baidu","first_seen":"2026-11-25","id":"baidu:baidu:f4467a76-b35e-4ff8-bb4f-dd2c21ee9220","location":"北京市","posted":"2026-09-24","team":"ACG","title":"Agent产品实习生（J105916）"}
 {"company":"Baidu","first_seen":"2026-11-09","id":"baidu:baidu:f44cae54-8a59-42b0-99e1-4a6d73955117","location":"北京市","posted":"2024-10-10","skills":["pytorch"],"team":"ACG","title":"视觉算法工程师（J79954）"}
-{"company":"Baidu","first_seen":"2026-11-25","id":"baidu:baidu:f4aa7aac-3d94-43b6-9762-ced2340391af","location":"北京市","posted":"2024-04-10","team":"MEG","title":"web前端实习生（J70806）"}
+{"company":"Baidu","first_seen":"2026-11-25","id":"baidu:baidu:f4aa7aac-3d94-43b6-9762-ced2340391af","location":"北京市","posted":"2024-04-10","team":"产品研发组","title":"web前端实习生（J70806）"}
 {"company":"Baidu","employment":"internship","first_seen":"2026-11-25","id":"baidu:baidu:f4be53f7-d1e6-49cc-ad8e-ec62ca46e934","location":"香港特别行政区","posted":"2026-10-30","skills":["negotiation","project_management","ms_office","social_media"],"team":"MEG","title":"Marketing Intern（J106987）"}
 {"company":"Baidu","first_seen":"2026-11-25","id":"baidu:baidu:f4f00de1-f5a6-494d-b8e1-943ce9d94905","location":"北京市","posted":"2026-01-20","team":"百度研究院","title":"大模型算法实习生（J95515）"}
 {"company":"Baidu","first_seen":"2026-11-09","id":"baidu:baidu:f5173133-ecec-4403-a6e8-b82a2fdbe857","location":"成都市","posted":"2026-03-20","team":"IDG","title":"增长运营（J98671）"}
@@ -2381,7 +2382,7 @@
 {"company":"Baidu","first_seen":"2026-11-09","id":"baidu:baidu:f6d4273b-c697-4b49-a023-a4ce385e4ec8","location":"北京市","posted":"2026-05-18","skills":["c++","linux"],"team":"IDG","title":"自动驾驶数据通路工程师（J100046）"}
 {"company":"Baidu","first_seen":"2026-11-25","id":"baidu:baidu:f6ff9ed8-84d3-45ba-83bb-7a16a3bed2a7","location":"北京市","posted":"2026-09-10","team":"MEG","title":"法律垂类生态产品实习生（J105723）"}
 {"company":"Baidu","first_seen":"2026-11-09","id":"baidu:baidu:f7107e64-6cc1-470a-bf84-218d499f42ee","location":"北京市","posted":"2025-04-10","team":"IDG","title":"手车一体产品经理（J84231）"}
-{"company":"Baidu","first_seen":"2026-11-25","id":"baidu:baidu:f7141fef-2692-4eee-ac31-cc7b5f473ccf","location":"北京市","posted":"2026-03-05","team":"PSIG","title":"大模型算法实习生（J93941）"}
+{"company":"Baidu","first_seen":"2026-11-25","id":"baidu:baidu:f7141fef-2692-4eee-ac31-cc7b5f473ccf","location":"北京市","posted":"2026-03-05","team":"文档策略组","title":"大模型算法实习生（J93941）"}
 {"company":"Baidu","first_seen":"2026-11-09","id":"baidu:baidu:f7189b0d-2613-4307-a113-24d40e41221b","location":"广州市","posted":"2026-10-14","skills":["java"],"team":"MEG","title":"YY-AI全栈工程师（J106565）"}
 {"company":"Baidu","first_seen":"2026-11-09","id":"baidu:baidu:f71c6f81-9177-4b71-9409-cba64e90c610","location":"北京市,上海市","posted":"2024-10-21","team":"MEG","title":"视频/直播高级推荐算法工程师（J80307）"}
 {"closed_at":"2026-11-26","company":"Baidu","first_seen":"2026-11-25","id":"baidu:baidu:f736dd7b-8ba4-4eed-8dd5-bad20a567622","location":"北京市","posted":"2026-11-04","team":"MEG","title":"百度知道运营实习生（J107072）"}
@@ -2389,7 +2390,7 @@
 {"company":"Baidu","first_seen":"2026-11-09","id":"baidu:baidu:f77acf7b-dee5-43e7-aa00-5d5e97cbdd31","location":"北京市","posted":"2025-07-20","team":"PSIG","title":"文库网盘AI能力高级产品经理（J86566）"}
 {"company":"Baidu","first_seen":"2026-11-09","id":"baidu:baidu:f781cdd5-e50a-4b5b-9894-2f7a42f0cbbe","location":"北京市","posted":"2026-07-27","team":"MEG","title":"数字人智能数据研发工程师（J103525）"}
 {"company":"Baidu","first_seen":"2026-11-09","id":"baidu:baidu:f7ae2310-4637-4ed1-be76-50fc744df6bd","location":"北京市","posted":"2024-07-08","team":"技术中台群组","title":"用户研究（J72632）"}
-{"company":"Baidu","first_seen":"2026-11-25","id":"baidu:baidu:f7c577cb-aeaf-4382-8588-1688e397e8e1","location":"北京市","posted":"2026-03-03","team":"ACG","title":"Agent策略实习生（J97362）"}
+{"company":"Baidu","first_seen":"2026-11-25","id":"baidu:baidu:f7c577cb-aeaf-4382-8588-1688e397e8e1","location":"北京市","posted":"2026-03-03","team":"DuMate策略组","title":"Agent策略实习生（J97362）"}
 {"company":"Baidu","first_seen":"2026-11-25","id":"baidu:baidu:f7cb2f8b-ebf8-472c-9895-19309903ebfc","location":"北京市","posted":"2024-12-30","team":"MEG","title":"内容电商业务实习生（J81938）"}
 {"company":"Baidu","first_seen":"2026-11-25","id":"baidu:baidu:f7ce3479-7a3b-40dc-935b-d0dedb6ebcd6","location":"北京市","posted":"2026-11-16","team":"MEG","title":"本地热点push实习生（J106731）"}
 {"company":"Baidu","first_seen":"2026-11-25","id":"baidu:baidu:f80447ec-e117-4f64-ac87-5738d8d04211","location":"北京市","posted":"2026-09-18","team":"MEG","title":"产品经理实习生（J105983）"}
@@ -2417,7 +2418,7 @@
 {"company":"Baidu","first_seen":"2026-11-09","id":"baidu:baidu:f9bc90c3-ef7d-4b89-b973-13835a82c947","location":"北京市","posted":"2024-10-16","team":"MEG","title":"高级大数据研发工程师（J80139）"}
 {"company":"Baidu","first_seen":"2026-11-09","id":"baidu:baidu:f9bd3326-820a-403c-b7e4-a73bf5583c55","location":"上海市","posted":"2026-07-15","team":"ACG","title":"大客户销售经理（J100561）"}
 {"company":"Baidu","first_seen":"2026-11-09","id":"baidu:baidu:f9d46091-fa81-4571-b2aa-835a92d15fbf","location":"北京市","posted":"2026-03-27","team":"PSIG","title":"AIGC短视频编导（J98851）"}
-{"company":"Baidu","first_seen":"2026-11-09","id":"baidu:baidu:f9ed64f8-5e61-45d0-a395-c0f5d20a9275","location":"北京市","posted":"2026-08-20","team":"PSIG","title":"网盘及一刻APP__产品运营（J104832）"}
+{"closed_at":"2026-12-08","company":"Baidu","first_seen":"2026-11-09","id":"baidu:baidu:f9ed64f8-5e61-45d0-a395-c0f5d20a9275","location":"北京市","posted":"2026-08-20","team":"PSIG","title":"网盘及一刻APP__产品运营（J104832）"}
 {"company":"Baidu","first_seen":"2026-11-09","id":"baidu:baidu:f9edd636-00fc-4783-ac2c-0736ca9a53d0","location":"济南市","posted":"2025-10-31","skills":["java","c++","linux","kubernetes","pytorch"],"team":"ACG","title":"后端研发工程师（J95096）"}
 {"closed_at":"2026-11-23","company":"Baidu","first_seen":"2026-11-09","id":"baidu:baidu:f9f2b1c1-af9e-44c2-a4c2-928b8c7bee38","location":"北京市","posted":"2026-04-03","team":"ACG","title":"混合云大型智算解决方案架构师（J99106）"}
 {"company":"Baidu","first_seen":"2026-11-09","id":"baidu:baidu:f9fff82d-6ffa-4af0-be56-e5138338f774","location":"北京市","posted":"2024-06-27","team":"IDG","title":"自动驾驶系统工程师（J47329）"}
@@ -2426,7 +2427,7 @@
 {"company":"Baidu","first_seen":"2026-11-09","id":"baidu:baidu:fa1f6e5a-af27-48ef-a452-7915c56311d5","location":"北京市","posted":"2026-06-30","team":"MEG","title":"商业分析师（J101248）"}
 {"company":"Baidu","first_seen":"2026-11-25","id":"baidu:baidu:fa4a3456-7300-4327-8617-a86b214376c5","location":"北京市","posted":"2026-11-24","team":"MEG","title":"政媒领域合作专家（J107529）"}
 {"company":"Baidu","first_seen":"2026-11-25","id":"baidu:baidu:fa657301-0f8f-47bf-b30c-7b03598fe066","location":"武汉市","posted":"2025-10-23","skills":["sql"],"team":"IDG","title":"实习产品经理-用户体验方向（武汉）（J93530）"}
-{"company":"Baidu","first_seen":"2026-11-25","id":"baidu:baidu:fa7b0fd1-b2b9-4e13-a701-484eb6e5a0ff","location":"北京市","posted":"2024-08-26","team":"MEG","title":"网盟产品运营实习生（J78749）"}
+{"company":"Baidu","first_seen":"2026-11-25","id":"baidu:baidu:fa7b0fd1-b2b9-4e13-a701-484eb6e5a0ff","location":"北京市","posted":"2024-08-26","team":"联盟业务部","title":"网盟产品运营实习生（J78749）"}
 {"company":"Baidu","first_seen":"2026-11-09","id":"baidu:baidu:fa8b1120-168a-49c5-83d4-ad91c03eaec8","location":"北京市,上海市","posted":"2025-08-25","skills":["c++","python"],"team":"IDG","title":"自动驾驶端到端模型算法工程师（J92529）"}
 {"company":"Baidu","first_seen":"2026-11-09","id":"baidu:baidu:faad8414-a841-4be3-895c-859dcec8c152","location":"上海市","posted":"2026-05-13","skills":["c++","linux","python"],"team":"安全与企业效率平台","title":"C/C++ 研发工程师 - 网络安全（J99904）"}
 {"company":"Baidu","first_seen":"2026-11-25","id":"baidu:baidu:faba69b8-0b55-413e-bc5e-e2998da3e085","location":"深圳市","posted":"2026-07-08","title":"深圳-商务拓展专员(J100810)"}
@@ -2434,7 +2435,7 @@
 {"company":"Baidu","first_seen":"2026-11-25","id":"baidu:baidu:fad166db-3580-4545-a346-0dadc83de3b3","location":"北京市","posted":"2026-01-20","team":"技术中台群组","title":"活动运营实习生（J95250）"}
 {"closed_at":"2026-11-25","company":"Baidu","first_seen":"2026-11-09","id":"baidu:baidu:fad5b88b-e924-4b57-bf58-dcdfbf846e0a","location":"北京市","posted":"2026-03-04","team":"ACG","title":"BI数据运营（J97803）"}
 {"company":"Baidu","first_seen":"2026-11-09","id":"baidu:baidu:fae57759-4b84-42fe-bd82-e0cabbb2c3be","location":"北京市","posted":"2026-09-23","team":"ACG","title":"公有云产品运营经理（J105698）"}
-{"company":"Baidu","first_seen":"2026-11-09","id":"baidu:baidu:fafda71c-90bf-4abe-9568-1f7af6335a52","location":"北京市","posted":"2026-09-09","skills":["kotlin","java","c++"],"team":"PSIG","title":"Android高级开发工程师（J105208）"}
+{"closed_at":"2026-12-08","company":"Baidu","first_seen":"2026-11-09","id":"baidu:baidu:fafda71c-90bf-4abe-9568-1f7af6335a52","location":"北京市","posted":"2026-09-09","skills":["kotlin","java","c++"],"team":"PSIG","title":"Android高级开发工程师（J105208）"}
 {"company":"Baidu","first_seen":"2026-11-25","id":"baidu:baidu:fb0984ff-fe4d-4a87-adf2-215fa1b4920f","location":"北京市","posted":"2026-07-08","title":"北京-海外达人营销(J101052)"}
 {"company":"Baidu","first_seen":"2026-11-09","id":"baidu:baidu:fb1e3c60-fad5-46b3-843b-645b78477bae","location":"北京市","posted":"2026-01-14","skills":["mysql"],"team":"PSIG","title":"golang服务端研发工程师（J96641）"}
 {"company":"Baidu","first_seen":"2026-11-25","id":"baidu:baidu:fb3e2b71-74cb-4786-9729-61c27464748c","location":"深圳市","posted":"2026-08-31","team":"MEG","title":"计算机视觉算法实习--生成式AI方向（J105258）"}
@@ -2467,7 +2468,7 @@
 {"closed_at":"2026-11-14","company":"Baidu","first_seen":"2026-11-09","id":"baidu:baidu:fe83ed73-2fcb-4b1c-8b89-d831cfac071a","location":"北京市","posted":"2025-02-25","team":"技术中台群组","title":"语音语义一体化工程师（大模型方向）（J67682）"}
 {"company":"Baidu","first_seen":"2026-11-25","id":"baidu:baidu:fe876a65-1a6c-499a-9506-2169009a02a1","location":"北京市,上海市","posted":"2026-05-12","skills":["python"],"title":"2027AIDU-AI异构计算研发工程师(J99964)"}
 {"company":"Baidu","first_seen":"2026-11-25","id":"baidu:baidu:fe89d084-78b5-4f68-b3b6-68e2205ead3a","location":"北京市","posted":"2026-11-23","team":"ACG","title":"医疗AI产品实习生（J107541）"}
-{"company":"Baidu","first_seen":"2026-11-25","id":"baidu:baidu:fe8cd077-35ba-46c4-bb66-d72dcb679287","location":"北京市","posted":"2026-04-13","team":"ACG","title":"混合云产品实习生（J99256）"}
+{"company":"Baidu","first_seen":"2026-11-25","id":"baidu:baidu:fe8cd077-35ba-46c4-bb66-d72dcb679287","location":"北京市","posted":"2026-04-13","team":"混合云产品组","title":"混合云产品实习生（J99256）"}
 {"company":"Baidu","first_seen":"2026-11-09","id":"baidu:baidu:fe8fe020-46af-42c9-a786-f302c45ec069","location":"北京市","posted":"2024-07-25","team":"MEG","title":"电商售后产品经理（J77689）"}
 {"company":"Baidu","first_seen":"2026-11-25","id":"baidu:baidu:fea4ea6b-86a6-4a22-807f-b9dc6fa116a6","location":"上海市","posted":"2026-07-08","skills":["java"],"title":"上海-AI测试开发工程师(J101057)"}
 {"company":"Baidu","first_seen":"2026-11-25","id":"baidu:baidu:feba13ab-0676-468a-8342-d483d232c6ac","location":"北京市","posted":"2026-07-08","title":"北京-采购专员(J100746)"}
@@ -2476,7 +2477,7 @@
 {"company":"Baidu","first_seen":"2026-11-25","id":"baidu:baidu:ff005250-d184-43d1-9454-5760f868d842","location":"北京市","posted":"2026-09-24","team":"ACG","title":"大模型项目经理PMO（J105160）"}
 {"company":"Baidu","first_seen":"2026-11-09","id":"baidu:baidu:ff0dbca6-7a4d-453b-ad51-3191c1a63dae","location":"北京市","posted":"2024-04-17","skills":["spark"],"team":"PSIG","title":"数据挖掘与商业策略工程师（出海）（J69986）"}
 {"company":"Baidu","first_seen":"2026-11-24","id":"baidu:baidu:ff117319-2e70-4ea5-bd17-9c2c3fee55ca","location":"北京市","posted":"2026-11-23","team":"MEG","title":"推荐产品经理（J107528）"}
-{"company":"Baidu","first_seen":"2026-11-25","id":"baidu:baidu:ff1a63a8-6093-4a06-8b30-6ab32cc12fab","location":"北京市","posted":"2026-03-11","skills":["angular"],"team":"IDG","title":"萝卜快跑供给系统前端开发实习（J98297）"}
+{"company":"Baidu","first_seen":"2026-11-25","id":"baidu:baidu:ff1a63a8-6093-4a06-8b30-6ab32cc12fab","location":"北京市","posted":"2026-03-11","skills":["angular"],"team":"运营效率研发组","title":"萝卜快跑供给系统前端开发实习（J98297）"}
 {"company":"Baidu","first_seen":"2026-11-25","id":"baidu:baidu:ff393993-5f13-4543-bf80-ce7123069a45","location":"北京市","posted":"2026-11-19","team":"ACG","title":"数据分析实习生（J107485）"}
 {"company":"Baidu","first_seen":"2026-11-09","id":"baidu:baidu:ff507368-fbb0-4a0d-97ef-e02db9b1a217","location":"北京市","posted":"2024-08-27","team":"MEG","title":"百家号图文作者运营（J78667）"}
 {"company":"Baidu","first_seen":"2026-11-25","id":"baidu:baidu:ff5a2fbf-b169-41cd-8a9d-56fa5b01267a","location":"上海市","posted":"2026-07-08","skills":["node.js","php","python"],"title":"上海-前端开发工程师(J100747)"}

@@ -6,7 +6,7 @@
 {"company":"Raslegalgroup","first_seen":"2026-12-04","id":"rippling:raslegalgroup:0cd71439-b934-43c0-b25a-e7081a5851cd","location":"Boca Raton, FL","team":"Software Development","title":"Application Support Specialist"}
 {"company":"Raslegalgroup","first_seen":"2026-12-04","id":"rippling:raslegalgroup:0e05c5dc-d934-4486-8f3d-fad5f2ec1014","location":"Rosemont, IL","team":"Foreclosure","title":"Legal Assistant"}
 {"company":"Raslegalgroup","first_seen":"2026-12-04","id":"rippling:raslegalgroup:0e448a9b-f3b5-46e3-910a-18ea2483ca86","location":"Boca Raton, FL","skills":["payroll"],"team":"Accounting","title":"Payroll and Benefits Assistant - Entry Level"}
-{"company":"Raslegalgroup","first_seen":"2026-12-04","id":"rippling:raslegalgroup:125320a7-ddda-4bb3-81de-4c7d0621a765","location":"Coppell, TX","team":"Client Services","title":"Client Liaison"}
+{"company":"Raslegalgroup","first_seen":"2026-12-04","id":"rippling:raslegalgroup:125320a7-ddda-4bb3-81de-4c7d0621a765","location":"Deerwood, FL","team":"Client Services","title":"Client Liaison"}
 {"company":"Raslegalgroup","first_seen":"2026-12-04","id":"rippling:raslegalgroup:15903eba-5777-4446-a19a-32fdc8dd7b8f","location":"Mount Laurel, NJ","team":"Mediation","title":"Mediation Paralegal - PA"}
 {"company":"Raslegalgroup","first_seen":"2026-12-04","id":"rippling:raslegalgroup:19e310d4-7ca0-48af-9dac-5e29869dc326","location":"Mount Laurel, NJ","team":"Foreclosure","title":"Judgment Paralegal PA"}
 {"company":"Raslegalgroup","first_seen":"2026-12-04","id":"rippling:raslegalgroup:1bc6d288-a698-4d35-a7b1-5c64b2e756cc","location":"Lakeside Park, KY","team":"Foreclosure","title":"Litigation Paralegal"}
@@ -16,7 +16,8 @@
 {"company":"Raslegalgroup","first_seen":"2026-12-04","id":"rippling:raslegalgroup:3e9fd282-bcf9-44e7-bdd2-6cd0eec43162","location":"Remote (United States)","remote":true,"team":"Title","title":"Title Curative Specialist I"}
 {"company":"Raslegalgroup","first_seen":"2026-12-04","id":"rippling:raslegalgroup:46169bc1-7405-4937-a7d9-411753dbcb49","location":"Westbury, NY","team":"Executive Team","title":"Associate Attorney"}
 {"company":"Raslegalgroup","first_seen":"2026-12-04","id":"rippling:raslegalgroup:4e41190f-b732-4ce2-bcc1-d66c561fedb2","location":"Westbury, NY","team":"Foreclosure","title":"Jr. Associate Attorney"}
-{"company":"Raslegalgroup","first_seen":"2026-12-04","id":"rippling:raslegalgroup:555b6295-7985-490d-a8f9-9b34f2287ef5","location":"Lakeside Park, KY","team":"Information Technology","title":"Help Desk Technician III"}
+{"company":"Raslegalgroup","first_seen":"2026-12-08","id":"rippling:raslegalgroup:4f0be8be-9c7a-465d-870b-1287f8e630c7","location":"Alpharetta, GA","team":"Replevin","title":"Associate Attorney - Replevin Litigation"}
+{"company":"Raslegalgroup","first_seen":"2026-12-04","id":"rippling:raslegalgroup:555b6295-7985-490d-a8f9-9b34f2287ef5","location":"Boca Raton, FL","team":"Information Technology","title":"Help Desk Technician III"}
 {"company":"Raslegalgroup","first_seen":"2026-12-04","id":"rippling:raslegalgroup:596185fb-eb1d-4ded-b1ee-4e6cafded529","location":"WI","team":"Executive Team","title":"Associate Attorney - Wisconsin"}
 {"company":"Raslegalgroup","first_seen":"2026-12-04","id":"rippling:raslegalgroup:5f4ac194-6292-4032-965c-abebd0561162","location":"IN","team":"Executive Team","title":"Managing Attorney Foreclosure - Indiana"}
 {"company":"Raslegalgroup","first_seen":"2026-12-04","id":"rippling:raslegalgroup:686db4fe-79bc-4421-bcfa-8034266311f1","location":"Westbury, NY","team":"Foreclosure","title":"Litigation Paralegal"}
@@ -35,6 +36,7 @@
 {"company":"Raslegalgroup","first_seen":"2026-12-04","id":"rippling:raslegalgroup:89f1d377-75bd-43df-bec6-aff6927ca936","location":"Westbury, NY","team":"Foreclosure","title":"Legal Assistant"}
 {"company":"Raslegalgroup","first_seen":"2026-12-04","id":"rippling:raslegalgroup:99a91e4c-f9ca-4767-a392-a0078171b606","location":"MN","team":"Executive Team","title":"Managing Attorney - Minnesota"}
 {"company":"Raslegalgroup","first_seen":"2026-12-04","id":"rippling:raslegalgroup:9d703771-c506-4059-8fe0-91f8b4c15634","location":"Hybrid (Saint Paul, Minnesota, US)","team":"Foreclosure","title":"Associate Attorney"}
+{"company":"Raslegalgroup","first_seen":"2026-12-08","id":"rippling:raslegalgroup:a0336cdb-39e4-4ef8-b4fc-e830dfdf0def","location":"Lakeside Park, KY","team":"Foreclosure","title":"Associate Attorney"}
 {"company":"Raslegalgroup","first_seen":"2026-12-04","id":"rippling:raslegalgroup:a4addf77-f7fd-410d-b6f5-ede6d4edcdff","location":"Boca Raton, FL","team":"First Legal","title":"Legal Assistant - Intake"}
 {"company":"Raslegalgroup","first_seen":"2026-12-04","id":"rippling:raslegalgroup:a8790a3d-d830-45f5-9392-86bd00419750","location":"Westbury, NY","team":"Attorneys","title":"Appellate Attorney"}
 {"company":"Raslegalgroup","first_seen":"2026-12-04","id":"rippling:raslegalgroup:a8790aa0-ebf3-4daf-ab26-81cf91087250","location":"Irvine, CA","remote":true,"team":"Executive Team","title":"Associate Attorney - California (REMOTE)"}
@@ -46,7 +48,7 @@
 {"company":"Raslegalgroup","first_seen":"2026-12-04","id":"rippling:raslegalgroup:caa4fe59-42a1-487b-9b90-0460b3e198ef","location":"Alpharetta, GA","team":"Foreclosure","title":"Associate Attorney - Trustee Department"}
 {"company":"Raslegalgroup","first_seen":"2026-12-04","id":"rippling:raslegalgroup:caa9899e-b168-4a65-bcbf-0c8dbc01a42f","location":"Remote (Colorado, US)","remote":true,"team":"Foreclosure","title":"Foreclosure Paralegal"}
 {"company":"Raslegalgroup","first_seen":"2026-12-04","id":"rippling:raslegalgroup:cb5ba373-d32f-43a6-bd51-4a70424a78f0","location":"Boca Raton, FL","skills":["bilingual"],"team":"Operations","title":"Bilingual Personal Injury Legal Assistant"}
-{"company":"Raslegalgroup","first_seen":"2026-12-04","id":"rippling:raslegalgroup:cc8f4d4b-bc31-4456-bf96-e06a32b563e7","location":"Lakeside Park, KY","team":"Information Technology","title":"Help Desk Technician II"}
+{"company":"Raslegalgroup","first_seen":"2026-12-04","id":"rippling:raslegalgroup:cc8f4d4b-bc31-4456-bf96-e06a32b563e7","location":"Boca Raton, FL","team":"Information Technology","title":"Help Desk Technician II"}
 {"company":"Raslegalgroup","first_seen":"2026-12-04","id":"rippling:raslegalgroup:cd2af0ae-7827-4d36-b3e6-33ca6fcf6588","location":"Westbury, NY","team":"Foreclosure","title":"Commercial Litigation Attorney"}
 {"company":"Raslegalgroup","first_seen":"2026-12-04","id":"rippling:raslegalgroup:d7ad814b-ad7c-4cec-8932-fba609d0c23d","location":"Mount Laurel, NJ","team":"Foreclosure","title":"PA Associate attorney"}
 {"company":"Raslegalgroup","first_seen":"2026-12-04","id":"rippling:raslegalgroup:d8496c9d-f46c-4a0c-a05d-dbbd049a1fa3","location":"Boca Raton, FL","team":"Ancillary Services","title":"Legal Assistant - Ancillary Services"}
@@ -54,7 +56,7 @@
 {"company":"Raslegalgroup","first_seen":"2026-12-04","id":"rippling:raslegalgroup:e0b6c3ec-9f33-4816-84b6-ce05524306c8","location":"Hunt Valley, MD","team":"Foreclosure","title":"Legal Assistant"}
 {"company":"Raslegalgroup","first_seen":"2026-12-04","id":"rippling:raslegalgroup:e4af0a39-79f5-444f-a2f1-78eea780b7bf","location":"Las Vegas, NV","team":"Foreclosure","title":"Foreclosure Paralegal"}
 {"company":"Raslegalgroup","first_seen":"2026-12-04","id":"rippling:raslegalgroup:e4b0ef2c-199f-45b0-85b3-75498f60209d","location":"Fairfield, NJ","team":"Operations","title":"Junior Business Analyst (Legal Operations)"}
-{"company":"Raslegalgroup","first_seen":"2026-12-04","id":"rippling:raslegalgroup:e7c15c9d-1666-469a-8534-d5880d1b0b94","location":"Lakeside Park, KY","team":"Information Technology","title":"Help Desk Technician I"}
+{"company":"Raslegalgroup","first_seen":"2026-12-04","id":"rippling:raslegalgroup:e7c15c9d-1666-469a-8534-d5880d1b0b94","location":"Boca Raton, FL","team":"Information Technology","title":"Help Desk Technician I"}
 {"company":"Raslegalgroup","first_seen":"2026-12-04","id":"rippling:raslegalgroup:e8ef972b-b975-4de6-bf39-dc5d3422442c","location":"Pittsburgh, PA","team":"Bankruptcy","title":"Associate Attorney"}
 {"company":"Raslegalgroup","first_seen":"2026-12-04","id":"rippling:raslegalgroup:f08f6cc7-63bb-46c1-ab67-f1b33b436da0","location":"Boca Raton, FL","team":"E-File","title":"E-Filing Legal Assistant"}
 {"company":"Raslegalgroup","first_seen":"2026-12-04","id":"rippling:raslegalgroup:f0bb4681-4846-408b-9b33-42d856049a40","location":"NV","team":"Executive Team","title":"Associate Attorney - Nevada"}

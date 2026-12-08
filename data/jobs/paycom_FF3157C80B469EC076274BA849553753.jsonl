@@ -65,7 +65,7 @@
 {"closed_at":"2026-11-09","company":"The Car Park","employment":"full_time","first_seen":"2026-10-27","id":"paycom:FF3157C80B469EC076274BA849553753:306233","location":"United States","posted":"2025-04-28","title":"Valet Supervisor"}
 {"closed_at":"2026-11-09","company":"The Car Park","employment":"part_time","first_seen":"2026-10-27","id":"paycom:FF3157C80B469EC076274BA849553753:306240","location":"United States","posted":"2025-04-28","title":"On Call Support Technician I"}
 {"company":"The Car Park","employment":"full_time","first_seen":"2026-10-28","id":"paycom:FF3157C80B469EC076274BA849553753:306376","location":"Greenville, NC 27834","title":"Assistant General Manager"}
-{"company":"The Car Park","employment":"full_time","first_seen":"2026-11-25","id":"paycom:FF3157C80B469EC076274BA849553753:306697","location":"Tampa, FL 33602","reposts":1,"title":"Cashier"}
+{"closed_at":"2026-12-08","company":"The Car Park","employment":"full_time","first_seen":"2026-11-25","id":"paycom:FF3157C80B469EC076274BA849553753:306697","location":"Tampa, FL 33602","reposts":1,"title":"Cashier"}
 {"company":"The Car Park","employment":"full_time","first_seen":"2026-11-25","id":"paycom:FF3157C80B469EC076274BA849553753:306999","location":"Boise, ID 83702","skills":["bilingual","spanish","customer_service"],"title":"Bilingual (Spanish/English) Customer Service Representative 22141"}
 {"company":"The Car Park","employment":"full_time","first_seen":"2026-11-25","id":"paycom:FF3157C80B469EC076274BA849553753:307074","location":"Louisville, KY 40018","title":"Office Assistant"}
 {"company":"The Car Park","employment":"full_time","first_seen":"2026-11-25","id":"paycom:FF3157C80B469EC076274BA849553753:307242","location":"Boise, ID 83702","reposts":1,"title":"Maintenance Tech"}
@@ -87,3 +87,7 @@
 {"company":"The Car Park","employment":"full_time","first_seen":"2026-12-04","id":"paycom:FF3157C80B469EC076274BA849553753:310642","location":"Raleigh, NC 27601","title":"Parking Ambassador II-42103"}
 {"company":"The Car Park","employment":"full_time","first_seen":"2026-12-04","id":"paycom:FF3157C80B469EC076274BA849553753:310655","location":"Raleigh, NC 27601","title":"Parking Ambassador-42147"}
 {"company":"The Car Park","employment":"full_time","first_seen":"2026-12-05","id":"paycom:FF3157C80B469EC076274BA849553753:310895","location":"Boise, ID 83705","title":"Valet Boise Airport"}
+{"company":"The Car Park","employment":"part_time","first_seen":"2026-12-08","id":"paycom:FF3157C80B469EC076274BA849553753:311089","location":"Tampa, FL 33602","reposts":4,"title":"Valet"}
+{"company":"The Car Park","employment":"part_time","first_seen":"2026-12-08","id":"paycom:FF3157C80B469EC076274BA849553753:311110","location":"Tampa, FL 33602-5403","reposts":4,"title":"Valet"}
+{"company":"The Car Park","employment":"full_time","first_seen":"2026-12-08","id":"paycom:FF3157C80B469EC076274BA849553753:311123","location":"Tampa, FL 33602; Tampa, FL 33602; Tampa, FL 33602-5403","title":"Overnight Valet"}
+{"company":"The Car Park","first_seen":"2026-12-08","id":"paycom:FF3157C80B469EC076274BA849553753:311144","location":"Birmingham, AL 35203","reposts":2,"title":"Parking Ambassador"}

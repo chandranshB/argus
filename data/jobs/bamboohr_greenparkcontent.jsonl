@@ -29,7 +29,7 @@
 {"company":"Greenpark","first_seen":"2026-11-08","id":"bamboohr:greenparkcontent:920","location":"London, London, City of","team":"Delivery","title":"Senior Project Manager (UK)"}
 {"company":"Greenpark","first_seen":"2026-11-08","id":"bamboohr:greenparkcontent:921","location":"Gaithersburg, Maryland","team":"Operations","title":"Content Delivery Manager (USA)"}
 {"company":"Greenpark","first_seen":"2026-11-08","id":"bamboohr:greenparkcontent:922","location":"London, London, City of","team":"Strategy","title":"Strategist (UK)"}
-{"company":"Greenpark","first_seen":"2026-11-08","id":"bamboohr:greenparkcontent:923","location":"London, London, City of","team":"Client Services","title":"Senior Account Director (UK)"}
+{"closed_at":"2026-12-08","company":"Greenpark","first_seen":"2026-11-08","id":"bamboohr:greenparkcontent:923","location":"London, London, City of","team":"Client Services","title":"Senior Account Director (UK)"}
 {"company":"Greenpark","first_seen":"2026-11-08","id":"bamboohr:greenparkcontent:924","remote":true,"team":"Client Services","title":"Senior Account Director (NY)"}
 {"closed_at":"2026-11-27","company":"Greenpark","first_seen":"2026-11-08","id":"bamboohr:greenparkcontent:927","location":"London, London, City of","team":"Content & Editorial","title":"Social Lead (UK)"}
 {"company":"Greenpark","first_seen":"2026-11-08","id":"bamboohr:greenparkcontent:928","remote":true,"team":"People & Culture","title":"People Operations Manager"}
@@ -44,3 +44,5 @@
 {"company":"Greenpark","first_seen":"2026-11-26","id":"bamboohr:greenparkcontent:937","remote":true,"team":"Content & Editorial","title":"Digital PR Specialist"}
 {"company":"Greenpark","first_seen":"2026-12-01","id":"bamboohr:greenparkcontent:938","location":"London, London, City of","team":"Delivery","title":"Digital Project Manager (UK)"}
 {"company":"Greenpark","first_seen":"2026-12-02","id":"bamboohr:greenparkcontent:939","location":"Sofia, Sofia City","team":"Creative","title":"Junior Graphic Designer & Production Associate (Bulgaria)"}
+{"company":"Greenpark","first_seen":"2026-12-08","id":"bamboohr:greenparkcontent:940","remote":true,"team":"Creative","title":"Graphic Designer (EN, DE)"}
+{"company":"Greenpark","first_seen":"2026-12-08","id":"bamboohr:greenparkcontent:941","location":"London, London, City of","skills":["social_media"],"team":"Content & Editorial","title":"Social Media Manager (UK)"}

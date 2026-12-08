@@ -2,8 +2,6 @@
 {"company":"Westborn Market","first_seen":"2026-10-01","id":"paycom:63F95C354D398561E4EBB223B65E555C:189736","location":"Westborn Fruit Market Inc - Dearborn, MI 48124","title":"General Application - Dearborn"}
 {"company":"Westborn Market","first_seen":"2026-10-01","id":"paycom:63F95C354D398561E4EBB223B65E555C:189740","location":"Berkley - BERKLEY, MI 48072","title":"General Application - Berkley"}
 {"company":"Westborn Market","first_seen":"2026-10-01","id":"paycom:63F95C354D398561E4EBB223B65E555C:189744","location":"Plymouth - Plymouth, MI 48170","title":"General Application - Plymouth"}
-{"closed_at":"2026-09-08","company":"Westborn Market","first_seen":"2026-08-08","id":"paycom:63F95C354D398561E4EBB223B65E555C:248691","location":"United States","posted":"2021-04-27","title":"Floral Associate- Berkley 8/7/26"}
-{"closed_at":"2026-09-08","company":"Westborn Market","employment":"part_time","first_seen":"2026-08-08","id":"paycom:63F95C354D398561E4EBB223B65E555C:248738","location":"United States","posted":"2021-04-27","team":"Grocery","title":"Part Time Cashier- Livonia 8/7/26"}
 {"closed_at":"2026-10-09","company":"Westborn Market","first_seen":"2026-09-09","id":"paycom:63F95C354D398561E4EBB223B65E555C:251836","location":"United States","posted":"2021-04-27","title":"Deli Associate- Plymouth 9/8/26"}
 {"closed_at":"2026-10-09","company":"Westborn Market","first_seen":"2026-09-09","id":"paycom:63F95C354D398561E4EBB223B65E555C:251860","location":"United States","posted":"2021-04-27","title":"PT Floral Associate- Berkley 9/8/26"}
 {"closed_at":"2026-10-09","company":"Westborn Market","first_seen":"2026-09-13","id":"paycom:63F95C354D398561E4EBB223B65E555C:252003","location":"United States","posted":"2021-04-27","title":"Produce Buyer- 9/9/26"}
@@ -46,7 +44,7 @@
 {"company":"Westborn Market","first_seen":"2026-11-25","id":"paycom:63F95C354D398561E4EBB223B65E555C:258180","location":"Berkley - BERKLEY, MI 48072","title":"P.M. Produce Associate 11/6/2026"}
 {"company":"Westborn Market","first_seen":"2026-11-25","id":"paycom:63F95C354D398561E4EBB223B65E555C:258612","location":"Plymouth - Plymouth, MI 48170","title":"P.M. Prep Cook- Plymouth 11/12/26"}
 {"company":"Westborn Market","employment":"part_time","first_seen":"2026-11-25","id":"paycom:63F95C354D398561E4EBB223B65E555C:258868","location":"Livonia - Livonia, MI 48154","title":"Part Time Bakery Associate- Livonia 11/16/26"}
-{"company":"Westborn Market","first_seen":"2026-11-25","id":"paycom:63F95C354D398561E4EBB223B65E555C:259209","location":"Westborn Fruit Market Inc - Dearborn, MI 48124","title":"Culinary Associates- Dearborn 11/24/26"}
+{"closed_at":"2026-12-08","company":"Westborn Market","first_seen":"2026-11-25","id":"paycom:63F95C354D398561E4EBB223B65E555C:259209","location":"Westborn Fruit Market Inc - Dearborn, MI 48124","title":"Culinary Associates- Dearborn 11/24/26"}
 {"company":"Westborn Market","first_seen":"2026-11-25","id":"paycom:63F95C354D398561E4EBB223B65E555C:259216","location":"Livonia - Livonia, MI 48154","title":"Culinary Associates- Livonia 11/24/26"}
 {"closed_at":"2026-12-01","company":"Westborn Market","employment":"part_time","first_seen":"2026-11-25","id":"paycom:63F95C354D398561E4EBB223B65E555C:259273","location":"Westborn Fruit Market Inc - Dearborn, MI 48124","title":"Part Time Floral Associate- Dearborn 11/25/26"}
 {"company":"Westborn Market","first_seen":"2026-12-01","id":"paycom:63F95C354D398561E4EBB223B65E555C:259391","location":"Plymouth - Plymouth, MI 48170","title":"P.M. Line Cook- Plymouth 11/30/26"}
@@ -55,3 +53,4 @@
 {"company":"Westborn Market","first_seen":"2026-12-03","id":"paycom:63F95C354D398561E4EBB223B65E555C:259553","location":"Berkley - BERKLEY, MI 48072","title":"Weekend Deli Associate - Berkley 12/2/26"}
 {"company":"Westborn Market","first_seen":"2026-12-03","id":"paycom:63F95C354D398561E4EBB223B65E555C:259560","location":"Berkley - BERKLEY, MI 48072","title":"PM Produce Associate - Berkley 12/2/26"}
 {"company":"Westborn Market","first_seen":"2026-12-03","id":"paycom:63F95C354D398561E4EBB223B65E555C:259572","location":"Berkley - BERKLEY, MI 48072","skills":["customer_service"],"title":"PM Cashier - Berkley 12/2/26"}
+{"company":"Westborn Market","first_seen":"2026-12-08","id":"paycom:63F95C354D398561E4EBB223B65E555C:259740","location":"Berkley - BERKLEY, MI 48072","title":"Prepared Foods - Line Cook Berkley 12/7/26"}

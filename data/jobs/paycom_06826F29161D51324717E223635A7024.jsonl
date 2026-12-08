@@ -11,7 +11,7 @@
 {"closed_at":"2026-10-10","company":"LifeShare Blood Center","employment":"full_time","first_seen":"2026-10-01","id":"paycom:06826F29161D51324717E223635A7024:237962","location":"United States","posted":"2023-10-20","team":"Admin - Clerical","title":"Assistant Regional Director"}
 {"closed_at":"2026-10-08","company":"LifeShare Blood Center","first_seen":"2026-10-01","id":"paycom:06826F29161D51324717E223635A7024:238710","location":"United States","posted":"2023-10-20","title":"Phlebotomist - mobile collections"}
 {"closed_at":"2026-11-25","company":"LifeShare Blood Center","first_seen":"2026-10-01","id":"paycom:06826F29161D51324717E223635A7024:238892","location":"United States","posted":"2023-10-20","title":"Hospital Services Tech (PT)"}
-{"company":"LifeShare Blood Center","employment":"full_time","first_seen":"2026-10-01","id":"paycom:06826F29161D51324717E223635A7024:238915","location":"TXK - Texarkana, TX 75503","title":"Assistant Regional Director"}
+{"closed_at":"2026-12-08","company":"LifeShare Blood Center","employment":"full_time","first_seen":"2026-10-01","id":"paycom:06826F29161D51324717E223635A7024:238915","location":"TXK - Texarkana, TX 75503","title":"Assistant Regional Director"}
 {"company":"LifeShare Blood Center","first_seen":"2026-10-01","id":"paycom:06826F29161D51324717E223635A7024:239618","location":"ELD - El Dorado, AR 71730; MON - Monroe, LA 71201","title":"Account Manager"}
 {"closed_at":"2026-10-10","company":"LifeShare Blood Center","first_seen":"2026-08-12","id":"paycom:06826F29161D51324717E223635A7024:240104","location":"United States","posted":"2023-10-20","title":"Regional Director"}
 {"closed_at":"2026-11-25","company":"LifeShare Blood Center","first_seen":"2026-08-14","id":"paycom:06826F29161D51324717E223635A7024:240347","location":"United States","posted":"2023-10-20","title":"Regional Director"}
@@ -27,7 +27,7 @@
 {"company":"LifeShare Blood Center","first_seen":"2026-11-25","id":"paycom:06826F29161D51324717E223635A7024:245005","location":"LKC - Lake Charles, LA 70601","reposts":1,"title":"Account Manager"}
 {"company":"LifeShare Blood Center","first_seen":"2026-11-25","id":"paycom:06826F29161D51324717E223635A7024:246310","location":"SHV - Shreveport, LA 71106","title":"Hospital Services Tech"}
 {"company":"LifeShare Blood Center","first_seen":"2026-10-18","id":"paycom:06826F29161D51324717E223635A7024:246651","location":"ALEX - Alexandria, LA 71301","title":"Phlebotomist - fixed site collections"}
-{"company":"LifeShare Blood Center","first_seen":"2026-11-25","id":"paycom:06826F29161D51324717E223635A7024:246660","location":"ALEX - Alexandria, LA 71301","reposts":1,"title":"Phlebotomist - fixed site collections"}
+{"closed_at":"2026-12-08","company":"LifeShare Blood Center","first_seen":"2026-11-25","id":"paycom:06826F29161D51324717E223635A7024:246660","location":"ALEX - Alexandria, LA 71301","reposts":1,"title":"Phlebotomist - fixed site collections"}
 {"company":"LifeShare Blood Center","employment":"full_time","first_seen":"2026-11-25","id":"paycom:06826F29161D51324717E223635A7024:246673","location":"SHV - Shreveport, LA 71106","reposts":1,"skills":["phlebotomy"],"title":"Mobile Operations Supervisor"}
 {"company":"LifeShare Blood Center","first_seen":"2026-11-25","id":"paycom:06826F29161D51324717E223635A7024:246680","location":"ALEX - Alexandria, LA 71301","reposts":2,"title":"Phlebotomist - mobile collections"}
 {"company":"LifeShare Blood Center","employment":"full_time","first_seen":"2026-10-24","id":"paycom:06826F29161D51324717E223635A7024:247290","location":"BTR - Baton Rouge, LA 70806","posted":"1 month ag","title":"Regional Manager, Properties & Fleet"}
@@ -44,3 +44,7 @@
 {"company":"LifeShare Blood Center","first_seen":"2026-12-01","id":"paycom:06826F29161D51324717E223635A7024:250179","location":"LKC - Lake Charles, LA 70601","reposts":2,"title":"Phlebotomist - mobile collections"}
 {"company":"LifeShare Blood Center","first_seen":"2026-12-01","id":"paycom:06826F29161D51324717E223635A7024:250204","location":"ELD - El Dorado, AR 71730","reposts":2,"title":"Phlebotomist - mobile collections"}
 {"company":"LifeShare Blood Center","first_seen":"2026-12-01","id":"paycom:06826F29161D51324717E223635A7024:250211","location":"TXK - Texarkana, TX 75503","reposts":1,"title":"Account Manager"}
+{"company":"LifeShare Blood Center","first_seen":"2026-12-08","id":"paycom:06826F29161D51324717E223635A7024:250571","location":"Beaumont Tx - Beaumont, TX 77707","reposts":1,"title":"Phlebotomist - mobile collections"}
+{"company":"LifeShare Blood Center","first_seen":"2026-12-08","id":"paycom:06826F29161D51324717E223635A7024:250578","location":"ALEX - Alexandria, LA 71301","reposts":1,"title":"Hospital Services Tech"}
+{"company":"LifeShare Blood Center","first_seen":"2026-12-08","id":"paycom:06826F29161D51324717E223635A7024:250585","location":"Beaumont Tx - Beaumont, TX 77707","reposts":2,"title":"Apheresis Tech"}
+{"company":"LifeShare Blood Center","first_seen":"2026-12-08","id":"paycom:06826F29161D51324717E223635A7024:250594","location":"Beaumont Tx - Beaumont, TX 77707","title":"Phlebotomist - Fixed Site Collections"}

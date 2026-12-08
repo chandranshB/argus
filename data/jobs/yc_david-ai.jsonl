@@ -1,6 +1,6 @@
 {"company":"David AI","employment":"full_time","first_seen":"2026-11-24","id":"yc:david-ai:102384","location":"San Francisco","pay":[210000,360000,"USD"],"title":"Research Scientist"}
 {"company":"David AI","employment":"full_time","first_seen":"2026-11-24","id":"yc:david-ai:102386","location":"San Francisco","pay":[195000,315000,"USD"],"title":"Software Engineer, Platform"}
-{"company":"David AI","employment":"full_time","first_seen":"2026-11-24","id":"yc:david-ai:102390","location":"San Francisco / New York City","pay":[145000,175000,"USD"],"title":"Data Product Operations Lead"}
+{"company":"David AI","employment":"full_time","first_seen":"2026-11-24","id":"yc:david-ai:102390","location":"San Francisco / New York City","pay":[125000,175000,"USD"],"title":"Data Product Operations Lead"}
 {"company":"David AI","employment":"full_time","first_seen":"2026-11-24","id":"yc:david-ai:102391","location":"San Francisco","pay":[165000,225000,"USD"],"title":"Software Engineer, Product"}
 {"company":"David AI","employment":"full_time","first_seen":"2026-11-24","id":"yc:david-ai:104625","location":"San Francisco / New York City","pay":[145000,225000,"USD"],"title":"Technical Product Manager, Production"}
 {"company":"David AI","employment":"full_time","first_seen":"2026-11-24","id":"yc:david-ai:114958","location":"Remote (US)","pay":[150000,200000,"USD"],"remote":true,"title":"Head of Quality Assurance Operations"}
@@ -11,7 +11,7 @@
 {"company":"David AI","employment":"full_time","first_seen":"2026-11-24","id":"yc:david-ai:120469","location":"San Francisco / New York City","pay":[155000,220000,"USD"],"title":"Data Scientist"}
 {"company":"David AI","employment":"full_time","first_seen":"2026-11-24","id":"yc:david-ai:121135","location":"San Francisco","pay":[210000,250000,"USD"],"title":"Head of Marketing"}
 {"company":"David AI","employment":"full_time","first_seen":"2026-11-24","id":"yc:david-ai:121784","location":"San Francisco","pay":[165000,225000,"USD"],"title":"Forward Deployed Engineer, Production"}
-{"company":"David AI","employment":"full_time","first_seen":"2026-11-24","id":"yc:david-ai:122379","location":"San Francisco","pay":[200000,325000,"USD"],"title":"Head of Legal"}
+{"closed_at":"2026-12-08","company":"David AI","employment":"full_time","first_seen":"2026-11-24","id":"yc:david-ai:122379","location":"San Francisco","pay":[200000,325000,"USD"],"title":"Head of Legal"}
 {"company":"David AI","employment":"full_time","first_seen":"2026-11-24","id":"yc:david-ai:122580","location":"San Francisco / New York City","pay":[140000,210000,"USD"],"title":"Senior Technical Recruiter"}
 {"company":"David AI","employment":"full_time","first_seen":"2026-11-24","id":"yc:david-ai:122581","location":"San Francisco / New York City","pay":[205000,235000,"USD"],"title":"General Manager"}
 {"closed_at":"2026-11-27","company":"David AI","employment":"full_time","first_seen":"2026-11-24","id":"yc:david-ai:122809","location":"San Francisco / New York City","pay":[205000,235000,"USD"],"title":"Head of Marketplace"}
@@ -19,7 +19,7 @@
 {"company":"David AI","employment":"full_time","first_seen":"2026-11-24","id":"yc:david-ai:122906","location":"San Francisco","pay":[185000,220000,"USD"],"title":"People Lead"}
 {"company":"David AI","employment":"full_time","first_seen":"2026-11-24","id":"yc:david-ai:123834","location":"San Francisco","pay":[260000,320000,"USD"],"title":"Head of Deployments"}
 {"company":"David AI","employment":"full_time","first_seen":"2026-11-24","id":"yc:david-ai:123835","location":"San Francisco / New York City","pay":[180000,280000,"USD"],"title":"Strategic Account Lead"}
-{"company":"David AI","employment":"full_time","first_seen":"2026-11-24","id":"yc:david-ai:123836","location":"San Francisco","pay":[280000,370000,"USD"],"title":"Head of GTM"}
+{"closed_at":"2026-12-08","company":"David AI","employment":"full_time","first_seen":"2026-11-24","id":"yc:david-ai:123836","location":"San Francisco","pay":[280000,370000,"USD"],"title":"Head of GTM"}
 {"company":"David AI","employment":"full_time","first_seen":"2026-11-25","id":"yc:david-ai:125261","location":"San Francisco / New York City","pay":[165000,225000,"USD"],"title":"Forward Deployed Engineer, Evals"}
 {"company":"David AI","employment":"full_time","first_seen":"2026-11-27","id":"yc:david-ai:125589","location":"San Francisco / New York City","pay":[205000,235000,"USD"],"title":"Head of Marketplace"}
 {"company":"David AI","employment":"full_time","first_seen":"2026-12-02","id":"yc:david-ai:126541","location":"San Francisco","pay":[130000,170000,"USD"],"title":"Business Operations Associate"}
@@ -28,11 +28,11 @@
 {"company":"David AI","employment":"full_time","first_seen":"2026-12-05","id":"yc:david-ai:128223","location":"San Francisco","pay":[125000,150000,"USD"],"title":"Senior IT Systems Engineer"}
 {"company":"David AI","employment":"full_time","first_seen":"2026-12-05","id":"yc:david-ai:128224","location":"San Francisco","pay":[225000,245000,"USD"],"title":"Staff Product Designer"}
 {"company":"David AI","employment":"full_time","first_seen":"2026-11-24","id":"yc:david-ai:70647","location":"San Francisco, CA, US","pay":[120000,200000,"USD"],"title":"Product Engineer"}
-{"company":"David AI","employment":"full_time","first_seen":"2026-11-24","id":"yc:david-ai:70674","location":"San Francisco, CA, US / New York, NY, US","pay":[120000,200000,"USD"],"title":"Data Product Operations Lead"}
-{"company":"David AI","employment":"full_time","first_seen":"2026-11-24","id":"yc:david-ai:74703","location":"San Francisco, CA, US","pay":[150000,260000,"USD"],"skills":["ml"],"title":"Applied Audio ML Engineer"}
-{"company":"David AI","employment":"full_time","first_seen":"2026-11-24","id":"yc:david-ai:78664","location":"San Francisco, CA, US / New York, NY, US","pay":[150000,250000,"USD"],"title":"General Manager, Data Operations"}
-{"company":"David AI","employment":"full_time","first_seen":"2026-11-24","id":"yc:david-ai:79943","location":"San Francisco, CA, US","pay":[120000,180000,"USD"],"title":"Growth Operations Lead"}
-{"company":"David AI","employment":"full_time","first_seen":"2026-11-24","id":"yc:david-ai:79944","location":"San Francisco, CA, US","pay":[200000,280000,"USD"],"title":"Head of Engineering"}
-{"company":"David AI","employment":"full_time","first_seen":"2026-11-24","id":"yc:david-ai:79945","location":"San Francisco, CA, US","pay":[160000,220000,"USD"],"title":"Senior Backend Engineer"}
-{"company":"David AI","employment":"full_time","first_seen":"2026-11-24","id":"yc:david-ai:79946","location":"San Francisco, CA, US","pay":[140000,230000,"USD"],"skills":["ml"],"title":"Software Engineer, Machine Learning Infrastructure"}
-{"company":"David AI","employment":"full_time","first_seen":"2026-11-24","id":"yc:david-ai:79947","location":"San Francisco, CA, US","pay":[160000,240000,"USD"],"title":"Staff Product Engineer"}
+{"closed_at":"2026-12-08","company":"David AI","employment":"full_time","first_seen":"2026-11-24","id":"yc:david-ai:70674","location":"San Francisco, CA, US / New York, NY, US","pay":[120000,200000,"USD"],"title":"Data Product Operations Lead"}
+{"closed_at":"2026-12-08","company":"David AI","employment":"full_time","first_seen":"2026-11-24","id":"yc:david-ai:74703","location":"San Francisco, CA, US","pay":[150000,260000,"USD"],"skills":["ml"],"title":"Applied Audio ML Engineer"}
+{"closed_at":"2026-12-08","company":"David AI","employment":"full_time","first_seen":"2026-11-24","id":"yc:david-ai:78664","location":"San Francisco, CA, US / New York, NY, US","pay":[150000,250000,"USD"],"title":"General Manager, Data Operations"}
+{"closed_at":"2026-12-08","company":"David AI","employment":"full_time","first_seen":"2026-11-24","id":"yc:david-ai:79943","location":"San Francisco, CA, US","pay":[120000,180000,"USD"],"title":"Growth Operations Lead"}
+{"closed_at":"2026-12-08","company":"David AI","employment":"full_time","first_seen":"2026-11-24","id":"yc:david-ai:79944","location":"San Francisco, CA, US","pay":[200000,280000,"USD"],"title":"Head of Engineering"}
+{"closed_at":"2026-12-08","company":"David AI","employment":"full_time","first_seen":"2026-11-24","id":"yc:david-ai:79945","location":"San Francisco, CA, US","pay":[160000,220000,"USD"],"title":"Senior Backend Engineer"}
+{"closed_at":"2026-12-08","company":"David AI","employment":"full_time","first_seen":"2026-11-24","id":"yc:david-ai:79946","location":"San Francisco, CA, US","pay":[140000,230000,"USD"],"skills":["ml"],"title":"Software Engineer, Machine Learning Infrastructure"}
+{"closed_at":"2026-12-08","company":"David AI","employment":"full_time","first_seen":"2026-11-24","id":"yc:david-ai:79947","location":"San Francisco, CA, US","pay":[160000,240000,"USD"],"title":"Staff Product Engineer"}

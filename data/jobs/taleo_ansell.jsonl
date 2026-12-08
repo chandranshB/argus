@@ -52,7 +52,7 @@
 {"closed_at":"2026-11-13","company":"Ansell","first_seen":"2026-11-09","id":"taleo:ansell:144017","location":"United States-United States-United States","title":"Business Development Manager, Scientific - MD, VA, DE & DC"}
 {"company":"Ansell","first_seen":"2026-11-19","id":"taleo:ansell:144096","location":"Germany-Germany-Germany, Netherlands-Netherlands-Netherlands","title":"Strategic Account Manager, Life Sciences"}
 {"closed_at":"2026-12-04","company":"Ansell","first_seen":"2026-11-09","id":"taleo:ansell:144118","location":"United States-New Jersey-Iselin","title":"Sr. Specialist, Replenishment"}
-{"closed_at":"2026-12-06","company":"Ansell","first_seen":"2026-11-09","id":"taleo:ansell:144136","location":"United States-United States-United States","title":"Sr. Business Development Manager Scientific - MN, ND, SD, NE & KS"}
+{"company":"Ansell","first_seen":"2026-11-09","id":"taleo:ansell:144136","location":"United States-United States-United States","title":"Sr. Business Development Manager Scientific - MN, ND, SD, NE & KS"}
 {"closed_at":"2026-12-04","company":"Ansell","first_seen":"2026-11-09","id":"taleo:ansell:144199","location":"Malaysia-Selangor-Cyberjaya","title":"Quality Assurance (QA) Specialist"}
 {"company":"Ansell","first_seen":"2026-11-09","id":"taleo:ansell:144236","location":"Belgium-Brussels-Brussels, Poland-Krakow-Krakow, Germany-Germany-Germany","title":"Inside Sales Associate Specialist, Medical, DACH"}
 {"company":"Ansell","first_seen":"2026-11-11","id":"taleo:ansell:144239","location":"United States","title":"Specialist, Inside Sales"}
@@ -79,19 +79,21 @@
 {"company":"Ansell","first_seen":"2026-12-02","id":"taleo:ansell:144742","location":"Sri Lanka-Biyagama-Biyagama","title":"Assoc Manager, Engineering- Maintanance Lead"}
 {"company":"Ansell","first_seen":"2026-11-19","id":"taleo:ansell:144743","location":"Poland-Krakow-Krakow","skills":["customer_service"],"title":"Customer Service Representative"}
 {"company":"Ansell","first_seen":"2026-11-18","id":"taleo:ansell:144744","location":"Poland-Krakow-Krakow, United Kingdom-United Kingdom-United Kingdom, Belgium-Brussels-Brussels","title":"Customer Experience Team Lead"}
-{"company":"Ansell","first_seen":"2026-11-27","id":"taleo:ansell:144796","location":"Korea-Seoul-Seoul","title":"Assoc Territory Sales Manager"}
+{"closed_at":"2026-12-08","company":"Ansell","first_seen":"2026-11-27","id":"taleo:ansell:144796","location":"Korea-Seoul-Seoul","title":"Assoc Territory Sales Manager"}
 {"company":"Ansell","first_seen":"2026-12-06","id":"taleo:ansell:144798","location":"India-India-India, United States","title":"Sr. Manager DevOps, Infra Architecture"}
 {"company":"Ansell","first_seen":"2026-12-02","id":"taleo:ansell:144840","location":"Sri Lanka-Biyagama-Biyagama","title":"Engineer I"}
 {"company":"Ansell","first_seen":"2026-12-02","id":"taleo:ansell:144856","location":"Sri Lanka-Biyagama-Biyagama","title":"Associate Specialist, Human Resources- 1 year FTC"}
 {"company":"Ansell","first_seen":"2026-12-04","id":"taleo:ansell:144898","location":"United States-United States-United States","title":"Sr Manager RCM Americas Chemical Reusable Gloves"}
 {"company":"Ansell","first_seen":"2026-12-04","id":"taleo:ansell:144899","location":"United States-United States-United States","title":"Sr Manager RCM Hand Single Use"}
-{"company":"Ansell","first_seen":"2026-11-25","id":"taleo:ansell:144916","location":"Malaysia-Selangor-Cyberjaya","title":"Assoc Specialist, Business Suppt (1 year)"}
+{"closed_at":"2026-12-08","company":"Ansell","first_seen":"2026-11-25","id":"taleo:ansell:144916","location":"Malaysia-Selangor-Cyberjaya","title":"Assoc Specialist, Business Suppt (1 year)"}
 {"company":"Ansell","first_seen":"2026-12-03","id":"taleo:ansell:144936","location":"India-Maharashtra-Navi Mumbai","title":"Assoc Analyst, Credit & Collection.Finance & Accounting.Credit & Collections"}
 {"company":"Ansell","first_seen":"2026-12-03","id":"taleo:ansell:144937","location":"India-Maharashtra-Navi Mumbai","title":"Territory Sales Manager (Industrial) Delhi"}
+{"company":"Ansell","first_seen":"2026-12-08","id":"taleo:ansell:144956","location":"Brazil-Brazil-Brazil","title":"Gerente Key Account Sr"}
 {"company":"Ansell","first_seen":"2026-12-02","id":"taleo:ansell:144976","location":"Sri Lanka-Biyagama-Biyagama","title":"Process Engineering"}
 {"company":"Ansell","first_seen":"2026-12-04","id":"taleo:ansell:144977","location":"Mexico-Chihuahua-Ciudad Juarez","title":"Territory Manager (Juárez)"}
 {"company":"Ansell","first_seen":"2026-12-04","id":"taleo:ansell:145058","location":"Poland-Krakow-Krakow","title":"Quality Assurance (QA) Analyst - Complaint Management"}
 {"company":"Ansell","first_seen":"2026-12-03","id":"taleo:ansell:145077","location":"Belgium-Brussels-Brussels","title":"HRBP - Global Medical, Legal & EMEA-APAC"}
+{"company":"Ansell","first_seen":"2026-12-08","id":"taleo:ansell:145097","location":"Mexico-Queretaro","title":"Assoc Director, Logistics.Supply Chain.Logistics"}
 {"closed_at":"2026-11-09","company":"Ansell","first_seen":"2026-10-04","id":"taleo:ansell:enterprise/ex/104214","location":"India","title":"104214","url":"https://ansell.taleo.net/careersection/ex/jobdetail.ftl?job=30006903"}
 {"closed_at":"2026-11-09","company":"Ansell","first_seen":"2026-10-21","id":"taleo:ansell:enterprise/ex/110232","location":"India","title":"110232","url":"https://ansell.taleo.net/careersection/ex/jobdetail.ftl?job=30007348"}
 {"closed_at":"2026-11-09","company":"Ansell","first_seen":"2026-10-04","id":"taleo:ansell:enterprise/ex/119437","location":"India","title":"119437","url":"https://ansell.taleo.net/careersection/ex/jobdetail.ftl?job=30010130"}
@@ -115,7 +117,6 @@
 {"closed_at":"2026-10-14","company":"Ansell","first_seen":"2026-10-04","id":"taleo:ansell:enterprise/ex/139524","location":"United States","title":"139524","url":"https://ansell.taleo.net/careersection/ex/jobdetail.ftl?job=30011824"}
 {"closed_at":"2026-10-10","company":"Ansell","first_seen":"2026-10-04","id":"taleo:ansell:enterprise/ex/139803","location":"Belgium","title":"139803","url":"https://ansell.taleo.net/careersection/ex/jobdetail.ftl?job=30011844"}
 {"closed_at":"2026-11-09","company":"Ansell","first_seen":"2026-10-04","id":"taleo:ansell:enterprise/ex/140023","location":"Poland","title":"140023","url":"https://ansell.taleo.net/careersection/ex/jobdetail.ftl?job=30011865"}
-{"closed_at":"2026-09-08","company":"Ansell","first_seen":"2026-08-06","id":"taleo:ansell:enterprise/ex/140185","location":"Malaysia","title":"140185","url":"https://ansell.taleo.net/careersection/ex/jobdetail.ftl?job=30011883"}
 {"closed_at":"2026-11-09","company":"Ansell","first_seen":"2026-10-08","id":"taleo:ansell:enterprise/ex/140387","location":"Germany","title":"140387","url":"https://ansell.taleo.net/careersection/ex/jobdetail.ftl?job=30011925"}
 {"closed_at":"2026-11-09","company":"Ansell","first_seen":"2026-10-04","id":"taleo:ansell:enterprise/ex/140464","location":"India","title":"140464","url":"https://ansell.taleo.net/careersection/ex/jobdetail.ftl?job=30011928"}
 {"closed_at":"2026-11-09","company":"Ansell","first_seen":"2026-10-04","id":"taleo:ansell:enterprise/ex/140543","location":"China","title":"140543","url":"https://ansell.taleo.net/careersection/ex/jobdetail.ftl?job=30011936"}

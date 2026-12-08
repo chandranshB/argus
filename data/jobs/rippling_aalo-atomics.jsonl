@@ -22,7 +22,7 @@
 {"company":"Aalo Atomics","first_seen":"2026-12-04","id":"rippling:aalo-atomics:41e8f9bc-6317-4d11-8570-4d9db212d877","location":"Idaho Falls, ID","team":"Nuclear Operations","title":"Thermal-Structural Analysis Engineer"}
 {"company":"Aalo Atomics","first_seen":"2026-11-25","id":"rippling:aalo-atomics:42943bc4-3d41-4eb0-b0f1-c29b9295c9e0","location":"Idaho Falls, ID","team":"Nuclear Operations","title":"Criticality Safety Engineer"}
 {"company":"Aalo Atomics","first_seen":"2026-11-25","id":"rippling:aalo-atomics:451cdee8-8ddc-4d14-a161-d66dc61df5ca","location":"Austin, TX","team":"Operations","title":"Field Engineer — Field Operations"}
-{"company":"Aalo Atomics","first_seen":"2026-11-25","id":"rippling:aalo-atomics:46c95688-7276-4f67-8968-e961bb11cc6c","location":"Austin, TX","team":"Engineering","title":"Radiation Shielding Engineer"}
+{"company":"Aalo Atomics","first_seen":"2026-11-25","id":"rippling:aalo-atomics:46c95688-7276-4f67-8968-e961bb11cc6c","location":"Idaho Falls, ID","team":"Engineering","title":"Radiation Shielding Engineer"}
 {"company":"Aalo Atomics","first_seen":"2026-11-25","id":"rippling:aalo-atomics:47382d5d-550d-4aa4-9e6d-7448e2c5d416","location":"Austin, TX","team":"Manufacturing Staff","title":"Senior Electrical and Controls Technician"}
 {"company":"Aalo Atomics","first_seen":"2026-11-25","id":"rippling:aalo-atomics:481c62bf-d8c9-43e6-9298-ae279a9ca219","location":"Idaho Falls, ID","team":"Engineering","title":"Senior Mechanical Design Engineer — ASME Section III"}
 {"company":"Aalo Atomics","first_seen":"2026-10-19","id":"rippling:aalo-atomics:4863b7b1-39fc-47fe-94b0-6a5a9de5cfec","location":"Austin, TX","team":"Engineering","title":"Manufacturing Engineer"}
@@ -32,6 +32,7 @@
 {"company":"Aalo Atomics","employment":"internship","first_seen":"2026-11-25","id":"rippling:aalo-atomics:591e4c3d-3c17-456b-80bd-3c46854eff46","location":"Austin, TX","team":"Marketing","title":"Spring 2027 Video Editor Intern - Austin, TX"}
 {"company":"Aalo Atomics","first_seen":"2026-11-25","id":"rippling:aalo-atomics:5aff8606-877d-4119-8d97-27cf300d2558","location":"Austin, TX","team":"Factory","title":"Production Supervisor"}
 {"company":"Aalo Atomics","first_seen":"2026-11-08","id":"rippling:aalo-atomics:5bb61d67-b25e-44f2-9d4d-b07f02dd29d0","location":"Austin, TX","team":"Engineering","title":"Mechanical Designer / Draftsman"}
+{"company":"Aalo Atomics","first_seen":"2026-12-08","id":"rippling:aalo-atomics:630770ac-1d34-47bf-b0ea-560776124a19","location":"Idaho Falls, ID","team":"Regulatory","title":"Radiological and Chemical Consequence Analyst"}
 {"company":"Aalo Atomics","employment":"internship","first_seen":"2026-11-08","id":"rippling:aalo-atomics:638c7936-836b-499c-a3eb-30a0dd871ec6","location":"Idaho Falls, ID","team":"Engineering","title":"Summer 2027 Mechanical Engineering Internship - Idaho Falls, ID"}
 {"company":"Aalo Atomics","employment":"internship","first_seen":"2026-11-25","id":"rippling:aalo-atomics:676165b9-55f2-4aae-b58a-e6db686eceee","location":"Austin, TX","team":"Engineering","title":"Summer 2027 Mechanical Engineering Internship/Co-op - Austin, TX"}
 {"company":"Aalo Atomics","first_seen":"2026-11-25","id":"rippling:aalo-atomics:68672a5e-5ed6-4688-ba9a-bee35f812b9c","location":"Austin, TX","team":"Engineering","title":"Senior Nuclear Test Engineer"}
@@ -42,7 +43,7 @@
 {"closed_at":"2026-12-02","company":"Aalo Atomics","first_seen":"2026-11-25","id":"rippling:aalo-atomics:70b358db-c055-422c-ba31-9aa5fc88b5fc","location":"Austin, TX","skills":["supply_chain"],"team":"Operations","title":"Supply Chain Operations Manager"}
 {"company":"Aalo Atomics","first_seen":"2026-11-25","id":"rippling:aalo-atomics:72282c68-8533-42cf-9556-67cac9550d82","location":"Idaho Falls, ID","team":"Nuclear Operations","title":"Manager, Simulator & Control Room Development"}
 {"company":"Aalo Atomics","first_seen":"2026-11-25","id":"rippling:aalo-atomics:7237eaf5-3d62-4a6b-94ce-bdfca71e93f0","location":"Austin, TX","team":"Engineering","title":"Software Engineer, Industrial Controls"}
-{"company":"Aalo Atomics","first_seen":"2026-11-15","id":"rippling:aalo-atomics:7a25ca5d-6f32-4349-afe9-8b2d94ea3620","location":"Idaho Falls, ID","team":"Engineering","title":"Criticality Safety Engineer"}
+{"company":"Aalo Atomics","first_seen":"2026-11-15","id":"rippling:aalo-atomics:7a25ca5d-6f32-4349-afe9-8b2d94ea3620","location":"Austin, TX","team":"Engineering","title":"Criticality Safety Engineer"}
 {"closed_at":"2026-12-04","company":"Aalo Atomics","employment":"internship","first_seen":"2026-11-25","id":"rippling:aalo-atomics:7be73c9f-f1b8-470c-8c7e-333220736f0b","location":"Austin, TX","team":"Engineering","title":"Spring 2027 Mechanical Engineering Internship/Co-op - Austin, TX"}
 {"company":"Aalo Atomics","first_seen":"2026-11-08","id":"rippling:aalo-atomics:7f01827b-9bb6-4bb1-9e2e-8769c118211e","location":"Austin, TX","team":"Engineering","title":"AI Solutions Architect"}
 {"closed_at":"2026-12-01","company":"Aalo Atomics","first_seen":"2026-11-25","id":"rippling:aalo-atomics:7fd28f69-b539-4e6a-9fc8-8dcaeead3d1c","location":"Austin, TX","team":"Quality","title":"Document Control Specialist"}
@@ -55,7 +56,7 @@
 {"company":"Aalo Atomics","first_seen":"2026-10-19","id":"rippling:aalo-atomics:8d4783fb-b22c-4cfd-ae34-81d4b2ad628f","location":"Austin, TX","team":"Engineering","title":"AI Platform Architect"}
 {"company":"Aalo Atomics","first_seen":"2026-11-08","id":"rippling:aalo-atomics:8d803ca1-63ad-49f0-8488-73c1c8fb44ff","location":"Idaho Falls, ID","team":"Engineering","title":"Engineering Manager, Electrical, Instrumentation & Control"}
 {"company":"Aalo Atomics","employment":"internship","first_seen":"2026-11-25","id":"rippling:aalo-atomics:8da524b0-7184-4a49-b682-dc2e62696285","location":"Austin, TX","team":"Operations","title":"Summer 2027 Field Engineering Intern - Austin, TX"}
-{"company":"Aalo Atomics","first_seen":"2026-11-25","id":"rippling:aalo-atomics:9060e83c-245c-444f-a488-4eed4c224966","location":"Idaho Falls, ID","team":"Nuclear Operations","title":"Radiological Control Technician"}
+{"closed_at":"2026-12-08","company":"Aalo Atomics","first_seen":"2026-11-25","id":"rippling:aalo-atomics:9060e83c-245c-444f-a488-4eed4c224966","location":"Idaho Falls, ID","team":"Nuclear Operations","title":"Radiological Control Technician"}
 {"closed_at":"2026-11-14","company":"Aalo Atomics","first_seen":"2026-10-19","id":"rippling:aalo-atomics:98918d7b-0458-4731-9332-bc698e995614","location":"Idaho Falls, ID","team":"Engineering","title":"Document Control & Records Manager"}
 {"company":"Aalo Atomics","first_seen":"2026-10-19","id":"rippling:aalo-atomics:9d2bd97a-8e05-467d-b07c-960c26cf0d8f","location":"Idaho Falls, ID","team":"Engineering","title":"Mechanical Cognizant System Engineer"}
 {"company":"Aalo Atomics","first_seen":"2026-11-25","id":"rippling:aalo-atomics:9d6d4a3e-6b25-4ccd-a248-7c7a1e47c1b0","location":"Austin, TX","team":"Quality","title":"Senior Quality Engineer"}
@@ -66,10 +67,10 @@
 {"company":"Aalo Atomics","first_seen":"2026-11-25","id":"rippling:aalo-atomics:addaaca4-f3bc-4b96-99ce-a20f80f6a7fa","location":"Austin, TX","team":"Engineering","title":"Senior Structural Engineer"}
 {"company":"Aalo Atomics","first_seen":"2026-11-25","id":"rippling:aalo-atomics:b3c08255-bee6-44d9-9b6a-3cf504bbb4a6","location":"Austin, TX","team":"Engineering","title":"Senior Packaging Engineer"}
 {"company":"Aalo Atomics","first_seen":"2026-11-25","id":"rippling:aalo-atomics:b47bdc53-5efb-4fb2-b634-f1c4c0364148","location":"Austin, TX","team":"Manufacturing Staff","title":"Welder"}
-{"company":"Aalo Atomics","first_seen":"2026-11-25","id":"rippling:aalo-atomics:c6901e93-fe89-41b1-9bf6-c55cef7956b6","location":"Idaho Falls, ID","team":"Operations","title":"Project Manager"}
+{"company":"Aalo Atomics","first_seen":"2026-11-25","id":"rippling:aalo-atomics:c6901e93-fe89-41b1-9bf6-c55cef7956b6","location":"Austin, TX","team":"Operations","title":"Project Manager"}
 {"company":"Aalo Atomics","first_seen":"2026-11-25","id":"rippling:aalo-atomics:c7e99ebf-8fa0-4be6-8eed-b9728726ee0a","location":"Austin, TX","team":"Manufacturing Staff","title":"Multi-Craft Maintenance Technician"}
 {"company":"Aalo Atomics","first_seen":"2026-11-25","id":"rippling:aalo-atomics:cc35deda-adcf-4b0d-a368-7d4a246adcfc","location":"Idaho Falls, ID","team":"Nuclear Operations","title":"Nuclear Safety Integration Lead"}
-{"company":"Aalo Atomics","first_seen":"2026-11-14","id":"rippling:aalo-atomics:cc9a425e-b470-46cb-8ceb-ac4146df5126","location":"Austin, TX","team":"Engineering","title":"Nuclear Analysis Engineer"}
+{"company":"Aalo Atomics","first_seen":"2026-11-14","id":"rippling:aalo-atomics:cc9a425e-b470-46cb-8ceb-ac4146df5126","location":"Idaho Falls, ID","team":"Engineering","title":"Nuclear Analysis Engineer"}
 {"closed_at":"2026-12-01","company":"Aalo Atomics","first_seen":"2026-11-25","id":"rippling:aalo-atomics:ce87f058-b257-4d53-8c0c-5e296e51c30a","location":"Idaho Falls, ID","team":"Nuclear Operations","title":"Emergency Preparedness Specialist"}
 {"company":"Aalo Atomics","first_seen":"2026-11-25","id":"rippling:aalo-atomics:cf636913-f8e6-458e-b7cc-d105481f74ba","location":"Austin, TX","team":"Operations","title":"Field Welder"}
 {"company":"Aalo Atomics","first_seen":"2026-11-25","id":"rippling:aalo-atomics:d9495bf7-4971-40f9-b383-bfb35bcb98a3","location":"Austin, TX","team":"Quality","title":"Training Manager, Factory Operations"}
@@ -82,6 +83,6 @@
 {"company":"Aalo Atomics","first_seen":"2026-11-25","id":"rippling:aalo-atomics:f38ae405-f146-4d6e-910b-e446d78ba809","location":"Idaho Falls, ID","team":"Nuclear Operations","title":"Environmental Program Manager"}
 {"company":"Aalo Atomics","first_seen":"2026-11-25","id":"rippling:aalo-atomics:f44617d1-fdbb-452d-9b62-400036a964e6","location":"Austin, TX","team":"Engineering","title":"Senior Materials Engineer – Testing & Structural Materials"}
 {"company":"Aalo Atomics","first_seen":"2026-10-19","id":"rippling:aalo-atomics:f575107a-bba7-46b3-b5db-8398db34738a","location":"Idaho Falls, ID","team":"Engineering","title":"Engineering Manager – Nuclear Facilities"}
-{"company":"Aalo Atomics","first_seen":"2026-11-25","id":"rippling:aalo-atomics:fa852b2b-6693-45bc-a443-a2d824ff5986","location":"Idaho Falls, ID","team":"Nuclear Operations","title":"Nuclear Craft Supervisor"}
+{"closed_at":"2026-12-08","company":"Aalo Atomics","first_seen":"2026-11-25","id":"rippling:aalo-atomics:fa852b2b-6693-45bc-a443-a2d824ff5986","location":"Idaho Falls, ID","team":"Nuclear Operations","title":"Nuclear Craft Supervisor"}
 {"company":"Aalo Atomics","first_seen":"2026-11-25","id":"rippling:aalo-atomics:fda0f8d9-af13-442a-adbc-d1e0c1ff3a9c","location":"Austin, TX","team":"Engineering","title":"Systems Engineer - Requirements Management"}
-{"company":"Aalo Atomics","first_seen":"2026-11-25","id":"rippling:aalo-atomics:fda90091-1796-423f-885c-d0690d69b459","location":"Idaho Falls, ID","team":"Nuclear Operations","title":"Nuclear Work Planner"}
+{"closed_at":"2026-12-08","company":"Aalo Atomics","first_seen":"2026-11-25","id":"rippling:aalo-atomics:fda90091-1796-423f-885c-d0690d69b459","location":"Idaho Falls, ID","team":"Nuclear Operations","title":"Nuclear Work Planner"}

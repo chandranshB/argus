@@ -81,7 +81,7 @@
 {"company":"Behavioral Health Services","first_seen":"2026-11-25","id":"paycom:F2434A55DD64FE0B647BCAB93DA4CA46:139767","location":"Long Beach, CA 90802","title":"Program Technician I"}
 {"company":"Behavioral Health Services","employment":"full_time","first_seen":"2026-11-25","id":"paycom:F2434A55DD64FE0B647BCAB93DA4CA46:140604","location":"Long Beach, CA 90802","reposts":1,"title":"Certified Peer Support Specialist"}
 {"company":"Behavioral Health Services","employment":"full_time","first_seen":"2026-11-25","id":"paycom:F2434A55DD64FE0B647BCAB93DA4CA46:140706","location":"Gardena, CA 90249","title":"Health Center Medical Assistant"}
-{"company":"Behavioral Health Services","employment":"full_time","first_seen":"2026-11-25","id":"paycom:F2434A55DD64FE0B647BCAB93DA4CA46:140750","location":"Gardena, CA 90249","title":"Technical Team Lead"}
+{"closed_at":"2026-12-08","company":"Behavioral Health Services","employment":"full_time","first_seen":"2026-11-25","id":"paycom:F2434A55DD64FE0B647BCAB93DA4CA46:140750","location":"Gardena, CA 90249","title":"Technical Team Lead"}
 {"company":"Behavioral Health Services","employment":"full_time","first_seen":"2026-11-25","id":"paycom:F2434A55DD64FE0B647BCAB93DA4CA46:140917","location":"Pomona, CA 91768","reposts":1,"title":"Counselor I"}
 {"company":"Behavioral Health Services","employment":"full_time","first_seen":"2026-11-25","id":"paycom:F2434A55DD64FE0B647BCAB93DA4CA46:141090","location":"Pomona, CA 91768","title":"Case Manager II"}
 {"company":"Behavioral Health Services","employment":"full_time","first_seen":"2026-11-25","id":"paycom:F2434A55DD64FE0B647BCAB93DA4CA46:141125","location":"Torrance, CA 90501","title":"Coordinator of Housing Navigation"}
@@ -105,7 +105,7 @@
 {"company":"Behavioral Health Services","employment":"full_time","first_seen":"2026-11-25","id":"paycom:F2434A55DD64FE0B647BCAB93DA4CA46:143339","location":"Gardena, CA 90249","title":"Medical Receptionist"}
 {"company":"Behavioral Health Services","employment":"full_time","first_seen":"2026-11-25","id":"paycom:F2434A55DD64FE0B647BCAB93DA4CA46:143346","location":"Wilmington, CA 90744","title":"Health Center Medical Assistant"}
 {"company":"Behavioral Health Services","employment":"full_time","first_seen":"2026-11-25","id":"paycom:F2434A55DD64FE0B647BCAB93DA4CA46:143354","location":"Pomona, CA 91768","title":"Licensed Clinician I"}
-{"company":"Behavioral Health Services","first_seen":"2026-11-25","id":"paycom:F2434A55DD64FE0B647BCAB93DA4CA46:143370","location":"Hawthorne, CA 90250","title":"Counselor I/II/III"}
+{"closed_at":"2026-12-08","company":"Behavioral Health Services","first_seen":"2026-11-25","id":"paycom:F2434A55DD64FE0B647BCAB93DA4CA46:143370","location":"Hawthorne, CA 90250","title":"Counselor I/II/III"}
 {"company":"Behavioral Health Services","employment":"full_time","first_seen":"2026-11-25","id":"paycom:F2434A55DD64FE0B647BCAB93DA4CA46:143480","location":"Gardena, CA 90249","title":"Network Administrator III"}
 {"company":"Behavioral Health Services","employment":"full_time","first_seen":"2026-12-01","id":"paycom:F2434A55DD64FE0B647BCAB93DA4CA46:143863","location":"Torrance, CA 90501","title":"Housing Navigator"}
 {"company":"Behavioral Health Services","employment":"full_time","first_seen":"2026-12-01","id":"paycom:F2434A55DD64FE0B647BCAB93DA4CA46:143870","location":"Gardena, CA 90249","title":"Housing Navigator"}
@@ -115,6 +115,7 @@
 {"company":"Behavioral Health Services","employment":"full_time","first_seen":"2026-12-01","id":"paycom:F2434A55DD64FE0B647BCAB93DA4CA46:143899","location":"Gardena, CA 90249","title":"Housing Navigator"}
 {"company":"Behavioral Health Services","employment":"full_time","first_seen":"2026-12-02","id":"paycom:F2434A55DD64FE0B647BCAB93DA4CA46:143986","location":"Torrance, CA 90501","title":"Clinician I II"}
 {"company":"Behavioral Health Services","employment":"part_time","first_seen":"2026-12-06","id":"paycom:F2434A55DD64FE0B647BCAB93DA4CA46:144801","location":"Los Angeles, CA 90059","title":"Registered Nurse"}
+{"company":"Behavioral Health Services","first_seen":"2026-12-08","id":"paycom:F2434A55DD64FE0B647BCAB93DA4CA46:145060","location":"Hawthorne, CA 90250","reposts":1,"title":"Program Technician"}
 {"company":"Behavioral Health Services","employment":"full_time","first_seen":"2026-11-25","id":"paycom:F2434A55DD64FE0B647BCAB93DA4CA46:83385","location":"Hawthorne, CA 90250","reposts":1,"title":"Program Technician"}
 {"company":"Behavioral Health Services","employment":"full_time","first_seen":"2026-11-25","id":"paycom:F2434A55DD64FE0B647BCAB93DA4CA46:84251","location":"Hollywood, CA 90028","title":"Clinician I II"}
 {"company":"Behavioral Health Services","employment":"full_time","first_seen":"2026-11-25","id":"paycom:F2434A55DD64FE0B647BCAB93DA4CA46:89077","location":"Pomona, CA 91768","title":"Counselor I-II"}

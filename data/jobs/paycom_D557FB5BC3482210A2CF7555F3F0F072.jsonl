@@ -75,7 +75,7 @@
 {"company":"JM Eagle","first_seen":"2026-06-13","id":"paycom:D557FB5BC3482210A2CF7555F3F0F072:136039","location":"Ashtabula, OH 44004","title":"Process Engineer"}
 {"company":"JM Eagle","first_seen":"2026-10-01","id":"paycom:D557FB5BC3482210A2CF7555F3F0F072:136288","location":"COLUMBIA, MO 65202","title":"Production Operator"}
 {"company":"JM Eagle","first_seen":"2026-10-04","id":"paycom:D557FB5BC3482210A2CF7555F3F0F072:136461","location":"BATCHELOR, LA 70715","title":"Electro Mechanic A"}
-{"company":"JM Eagle","first_seen":"2026-07-01","id":"paycom:D557FB5BC3482210A2CF7555F3F0F072:137069","location":"WHARTON, TX 77488","title":"Quality Control Supervisor"}
+{"closed_at":"2026-12-08","company":"JM Eagle","first_seen":"2026-07-01","id":"paycom:D557FB5BC3482210A2CF7555F3F0F072:137069","location":"WHARTON, TX 77488","title":"Quality Control Supervisor"}
 {"company":"JM Eagle","first_seen":"2026-11-25","id":"paycom:D557FB5BC3482210A2CF7555F3F0F072:137137","location":"MAGNOLIA, AR 71753","reposts":2,"title":"Extruder Operator"}
 {"company":"JM Eagle","first_seen":"2026-07-07","id":"paycom:D557FB5BC3482210A2CF7555F3F0F072:137430","title":"Project Administrator"}
 {"closed_at":"2026-11-08","company":"JM Eagle","first_seen":"2026-07-09","id":"paycom:D557FB5BC3482210A2CF7555F3F0F072:137618","location":"United States","posted":"2025-05-12","title":"Credit & Collection Specialist"}
@@ -96,7 +96,7 @@
 {"closed_at":"2026-10-14","company":"JM Eagle","first_seen":"2026-08-15","id":"paycom:D557FB5BC3482210A2CF7555F3F0F072:139860","location":"United States","posted":"2025-05-12","title":"Purchasing Supervisor"}
 {"company":"JM Eagle","first_seen":"2026-08-20","id":"paycom:D557FB5BC3482210A2CF7555F3F0F072:140100","location":"Ashtabula, OH 44004","title":"Fork Truck Operator"}
 {"closed_at":"2026-11-26","company":"JM Eagle","first_seen":"2026-08-25","id":"paycom:D557FB5BC3482210A2CF7555F3F0F072:140312","location":"LOS ANGELES, CA 90045","title":"Legal Operations Assistant"}
-{"company":"JM Eagle","first_seen":"2026-08-29","id":"paycom:D557FB5BC3482210A2CF7555F3F0F072:140623","location":"VISALIA, CA 93291","title":"Shipping & Receiving Loader"}
+{"closed_at":"2026-12-08","company":"JM Eagle","first_seen":"2026-08-29","id":"paycom:D557FB5BC3482210A2CF7555F3F0F072:140623","location":"VISALIA, CA 93291","title":"Shipping & Receiving Loader"}
 {"company":"JM Eagle","first_seen":"2026-09-01","id":"paycom:D557FB5BC3482210A2CF7555F3F0F072:140735","location":"COLUMBIA, MO 65202","title":"Mixer Operator"}
 {"company":"JM Eagle","first_seen":"2026-09-03","id":"paycom:D557FB5BC3482210A2CF7555F3F0F072:140891","location":"Hastings, NE 68901","title":"Class A Over the Road Driver (Hastings, NE)"}
 {"company":"JM Eagle","first_seen":"2026-09-03","id":"paycom:D557FB5BC3482210A2CF7555F3F0F072:140895","location":"ADEL, GA 31620","title":"Class A Over the Road Driver (Adel, GA)"}
@@ -146,4 +146,6 @@
 {"company":"JM Eagle","employment":"full_time","first_seen":"2026-12-01","id":"paycom:D557FB5BC3482210A2CF7555F3F0F072:145302","location":"UMATILLA, OR 97882","title":"Mixer Operator C"}
 {"company":"JM Eagle","first_seen":"2026-12-02","id":"paycom:D557FB5BC3482210A2CF7555F3F0F072:145334","location":"VISALIA, CA 93291","title":"Extrusion Technician C"}
 {"company":"JM Eagle","first_seen":"2026-12-04","id":"paycom:D557FB5BC3482210A2CF7555F3F0F072:145477","location":"FONTANA, CA 92337","reposts":1,"title":"Electrical Technician"}
+{"company":"JM Eagle","employment":"full_time","first_seen":"2026-12-08","id":"paycom:D557FB5BC3482210A2CF7555F3F0F072:145552","location":"WHARTON, TX 77488","title":"Tool & Die Technician"}
+{"company":"JM Eagle","employment":"full_time","first_seen":"2026-12-08","id":"paycom:D557FB5BC3482210A2CF7555F3F0F072:145567","location":"VISALIA, CA 93291","title":"Maintenance Mechanic"}
 {"company":"JM Eagle","first_seen":"2026-10-01","id":"paycom:D557FB5BC3482210A2CF7555F3F0F072:99169","location":"LOS ANGELES, CA 90045","title":"Account Manager"}

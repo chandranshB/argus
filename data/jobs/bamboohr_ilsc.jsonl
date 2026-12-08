@@ -16,7 +16,7 @@
 {"closed_at":"2026-11-09","company":"ILSC Education Group","first_seen":"2026-11-08","id":"bamboohr:ilsc:706","location":"Perth, Western Australia","team":"Faculty","title":"Head Trainer"}
 {"company":"ILSC Education Group","first_seen":"2026-11-08","id":"bamboohr:ilsc:708","location":"Brisbane, Queensland","team":"Faculty","title":"ELICOS Head Teacher"}
 {"closed_at":"2026-12-03","company":"ILSC Education Group","employment":"contract","first_seen":"2026-11-08","id":"bamboohr:ilsc:712","location":"Minneapolis, Minnesota","team":"Testing Services","title":"IELTS Invigilator"}
-{"company":"ILSC Education Group","first_seen":"2026-11-08","id":"bamboohr:ilsc:714","location":"Brisbane, Queensland","team":"Faculty","title":"VET Trainer"}
+{"closed_at":"2026-12-08","company":"ILSC Education Group","first_seen":"2026-11-08","id":"bamboohr:ilsc:714","location":"Brisbane, Queensland","team":"Faculty","title":"VET Trainer"}
 {"company":"ILSC Education Group","first_seen":"2026-11-08","id":"bamboohr:ilsc:715","location":"La Verne, California","team":"Faculty","title":"ELS Substitute Instructor"}
 {"company":"ILSC Education Group","employment":"contract","first_seen":"2026-11-08","id":"bamboohr:ilsc:716","location":"Petersburg, Florida","team":"Faculty","title":"Temporary Associate Instructor"}
 {"closed_at":"2026-11-12","company":"ILSC Education Group","first_seen":"2026-11-08","id":"bamboohr:ilsc:717","location":"Toronto, Ontario","team":"Faculty","title":"Communication in Healthcare Instructor"}
@@ -26,8 +26,8 @@
 {"company":"ILSC Education Group","employment":"full_time","first_seen":"2026-11-08","id":"bamboohr:ilsc:728","location":"Toronto, Ontario","team":"Finance","title":"Financial Analyst"}
 {"company":"ILSC Education Group","first_seen":"2026-10-19","id":"bamboohr:ilsc:730","location":"Perth, Western Australia","team":"Faculty","title":"ILSC Casual ELICOS Teacher"}
 {"company":"ILSC Education Group","employment":"contract","first_seen":"2026-10-19","id":"bamboohr:ilsc:731","location":"Minneapolis, Minnesota","team":"Testing Services","title":"IELTS Examiner"}
-{"company":"ILSC Education Group","first_seen":"2026-10-19","id":"bamboohr:ilsc:732","location":"Sydney, New South Wales","team":"Faculty","title":"VET Trainer"}
-{"company":"ILSC Education Group","employment":"part_time","first_seen":"2026-11-08","id":"bamboohr:ilsc:733","location":"Perth, Western Australia","skills":["spanish"],"team":"Student Services","title":"Part-Time Student Advisor (Spanish Speaker)"}
+{"closed_at":"2026-12-08","company":"ILSC Education Group","first_seen":"2026-10-19","id":"bamboohr:ilsc:732","location":"Sydney, New South Wales","team":"Faculty","title":"VET Trainer"}
+{"closed_at":"2026-12-08","company":"ILSC Education Group","employment":"part_time","first_seen":"2026-11-08","id":"bamboohr:ilsc:733","location":"Perth, Western Australia","skills":["spanish"],"team":"Student Services","title":"Part-Time Student Advisor (Spanish Speaker)"}
 {"company":"ILSC Education Group","first_seen":"2026-10-22","id":"bamboohr:ilsc:734","location":"Cincinnati, Ohio","team":"Faculty","title":"ELS Substitute Instructor"}
 {"company":"ILSC Education Group","employment":"contract","first_seen":"2026-11-08","id":"bamboohr:ilsc:735","location":"Cincinnati, Ohio","team":"Faculty","title":"ELS Temporary Associate Instructor"}
 {"company":"ILSC Education Group","employment":"full_time","first_seen":"2026-11-08","id":"bamboohr:ilsc:736","location":"Cincinnati, Ohio","team":"Operations Management","title":"Academic Director"}
@@ -42,3 +42,4 @@
 {"company":"ILSC Education Group","first_seen":"2026-12-01","id":"bamboohr:ilsc:746","remote":true,"team":"Marketing","title":"Marketing Technology Specialist"}
 {"company":"ILSC Education Group","employment":"contract","first_seen":"2026-12-03","id":"bamboohr:ilsc:747","location":"Minneapolis, Minnesota","team":"Testing Services","title":"IELTS Invigilator"}
 {"company":"ILSC Education Group","employment":"full_time","first_seen":"2026-12-04","id":"bamboohr:ilsc:748","location":"Dublin","team":"Student Services","title":"Student Support and Operations Lead"}
+{"company":"ILSC Education Group","first_seen":"2026-12-08","id":"bamboohr:ilsc:749","location":"Toronto, Ontario","team":"Faculty","title":"ESL Teachers"}

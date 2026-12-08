@@ -51,7 +51,7 @@
 {"company":"BBA","first_seen":"2026-11-25","id":"csod:bba:2909","location":"CA","posted":"2026-04-15","title":"Electrical Technologist Prince George, BC"}
 {"company":"BBA","first_seen":"2026-11-25","id":"csod:bba:2910","location":"Trail, BC, CA","posted":"2026-04-15","title":"Electrical Technologist Testing and Commissioning Trail, BC"}
 {"company":"BBA","first_seen":"2026-11-25","id":"csod:bba:2931","location":"Trail, BC, CA","posted":"2026-04-28","title":"Senior Structural Designer Trail, BC"}
-{"company":"BBA","first_seen":"2026-11-25","id":"csod:bba:2933","location":"Calgary, AB, CA","posted":"2026-05-04","skills":["talent_acquisition"],"title":"Senior Advisor, Talent Acquisition - Engineering"}
+{"closed_at":"2026-12-08","company":"BBA","first_seen":"2026-11-25","id":"csod:bba:2933","location":"Calgary, AB, CA","posted":"2026-05-04","skills":["talent_acquisition"],"title":"Senior Advisor, Talent Acquisition - Engineering"}
 {"company":"BBA","first_seen":"2026-11-25","id":"csod:bba:2940","location":"Winnipeg, MB, CA","posted":"2026-05-04","title":"Senior Structural Engineer Hydropower Winnipeg, MB"}
 {"company":"BBA","first_seen":"2026-11-25","id":"csod:bba:2942","location":"Mont-Saint-Hilaire, QC, CA","posted":"2026-05-07","title":"Building Maintenance Worker"}
 {"company":"BBA","first_seen":"2026-11-25","id":"csod:bba:2949","location":"Mont-Saint-Hilaire, QC, CA; Quebec City, QC, CA; Montreal, QC, CA; Mont-Tremblant, QC, CA; Shawinigan, QC, CA","posted":"2026-05-08","remote":true,"title":"Biologist or Technician, Natural Environment (70% or more fieldwork in remote areas)"}
@@ -63,7 +63,7 @@
 {"company":"BBA","first_seen":"2026-11-25","id":"csod:bba:2998","location":"Mont-Saint-Hilaire, QC, CA","posted":"2026-05-25","title":"Mechanical/Piping Designer (up to five years of experience)"}
 {"company":"BBA","first_seen":"2026-11-25","id":"csod:bba:3000","location":"Vancouver, BC, CA; Calgary, AB, CA; Edmonton, AB, CA","posted":"2026-05-26","title":"Senior Civil Engineer"}
 {"company":"BBA","first_seen":"2026-11-25","id":"csod:bba:3002","location":"Quebec City, QC, CA; Montreal, QC, CA; Toronto, ON, CA; Sudbury, ON, CA; Vancouver, BC, CA; Val d'Or, QC, CA; Rouyn-Noranda, QC, CA","posted":"2026-05-26","title":"Senior Engineer, Rock Mechanics, 10+ years"}
-{"company":"BBA","first_seen":"2026-11-25","id":"csod:bba:3003","location":"Salt Lake City, UT, US; Lakewood, CO, US; Elko, NV, US; Tucson, AZ, US; Phoenix, AZ, US","posted":"2026-09-07","title":"Electrical Engineer"}
+{"closed_at":"2026-12-08","company":"BBA","first_seen":"2026-11-25","id":"csod:bba:3003","location":"Salt Lake City, UT, US; Lakewood, CO, US; Elko, NV, US; Tucson, AZ, US; Phoenix, AZ, US","posted":"2026-09-07","title":"Electrical Engineer"}
 {"company":"BBA","first_seen":"2026-11-25","id":"csod:bba:3004","location":"Salt Lake City, UT, US; Lakewood, CO, US; Elko, NV, US; Tucson, AZ, US; Phoenix, AZ, US","posted":"2026-09-07","title":"Automation Engineer"}
 {"company":"BBA","first_seen":"2026-11-25","id":"csod:bba:3007","location":"Mont-Saint-Hilaire, QC, CA; Montreal, QC, CA; Mont-Tremblant, QC, CA; Val d'Or, QC, CA; Rouyn-Noranda, QC, CA; Sept-îles, QC, CA; Boisbriand, QC, CA; Saguenay-Lac-Saint-Jean, QC, CA","posted":"2026-06-02","title":"Engineer – NERC and Power System Studies"}
 {"company":"BBA","first_seen":"2026-11-25","id":"csod:bba:3008","location":"Vancouver, BC, CA; BC, CA","posted":"2026-05-28","title":"Senior Electrical Designer"}
@@ -114,9 +114,9 @@
 {"company":"BBA","first_seen":"2026-11-25","id":"csod:bba:3110","location":"Calgary, AB, CA; Edmonton, AB, CA","posted":"2026-07-29","title":"Intermediate Geotechnical Engineer"}
 {"company":"BBA","first_seen":"2026-11-25","id":"csod:bba:3111","location":"Calgary, AB, CA; Edmonton, AB, CA","posted":"2026-07-29","title":"Senior Geotechnical Engineer"}
 {"company":"BBA","first_seen":"2026-11-25","id":"csod:bba:3115","location":"Vancouver, BC, CA","posted":"2026-08-03","title":"Mining Engineer or Engineer-In-Training"}
-{"company":"BBA","first_seen":"2026-11-25","id":"csod:bba:3116","location":"Mont-Saint-Hilaire, QC, CA; Quebec City, QC, CA; Montreal, QC, CA","posted":"2026-07-31","title":"Strategic Organizational Effectiveness Consultant"}
+{"closed_at":"2026-12-08","company":"BBA","first_seen":"2026-11-25","id":"csod:bba:3116","location":"Mont-Saint-Hilaire, QC, CA; Quebec City, QC, CA; Montreal, QC, CA","posted":"2026-07-31","title":"Strategic Organizational Effectiveness Consultant"}
 {"company":"BBA","first_seen":"2026-11-25","id":"csod:bba:3121","location":"Elko, NV, US; Tucson, AZ, US; Phoenix, AZ, US","posted":"2026-09-04","title":"Junior Geotechnical Engineer"}
-{"company":"BBA","first_seen":"2026-11-25","id":"csod:bba:3122","location":"Elko, NV, US; Tucson, AZ, US; Phoenix, AZ, US","posted":"2026-09-07","title":"Mining Engineer"}
+{"company":"BBA","first_seen":"2026-11-25","id":"csod:bba:3122","location":"Sandy, UT, US; Elko, NV, US; Tucson, AZ, US; Phoenix, AZ, US","posted":"2026-12-07","title":"Mining Engineer"}
 {"closed_at":"2026-11-25","company":"BBA","first_seen":"2026-11-25","id":"csod:bba:3123","location":"Mont-Saint-Hilaire, QC, CA; Montreal, QC, CA","posted":"2026-08-12","title":"Drafter/Designer, Automation"}
 {"closed_at":"2026-11-26","company":"BBA","first_seen":"2026-11-25","id":"csod:bba:3133","location":"Montreal, QC, CA","posted":"2026-08-20","title":"Project Assistant - (Proposal Coordinator)"}
 {"company":"BBA","first_seen":"2026-11-25","id":"csod:bba:3135","location":"Mont-Saint-Hilaire, QC, CA; Quebec City, QC, CA; Montreal, QC, CA; Boisbriand, QC, CA; CA","posted":"2026-08-17","title":"Candidate to the engineering profession (CEP), Transmission and Distribution Lines"}
@@ -176,7 +176,7 @@
 {"company":"BBA","first_seen":"2026-11-25","id":"csod:bba:3233","location":"Mont-Saint-Hilaire, QC, CA","posted":"2026-10-01","title":"Candidate to the Engineering Profession (CEP) Mechanical Engineering, Pumping Systems"}
 {"company":"BBA","first_seen":"2026-11-25","id":"csod:bba:3234","location":"Mont-Saint-Hilaire, QC, CA; Quebec City, QC, CA; Montreal, QC, CA; Mont-Tremblant, QC, CA; Val d'Or, QC, CA; Rouyn-Noranda, QC, CA","posted":"2026-10-01","title":"Project Controller - EPCM"}
 {"company":"BBA","first_seen":"2026-11-25","id":"csod:bba:3235","location":"Mont-Saint-Hilaire, QC, CA; Quebec City, QC, CA; Montreal, QC, CA; Boisbriand, QC, CA","posted":"2026-10-01","reposts":1,"title":"Project Planner - EPCM"}
-{"company":"BBA","first_seen":"2026-11-25","id":"csod:bba:3237","location":"Calgary, AB, CA","posted":"2026-11-09","title":"Intermediate Industrial Drafter"}
+{"closed_at":"2026-12-08","company":"BBA","first_seen":"2026-11-25","id":"csod:bba:3237","location":"Calgary, AB, CA","posted":"2026-11-09","title":"Intermediate Industrial Drafter"}
 {"closed_at":"2026-11-26","company":"BBA","first_seen":"2026-11-25","id":"csod:bba:3242","location":"Mont-Saint-Hilaire, QC, CA","posted":"2026-10-05","title":"Junior Automation Engineer (EIT)"}
 {"closed_at":"2026-12-02","company":"BBA","first_seen":"2026-11-25","id":"csod:bba:3243","location":"Mont-Saint-Hilaire, QC, CA","posted":"2026-10-05","title":"Junior Engineer or Technician, Software Solution Integration"}
 {"company":"BBA","first_seen":"2026-11-25","id":"csod:bba:3244","location":"Montreal, QC, CA","posted":"2026-10-06","skills":["procurement"],"title":"Senior Advisor, Procurement"}
@@ -223,7 +223,7 @@
 {"company":"BBA","first_seen":"2026-11-25","id":"csod:bba:3297","location":"Mont-Saint-Hilaire, QC, CA","posted":"2026-10-27","title":"Candidate to the engineering profession–Designer, Controls, Substations and Power Plants"}
 {"company":"BBA","first_seen":"2026-11-25","id":"csod:bba:3298","location":"Mont-Saint-Hilaire, QC, CA","posted":"2026-10-28","title":"Building Maintenance Worker"}
 {"company":"BBA","first_seen":"2026-11-25","id":"csod:bba:3299","location":"Mont-Saint-Hilaire, QC, CA; Montreal, QC, CA","posted":"2026-12-01","title":"Legal Counsel, Corporate Affairs"}
-{"company":"BBA","employment":"internship","first_seen":"2026-11-25","id":"csod:bba:3301","location":"Mont-Saint-Hilaire, QC, CA; Montreal, QC, CA","posted":"2026-11-03","skills":["talent_acquisition"],"title":"Intern, Talent Acquisition - Winter 2027"}
+{"closed_at":"2026-12-08","company":"BBA","employment":"internship","first_seen":"2026-11-25","id":"csod:bba:3301","location":"Mont-Saint-Hilaire, QC, CA; Montreal, QC, CA","posted":"2026-11-03","skills":["talent_acquisition"],"title":"Intern, Talent Acquisition - Winter 2027"}
 {"company":"BBA","first_seen":"2026-11-25","id":"csod:bba:3302","location":"Montreal, QC, CA","posted":"2026-10-29","title":"Analyst, Corporate Development and Capital Advisory"}
 {"company":"BBA","first_seen":"2026-11-25","id":"csod:bba:3303","location":"Mont-Saint-Hilaire, QC, CA; Quebec City, QC, CA; Montreal, QC, CA; Val d'Or, QC, CA; Rouyn-Noranda, QC, CA; St. John's, NL, CA","posted":"2026-10-29","title":"Principal Engineer – Underground Mining"}
 {"company":"BBA","first_seen":"2026-11-25","id":"csod:bba:3304","location":"Mont-Saint-Hilaire, QC, CA","posted":"2026-11-03","title":"Principal Advisor, Finance Transformation and Special Projects"}
@@ -275,7 +275,7 @@
 {"company":"BBA","first_seen":"2026-12-03","id":"csod:bba:3364","location":"Toronto, ON, CA","posted":"2026-12-02","title":"Junior Advanced Studies Engineer"}
 {"company":"BBA","first_seen":"2026-12-03","id":"csod:bba:3365","location":"Mont-Saint-Hilaire, QC, CA","posted":"2026-12-02","title":"Candidate to the engineering profession (CEP), Building Services and Energy Efficiency"}
 {"company":"BBA","first_seen":"2026-12-03","id":"csod:bba:3366","location":"Quebec City, QC, CA","posted":"2026-12-02","title":"Candidate to the engineering profession (CEP), Building Services and Energy Efficiency"}
-{"company":"BBA","employment":"internship","first_seen":"2026-12-03","id":"csod:bba:3367","location":"Concord, ON, CA","posted":"2026-12-02","title":"Electrical Engineering Co-op - Summer 2027"}
+{"company":"BBA","employment":"internship","first_seen":"2026-12-03","id":"csod:bba:3367","location":"Concord, ON, CA","posted":"2026-12-02","title":"Electrical Engineering Co-op - Summer 2027 (16 Months)"}
 {"company":"BBA","employment":"internship","first_seen":"2026-12-03","id":"csod:bba:3370","location":"Quebec City, QC, CA","posted":"2026-12-02","title":"Intern, System Automation and Integration - Summer 2027"}
 {"company":"BBA","first_seen":"2026-12-03","id":"csod:bba:3371","location":"Quebec City, QC, CA","posted":"2026-12-02","title":"Candidate to the engineering profession (CEP) – SCADA Integrator, Renewable Energy"}
 {"company":"BBA","first_seen":"2026-12-04","id":"csod:bba:3373","location":"Mont-Saint-Hilaire, QC, CA; Montreal, QC, CA; Boisbriand, QC, CA","posted":"2026-12-03","reposts":1,"title":"Intermediate Mechanical Engineer - Mining and Metals"}
