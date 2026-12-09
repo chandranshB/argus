@@ -163,39 +163,44 @@ FILES = get_file_catalog("parquet")
 
 
 def board_ghost_flags(jobs):
-    same = Counter((j.get("company", ""), _clean_title(j.get("title"))) for j in jobs)
+    same = Counter((str(j.get("company") or ""), _clean_title(str(j.get("title") or ""))) for j in jobs)
     out = {}
     for j in jobs:
-        c = j.get("company", "")
-        t = _clean_title(j.get("title"))
+        c = str(j.get("company") or "")
+        title = str(j.get("title") or "")
+        t = _clean_title(title)
         r = []
         posted = j.get("posted") or j.get("first_seen")
         if posted:
             try:
-                age = (today_date - dt.date.fromisoformat(posted)).days
+                age = (today_date - dt.date.fromisoformat(str(posted)[:10])).days
                 if age >= 365:
                     r.append(("open for over a year", 2))
                 elif age >= 180:
                     r.append(("open for over 6 months", 1))
             except Exception:
                 pass
-        if EVERGREEN_RX.search(j.get("title", "")):
+        if EVERGREEN_RX.search(title):
             r.append(("talent-pool / expression-of-interest wording", 3))
         if HIDDEN_RX.search(c):
             r.append(("agency or hidden employer", 1))
         n = same.get((c, t), 0)
         if n >= 8:
             r.append((f"{n} identical postings", 1))
-        if j.get("reposts"):
-            r.append((f"reposted {j['reposts']}x", 1 if j["reposts"] < 3 else 2))
-        out[j["id"]] = r
+        reposts = j.get("reposts")
+        if isinstance(reposts, (int, float)) and not math.isnan(reposts) and reposts > 0:
+            r.append((f"reposted {int(reposts)}x", 1 if reposts < 3 else 2))
+        jid = j.get("id")
+        if jid:
+            out[jid] = r
     return out
 
 
 def flat(j, flags):
-    lo, hi, cur = j.get("pay") or ("", "", "")
+    pay = j.get("pay")
+    lo, hi, cur = pay if isinstance(pay, (list, tuple)) and len(pay) == 3 else ("", "", "")
     f = flags.get(j.get("id"))
-    c = j.get("country") or country(j.get("location", ""))
+    c = j.get("country") or country(str(j.get("location") or ""))
     y = j.get("years")
     if y is not None:
         try:
@@ -213,7 +218,7 @@ def flat(j, flags):
         **j,
         "country": c,
         "years_experience": y,
-        "skills": ";".join(j.get("skills") or []),
+        "skills": ";".join(str(s) for s in (j.get("skills") or []) if s),
         "pay_min": lo,
         "pay_max": hi,
         "pay_currency": cur,
@@ -252,6 +257,8 @@ def process_board(fpath):
         try:
             j = json.loads(line)
         except Exception:
+            continue
+        if not isinstance(j, dict) or not j.get("id") or not j.get("title"):
             continue
         j.setdefault("source", src)
         j.setdefault("url", url_of(j.get("id", "")))

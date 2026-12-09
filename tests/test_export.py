@@ -190,6 +190,30 @@ class TestParquetExport(unittest.TestCase):
             build_logos.main()
         self.assertTrue((site_dir / "logos.json").exists())
 
+    def test_process_board_skips_malformed_records(self):
+        boards_dir = self.test_dir / "jobs"
+        boards_dir.mkdir(parents=True)
+        board_file = boards_dir / "greenhouse_mixed.jsonl"
+        lines = [
+            json.dumps({"company": "NoIdCo", "title": "Engineer"}),
+            json.dumps({"id": "greenhouse:mixed:2", "company": "NoTitleCo"}),
+            json.dumps(["not", "a", "dict"]),
+            json.dumps({
+                "id": "greenhouse:mixed:1",
+                "company": None,
+                "title": "Software Engineer",
+                "location": None,
+                "skills": None,
+                "reposts": None,
+            }),
+        ]
+        board_file.write_text("\n".join(lines) + "\n", encoding="utf-8")
+
+        rows = export_kaggle.process_board(board_file)
+        self.assertIsNotNone(rows)
+        self.assertEqual(len(rows), 1)
+        self.assertEqual(rows[0]["id"], "greenhouse:mixed:1")
+
 
 if __name__ == "__main__":
     unittest.main()
