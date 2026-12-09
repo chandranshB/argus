@@ -8,6 +8,7 @@ jobs.parquet / feed.parquet columns, newest first:
 """
 import datetime as dt
 import json
+import math
 import os
 import shutil
 import sys
@@ -20,8 +21,8 @@ import pyarrow as pa
 import pyarrow.parquet as pq
 
 from scraper import (
-    DIR,
     DEFAULTS,
+    DIR,
     category,
     fresher_ok,
     ghost_flags,
@@ -31,7 +32,7 @@ from scraper import (
 
 t_start = time.time()
 levels = ["intern", "junior", "mid", "senior", "lead", "staff+", "manager+"]  # menu order, low to high
-levels_map = {l: i for i, l in enumerate(levels)}
+levels_map = {lv: i for i, lv in enumerate(levels)}
 SITE_PER_COMPANY = 35  # the page downloads every row, so it lists each employer's newest 35; data/ and the Kaggle dataset keep all of them
 
 files = [DIR / f for f in os.listdir(DIR) if f.endswith(".jsonl")] if DIR.exists() else []
@@ -40,15 +41,16 @@ files = [DIR / f for f in os.listdir(DIR) if f.endswith(".jsonl")] if DIR.exists
 def process_board_file(fpath):
     try:
         content = fpath.read_text(encoding="utf-8")
-    except Exception:
-        return []
+    except Exception as e:
+        return [], 1, 0, f"{fpath.name}: {e}"
 
     c_id = content.count('"id":')
     c_closed = content.count('"closed_at":')
     if c_id > 0 and c_id == c_closed:
-        return []
+        return [], 0, 0, None
 
     board_jobs = []
+    json_errs = 0
     for line in content.split("\n"):
         line = line.strip()
         if not line or '"closed_at":' in line:
@@ -56,57 +58,91 @@ def process_board_file(fpath):
         try:
             j = json.loads(line)
         except Exception:
+            json_errs += 1
             continue
         if not isinstance(j, dict) or not j.get("id") or not j.get("title") or j.get("closed_at") is not None:
             continue
         board_jobs.append(j)
 
     board_jobs.sort(key=lambda j: str(j.get("posted") or j.get("first_seen") or ""), reverse=True)
-    return board_jobs[:SITE_PER_COMPANY]
+    return board_jobs[:SITE_PER_COMPANY], 0, json_errs, None
 
 
 candidate_jobs = []
+site_read_errors = 0
+site_json_errors = 0
 print(f"Streaming {len(files)} board files for site build...")
 sys.stdout.flush()
 with ThreadPoolExecutor(max_workers=8) as ex:
-    for idx, b_jobs in enumerate(ex.map(process_board_file, files, chunksize=100)):
+    for idx, (b_jobs, r_err, j_err, err_msg) in enumerate(ex.map(process_board_file, files, chunksize=100)):
+        site_read_errors += r_err
+        site_json_errors += j_err
+        if err_msg:
+            print(f"::warning title=site read error::{err_msg}")
         candidate_jobs.extend(b_jobs)
         if (idx + 1) % 25000 == 0:
             print(f"  {idx + 1}/{len(files)} boards streamed ({time.time() - t_start:.1f}s, {len(candidate_jobs)} candidates)...")
             sys.stdout.flush()
+if site_read_errors or site_json_errors:
+    print(f"::warning title=site build parse errors::read_errors={site_read_errors} json_errors={site_json_errors}")
 
 # Select each employer's newest 35
 candidate_jobs.sort(key=lambda j: str(j.get("posted") or j.get("first_seen") or ""), reverse=True)
 shown, per = [], {}
 for j in candidate_jobs:
-    comp = j.get("company", "")
+    comp = str(j.get("company") or "")
     per[comp] = per.get(comp, 0) + 1
     if per[comp] <= SITE_PER_COMPANY:
         shown.append(j)
 
 # Hydrate only shown jobs
 for j in shown:
-    j.setdefault("source", j["id"].split(":")[0])
+    j.setdefault("source", str(j["id"]).split(":")[0])
     j.setdefault("url", url_of(j["id"]))
-    j["level"] = j.get("level") or level(j["title"], j.get("years"))
-    j.setdefault("category", category(j["title"], j.get("team")))
+    j["level"] = j.get("level") or level(str(j.get("title") or ""), j.get("years"))
+    j.setdefault("category", category(str(j.get("title") or ""), j.get("team")))
     for k, v in DEFAULTS.items():
         j.setdefault(k, list(v) if isinstance(v, list) else v)
 
-sources = sorted({j["source"] for j in shown})
+sources = sorted({str(j.get("source") or "") for j in shown})
 sources_map = {s: i for i, s in enumerate(sources)}
 flags = ghost_flags(shown)
 
 
+def _safe_float(v, default=0.0):
+    if v is None or v == "":
+        return default
+    try:
+        f = float(v)
+        return default if math.isnan(f) or math.isinf(f) else f
+    except (TypeError, ValueError):
+        return default
+
+
+def _safe_int16(v, default=-1):
+    if v is None or v == "":
+        return default
+    try:
+        f = float(v)
+        if math.isnan(f) or math.isinf(f):
+            return default
+        n = int(f)
+        return n if -32768 <= n <= 32767 else default
+    except (TypeError, ValueError):
+        return default
+
+
 def row(j):
     pay = j.get("pay")
-    if pay and len(pay) >= 3:
-        lo, hi, cur = pay[0], pay[1], pay[2]
+    if isinstance(pay, (list, tuple)) and len(pay) >= 3:
+        lo, hi, cur = _safe_float(pay[0]), _safe_float(pay[1]), str(pay[2] or "")
     else:
-        lo, hi, cur = 0, 0, ""
+        lo, hi, cur = 0.0, 0.0, ""
     score = sum(p for _, p in flags.get(j.get("id", ""), []))
     lvl = levels_map.get(j.get("level"), 2)
     src = sources_map.get(j.get("source"), 0)
+    skills = j.get("skills")
+    skills_str = ",".join(str(s) for s in skills if s) if isinstance(skills, (list, tuple)) else str(skills or "")
     return [
         str(j.get("title") or ""),
         str(j.get("company") or ""),
@@ -118,11 +154,11 @@ def row(j):
         str(j.get("url") or ""),
         str(j.get("category") or ""),
         str(j.get("employment") or ""),
-        -1 if j.get("years") is None else j["years"],
+        _safe_int16(j.get("years"), -1),
         lo,
         hi,
         cur,
-        ",".join(j.get("skills") or []),
+        skills_str,
         str(j.get("team") or ""),
         score,
         "; ".join(r for r, _ in flags.get(j.get("id", ""), [])) if score >= 2 else "",

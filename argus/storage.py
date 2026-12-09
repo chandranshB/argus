@@ -73,13 +73,14 @@ def slim(j: Dict[str, Any]) -> Dict[str, Any]:
     r.pop("source", None)
     if not r.get("reposts"):
         r.pop("reposts", None)
-    if "url" in r and r["url"] == url_of(j["id"]):
+    if "url" in r and r["url"] == url_of(j.get("id", "")):
         del r["url"]
-    if r.get("level") == level(j["title"], j.get("years")):
+    title = str(j.get("title") or "")
+    if r.get("level") == level(title, j.get("years")):
         del r["level"]
-    if r.get("category") == category(j["title"], j.get("team")):
+    if r.get("category") == category(title, j.get("team")):
         del r["category"]
-    if r.get("country") == country(j.get("location", "")):
+    if r.get("country") == country(str(j.get("location") or "")):
         del r["country"]
     return r
 
@@ -135,7 +136,7 @@ def merge(db: Dict[str, Dict[str, Any]], fetched: Dict[str, List[Dict[str, Any]]
             old = db.get(j["id"])
             db[j["id"]] = {
                 **j,
-                "first_seen": old["first_seen"] if old else today,
+                "first_seen": (old.get("first_seen") or today) if old else today,
                 "closed_at": None,
                 "reposts": old.get("reposts", 0) if old else closed.get(tkey(j["id"], j), 0)
             }

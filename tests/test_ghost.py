@@ -54,6 +54,17 @@ class TestGhostScore(unittest.TestCase):
         self.assertTrue(any("reposted 4x" in reason for reason, _ in res["4"]))
         self.assertEqual(sum(p for _, p in res["4"]), 2)
 
+    def test_malformed_fields_do_not_crash(self):
+        jobs = [
+            {"company": "NoIdCo", "title": "Engineer"},
+            {"id": "5", "company": None, "title": None, "reposts": "2", "posted": 12345},
+            {"id": "6", "company": "Acme", "title": "Engineer", "reposts": float("nan")},
+        ]
+        res = ghost_flags(jobs, today=self.today)
+        self.assertIn("5", res)
+        self.assertIn("6", res)
+        self.assertEqual(len(res), 2)
+
 
 if __name__ == "__main__":
     unittest.main()

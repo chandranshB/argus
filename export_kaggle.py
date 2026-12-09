@@ -246,7 +246,8 @@ def process_board(fpath):
         return None
     try:
         content = fpath.read_text(encoding="utf-8")
-    except Exception:
+    except Exception as e:
+        print(f"::warning title=kaggle read error::{fpath.name}: {e}", flush=True)
         return None
 
     board_jobs = []
