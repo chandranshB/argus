@@ -153,7 +153,7 @@
 {"company":"Texas Pipe and Supply","employment":"full_time","first_seen":"2026-10-29","id":"paycom:40E4812FA03164604374D8F7F88C143A:229048","location":"Houston, TX 77051","title":"Order Puller - Valve Dept."}
 {"closed_at":"2026-12-02","company":"Texas Pipe and Supply","employment":"full_time","first_seen":"2026-10-29","id":"paycom:40E4812FA03164604374D8F7F88C143A:229073","location":"Houston, TX 77051","title":"CNC Supervisor - MFG"}
 {"company":"Texas Pipe and Supply","first_seen":"2026-11-25","id":"paycom:40E4812FA03164604374D8F7F88C143A:229086","location":"Houston, TX 77051","reposts":2,"title":"Dispatcher"}
-{"closed_at":"2026-12-02","company":"Texas Pipe and Supply","first_seen":"2026-11-25","id":"paycom:40E4812FA03164604374D8F7F88C143A:229096","location":"Shreveport, LA 71107","reposts":2,"title":"Shop Operator 1 - MFG"}
+{"company":"Texas Pipe and Supply","first_seen":"2026-11-25","id":"paycom:40E4812FA03164604374D8F7F88C143A:229096","location":"Shreveport, LA 71107","reposts":2,"title":"Shop Operator 1 - MFG"}
 {"closed_at":"2026-12-02","company":"Texas Pipe and Supply","first_seen":"2026-11-25","id":"paycom:40E4812FA03164604374D8F7F88C143A:229107","location":"Shreveport, LA 71107","title":"Maintenance 1 - MFG"}
 {"closed_at":"2026-11-25","company":"Texas Pipe and Supply","first_seen":"2026-10-29","id":"paycom:40E4812FA03164604374D8F7F88C143A:229111","location":"United States","posted":"2023-08-07","title":"Press Operator - MFG"}
 {"closed_at":"2026-12-02","company":"Texas Pipe and Supply","first_seen":"2026-11-25","id":"paycom:40E4812FA03164604374D8F7F88C143A:229115","location":"Shreveport, LA 71107","title":"Shop Operator"}
@@ -174,12 +174,12 @@
 {"company":"Texas Pipe and Supply","first_seen":"2026-11-25","id":"paycom:40E4812FA03164604374D8F7F88C143A:229968","location":"West Chester, OH 45014","reposts":2,"title":"Order Puller"}
 {"company":"Texas Pipe and Supply","employment":"full_time","first_seen":"2026-11-25","id":"paycom:40E4812FA03164604374D8F7F88C143A:230022","title":"Outbound Manager"}
 {"company":"Texas Pipe and Supply","first_seen":"2026-11-25","id":"paycom:40E4812FA03164604374D8F7F88C143A:230200","location":"Middlesex, NJ 08846","reposts":2,"skills":["forklift"],"title":"Forklift Operator"}
-{"company":"Texas Pipe and Supply","first_seen":"2026-11-25","id":"paycom:40E4812FA03164604374D8F7F88C143A:230291","location":"Shreveport, LA 71107","title":"Shop Operator"}
+{"closed_at":"2026-12-08","company":"Texas Pipe and Supply","first_seen":"2026-11-25","id":"paycom:40E4812FA03164604374D8F7F88C143A:230291","location":"Shreveport, LA 71107","title":"Shop Operator"}
 {"company":"Texas Pipe and Supply","employment":"full_time","first_seen":"2026-11-25","id":"paycom:40E4812FA03164604374D8F7F88C143A:230299","location":"Houston, TX 77029","title":"Draftsman - MFG"}
 {"company":"Texas Pipe and Supply","employment":"full_time","first_seen":"2026-11-25","id":"paycom:40E4812FA03164604374D8F7F88C143A:230355","location":"Houston, TX 77051","reposts":2,"title":"Order Puller"}
 {"company":"Texas Pipe and Supply","first_seen":"2026-11-25","id":"paycom:40E4812FA03164604374D8F7F88C143A:230359","location":"Houston, TX 77051","title":"Stocker"}
 {"company":"Texas Pipe and Supply","first_seen":"2026-11-25","id":"paycom:40E4812FA03164604374D8F7F88C143A:230393","location":"Corpus Christi, TX 30360","reposts":2,"skills":["forklift"],"title":"Forklift Operator"}
-{"company":"Texas Pipe and Supply","first_seen":"2026-11-25","id":"paycom:40E4812FA03164604374D8F7F88C143A:230420","location":"Shreveport, LA 71107","title":"Building Services - MFG"}
+{"closed_at":"2026-12-08","company":"Texas Pipe and Supply","first_seen":"2026-11-25","id":"paycom:40E4812FA03164604374D8F7F88C143A:230420","location":"Shreveport, LA 71107","title":"Building Services - MFG"}
 {"company":"Texas Pipe and Supply","employment":"full_time","first_seen":"2026-11-25","id":"paycom:40E4812FA03164604374D8F7F88C143A:230518","location":"Houston, TX 77051","title":"Receiving Supervisor"}
 {"company":"Texas Pipe and Supply","first_seen":"2026-11-25","id":"paycom:40E4812FA03164604374D8F7F88C143A:230566","location":"Hammond, IN 46320","reposts":2,"skills":["forklift"],"title":"Forklift Operator"}
 {"company":"Texas Pipe and Supply","first_seen":"2026-11-25","id":"paycom:40E4812FA03164604374D8F7F88C143A:230577","location":"Shreveport, LA 71107","title":"QC Lead - MFG"}
@@ -220,3 +220,4 @@
 {"company":"Texas Pipe and Supply","first_seen":"2026-12-08","id":"paycom:40E4812FA03164604374D8F7F88C143A:232395","location":"Houston, TX 77051","reposts":2,"skills":["forklift"],"title":"Forklift Operator"}
 {"company":"Texas Pipe and Supply","employment":"full_time","first_seen":"2026-12-08","id":"paycom:40E4812FA03164604374D8F7F88C143A:232400","location":"Houston, TX 77051","reposts":1,"title":"Maintenance (GRNDS)"}
 {"company":"Texas Pipe and Supply","first_seen":"2026-12-08","id":"paycom:40E4812FA03164604374D8F7F88C143A:232428","location":"Middlesex, NJ 08846","reposts":1,"title":"Finishing Operator"}
+{"company":"Texas Pipe and Supply","first_seen":"2026-12-08","id":"paycom:40E4812FA03164604374D8F7F88C143A:232477","location":"Shreveport, LA 71107","reposts":3,"title":"Shop Operator"}

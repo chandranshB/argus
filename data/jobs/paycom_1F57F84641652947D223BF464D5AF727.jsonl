@@ -33,10 +33,10 @@
 {"company":"Galerie Living","employment":"full_time","first_seen":"2026-10-01","id":"paycom:1F57F84641652947D223BF464D5AF727:299494","location":"Alpharetta, GA 30005","title":"Assisted Living- Resident Care Coordinator"}
 {"company":"Galerie Living","employment":"part_time","first_seen":"2026-10-01","id":"paycom:1F57F84641652947D223BF464D5AF727:299498","location":"Peachtree Corners, GA 30092","title":"CNA - PT"}
 {"company":"Galerie Living","employment":"full_time","first_seen":"2026-10-01","id":"paycom:1F57F84641652947D223BF464D5AF727:299901","location":"Peachtree Corners, GA 30092","title":"Cook - FT"}
-{"company":"Galerie Living","employment":"full_time","first_seen":"2026-10-01","id":"paycom:1F57F84641652947D223BF464D5AF727:300179","location":"Marietta, GA 30064","title":"CNA"}
-{"company":"Galerie Living","employment":"part_time","first_seen":"2026-10-04","id":"paycom:1F57F84641652947D223BF464D5AF727:300187","location":"Marietta, GA 30064","title":"CMA"}
+{"closed_at":"2026-12-08","company":"Galerie Living","employment":"full_time","first_seen":"2026-10-01","id":"paycom:1F57F84641652947D223BF464D5AF727:300179","location":"Marietta, GA 30064","title":"CNA"}
+{"closed_at":"2026-12-08","company":"Galerie Living","employment":"part_time","first_seen":"2026-10-04","id":"paycom:1F57F84641652947D223BF464D5AF727:300187","location":"Marietta, GA 30064","title":"CMA"}
 {"closed_at":"2026-12-01","company":"Galerie Living","employment":"part_time","first_seen":"2026-11-25","id":"paycom:1F57F84641652947D223BF464D5AF727:300623","location":"Marietta, GA 30064","reposts":1,"title":"CNA"}
-{"company":"Galerie Living","employment":"part_time","first_seen":"2026-11-25","id":"paycom:1F57F84641652947D223BF464D5AF727:300642","location":"Marietta, GA 30064","reposts":1,"title":"CMA"}
+{"closed_at":"2026-12-08","company":"Galerie Living","employment":"part_time","first_seen":"2026-11-25","id":"paycom:1F57F84641652947D223BF464D5AF727:300642","location":"Marietta, GA 30064","reposts":1,"title":"CMA"}
 {"closed_at":"2026-11-20","company":"Galerie Living","employment":"full_time","first_seen":"2026-10-04","id":"paycom:1F57F84641652947D223BF464D5AF727:300650","location":"United States","posted":"2025-05-05","title":"Steward"}
 {"closed_at":"2026-11-20","company":"Galerie Living","employment":"part_time","first_seen":"2026-10-05","id":"paycom:1F57F84641652947D223BF464D5AF727:300987","location":"United States","posted":"2025-05-05","title":"Resident Assistant - PT"}
 {"closed_at":"2026-11-20","company":"Galerie Living","employment":"full_time","first_seen":"2026-10-08","id":"paycom:1F57F84641652947D223BF464D5AF727:301183","location":"United States","posted":"2025-05-05","title":"Flourish Coordinator - FT"}
@@ -73,3 +73,5 @@
 {"company":"Galerie Living","employment":"full_time","first_seen":"2026-12-02","id":"paycom:1F57F84641652947D223BF464D5AF727:308191","location":"ATLANTA, GA 30326","title":"Area Clinical Specialist"}
 {"company":"Galerie Living","employment":"full_time","first_seen":"2026-12-08","id":"paycom:1F57F84641652947D223BF464D5AF727:308924","location":"Alpharetta, GA 30009","title":"Director of Nursing"}
 {"company":"Galerie Living","employment":"full_time","first_seen":"2026-12-08","id":"paycom:1F57F84641652947D223BF464D5AF727:308929","location":"Alpharetta, GA 30005","reposts":3,"title":"Cook"}
+{"company":"Galerie Living","employment":"full_time","first_seen":"2026-12-08","id":"paycom:1F57F84641652947D223BF464D5AF727:309196","location":"Alpharetta, GA 30009","reposts":1,"title":"Assistant Executive Director"}
+{"company":"Galerie Living","employment":"full_time","first_seen":"2026-12-08","id":"paycom:1F57F84641652947D223BF464D5AF727:309200","location":"ATLANTA, GA 30327","reposts":1,"title":"Assistant Executive Director"}

@@ -78,7 +78,7 @@
 {"closed_at":"2026-11-14","company":"Optomi","first_seen":"2026-11-13","id":"bullhorn:41/DJVM1:46151","location":"Tahlequah, Oklahoma","posted":"2026-11-13","skills":["customer_service","ms_office"],"team":"Tahlequah, OK","title":"Service Desk Analyst","years":0}
 {"closed_at":"2026-12-03","company":"Optomi","first_seen":"2026-11-13","id":"bullhorn:41/DJVM1:46153","location":"Tahlequah, Oklahoma","posted":"2026-11-16","reposts":1,"skills":["customer_service","data_entry","hipaa","crm"],"team":"Tahlequah, OK","title":"Tech Foundry Analyst"}
 {"closed_at":"2026-11-20","company":"Optomi","first_seen":"2026-11-14","id":"bullhorn:41/DJVM1:46162","location":"Whiteville, North Carolina","posted":"2026-11-17","reposts":1,"skills":["crm","customer_service","ms_office"],"team":"Whiteville, NC","title":"CX Team Lead","years":5}
-{"company":"Optomi","employment":"contract","first_seen":"2026-11-16","id":"bullhorn:41/DJVM1:46177","location":"Plano, Texas","title":"OT Cybersecurity Solution Architect"}
+{"closed_at":"2026-12-08","company":"Optomi","employment":"contract","first_seen":"2026-11-16","id":"bullhorn:41/DJVM1:46177","location":"Plano, Texas","title":"OT Cybersecurity Solution Architect"}
 {"company":"Optomi","first_seen":"2026-11-16","id":"bullhorn:41/DJVM1:46188","location":"Independence, Kansas","posted":"2026-11-17","skills":["social_media","ms_office"],"team":"Independence, KS","title":"Talent Sourcer/Recruiter"}
 {"company":"Optomi","employment":"contract","first_seen":"2026-11-08","id":"bullhorn:41/DJVM1:462","location":"Dallas, Texas","skills":["sql","jira"],"title":"QA Engineer","years":5}
 {"company":"Optomi","first_seen":"2026-11-17","id":"bullhorn:41/DJVM1:46230","location":"Crockett, Texas","posted":"2026-11-17","skills":["customer_service","six_sigma","crm"],"team":"Crockett, TX","title":"Delivery Director","years":8}
@@ -91,7 +91,7 @@
 {"closed_at":"2026-12-08","company":"Optomi","first_seen":"2026-11-25","id":"bullhorn:41/DJVM1:46310","location":"Tahlequah, Oklahoma","skills":["customer_service"],"title":"IT Site Administrator"}
 {"company":"Optomi","first_seen":"2026-11-20","id":"bullhorn:41/DJVM1:46321","location":"Wilmington, Delaware","title":"Directory Services Leader"}
 {"company":"Optomi","employment":"contract","first_seen":"2026-12-02","id":"bullhorn:41/DJVM1:46331","location":"chicago, Illinois","title":"Technical Program Lead – Cybersecurity / SOC Migration"}
-{"company":"Optomi","first_seen":"2026-11-24","id":"bullhorn:41/DJVM1:46349","location":"Jasper, Texas","posted":"2026-11-23","reposts":7,"skills":["customer_service","crm"],"team":"Jasper, TX","title":"Tech Foundry Analyst"}
+{"closed_at":"2026-12-08","company":"Optomi","first_seen":"2026-11-24","id":"bullhorn:41/DJVM1:46349","location":"Jasper, Texas","posted":"2026-11-23","reposts":7,"skills":["customer_service","crm"],"team":"Jasper, TX","title":"Tech Foundry Analyst"}
 {"company":"Optomi","first_seen":"2026-11-25","id":"bullhorn:41/DJVM1:46368","location":"Brewton, Alabama","posted":"2026-12-04","reposts":1,"team":"Brewton, AL","title":"SOC Analyst","years":1}
 {"company":"Optomi","first_seen":"2026-11-25","id":"bullhorn:41/DJVM1:46373","location":"Brewton, Alabama","posted":"2026-11-30","skills":["social_media","ms_office"],"team":"Brewton, AL","title":"Talent Sourcer/Recruiter"}
 {"company":"Optomi","first_seen":"2026-12-01","id":"bullhorn:41/DJVM1:46394","location":"Tahlequah, Oklahoma","posted":"2026-11-30","skills":["crm"],"team":"Tahlequah, OK","title":"Retention Specialist"}
@@ -99,6 +99,7 @@
 {"company":"Optomi","first_seen":"2026-12-01","id":"bullhorn:41/DJVM1:46404","location":"Tahlequah, Oklahoma","posted":"2026-11-30","skills":["crm","customer_service"],"team":"Tahlequah, OK","title":"Inbound Retention Representative","years":1}
 {"company":"Optomi","employment":"contract","first_seen":"2026-12-03","id":"bullhorn:41/DJVM1:46436","location":"Atlanta, Georgia","posted":"2026-12-03","skills":["salesforce"],"team":"Enterprise Platforms","title":"Salesforce Admin"}
 {"company":"Optomi","employment":"contract","first_seen":"2026-11-08","id":"bullhorn:41/DJVM1:465","location":"Dallas, Texas","skills":["java","javascript","sql","linux"],"title":"Java Developer","years":1}
+{"company":"Optomi","first_seen":"2026-12-08","id":"bullhorn:41/DJVM1:46540","location":"Jasper, Texas","posted":"2026-12-08","reposts":12,"skills":["crm"],"team":"Jasper, TX","title":"Tech Foundry Analyst"}
 {"company":"Optomi","employment":"contract","first_seen":"2026-11-08","id":"bullhorn:41/DJVM1:466","location":"Dallas, Texas","title":"Network Engineer","years":4}
 {"company":"Optomi","employment":"contract","first_seen":"2026-11-08","id":"bullhorn:41/DJVM1:468","location":"Dallas, Texas","skills":["agile","sql","ms_office","powerpoint"],"title":"Business Analyst","years":5}
 {"company":"Optomi","employment":"contract","first_seen":"2026-11-08","id":"bullhorn:41/DJVM1:718","location":"Marietta, Georgia","title":"Sr. Network Engineer"}

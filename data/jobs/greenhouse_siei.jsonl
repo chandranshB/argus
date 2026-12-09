@@ -19,7 +19,7 @@
 {"company":"Siei","first_seen":"2026-12-04","id":"greenhouse:siei:6017097004","location":"Japan, Tokyo","posted":"2026-06-23","team":"FSEE US","title":"PlayStationプラットフォームセキュリティアーキテクト (スタッフエンジニア)"}
 {"company":"Siei","first_seen":"2026-12-04","id":"greenhouse:siei:6017135004","location":"Japan, Tokyo","posted":"2026-07-09","team":"Tokyo PP","title":"インフォメーションデベロッパー/Information Developer （PlayStation製品の取扱説明コンテンツ開発）"}
 {"company":"Siei","first_seen":"2026-12-04","id":"greenhouse:siei:6102385004","location":"Japan, Tokyo","posted":"2026-06-29","skills":["linux"],"team":"Admin (FSEE)","title":"ソフトウェアエンジニア（PlayStation開発環境の開発）"}
-{"company":"Siei","first_seen":"2026-12-04","id":"greenhouse:siei:6110443004","location":"Japan, Tokyo","posted":"2026-07-28","skills":["react","c++","sql"],"team":"DTIS Japan/Asia","title":"Senior Software Engineer"}
+{"closed_at":"2026-12-08","company":"Siei","first_seen":"2026-12-04","id":"greenhouse:siei:6110443004","location":"Japan, Tokyo","posted":"2026-07-28","skills":["react","c++","sql"],"team":"DTIS Japan/Asia","title":"Senior Software Engineer"}
 {"company":"Siei","first_seen":"2026-12-04","id":"greenhouse:siei:6121007004","location":"Japan, Tokyo","posted":"2026-07-23","team":"Admin (FSEE)","title":"ソフトウェアエンジニア／開発リーダー（PlayStationサブシステム & 製造ソフトウェア）"}
 {"company":"Siei","first_seen":"2026-12-04","id":"greenhouse:siei:6127299004","location":"Japan, Tokyo","posted":"2026-07-27","skills":["scrum","aws","java","python","kubernetes","linux","ci/cd"],"team":"Future Technology Group","title":"サーバーサイドエンジニア (PlayStationオンラインサービス開発)"}
 {"company":"Siei","first_seen":"2026-12-04","id":"greenhouse:siei:6127308004","location":"Tokyo, Japan","posted":"2026-08-06","team":"Team Asobi","title":"3Dエンバイロメントアーティスト [ミッドキャリア]・3D Environmental Artist [Mid-career]/Team ASOBI"}
@@ -46,3 +46,4 @@
 {"company":"Siei","first_seen":"2026-12-04","id":"greenhouse:siei:6231858004","location":"Tokyo, Japan","posted":"2026-10-22","team":"Global Developer Technology Group","title":"テクニカルアカウントマネージャー"}
 {"company":"Siei","first_seen":"2026-12-04","id":"greenhouse:siei:6269981004","location":"Japan, Tokyo","posted":"2026-11-30","team":"Admin (Marketing)","title":"Senior Brand Manager（シニアブランドマネージャー）","years":5}
 {"company":"Siei","first_seen":"2026-12-07","id":"greenhouse:siei:6281525004","location":"Japan, Tokyo","posted":"2026-12-06","skills":["scrum"],"team":"DTIS Japan/Asia","title":"テクニカルプロジェクトマネージャー / Technical Project Manager (DTIS Team)"}
+{"company":"Siei","first_seen":"2026-12-08","id":"greenhouse:siei:6283199004","location":"Japan, Tokyo","posted":"2026-12-08","skills":["react","sql"],"team":"DTIS Japan/Asia","title":"Senior Software Engineer（PlayStation製造システム開発）"}

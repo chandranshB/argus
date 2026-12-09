@@ -7,7 +7,7 @@
 {"company":"Acino","first_seen":"2026-11-08","id":"bamboohr:acino:1012","location":"Cairo, Cairo","team":"Sales","title":"Medical Representative - Alex Center"}
 {"company":"Acino","first_seen":"2026-11-08","id":"bamboohr:acino:1013","location":"Cairo, Cairo","team":"Sales","title":"Medical Representative - Kafr Elsheikh2(Desouk)"}
 {"closed_at":"2026-11-24","company":"Acino","first_seen":"2026-11-08","id":"bamboohr:acino:1014","location":"Cairo, Cairo","team":"Sales","title":"Medical Representative - Cairo East(Ain Shams)"}
-{"company":"Acino","first_seen":"2026-11-24","id":"bamboohr:acino:1015","location":"Cairo","team":"Sales","title":"Trade Manager"}
+{"closed_at":"2026-12-08","company":"Acino","first_seen":"2026-11-24","id":"bamboohr:acino:1015","location":"Cairo","team":"Sales","title":"Trade Manager"}
 {"company":"Acino","first_seen":"2026-11-08","id":"bamboohr:acino:1018","location":"Cairo","team":"Supply Chain","title":"MRP Controller"}
 {"closed_at":"2026-11-12","company":"Acino","first_seen":"2026-11-08","id":"bamboohr:acino:1021","location":"Cairo, Cairo","team":"General Admin","title":"Temp. Office Manager"}
 {"company":"Acino","first_seen":"2026-11-08","id":"bamboohr:acino:1024","location":"Dubai","team":"Engineering","title":"Engineering Technician"}
@@ -25,13 +25,15 @@
 {"closed_at":"2026-11-09","company":"Acino","first_seen":"2026-11-08","id":"bamboohr:acino:1047","location":"Cairo, Cairo","team":"Production","title":"Dispensing Pharmacist"}
 {"company":"Acino","first_seen":"2026-11-08","id":"bamboohr:acino:1048","location":"Liesberg, Baselland","team":"Engineering","title":"Betriebsingenieur 100% (m/w/d)"}
 {"company":"Acino","employment":"contract","first_seen":"2026-11-09","id":"bamboohr:acino:1049","remote":true,"team":"Human Resources","title":"People & Culture Associate"}
-{"company":"Acino","first_seen":"2026-11-10","id":"bamboohr:acino:1050","location":"Aesch, Baselland","team":"Corporate Finance & Administration","title":"Senior Accountant and Controlling Expert 100% (m/f/d)"}
+{"closed_at":"2026-12-08","company":"Acino","first_seen":"2026-11-10","id":"bamboohr:acino:1050","location":"Aesch, Baselland","team":"Corporate Finance & Administration","title":"Senior Accountant and Controlling Expert 100% (m/f/d)"}
 {"company":"Acino","first_seen":"2026-11-17","id":"bamboohr:acino:1051","location":"Cairo, Cairo","team":"Quality Control","title":"QC Microbiology Lab Sr. Specialist"}
 {"company":"Acino","first_seen":"2026-11-22","id":"bamboohr:acino:1052","location":"Cairo","team":"People & Culture","title":"People & Culture Business Partner (Commercial)"}
 {"company":"Acino","first_seen":"2026-11-24","id":"bamboohr:acino:1053","location":"Cairo, Cairo","skills":["sap"],"team":"Quality Control","title":"Quality Control Finished Products Chemistry Lab – Reference Standards / SAP Specialist"}
 {"company":"Acino","first_seen":"2026-11-24","id":"bamboohr:acino:1054","location":"Cairo","team":"Finance","title":"Treasury Sr. Accountant"}
 {"company":"Acino","first_seen":"2026-12-02","id":"bamboohr:acino:1055","location":"Egypt","skills":["gcp"],"team":"Quality Assurance","title":"GCP QA Senior Specialist"}
 {"company":"Acino","first_seen":"2026-12-04","id":"bamboohr:acino:1056","location":"Liesberg, Baselland","team":"Stability AL","title":"Stability Manager 100% (m/w/d)"}
+{"company":"Acino","first_seen":"2026-12-08","id":"bamboohr:acino:1057","location":"4147, Baselland","skills":["supply_chain"],"team":"Supply Chain","title":"Head of Supply Chain Switzerland & Estonia 100% (m/w/d)"}
+{"company":"Acino","first_seen":"2026-12-08","id":"bamboohr:acino:1058","location":"Egypt","team":"Medical Affairs","title":"Medical Manager"}
 {"closed_at":"2026-11-24","company":"Acino","first_seen":"2026-11-08","id":"bamboohr:acino:784","location":"Liesberg, Baselland","team":"Electric and Automation","title":"Elektriker 100 % (m/w/d)"}
 {"company":"Acino","first_seen":"2026-11-08","id":"bamboohr:acino:803","location":"Egypt","team":"Quality Control","title":"Quality Control Senior Specialist - Finished Products"}
 {"company":"Acino","first_seen":"2026-11-08","id":"bamboohr:acino:824","location":"Cairo, Cairo","team":"Regulatory Affairs","title":"Regulatory Affairs Specialist"}

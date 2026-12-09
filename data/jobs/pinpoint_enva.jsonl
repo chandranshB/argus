@@ -13,7 +13,7 @@
 {"closed_at":"2026-12-04","company":"Enva","first_seen":"2026-11-12","id":"pinpoint:enva:132d3285-0beb-481e-8dec-17167c7fbf65","location":"Colwick","pay":[30000,35000,"GBP"],"skills":["customer_service","procurement"],"title":"Asset Coordinator"}
 {"closed_at":"2026-11-11","company":"Enva","first_seen":"2026-11-08","id":"pinpoint:enva:1413a9e4-39e1-48f3-a7f4-5f56a0fd818b","location":"Carryduff [IW]","skills":["employee_relations","payroll","ms_office","powerpoint","hris"],"title":"HR Advisor"}
 {"closed_at":"2026-12-07","company":"Enva","first_seen":"2026-11-08","id":"pinpoint:enva:16e5a277-cbbe-44b2-8066-b418dd5642b9","location":"Immingham","skills":["procurement"],"title":"Receptionist and Accounts Administrator"}
-{"company":"Enva","first_seen":"2026-11-08","id":"pinpoint:enva:1c449837-91ca-4fdb-8de8-fbb0b5992b80","location":"Colwick","title":"Late Shift Redox Picker"}
+{"closed_at":"2026-12-08","company":"Enva","first_seen":"2026-11-08","id":"pinpoint:enva:1c449837-91ca-4fdb-8de8-fbb0b5992b80","location":"Colwick","title":"Late Shift Redox Picker"}
 {"closed_at":"2026-12-04","company":"Enva","first_seen":"2026-11-08","id":"pinpoint:enva:1ef76aef-5f32-41ad-b7b6-0f68267e0604","location":"Naas (Blackhall)","skills":["employee_relations"],"title":"Senior Commercial Counsel","years":3}
 {"closed_at":"2026-11-28","company":"Enva","first_seen":"2026-11-08","id":"pinpoint:enva:1fe2548d-5d60-40cd-beea-ec473a9ccd87","location":"Toomebridge","skills":["forklift"],"title":"General Operative - Fridge Plant"}
 {"closed_at":"2026-12-04","company":"Enva","first_seen":"2026-11-08","id":"pinpoint:enva:1ff67640-9517-46fb-b4b1-d062b2760d1a","location":"Co. Louth","skills":["procurement","excel","powerpoint"],"title":"Contracts Manager"}
@@ -21,6 +21,7 @@
 {"company":"Enva","first_seen":"2026-11-08","id":"pinpoint:enva:26efa4af-5a41-4dd6-a774-70e545b6fa4d","location":"Portlaoise","skills":["autocad"],"title":"CCTV/Drainage Technician"}
 {"closed_at":"2026-11-26","company":"Enva","first_seen":"2026-11-25","id":"pinpoint:enva:27e7712d-c576-44fd-8e99-ebc4e1d2a1e7","location":"Colwick","skills":["customer_service"],"title":"HGV Driver Skips - Class 1"}
 {"closed_at":"2026-12-01","company":"Enva","first_seen":"2026-11-11","id":"pinpoint:enva:28364fd8-2471-443e-b474-55aef3415c70","location":"Linwood","skills":["forecasting","procurement"],"title":"Fleet Compliance Manager"}
+{"company":"Enva","first_seen":"2026-12-08","id":"pinpoint:enva:32aa8034-0be9-4741-b0b7-c0dc38be29dd","location":"Glenrothes","reposts":2,"skills":["time_management"],"title":"HGV Driver"}
 {"company":"Enva","first_seen":"2026-11-19","id":"pinpoint:enva:34a63cef-9b70-4519-ab26-8c664f32002f","location":"Dunniflats","skills":["customer_service"],"title":"HGV - ADR Class 1 Driver","years":2}
 {"company":"Enva","first_seen":"2026-11-18","id":"pinpoint:enva:3abd097b-03b1-4977-a056-ed955febfdd8","location":"Carryduff [IW]","skills":["customer_service"],"title":"HGV Driver Class 1"}
 {"company":"Enva","first_seen":"2026-11-08","id":"pinpoint:enva:3dddfac0-e28e-49dc-b94e-e7b194ceee94","location":"Colwick","skills":["data_entry"],"title":"Transport coordinator/Admin"}
@@ -50,6 +51,7 @@
 {"closed_at":"2026-11-26","company":"Enva","first_seen":"2026-11-08","id":"pinpoint:enva:771a7561-2288-4bb2-9d96-2eb471bb789b","location":"Linwood","skills":["customer_service","time_management"],"title":"HGV Driver - Trade Waste"}
 {"closed_at":"2026-12-02","company":"Enva","first_seen":"2026-11-08","id":"pinpoint:enva:83fd47bb-c18f-4f24-8ab5-d0c8400cf627","location":"Stourbridge","title":"Fork Lift Driver [SDA Processing]"}
 {"company":"Enva","first_seen":"2026-11-10","id":"pinpoint:enva:8c375d46-41ff-43c0-842a-c48e1a6f81a8","location":"Grantham","skills":["forklift"],"title":"Fork Lift Operative"}
+{"company":"Enva","first_seen":"2026-12-08","id":"pinpoint:enva:8ee13330-7ee0-44bf-8d7f-6b9f7f1bed88","location":"Linwood","skills":["time_management"],"title":"HGV Driver -Class 2 -SKIPS"}
 {"company":"Enva","first_seen":"2026-11-13","id":"pinpoint:enva:907d7a2f-49da-473d-b0cb-b3703b5ef85f","location":"Toomebridge","title":"General Operative - SDA"}
 {"company":"Enva","first_seen":"2026-10-19","id":"pinpoint:enva:93678971-2a54-400e-9523-47a4cd8d1222","location":"Rathcoole","title":"HGV Class C Driver & Industrial Jet Vac Specialist"}
 {"closed_at":"2026-11-27","company":"Enva","first_seen":"2026-10-19","id":"pinpoint:enva:94d2b920-da8d-4db0-8ed0-c09333565bce","location":"Dunniflats","skills":["time_management"],"title":"HGV Driver"}

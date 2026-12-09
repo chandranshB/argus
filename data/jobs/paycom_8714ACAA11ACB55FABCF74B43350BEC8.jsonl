@@ -70,6 +70,7 @@
 {"closed_at":"2026-10-15","company":"Allegiance Industries","first_seen":"2026-10-01","id":"paycom:8714ACAA11ACB55FABCF74B43350BEC8:587524","location":"United States","posted":"2021-07-06","title":"1st Shift  Security Guard"}
 {"closed_at":"2026-11-20","company":"Allegiance Industries","first_seen":"2026-10-04","id":"paycom:8714ACAA11ACB55FABCF74B43350BEC8:587866","location":"United States","posted":"2021-07-06","title":"Account Manager"}
 {"closed_at":"2026-10-09","company":"Allegiance Industries","first_seen":"2026-10-01","id":"paycom:8714ACAA11ACB55FABCF74B43350BEC8:588005","location":"United States","posted":"2021-07-06","title":"Janitorial Lead Cleaner"}
+{"company":"Allegiance Industries","first_seen":"2026-12-08","id":"paycom:8714ACAA11ACB55FABCF74B43350BEC8:588167","location":"012101 - Aiken, SC 29801","title":"Experienced Floor Tech (2nd shift)"}
 {"closed_at":"2026-10-16","company":"Allegiance Industries","first_seen":"2026-10-04","id":"paycom:8714ACAA11ACB55FABCF74B43350BEC8:588200","location":"United States","posted":"2021-07-06","title":"Facilities Engineer"}
 {"closed_at":"2026-12-04","company":"Allegiance Industries","first_seen":"2026-10-04","id":"paycom:8714ACAA11ACB55FABCF74B43350BEC8:588217","location":"019249 - Buies Creek, NC 27506","title":"2nd Shift Floor Tech"}
 {"closed_at":"2026-11-20","company":"Allegiance Industries","first_seen":"2026-10-04","id":"paycom:8714ACAA11ACB55FABCF74B43350BEC8:588236","location":"United States","posted":"2021-07-06","title":"1st Shift General Cleaner (Temp)"}
@@ -242,8 +243,8 @@
 {"company":"Allegiance Industries","first_seen":"2026-12-01","id":"paycom:8714ACAA11ACB55FABCF74B43350BEC8:601905","location":"019132 - Durham, NC 27712","reposts":1,"title":"General Cleaner - 2nd Shift"}
 {"closed_at":"2026-12-04","company":"Allegiance Industries","employment":"part_time","first_seen":"2026-12-01","id":"paycom:8714ACAA11ACB55FABCF74B43350BEC8:601911","location":"024104 - West Point, VA 23181","title":"Floor Tech Part-Time"}
 {"company":"Allegiance Industries","first_seen":"2026-12-01","id":"paycom:8714ACAA11ACB55FABCF74B43350BEC8:601918","location":"024104 - West Point, VA 23181","reposts":3,"title":"1st Shift General Cleaner"}
-{"company":"Allegiance Industries","first_seen":"2026-12-01","id":"paycom:8714ACAA11ACB55FABCF74B43350BEC8:601926","location":"024108 - Front Royal, VA 22630","reposts":3,"title":"General Cleaner"}
-{"company":"Allegiance Industries","first_seen":"2026-12-01","id":"paycom:8714ACAA11ACB55FABCF74B43350BEC8:601950","location":"024108 - Front Royal, VA 22630","reposts":2,"title":"Weekend Cleaner"}
+{"closed_at":"2026-12-08","company":"Allegiance Industries","first_seen":"2026-12-01","id":"paycom:8714ACAA11ACB55FABCF74B43350BEC8:601926","location":"024108 - Front Royal, VA 22630","reposts":3,"title":"General Cleaner"}
+{"closed_at":"2026-12-08","company":"Allegiance Industries","first_seen":"2026-12-01","id":"paycom:8714ACAA11ACB55FABCF74B43350BEC8:601950","location":"024108 - Front Royal, VA 22630","reposts":2,"title":"Weekend Cleaner"}
 {"company":"Allegiance Industries","first_seen":"2026-12-01","id":"paycom:8714ACAA11ACB55FABCF74B43350BEC8:601970","location":"024110 - Newport News, VA 23607","title":"Trash Collector"}
 {"closed_at":"2026-12-02","company":"Allegiance Industries","first_seen":"2026-12-01","id":"paycom:8714ACAA11ACB55FABCF74B43350BEC8:601985","location":"024112 - Hampton, VA 23661","reposts":3,"title":"2nd Shift General Cleaner"}
 {"company":"Allegiance Industries","first_seen":"2026-12-01","id":"paycom:8714ACAA11ACB55FABCF74B43350BEC8:601993","location":"024112 - Hampton, VA 23661","reposts":2,"title":"2nd Shift Floor Technician"}
@@ -302,3 +303,6 @@
 {"company":"Allegiance Industries","first_seen":"2026-12-08","id":"paycom:8714ACAA11ACB55FABCF74B43350BEC8:604164","location":"020155 - Atlanta, GA 30318","reposts":1,"title":"Janitorial Site Supervisor"}
 {"company":"Allegiance Industries","first_seen":"2026-12-08","id":"paycom:8714ACAA11ACB55FABCF74B43350BEC8:604271","location":"024114 - Covington, VA 24426","reposts":4,"title":"1st Shift General Cleaner"}
 {"company":"Allegiance Industries","first_seen":"2026-12-08","id":"paycom:8714ACAA11ACB55FABCF74B43350BEC8:604280","location":"026028 - Louisville, KY 40225","reposts":2,"skills":["bilingual","spanish"],"title":"Bilingual 2nd Shift Housekeeping Supervisor (Spanish/English)"}
+{"company":"Allegiance Industries","first_seen":"2026-12-08","id":"paycom:8714ACAA11ACB55FABCF74B43350BEC8:604516","location":"019041 - Hartsville, SC 29550","reposts":1,"title":"Floor Tech - 2nd shift"}
+{"company":"Allegiance Industries","first_seen":"2026-12-08","id":"paycom:8714ACAA11ACB55FABCF74B43350BEC8:604581","location":"024108 - Front Royal, VA 22630","reposts":3,"title":"Weekend Cleaner"}
+{"company":"Allegiance Industries","first_seen":"2026-12-08","id":"paycom:8714ACAA11ACB55FABCF74B43350BEC8:604594","location":"024108 - Front Royal, VA 22630","reposts":6,"title":"General Cleaner"}

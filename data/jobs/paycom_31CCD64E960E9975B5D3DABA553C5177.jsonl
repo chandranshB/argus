@@ -138,8 +138,8 @@
 {"company":"Good 2 Go Stores","first_seen":"2026-11-25","id":"paycom:31CCD64E960E9975B5D3DABA553C5177:522914","reposts":1,"title":"Medical Receptionist"}
 {"company":"Good 2 Go Stores","employment":"full_time","first_seen":"2026-11-25","id":"paycom:31CCD64E960E9975B5D3DABA553C5177:523193","location":"SP Arvada - Arvada, CO 80002","title":"Equipment Manager"}
 {"company":"Good 2 Go Stores","employment":"full_time","first_seen":"2026-11-25","id":"paycom:31CCD64E960E9975B5D3DABA553C5177:523410","location":"SP Yuma - Yuma, AZ 85365","reposts":1,"title":"Driver"}
-{"company":"Good 2 Go Stores","first_seen":"2026-11-25","id":"paycom:31CCD64E960E9975B5D3DABA553C5177:523426","location":"G2G Store 117 - Idaho Falls, ID 83402","reposts":2,"title":"Store Associate - G2G"}
-{"company":"Good 2 Go Stores","employment":"full_time","first_seen":"2026-11-25","id":"paycom:31CCD64E960E9975B5D3DABA553C5177:523439","location":"G2G Store 305 - Albuquerque, NM 87105","title":"Store Manager - G2G"}
+{"closed_at":"2026-12-08","company":"Good 2 Go Stores","first_seen":"2026-11-25","id":"paycom:31CCD64E960E9975B5D3DABA553C5177:523426","location":"G2G Store 117 - Idaho Falls, ID 83402","reposts":2,"title":"Store Associate - G2G"}
+{"closed_at":"2026-12-08","company":"Good 2 Go Stores","employment":"full_time","first_seen":"2026-11-25","id":"paycom:31CCD64E960E9975B5D3DABA553C5177:523439","location":"G2G Store 305 - Albuquerque, NM 87105","title":"Store Manager - G2G"}
 {"company":"Good 2 Go Stores","employment":"full_time","first_seen":"2026-11-25","id":"paycom:31CCD64E960E9975B5D3DABA553C5177:523446","location":"G2G Store 106 - Ucon, ID 83401","reposts":2,"title":"Assistant Manager - G2G"}
 {"company":"Good 2 Go Stores","employment":"full_time","first_seen":"2026-11-25","id":"paycom:31CCD64E960E9975B5D3DABA553C5177:523735","location":"SP Tucson - Tucson, AZ 85714","reposts":1,"title":"Driver (PM)"}
 {"company":"Good 2 Go Stores","first_seen":"2026-11-25","id":"paycom:31CCD64E960E9975B5D3DABA553C5177:523830","location":"G2G Eats 5241 - Bisbee, AZ 85603","reposts":2,"title":"Little Caesars Crew Member G2G"}
@@ -203,6 +203,7 @@
 {"company":"Good 2 Go Stores","employment":"full_time","first_seen":"2026-12-04","id":"paycom:31CCD64E960E9975B5D3DABA553C5177:528799","location":"G2G Store 705 - Grand Junction, CO 81506","reposts":3,"title":"Assistant Manager - G2G"}
 {"company":"Good 2 Go Stores","first_seen":"2026-12-05","id":"paycom:31CCD64E960E9975B5D3DABA553C5177:528965","location":"G2G Store 555 - Prescott, AZ 86301","reposts":6,"title":"Store Associate - G2G"}
 {"company":"Good 2 Go Stores","first_seen":"2026-12-08","id":"paycom:31CCD64E960E9975B5D3DABA553C5177:529348","location":"G2G Store 418 - Mona, UT 84645","reposts":4,"title":"Assistant Manager - G2G"}
+{"company":"Good 2 Go Stores","employment":"full_time","first_seen":"2026-12-08","id":"paycom:31CCD64E960E9975B5D3DABA553C5177:529436","location":"TP Las Vegas - North Las Vegas, NV 89081","reposts":3,"title":"Associate Dispatcher - TPT"}
 {"company":"Good 2 Go Stores","employment":"full_time","first_seen":"2026-10-01","id":"paycom:31CCD64E960E9975B5D3DABA553C5177:79356","location":"G2G Store 701 - Silt, CO 81652","title":"Store Manager in-Training"}
 {"closed_at":"2026-10-16","company":"Good 2 Go Stores","employment":"part_time","first_seen":"2026-10-01","id":"paycom:31CCD64E960E9975B5D3DABA553C5177:79632","location":"United States","posted":"2025-05-12","team":"Retail","title":"Store Associate"}
 {"company":"Good 2 Go Stores","first_seen":"2026-10-01","id":"paycom:31CCD64E960E9975B5D3DABA553C5177:82076","location":"G2G Store 506 - Kingman, AZ 86401","title":"Crew Member - Little Caesars Express"}

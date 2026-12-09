@@ -8,7 +8,7 @@
 {"company":"Ace Electric","first_seen":"2026-11-08","id":"bamboohr:aceelectric:1024","location":"CONCORD, North Carolina","team":"NC","title":"Production Coordinator - Electrical Construction"}
 {"company":"Ace Electric","first_seen":"2026-11-08","id":"bamboohr:aceelectric:1025","location":"Plain City, Ohio","skills":["bilingual"],"team":"CORP","title":"Bilingual Training Instructor"}
 {"company":"Ace Electric","first_seen":"2026-10-19","id":"bamboohr:aceelectric:1026","location":"Savannah, Georgia","team":"STB","title":"Production Coordinator - Electrical Construction"}
-{"company":"Ace Electric","first_seen":"2026-11-08","id":"bamboohr:aceelectric:1027","location":"New Albany, Ohio","team":"OH","title":"Electrical Foreman"}
+{"closed_at":"2026-12-08","company":"Ace Electric","first_seen":"2026-11-08","id":"bamboohr:aceelectric:1027","location":"New Albany, Ohio","team":"OH","title":"Electrical Foreman"}
 {"company":"Ace Electric","first_seen":"2026-11-08","id":"bamboohr:aceelectric:1029","location":"NEW ALBANY, Ohio","team":"OH","title":"Field Survey Coodinator"}
 {"closed_at":"2026-11-24","company":"Ace Electric","first_seen":"2026-10-19","id":"bamboohr:aceelectric:1030","location":"COVINGTON, Georgia","team":"TN","title":"Material Handler"}
 {"closed_at":"2026-12-01","company":"Ace Electric","first_seen":"2026-11-08","id":"bamboohr:aceelectric:1032","location":"Tallahassee, Florida","team":"E&F","title":"Construction Logistics Coordinator"}
@@ -44,7 +44,7 @@
 {"company":"Ace Electric","first_seen":"2026-11-08","id":"bamboohr:aceelectric:1079","location":"COVINGTON, Georgia","team":"TN","title":"Site Safety Manager"}
 {"company":"Ace Electric","first_seen":"2026-11-08","id":"bamboohr:aceelectric:1080","location":"JACKSON, Georgia","team":"TN","title":"Electrical Quality Control Specialist"}
 {"company":"Ace Electric","first_seen":"2026-11-08","id":"bamboohr:aceelectric:1081","location":"New Albany, Ohio","team":"OH","title":"Electrical Quality Control Specialist"}
-{"company":"Ace Electric","first_seen":"2026-11-08","id":"bamboohr:aceelectric:1082","location":"CONCORD, North Carolina","team":"NC","title":"Electrical Quality Control Specialist"}
+{"closed_at":"2026-12-08","company":"Ace Electric","first_seen":"2026-11-08","id":"bamboohr:aceelectric:1082","location":"CONCORD, North Carolina","team":"NC","title":"Electrical Quality Control Specialist"}
 {"company":"Ace Electric","first_seen":"2026-11-08","id":"bamboohr:aceelectric:1084","location":"CONCORD, North Carolina","team":"NC","title":"Material Handler"}
 {"company":"Ace Electric","first_seen":"2026-11-08","id":"bamboohr:aceelectric:1086","location":"KENNESAW, Georgia","team":"ATL","title":"Division Safety Professional"}
 {"company":"Ace Electric","first_seen":"2026-11-08","id":"bamboohr:aceelectric:1087","location":"New Albany, Ohio","team":"OH","title":"Site Safety Technician"}
@@ -62,6 +62,7 @@
 {"company":"Ace Electric","first_seen":"2026-12-01","id":"bamboohr:aceelectric:1099","location":"Kennesaw, Georgia","skills":["bilingual"],"team":"CORP","title":"Bilingual Recruiter - Electrical Construction"}
 {"company":"Ace Electric","first_seen":"2026-12-01","id":"bamboohr:aceelectric:1100","location":"Plain City, Ohio","skills":["bilingual"],"team":"CORP","title":"Bilingual Recruiter - Electrical Construction"}
 {"closed_at":"2026-12-03","company":"Ace Electric","first_seen":"2026-12-02","id":"bamboohr:aceelectric:1101","location":"JACKSON, Georgia","reposts":2,"team":"TN","title":"Commercial Electrician"}
+{"company":"Ace Electric","first_seen":"2026-12-08","id":"bamboohr:aceelectric:1102","location":"Plain City, Ohio","team":"OH","title":"Senior Electrical Project Manager"}
 {"closed_at":"2026-11-24","company":"Ace Electric","first_seen":"2026-11-08","id":"bamboohr:aceelectric:601","location":"Augusta, Georgia","team":"STB","title":"Electrical Superintendent -STB"}
 {"closed_at":"2026-11-24","company":"Ace Electric","first_seen":"2026-10-19","id":"bamboohr:aceelectric:603","location":"Savannah, Georgia","team":"STB","title":"Electrical Superintendent -STB"}
 {"closed_at":"2026-11-24","company":"Ace Electric","first_seen":"2026-10-19","id":"bamboohr:aceelectric:737","location":"Kennesaw, Georgia","team":"ATL","title":"Electrical Superintendent"}
@@ -91,6 +92,7 @@
 {"company":"Ace Electric","first_seen":"2026-10-19","id":"bamboohr:aceelectric:969","location":"VALDOSTA, Georgia","team":"VLD","title":"Electrical Superintendent"}
 {"company":"Ace Electric","first_seen":"2026-10-19","id":"bamboohr:aceelectric:970","location":"Macon, Georgia","team":"MCN","title":"Electrical Superintendent"}
 {"closed_at":"2026-12-01","company":"Ace Electric","first_seen":"2026-10-19","id":"bamboohr:aceelectric:973","location":"Statesboro, Georgia","team":"CORP","title":"Construction Logistics Coordinator"}
+{"company":"Ace Electric","first_seen":"2026-12-08","id":"bamboohr:aceelectric:975","location":"JACKSON, Georgia","reposts":3,"team":"TN","title":"Commercial Electrician"}
 {"closed_at":"2026-11-25","company":"Ace Electric","first_seen":"2026-10-19","id":"bamboohr:aceelectric:977","location":"NEW ALBANY, Ohio","team":"OH","title":"Electrical QA/QC Technician"}
 {"closed_at":"2026-11-24","company":"Ace Electric","first_seen":"2026-11-08","id":"bamboohr:aceelectric:978","location":"VALDOSTA, Georgia","skills":["payroll"],"team":"CORP","title":"Payroll Manager"}
 {"closed_at":"2026-11-25","company":"Ace Electric","first_seen":"2026-11-08","id":"bamboohr:aceelectric:982","location":"NEW ALBANY, Ohio","team":"OH","title":"Electrical QA/QC Project Coordinator"}

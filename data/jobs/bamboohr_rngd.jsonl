@@ -45,7 +45,7 @@
 {"closed_at":"2026-11-19","company":"RNGD","employment":"full_time","first_seen":"2026-11-08","id":"bamboohr:rngd:520","location":"Metairie, Louisiana","team":"People Operations","title":"People Operations Director"}
 {"closed_at":"2026-12-04","company":"RNGD","employment":"full_time","first_seen":"2026-11-08","id":"bamboohr:rngd:523","location":"Metairie, Louisiana","team":"People Operations","title":"Recruitment Coordinator"}
 {"company":"RNGD","employment":"full_time","first_seen":"2026-11-08","id":"bamboohr:rngd:524","location":"Metairie, Louisiana","title":"Traveling Superintendent (Birmingham, AL) - Builders"}
-{"company":"RNGD","employment":"full_time","first_seen":"2026-11-08","id":"bamboohr:rngd:525","location":"Metairie, Louisiana","team":"Field Management","title":"Traveling Superintendent - Builders"}
+{"company":"RNGD","employment":"full_time","first_seen":"2026-11-08","id":"bamboohr:rngd:525","remote":true,"team":"Field Management","title":"Traveling Superintendent - Builders"}
 {"company":"RNGD","employment":"full_time","first_seen":"2026-11-08","id":"bamboohr:rngd:526","location":"Metairie, Louisiana","team":"Data and Surveying","title":"Surveyor"}
 {"closed_at":"2026-11-19","company":"RNGD","employment":"full_time","first_seen":"2026-11-08","id":"bamboohr:rngd:527","location":"Metairie, Louisiana","team":"Field Management","title":"General Superintendent - Mission Critical"}
 {"closed_at":"2026-11-11","company":"RNGD","employment":"full_time","first_seen":"2026-11-08","id":"bamboohr:rngd:529","location":"Metairie, Louisiana","title":"NextGen Internship Program - Summer 2027"}
@@ -66,10 +66,10 @@
 {"company":"RNGD","employment":"full_time","first_seen":"2026-11-09","id":"bamboohr:rngd:553","location":"Metairie, Louisiana","team":"Engineering","title":"Lead Applied AI Engineer/Scientist"}
 {"company":"RNGD","employment":"full_time","first_seen":"2026-11-11","id":"bamboohr:rngd:556","location":"Metairie, Louisiana","team":"People Operations","title":"Employee Experience Intern"}
 {"company":"RNGD","employment":"full_time","first_seen":"2026-11-11","id":"bamboohr:rngd:557","location":"Metairie, Louisiana","team":"People Operations","title":"People Operations Coordinator"}
-{"closed_at":"2026-11-20","company":"RNGD","employment":"full_time","first_seen":"2026-11-12","id":"bamboohr:rngd:558","location":"Metairie, Louisiana","team":"Field Operations","title":"General Superintendent - Mission Critical"}
-{"closed_at":"2026-11-20","company":"RNGD","employment":"full_time","first_seen":"2026-11-12","id":"bamboohr:rngd:559","location":"Metairie, Louisiana","team":"Field Operations","title":"Traveling Senior Superintendent - Mission Critcal (Southeast)"}
+{"company":"RNGD","employment":"full_time","first_seen":"2026-11-12","id":"bamboohr:rngd:558","remote":true,"team":"Field Operations","title":"General Superintendent - Mission Critical"}
+{"company":"RNGD","employment":"full_time","first_seen":"2026-11-12","id":"bamboohr:rngd:559","remote":true,"team":"Field Operations","title":"Traveling Senior Superintendent - Mission Critcal (Southeast)"}
 {"closed_at":"2026-11-20","company":"RNGD","employment":"full_time","first_seen":"2026-11-12","id":"bamboohr:rngd:560","location":"Metairie, Louisiana","team":"Field Operations","title":"Traveling Superintendent - Mission Critical (Southeast)"}
-{"closed_at":"2026-11-20","company":"RNGD","employment":"full_time","first_seen":"2026-11-12","id":"bamboohr:rngd:561","location":"Metairie, Louisiana","team":"Field Operations","title":"Traveling Assistant Superintendent - Mission Critical (Southeast)"}
+{"company":"RNGD","employment":"full_time","first_seen":"2026-11-12","id":"bamboohr:rngd:561","remote":true,"team":"Field Operations","title":"Traveling Assistant Superintendent - Mission Critical (Southeast)"}
 {"company":"RNGD","employment":"full_time","first_seen":"2026-11-12","id":"bamboohr:rngd:562","location":"Metairie, Louisiana","team":"People Operations","title":"Recruitment Specialist - Mission Critical"}
 {"company":"RNGD","employment":"full_time","first_seen":"2026-11-13","id":"bamboohr:rngd:563","location":"Metairie, Louisiana","team":"Innovation","title":"IT Manager"}
 {"company":"RNGD","employment":"full_time","first_seen":"2026-11-14","id":"bamboohr:rngd:564","location":"Metairie, Louisiana","team":"Finance","title":"Controller"}
@@ -78,3 +78,4 @@
 {"company":"RNGD","employment":"full_time","first_seen":"2026-11-24","id":"bamboohr:rngd:568","location":"Clarksville, Arkansas","team":"Field Management","title":"Traveling Foreman (Southeast, US)"}
 {"company":"RNGD","employment":"full_time","first_seen":"2026-12-03","id":"bamboohr:rngd:570","location":"Metairie, Louisiana","team":"Project Management","title":"Project Manager - Builders (Hospitality & Housing)"}
 {"company":"RNGD","employment":"full_time","first_seen":"2026-12-04","id":"bamboohr:rngd:571","location":"Metairie, Louisiana","team":"Marketing","title":"Proposal Manager"}
+{"company":"RNGD","employment":"full_time","first_seen":"2026-12-08","id":"bamboohr:rngd:572","location":"Metairie, Louisiana","team":"Operations Management","title":"Projective Executive - Mission  Critical"}

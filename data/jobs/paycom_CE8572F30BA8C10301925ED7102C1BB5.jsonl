@@ -54,7 +54,7 @@
 {"closed_at":"2026-11-09","company":"Walsworth","first_seen":"2026-10-01","id":"paycom:CE8572F30BA8C10301925ED7102C1BB5:377048","location":"United States","posted":"2021-08-30","title":"Accounting Staff I (62058)"}
 {"closed_at":"2026-10-14","company":"Walsworth","first_seen":"2026-10-05","id":"paycom:CE8572F30BA8C10301925ED7102C1BB5:377243","location":"United States","posted":"2021-08-30","title":"Copywriter (62099)"}
 {"closed_at":"2026-10-13","company":"Walsworth","first_seen":"2026-10-04","id":"paycom:CE8572F30BA8C10301925ED7102C1BB5:377813","location":"United States","posted":"2021-08-30","team":"General Labor","title":"Bindery - Assistant - 2nd shift (62136)"}
-{"company":"Walsworth","first_seen":"2026-10-04","id":"paycom:CE8572F30BA8C10301925ED7102C1BB5:378065","location":"Corporate Headquarters - Marceline, MO 64628","skills":["accounts_payable"],"title":"Accounts Payable Staff (62125)"}
+{"closed_at":"2026-12-08","company":"Walsworth","first_seen":"2026-10-04","id":"paycom:CE8572F30BA8C10301925ED7102C1BB5:378065","location":"Corporate Headquarters - Marceline, MO 64628","skills":["accounts_payable"],"title":"Accounts Payable Staff (62125)"}
 {"closed_at":"2026-10-11","company":"Walsworth","first_seen":"2026-10-04","id":"paycom:CE8572F30BA8C10301925ED7102C1BB5:378078","location":"United States","posted":"2021-08-30","title":"Manager - Infrastructure & Operations (62138)"}
 {"company":"Walsworth","first_seen":"2026-11-25","id":"paycom:CE8572F30BA8C10301925ED7102C1BB5:378182","location":"Overland Park, Kansas - Overland Park, KS 66210","skills":["scrum","agile"],"title":"Scrum Master - Project Manager  (62155)"}
 {"company":"Walsworth","first_seen":"2026-10-08","id":"paycom:CE8572F30BA8C10301925ED7102C1BB5:378365","location":"Brookfield - Brookfield, MO 64628","title":"Desktop Prepress - Technician (62178)"}
@@ -99,7 +99,7 @@
 {"company":"Walsworth","first_seen":"2026-11-25","id":"paycom:CE8572F30BA8C10301925ED7102C1BB5:386423","location":"Saint Joseph - St Joseph, MI 49085","title":"Bindery - Operator III - Buhrs (Mail Op) (62665)"}
 {"company":"Walsworth","first_seen":"2026-11-25","id":"paycom:CE8572F30BA8C10301925ED7102C1BB5:386443","location":"Saint Joseph - St Joseph, MI 49085","title":"Bindery - Operator I - Perfect Binder (62666)"}
 {"company":"Walsworth","first_seen":"2026-11-25","id":"paycom:CE8572F30BA8C10301925ED7102C1BB5:387095","location":"Marceline - Marceline, MO 64658","title":"Production Supervisor (62664)"}
-{"company":"Walsworth","first_seen":"2026-11-25","id":"paycom:CE8572F30BA8C10301925ED7102C1BB5:387133","location":"Saint Joseph - St Joseph, MI 49085","title":"Production Planner (62679,62935)"}
+{"company":"Walsworth","first_seen":"2026-11-25","id":"paycom:CE8572F30BA8C10301925ED7102C1BB5:387133","location":"Saint Joseph - St Joseph, MI 49085","title":"Production Planner (62679)"}
 {"closed_at":"2026-12-03","company":"Walsworth","first_seen":"2026-11-25","id":"paycom:CE8572F30BA8C10301925ED7102C1BB5:387322","location":"Marceline - Marceline, MO 64658","title":"Sheetfed Press - Operator I (62223)"}
 {"closed_at":"2026-12-04","company":"Walsworth","first_seen":"2026-11-25","id":"paycom:CE8572F30BA8C10301925ED7102C1BB5:387331","location":"Marceline - Marceline, MO 64658","title":"Folder/Cutter - Operator  (62182)"}
 {"closed_at":"2026-12-04","company":"Walsworth","first_seen":"2026-11-25","id":"paycom:CE8572F30BA8C10301925ED7102C1BB5:387332","location":"Marceline - Marceline, MO 64658","title":"Folder/Cutter - Operator - 2nd Shift (62186)"}
@@ -108,7 +108,7 @@
 {"company":"Walsworth","first_seen":"2026-11-25","id":"paycom:CE8572F30BA8C10301925ED7102C1BB5:387556","location":"Ripon - Ripon, WI 54971","title":"Digital - Operator I (62692)"}
 {"company":"Walsworth","first_seen":"2026-11-25","id":"paycom:CE8572F30BA8C10301925ED7102C1BB5:388319","location":"Marceline - Marceline, MO 64658","title":"Bindery - Operator I (62760)"}
 {"company":"Walsworth","first_seen":"2026-11-25","id":"paycom:CE8572F30BA8C10301925ED7102C1BB5:388569","location":"Fulton - Fulton, MO 65251","title":"Web Press - Operator I (62770)"}
-{"closed_at":"2026-12-03","company":"Walsworth","first_seen":"2026-11-25","id":"paycom:CE8572F30BA8C10301925ED7102C1BB5:388835","location":"Eau Claire - Eau Claire, WI 54701","title":"Bindery - Operator II (62615)"}
+{"company":"Walsworth","first_seen":"2026-11-25","id":"paycom:CE8572F30BA8C10301925ED7102C1BB5:388835","location":"Eau Claire - Eau Claire, WI 54701","title":"Bindery - Operator II (62615)"}
 {"company":"Walsworth","first_seen":"2026-11-25","id":"paycom:CE8572F30BA8C10301925ED7102C1BB5:388859","location":"Fulton - Fulton, MO 65251","title":"Bindery - Operator III (62790)"}
 {"company":"Walsworth","first_seen":"2026-11-25","id":"paycom:CE8572F30BA8C10301925ED7102C1BB5:389313","location":"Marceline - Marceline, MO 64658","title":"Bindery - Operator II (62502)"}
 {"company":"Walsworth","first_seen":"2026-11-25","id":"paycom:CE8572F30BA8C10301925ED7102C1BB5:389617","location":"Marceline - Marceline, MO 64658","skills":["employee_relations"],"title":"Human Resources Specialist - Employee Relations (62813)"}
@@ -126,3 +126,5 @@
 {"company":"Walsworth","first_seen":"2026-12-04","id":"paycom:CE8572F30BA8C10301925ED7102C1BB5:391747","location":"Marceline - Marceline, MO 64658","title":"Folder/Cutter - Operator (62933)"}
 {"company":"Walsworth","first_seen":"2026-12-04","id":"paycom:CE8572F30BA8C10301925ED7102C1BB5:391769","location":"Marceline - Marceline, MO 64658","title":"Quality Technician  (62934)"}
 {"company":"Walsworth","first_seen":"2026-12-04","id":"paycom:CE8572F30BA8C10301925ED7102C1BB5:391776","location":"Overland Park, Kansas - Overland Park, KS 66210","skills":["erp"],"title":"Senior Architect - NetSuite/ERP (62917)"}
+{"company":"Walsworth","first_seen":"2026-12-08","id":"paycom:CE8572F30BA8C10301925ED7102C1BB5:392081","location":"Corporate Headquarters - Marceline, MO 64628","title":"Accounting Staff II (62949)"}
+{"company":"Walsworth","first_seen":"2026-12-08","id":"paycom:CE8572F30BA8C10301925ED7102C1BB5:392417","location":"Saint Joseph - St Joseph, MI 49085","title":"Planner (62962)"}

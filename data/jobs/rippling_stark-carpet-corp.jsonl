@@ -24,7 +24,7 @@
 {"company":"Stark","first_seen":"2026-10-30","id":"rippling:stark-carpet-corp:67a063fe-45e2-4807-add3-eff61f9d3150","location":"Costa Mesa, CA","team":"Showroom","title":"Account Manager"}
 {"company":"Stark","first_seen":"2026-11-08","id":"rippling:stark-carpet-corp:68a8bef3-211b-4e04-8675-b3c668d25940","location":"Calhoun, GA","team":"SSF Warehouse","title":"Scalamandre Sewer"}
 {"company":"Stark","first_seen":"2026-12-02","id":"rippling:stark-carpet-corp:6a22f072-ba63-4594-aaf3-33b2ffd109b4","location":"West Palm Beach, FL","team":"Showroom","title":"Account Associate"}
-{"company":"Stark","first_seen":"2026-11-08","id":"rippling:stark-carpet-corp:6c4ee95b-79ea-478b-91ad-8ea92d6fefcb","location":"New York, NY","team":"Showroom","title":"Account Associate"}
+{"closed_at":"2026-12-08","company":"Stark","first_seen":"2026-11-08","id":"rippling:stark-carpet-corp:6c4ee95b-79ea-478b-91ad-8ea92d6fefcb","location":"New York, NY","team":"Showroom","title":"Account Associate"}
 {"company":"Stark","first_seen":"2026-11-08","id":"rippling:stark-carpet-corp:765db8cf-6609-4497-aa6d-0dd1e0a09e3e","location":"East Rutherford, NJ","team":"Installation Team","title":"NJ - Installation Specialist"}
 {"company":"Stark","first_seen":"2026-10-30","id":"rippling:stark-carpet-corp:7e86f945-e949-4fac-9498-206ab794f2ec","location":"Troy, MI","team":"SSF Showroom","title":"Junior Sales Associate"}
 {"company":"Stark","first_seen":"2026-11-08","id":"rippling:stark-carpet-corp:7fac2b23-6928-42f2-b2af-68115f1fc280","location":"Calhoun, GA","team":"SSF Warehouse","title":"Scalamandre Fabric Order Puller"}
@@ -38,8 +38,8 @@
 {"company":"Stark","first_seen":"2026-10-30","id":"rippling:stark-carpet-corp:aee5eba9-a27a-4186-9f5c-7ea2c8c9ca90","location":"Minneapolis, MN","team":"Showroom","title":"Account Manager (A&D Trade/Luxury Carpet Sales Professional)"}
 {"company":"Stark","first_seen":"2026-11-25","id":"rippling:stark-carpet-corp:b07374de-8353-4c6d-9f6c-7952c0947e07","location":"Calhoun, GA","team":"Warehouse","title":"Cut Table Machine Operator"}
 {"company":"Stark","first_seen":"2026-11-12","id":"rippling:stark-carpet-corp:b2339661-4e57-4090-8053-cca5528e6ac5","location":"Boston, MA","reposts":3,"team":"Showroom","title":"Account Manager (A&D Trade/Luxury Carpet Sales Professional)"}
-{"company":"Stark","first_seen":"2026-11-25","id":"rippling:stark-carpet-corp:b6d91bff-a023-4263-acac-44ca2e111885","location":"New York, NY","skills":["social_media"],"team":"Marketing","title":"Wholesale Social Media Coordinator"}
-{"company":"Stark","first_seen":"2026-12-08","id":"rippling:stark-carpet-corp:bec0f073-fa0d-41e6-b56b-4bd3a25fed22","location":"New York, NY","team":"Showroom","title":"Client Experience Representative"}
+{"closed_at":"2026-12-08","company":"Stark","first_seen":"2026-11-25","id":"rippling:stark-carpet-corp:b6d91bff-a023-4263-acac-44ca2e111885","location":"New York, NY","skills":["social_media"],"team":"Marketing","title":"Wholesale Social Media Coordinator"}
+{"company":"Stark","first_seen":"2026-12-08","id":"rippling:stark-carpet-corp:bec0f073-fa0d-41e6-b56b-4bd3a25fed22","location":"New York, NY","team":"Showroom","title":"Account Associate"}
 {"company":"Stark","first_seen":"2026-11-14","id":"rippling:stark-carpet-corp:c269fd3d-8c44-4237-9b96-e8f5d7727b07","location":"Philadelphia, PA","reposts":4,"team":"Showroom","title":"Account Manager (A&D Trade/Luxury Carpet Sales Professional)"}
 {"company":"Stark","first_seen":"2026-11-25","id":"rippling:stark-carpet-corp:c3098ec4-4dfa-4055-903a-5645816740f4","location":"East Rutherford, NJ","team":"Warehouse","title":"Warehouse Supervisor"}
 {"company":"Stark","first_seen":"2026-11-25","id":"rippling:stark-carpet-corp:cb6b64a7-e965-49bc-ade6-0926b6ac4fc3","location":"New York, NY","team":"Technology","title":"Business Analyst"}
@@ -52,4 +52,4 @@
 {"company":"Stark","first_seen":"2026-11-25","id":"rippling:stark-carpet-corp:ed7f06c2-33f9-4dea-ab22-b01d3d5566cf","location":"Calhoun, GA","team":"Warehouse","title":"Samples Order Puller"}
 {"company":"Stark","first_seen":"2026-11-25","id":"rippling:stark-carpet-corp:f00273cb-59b9-4215-9fcf-036916758834","location":"Calhoun, GA","team":"Warehouse","title":"Shipping Pole Lift Truck Operator"}
 {"company":"Stark","first_seen":"2026-10-30","id":"rippling:stark-carpet-corp:f454c65d-c022-45b2-a56c-aa97b1282590","location":"New York, NY","team":"Installation Team","title":"New York Service Manager"}
-{"company":"Stark","first_seen":"2026-11-25","id":"rippling:stark-carpet-corp:fbea790c-6115-4d8d-bc5f-1daf69c0127c","location":"East Rutherford, NJ","team":"Warehouse","title":"East Rutherford - Driver"}
+{"closed_at":"2026-12-08","company":"Stark","first_seen":"2026-11-25","id":"rippling:stark-carpet-corp:fbea790c-6115-4d8d-bc5f-1daf69c0127c","location":"East Rutherford, NJ","team":"Warehouse","title":"East Rutherford - Driver"}

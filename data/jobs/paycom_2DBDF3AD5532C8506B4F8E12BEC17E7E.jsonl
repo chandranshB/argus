@@ -38,7 +38,7 @@
 {"company":"Valley Truck Centers","first_seen":"2026-10-01","id":"paycom:2DBDF3AD5532C8506B4F8E12BEC17E7E:198032","location":"Valley Motor City of Columbus - Pataskala, OH 43062-9726","title":"1099 Driver"}
 {"closed_at":"2026-12-04","company":"Valley Truck Centers","employment":"full_time","first_seen":"2026-10-21","id":"paycom:2DBDF3AD5532C8506B4F8E12BEC17E7E:198374","location":"Valley Ford Inc - Columbus, OH 43228","title":"F&I Manager"}
 {"company":"Valley Truck Centers","first_seen":"2026-10-01","id":"paycom:2DBDF3AD5532C8506B4F8E12BEC17E7E:198547","location":"Valley Motor City of Columbus - Pataskala, OH 43062-9726","title":"Lube Technician"}
-{"company":"Valley Truck Centers","first_seen":"2026-10-01","id":"paycom:2DBDF3AD5532C8506B4F8E12BEC17E7E:198554","location":"Valley Motor City of Columbus - Pataskala, OH 43062-9726","title":"Detail"}
+{"closed_at":"2026-12-08","company":"Valley Truck Centers","first_seen":"2026-10-01","id":"paycom:2DBDF3AD5532C8506B4F8E12BEC17E7E:198554","location":"Valley Motor City of Columbus - Pataskala, OH 43062-9726","title":"Detail"}
 {"company":"Valley Truck Centers","first_seen":"2026-10-01","id":"paycom:2DBDF3AD5532C8506B4F8E12BEC17E7E:198756","location":"Valley Motor City - Cuyahoga Falls, OH 44223","title":"Automotive Controller"}
 {"company":"Valley Truck Centers","first_seen":"2026-10-01","id":"paycom:2DBDF3AD5532C8506B4F8E12BEC17E7E:198995","location":"Monroeville Freightliner Inc. - Monroeville , OH 44847","title":"Body Shop Detailer"}
 {"company":"Valley Truck Centers","first_seen":"2026-11-25","id":"paycom:2DBDF3AD5532C8506B4F8E12BEC17E7E:199137","location":"Akron Freightliner - Akron, OH 44306","title":"General Sales Manager"}
@@ -88,9 +88,9 @@
 {"company":"Valley Truck Centers","first_seen":"2026-10-08","id":"paycom:2DBDF3AD5532C8506B4F8E12BEC17E7E:223144","location":"Akron Freightliner - Akron, OH 44306","title":"Garageman"}
 {"company":"Valley Truck Centers","first_seen":"2026-11-25","id":"paycom:2DBDF3AD5532C8506B4F8E12BEC17E7E:223221","location":"Valley Ford Inc - Columbus, OH 43228","title":"Service Advisor"}
 {"company":"Valley Truck Centers","first_seen":"2026-11-25","id":"paycom:2DBDF3AD5532C8506B4F8E12BEC17E7E:223233","location":"Toledo Freightliner - Toledo, OH 43612","reposts":1,"title":"Parts Counter"}
-{"company":"Valley Truck Centers","employment":"full_time","first_seen":"2026-10-10","id":"paycom:2DBDF3AD5532C8506B4F8E12BEC17E7E:223521","location":"Cleveland Freightliner - Parma, OH 44130","skills":["customer_service"],"title":"Director of Used Heavy-Duty Truck Sales"}
+{"closed_at":"2026-12-08","company":"Valley Truck Centers","employment":"full_time","first_seen":"2026-10-10","id":"paycom:2DBDF3AD5532C8506B4F8E12BEC17E7E:223521","location":"Cleveland Freightliner - Parma, OH 44130","skills":["customer_service"],"title":"Director of Used Heavy-Duty Truck Sales"}
 {"closed_at":"2026-12-01","company":"Valley Truck Centers","first_seen":"2026-10-13","id":"paycom:2DBDF3AD5532C8506B4F8E12BEC17E7E:223597","location":"Buckeye - Columbus, OH 43201","title":"Detailer"}
-{"company":"Valley Truck Centers","first_seen":"2026-11-25","id":"paycom:2DBDF3AD5532C8506B4F8E12BEC17E7E:223824","location":"Mansfield - Mansfield, OH 44903","title":"Diesel Technician"}
+{"closed_at":"2026-12-08","company":"Valley Truck Centers","first_seen":"2026-11-25","id":"paycom:2DBDF3AD5532C8506B4F8E12BEC17E7E:223824","location":"Mansfield - Mansfield, OH 44903","title":"Diesel Technician"}
 {"company":"Valley Truck Centers","first_seen":"2026-11-25","id":"paycom:2DBDF3AD5532C8506B4F8E12BEC17E7E:223858","location":"Mansfield - Mansfield, OH 44903","title":"Commercial Truck Sales"}
 {"company":"Valley Truck Centers","employment":"full_time","first_seen":"2026-10-21","id":"paycom:2DBDF3AD5532C8506B4F8E12BEC17E7E:224129","location":"Medina Fleet One - Medina, OH 44256","title":"Service and Parts Coordinator"}
 {"company":"Valley Truck Centers","first_seen":"2026-11-25","id":"paycom:2DBDF3AD5532C8506B4F8E12BEC17E7E:224142","location":"Mansfield - Mansfield, OH 44903","title":"Outside Parts Sales"}
@@ -118,3 +118,8 @@
 {"company":"Valley Truck Centers","employment":"internship","first_seen":"2026-12-03","id":"paycom:2DBDF3AD5532C8506B4F8E12BEC17E7E:227558","location":"Transportation Group Mgt - Cleveland, OH 44125","title":"Commercial Truck Sales Intern"}
 {"company":"Valley Truck Centers","first_seen":"2026-12-04","id":"paycom:2DBDF3AD5532C8506B4F8E12BEC17E7E:227635","location":"Cenweld of Toledo - Toledo, OH 43612","reposts":1,"title":"Detailer"}
 {"company":"Valley Truck Centers","employment":"full_time","first_seen":"2026-12-04","id":"paycom:2DBDF3AD5532C8506B4F8E12BEC17E7E:227645","location":"Cenweld of Toledo - Toledo, OH 43612","title":"Technician"}
+{"company":"Valley Truck Centers","first_seen":"2026-12-08","id":"paycom:2DBDF3AD5532C8506B4F8E12BEC17E7E:228130","location":"Toledo Freightliner - Toledo, OH 43612","title":"Parts Driver"}
+{"company":"Valley Truck Centers","first_seen":"2026-12-08","id":"paycom:2DBDF3AD5532C8506B4F8E12BEC17E7E:228137","location":"Toledo Freightliner - Toledo, OH 43612","reposts":1,"title":"Warehouse Associate"}
+{"company":"Valley Truck Centers","first_seen":"2026-12-08","id":"paycom:2DBDF3AD5532C8506B4F8E12BEC17E7E:228152","location":"Monroe - Monroe, MI 48162","title":"Garageman"}
+{"company":"Valley Truck Centers","first_seen":"2026-12-08","id":"paycom:2DBDF3AD5532C8506B4F8E12BEC17E7E:228185","location":"Buckeye - Columbus, OH 43201","reposts":1,"title":"Detailer"}
+{"company":"Valley Truck Centers","employment":"full_time","first_seen":"2026-12-08","id":"paycom:2DBDF3AD5532C8506B4F8E12BEC17E7E:228193","location":"Transportation Group Mgt - Cleveland, OH 44125","title":"Digital Integration & AI Transformation Lead"}

@@ -24,7 +24,7 @@
 {"company":"Corgi","employment":"full_time","first_seen":"2026-11-24","id":"yc:corgi:108195","location":"London, England, GB / Remote (US)","pay":[70000,80000,"USD"],"remote":true,"title":"Property underwriter (USA based)"}
 {"company":"Corgi","employment":"full_time","first_seen":"2026-11-24","id":"yc:corgi:109277","location":"Dallas, TX, US","pay":[65000,85000,"USD"],"title":"Client Account Specialist"}
 {"company":"Corgi","employment":"full_time","first_seen":"2026-11-24","id":"yc:corgi:109579","location":"Boston, MA, US","pay":[80000,110000,"USD"],"title":"Marketing Lead, Trucking"}
-{"company":"Corgi","employment":"full_time","first_seen":"2026-11-24","id":"yc:corgi:109805","location":"London, England, GB / Dublin, D, IE","pay":[55000,97000,"EUR"],"title":"Founding Account Executive, France"}
+{"company":"Corgi","employment":"full_time","first_seen":"2026-11-24","id":"yc:corgi:109805","location":"London, England, GB / Dublin, D, IE","pay":[55000,97000,"EUR"],"title":"Account Executive, France"}
 {"company":"Corgi","employment":"full_time","first_seen":"2026-11-24","id":"yc:corgi:109811","location":"Dallas, TX, US","pay":[110000,200000,"USD"],"title":"Software Engineer"}
 {"company":"Corgi","employment":"full_time","first_seen":"2026-11-24","id":"yc:corgi:110610","location":"London, England, GB","pay":[45000,65000,"GBP"],"title":"Project Manager (Operations Team)"}
 {"company":"Corgi","employment":"full_time","first_seen":"2026-11-24","id":"yc:corgi:110844","location":"London, England, GB","title":"(London) Account Executive"}
@@ -47,7 +47,7 @@
 {"company":"Corgi","employment":"full_time","first_seen":"2026-11-24","id":"yc:corgi:124589","location":"London, England, GB","pay":[50000,90000,"GBP"],"title":"Design Engineer"}
 {"company":"Corgi","employment":"full_time","first_seen":"2026-12-03","id":"yc:corgi:127097","location":"London, England, GB","pay":[35000,45000,"GBP"],"title":"IT Operations Associate"}
 {"company":"Corgi","employment":"full_time","first_seen":"2026-11-24","id":"yc:corgi:81581","location":"Dallas, TX, US / Chicago, IL, US / Atlanta, GA, US","pay":[60000,130000,"USD"],"title":"GTM Associate"}
-{"company":"Corgi","employment":"full_time","first_seen":"2026-11-24","id":"yc:corgi:81909","location":"San Francisco, CA, US / Salt Lake City, UT, US / Columbus, OH, US","pay":[70000,150000,"USD"],"title":"Business Development Representative"}
+{"closed_at":"2026-12-08","company":"Corgi","employment":"full_time","first_seen":"2026-11-24","id":"yc:corgi:81909","location":"San Francisco, CA, US / Salt Lake City, UT, US / Columbus, OH, US","pay":[70000,150000,"USD"],"title":"Business Development Representative"}
 {"company":"Corgi","employment":"full_time","first_seen":"2026-11-24","id":"yc:corgi:84585","location":"Dallas, TX, US","pay":[70000,85000,"USD"],"title":"Account Manager"}
 {"company":"Corgi","employment":"full_time","first_seen":"2026-11-24","id":"yc:corgi:89149","location":"San Francisco, CA, US / Salt Lake City, UT, US / Columbus, OH, US","pay":[60000,100000,"USD"],"title":"Sales Development Representative"}
 {"company":"Corgi","employment":"full_time","first_seen":"2026-11-24","id":"yc:corgi:89564","location":"Chicago, IL, US","pay":[140000,300000,"USD"],"title":"Full Stack Engineer - ETF Focus"}
