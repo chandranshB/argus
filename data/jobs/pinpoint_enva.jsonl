@@ -32,8 +32,8 @@
 {"company":"Enva","first_seen":"2026-11-09","id":"pinpoint:enva:47491f7b-3d7a-407b-9603-cab0c6e10867","location":"Cork","title":"Graduate Engineer Water & WasteWater"}
 {"company":"Enva","first_seen":"2026-11-08","id":"pinpoint:enva:49afda25-6ab5-44c4-b5e5-2a3a085975a3","location":"Stourbridge","skills":["preventive_maintenance","welding"],"title":"Multiskilled Maintenance Engineer"}
 {"company":"Enva","first_seen":"2026-10-19","id":"pinpoint:enva:49e5916a-e348-423e-baf4-cab888b8368c","location":"Enniscorthy","title":"HGV Class C Driver & Industrial Jet Vac Specialist"}
-{"company":"Enva","first_seen":"2026-11-11","id":"pinpoint:enva:4b438c49-a337-4e9b-a3aa-eb40b1992e0d","location":"Linwood","title":"Baler Operator"}
-{"company":"Enva","first_seen":"2026-11-24","id":"pinpoint:enva:4c667866-6cd0-4bbe-bf44-943f5af5c437","location":"Paisley","title":"Head of Operations - North"}
+{"closed_at":"2026-12-09","company":"Enva","first_seen":"2026-11-11","id":"pinpoint:enva:4b438c49-a337-4e9b-a3aa-eb40b1992e0d","location":"Linwood","title":"Baler Operator"}
+{"closed_at":"2026-12-09","company":"Enva","first_seen":"2026-11-24","id":"pinpoint:enva:4c667866-6cd0-4bbe-bf44-943f5af5c437","location":"Paisley","title":"Head of Operations - North"}
 {"closed_at":"2026-11-10","company":"Enva","first_seen":"2026-11-08","id":"pinpoint:enva:4d71ae71-1691-4fd4-bda5-309325151c39","location":"Newbridge","skills":["customer_service","time_management"],"title":"HGV Class 2 - Nightshift Trade Waste - 4 on 4 off"}
 {"closed_at":"2026-12-05","company":"Enva","first_seen":"2026-11-09","id":"pinpoint:enva:4daf4705-021a-4a05-840c-cad3803ef48e","location":"Duncrue [MacNabb]","skills":["forklift"],"title":"Yard Operative"}
 {"closed_at":"2026-11-25","company":"Enva","first_seen":"2026-11-08","id":"pinpoint:enva:56176ed2-f829-4e3b-aea7-e0b3bdf5d509","location":"Linwood","title":"Transport Controller"}
@@ -50,7 +50,7 @@
 {"company":"Enva","first_seen":"2026-12-01","id":"pinpoint:enva:6ff4ca1e-e219-4766-b06e-a5887f7a14e7","location":"UK Based","skills":["customer_service","project_management","procurement"],"title":"Bid Project Manager - Specialist GB","years":5}
 {"closed_at":"2026-11-26","company":"Enva","first_seen":"2026-11-08","id":"pinpoint:enva:771a7561-2288-4bb2-9d96-2eb471bb789b","location":"Linwood","skills":["customer_service","time_management"],"title":"HGV Driver - Trade Waste"}
 {"closed_at":"2026-12-02","company":"Enva","first_seen":"2026-11-08","id":"pinpoint:enva:83fd47bb-c18f-4f24-8ab5-d0c8400cf627","location":"Stourbridge","title":"Fork Lift Driver [SDA Processing]"}
-{"company":"Enva","first_seen":"2026-11-10","id":"pinpoint:enva:8c375d46-41ff-43c0-842a-c48e1a6f81a8","location":"Grantham","skills":["forklift"],"title":"Fork Lift Operative"}
+{"closed_at":"2026-12-09","company":"Enva","first_seen":"2026-11-10","id":"pinpoint:enva:8c375d46-41ff-43c0-842a-c48e1a6f81a8","location":"Grantham","skills":["forklift"],"title":"Fork Lift Operative"}
 {"company":"Enva","first_seen":"2026-12-08","id":"pinpoint:enva:8ee13330-7ee0-44bf-8d7f-6b9f7f1bed88","location":"Linwood","skills":["time_management"],"title":"HGV Driver -Class 2 -SKIPS"}
 {"company":"Enva","first_seen":"2026-11-13","id":"pinpoint:enva:907d7a2f-49da-473d-b0cb-b3703b5ef85f","location":"Toomebridge","title":"General Operative - SDA"}
 {"company":"Enva","first_seen":"2026-10-19","id":"pinpoint:enva:93678971-2a54-400e-9523-47a4cd8d1222","location":"Rathcoole","title":"HGV Class C Driver & Industrial Jet Vac Specialist"}

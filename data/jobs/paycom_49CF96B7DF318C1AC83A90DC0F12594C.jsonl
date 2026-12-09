@@ -19,7 +19,7 @@
 {"company":"ACES","first_seen":"2026-11-25","id":"paycom:49CF96B7DF318C1AC83A90DC0F12594C:497125","location":"Elk Grove, CA 95824","reposts":3,"title":"Entry Level Behavior Technician"}
 {"company":"ACES","first_seen":"2026-11-25","id":"paycom:49CF96B7DF318C1AC83A90DC0F12594C:497147","location":"avondale, AZ 85392","reposts":3,"title":"Entry Level Behavior Technician"}
 {"company":"ACES","first_seen":"2026-11-25","id":"paycom:49CF96B7DF318C1AC83A90DC0F12594C:497163","location":"Fairfield, CA 94533","reposts":3,"title":"Entry Level Behavior Technician"}
-{"company":"ACES","first_seen":"2026-11-25","id":"paycom:49CF96B7DF318C1AC83A90DC0F12594C:497179","location":"Bartlesville, OK 74003","title":"Entry Level Behavior Technician"}
+{"closed_at":"2026-12-09","company":"ACES","first_seen":"2026-11-25","id":"paycom:49CF96B7DF318C1AC83A90DC0F12594C:497179","location":"Bartlesville, OK 74003","title":"Entry Level Behavior Technician"}
 {"company":"ACES","first_seen":"2026-11-25","id":"paycom:49CF96B7DF318C1AC83A90DC0F12594C:497225","location":"Chandler, AZ 85224","reposts":3,"title":"Entry Level Behavior Technician"}
 {"company":"ACES","first_seen":"2026-11-25","id":"paycom:49CF96B7DF318C1AC83A90DC0F12594C:497315","location":"Greenville, NC 27858","reposts":3,"title":"Entry Level Behavior Technician"}
 {"company":"ACES","first_seen":"2026-11-25","id":"paycom:49CF96B7DF318C1AC83A90DC0F12594C:497455","location":"New Bern, NC 28562","reposts":3,"title":"Entry Level Behavior Technician"}
@@ -45,7 +45,7 @@
 {"company":"ACES","first_seen":"2026-11-25","id":"paycom:49CF96B7DF318C1AC83A90DC0F12594C:498072","location":"CA 92064","reposts":3,"title":"Entry Level Behavior Technician"}
 {"company":"ACES","first_seen":"2026-11-25","id":"paycom:49CF96B7DF318C1AC83A90DC0F12594C:498080","location":"San Diego, CA 92108","reposts":3,"title":"Entry Level Behavior Technician"}
 {"company":"ACES","first_seen":"2026-11-25","id":"paycom:49CF96B7DF318C1AC83A90DC0F12594C:498123","location":"Owasso, OK 74055","reposts":3,"title":"Entry Level Behavior Technician"}
-{"company":"ACES","first_seen":"2026-11-25","id":"paycom:49CF96B7DF318C1AC83A90DC0F12594C:498180","location":"Tulsa, OK 74136","title":"Entry Level Behavior Technician"}
+{"closed_at":"2026-12-09","company":"ACES","first_seen":"2026-11-25","id":"paycom:49CF96B7DF318C1AC83A90DC0F12594C:498180","location":"Tulsa, OK 74136","title":"Entry Level Behavior Technician"}
 {"company":"ACES","first_seen":"2026-11-25","id":"paycom:49CF96B7DF318C1AC83A90DC0F12594C:498656","location":"Honolulu, HI 96841","reposts":3,"title":"Entry Level Behavior Technician"}
 {"company":"ACES","first_seen":"2026-10-27","id":"paycom:49CF96B7DF318C1AC83A90DC0F12594C:498903","location":"San Diego, CA 92103","title":"School Behavior Technician"}
 {"company":"ACES","first_seen":"2026-11-25","id":"paycom:49CF96B7DF318C1AC83A90DC0F12594C:498919","location":"Oklahoma City, OK 73170","title":"Entry Level Behavior Technician"}
@@ -159,7 +159,7 @@
 {"company":"ACES","first_seen":"2026-11-25","id":"paycom:49CF96B7DF318C1AC83A90DC0F12594C:555879","location":"Petaluma, CA 94954","reposts":2,"title":"Clinical Supervisor"}
 {"company":"ACES","first_seen":"2026-11-25","id":"paycom:49CF96B7DF318C1AC83A90DC0F12594C:555937","location":"Stockton, CA 95207","pay":[85000,100000,"USD"],"reposts":2,"title":"BCBA"}
 {"company":"ACES","first_seen":"2026-11-25","id":"paycom:49CF96B7DF318C1AC83A90DC0F12594C:556378","location":"Arcadia, CA 91006-2335","reposts":2,"title":"BCBA"}
-{"company":"ACES","first_seen":"2026-11-25","id":"paycom:49CF96B7DF318C1AC83A90DC0F12594C:556382","location":"San Jose, CA 95112","reposts":2,"title":"Clinical Supervisor"}
+{"closed_at":"2026-12-09","company":"ACES","first_seen":"2026-11-25","id":"paycom:49CF96B7DF318C1AC83A90DC0F12594C:556382","location":"San Jose, CA 95112","reposts":2,"title":"Clinical Supervisor"}
 {"company":"ACES","first_seen":"2026-11-25","id":"paycom:49CF96B7DF318C1AC83A90DC0F12594C:557094","location":"San Diego, CA 92163","remote":true,"title":"BCBA Fully Remote"}
 {"closed_at":"2026-12-08","company":"ACES","first_seen":"2026-11-25","id":"paycom:49CF96B7DF318C1AC83A90DC0F12594C:557696","location":"Pomona, CA 91766","reposts":1,"title":"Clinical Supervisor (Masters Required)"}
 {"closed_at":"2026-12-01","company":"ACES","first_seen":"2026-11-25","id":"paycom:49CF96B7DF318C1AC83A90DC0F12594C:557865","location":"Arcadia, CA 91006-2335","reposts":2,"title":"Clinical Supervisor"}
@@ -209,3 +209,5 @@
 {"company":"ACES","first_seen":"2026-12-05","id":"paycom:49CF96B7DF318C1AC83A90DC0F12594C:562881","location":"Surprise, AZ 85335","reposts":9,"title":"Entry Level Behavior Technician"}
 {"company":"ACES","first_seen":"2026-12-08","id":"paycom:49CF96B7DF318C1AC83A90DC0F12594C:563192","location":"Bellevue, WA 98005","pay":[85000,105000,"USD"],"reposts":6,"title":"BCBA"}
 {"company":"ACES","first_seen":"2026-12-08","id":"paycom:49CF96B7DF318C1AC83A90DC0F12594C:563369","location":"Murrieta, CA 92562","title":"Clinical Supervisor (Masters Required)"}
+{"company":"ACES","first_seen":"2026-12-09","id":"paycom:49CF96B7DF318C1AC83A90DC0F12594C:563435","location":"San Diego, CA 92163","pay":[130000,150000,"USD"],"remote":true,"skills":["accounts_receivable"],"title":"Director of Accounts Receivable"}
+{"company":"ACES","first_seen":"2026-12-09","id":"paycom:49CF96B7DF318C1AC83A90DC0F12594C:563471","location":"Culver City, CA 90066","pay":[90000,102000,"USD"],"reposts":8,"title":"BCBA"}

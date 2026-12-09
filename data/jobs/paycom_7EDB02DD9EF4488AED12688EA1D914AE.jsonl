@@ -1,6 +1,6 @@
 {"company":"Protein Management Group","first_seen":"2026-10-01","id":"paycom:7EDB02DD9EF4488AED12688EA1D914AE:104800","location":"Reidsville, NC 27320","title":"General Utility"}
 {"company":"Protein Management Group","first_seen":"2026-10-01","id":"paycom:7EDB02DD9EF4488AED12688EA1D914AE:104806","location":"Reidsville, NC 27320","title":"Sanitation"}
-{"company":"Protein Management Group","first_seen":"2026-10-01","id":"paycom:7EDB02DD9EF4488AED12688EA1D914AE:105083","location":"Ponca City, OK 74601","title":"Maintenance Electrician 2nd Shift"}
+{"closed_at":"2026-12-09","company":"Protein Management Group","first_seen":"2026-10-01","id":"paycom:7EDB02DD9EF4488AED12688EA1D914AE:105083","location":"Ponca City, OK 74601","title":"Maintenance Electrician 2nd Shift"}
 {"company":"Protein Management Group","employment":"full_time","first_seen":"2026-10-01","id":"paycom:7EDB02DD9EF4488AED12688EA1D914AE:105608","location":"Oklahoma City, OK 73112","title":"Financial Analyst"}
 {"company":"Protein Management Group","employment":"internship","first_seen":"2026-10-01","id":"paycom:7EDB02DD9EF4488AED12688EA1D914AE:105622","location":"Oklahoma City, OK 73112","title":"Intern"}
 {"closed_at":"2026-11-09","company":"Protein Management Group","first_seen":"2026-06-11","id":"paycom:7EDB02DD9EF4488AED12688EA1D914AE:142040","location":"United States","posted":"2025-05-12","title":"Superintendent, Operations 2nd Shift"}
@@ -14,7 +14,6 @@
 {"closed_at":"2026-11-25","company":"Protein Management Group","first_seen":"2026-08-08","id":"paycom:7EDB02DD9EF4488AED12688EA1D914AE:154762","location":"Ponca City, OK 74601","skills":["forklift"],"title":"TRAINEE PNC 2nd Shift Shipping"}
 {"closed_at":"2026-11-09","company":"Protein Management Group","first_seen":"2026-10-01","id":"paycom:7EDB02DD9EF4488AED12688EA1D914AE:156783","location":"United States","posted":"2025-05-12","title":"Maintenance Mechanic 2nd Shift"}
 {"closed_at":"2026-10-18","company":"Protein Management Group","first_seen":"2026-08-18","id":"paycom:7EDB02DD9EF4488AED12688EA1D914AE:156794","location":"United States","posted":"2025-05-12","title":"Assistant Production Supervisor 1st Shift"}
-{"closed_at":"2026-09-09","company":"Protein Management Group","first_seen":"2026-08-18","id":"paycom:7EDB02DD9EF4488AED12688EA1D914AE:156808","location":"United States","posted":"2025-05-12","title":"Sanitation-Janitorial Housekeeping 3rd Shift"}
 {"company":"Protein Management Group","employment":"full_time","first_seen":"2026-08-19","id":"paycom:7EDB02DD9EF4488AED12688EA1D914AE:157186","location":"Reidsville, NC 27320","title":"HR Administrative Assistant"}
 {"closed_at":"2026-11-09","company":"Protein Management Group","first_seen":"2026-10-01","id":"paycom:7EDB02DD9EF4488AED12688EA1D914AE:161313","location":"United States","posted":"2025-05-12","title":"Production Supervisor, 2nd shift"}
 {"closed_at":"2026-11-09","company":"Protein Management Group","first_seen":"2026-10-01","id":"paycom:7EDB02DD9EF4488AED12688EA1D914AE:162701","location":"United States","posted":"2025-05-12","title":"Maintenance Former Tech 1st Shift"}
@@ -28,12 +27,14 @@
 {"company":"Protein Management Group","employment":"full_time","first_seen":"2026-10-21","id":"paycom:7EDB02DD9EF4488AED12688EA1D914AE:168342","location":"Oklahoma City, OK 73127","title":"Customer Support Specialist"}
 {"closed_at":"2026-12-04","company":"Protein Management Group","first_seen":"2026-10-23","id":"paycom:7EDB02DD9EF4488AED12688EA1D914AE:168809","location":"Ponca City, OK 74601","skills":["food_safety"],"title":"Food Safety Quality Systems Technician PNC 2nd Shift"}
 {"company":"Protein Management Group","first_seen":"2026-11-25","id":"paycom:7EDB02DD9EF4488AED12688EA1D914AE:170299","location":"Oklahoma City, OK 73112","title":"IT Systems Administrator II"}
-{"company":"Protein Management Group","first_seen":"2026-11-25","id":"paycom:7EDB02DD9EF4488AED12688EA1D914AE:170836","location":"Ponca City, OK 74601","title":"Maintenance Packaging Tech 2nd Shift"}
-{"company":"Protein Management Group","first_seen":"2026-11-25","id":"paycom:7EDB02DD9EF4488AED12688EA1D914AE:170975","location":"Ponca City, OK 74601","title":"Sanitation 3rd Shift"}
+{"closed_at":"2026-12-09","company":"Protein Management Group","first_seen":"2026-11-25","id":"paycom:7EDB02DD9EF4488AED12688EA1D914AE:170836","location":"Ponca City, OK 74601","title":"Maintenance Packaging Tech 2nd Shift"}
+{"closed_at":"2026-12-09","company":"Protein Management Group","first_seen":"2026-11-25","id":"paycom:7EDB02DD9EF4488AED12688EA1D914AE:170975","location":"Ponca City, OK 74601","title":"Sanitation 3rd Shift"}
 {"company":"Protein Management Group","first_seen":"2026-11-25","id":"paycom:7EDB02DD9EF4488AED12688EA1D914AE:173347","location":"Ponca City, OK 74601","title":"Manager, Maintenance"}
 {"company":"Protein Management Group","first_seen":"2026-11-25","id":"paycom:7EDB02DD9EF4488AED12688EA1D914AE:173792","location":"Reidsville, NC 27320","title":"Assistant Supervisor, Production - 2nd shift (Lead)"}
 {"company":"Protein Management Group","first_seen":"2026-11-25","id":"paycom:7EDB02DD9EF4488AED12688EA1D914AE:173799","location":"Reidsville, NC 27320","title":"Supervisor, Material Handling - Warehouse"}
 {"company":"Protein Management Group","first_seen":"2026-11-25","id":"paycom:7EDB02DD9EF4488AED12688EA1D914AE:174689","location":"Reidsville, NC 27320","reposts":1,"title":"Material Handling Clerk - 2nd shift"}
+{"company":"Protein Management Group","first_seen":"2026-12-09","id":"paycom:7EDB02DD9EF4488AED12688EA1D914AE:177363","location":"Ponca City, OK 74601","reposts":1,"title":"Assistant Production Supervisor 1st Shift"}
+{"company":"Protein Management Group","first_seen":"2026-12-09","id":"paycom:7EDB02DD9EF4488AED12688EA1D914AE:177370","location":"Ponca City, OK 74601","reposts":1,"skills":["food_safety"],"title":"Food Safety Quality Systems Technician 1st Shift"}
 {"company":"Protein Management Group","first_seen":"2026-10-01","id":"paycom:7EDB02DD9EF4488AED12688EA1D914AE:29005","location":"Ponca City, OK 74601","title":"Production 2nd Shift"}
 {"closed_at":"2026-11-09","company":"Protein Management Group","employment":"full_time","first_seen":"2026-10-04","id":"paycom:7EDB02DD9EF4488AED12688EA1D914AE:43989","location":"United States","posted":"2024-08-27","team":"General Labor","title":"Production Associate - 1st Shift"}
 {"company":"Protein Management Group","first_seen":"2026-10-01","id":"paycom:7EDB02DD9EF4488AED12688EA1D914AE:44036","location":"Oklahoma City, OK 73127","title":"Maintenance Mechanic OKC"}

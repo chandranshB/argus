@@ -3,7 +3,7 @@
 {"company":"ActioNet","first_seen":"2026-11-08","id":"jobvite:actionet-review:o0XQzfw6","title":"PMO Program Manager  |  Req#4501"}
 {"company":"ActioNet","first_seen":"2026-10-30","id":"jobvite:actionet-review:o0l0AfwF","skills":["python","sql"],"title":"Python Developer with Advanced SQL  |  Req#4755"}
 {"company":"ActioNet","first_seen":"2026-10-30","id":"jobvite:actionet-review:o1uVAfwK","title":"Engineering and Installation Technician I  |  Req#4740"}
-{"company":"ActioNet","first_seen":"2026-12-02","id":"jobvite:actionet-review:o2O9Bfwk","title":"Software Engineer IV (Web/Database Development)"}
+{"company":"ActioNet","first_seen":"2026-12-02","id":"jobvite:actionet-review:o2O9Bfwk","title":"Software Engineer IV (Web/Database Development)  |  Req#4797"}
 {"company":"ActioNet","first_seen":"2026-12-03","id":"jobvite:actionet-review:o2P9Bfwl","title":"Network Security Systems Manager  |  Req#4805"}
 {"company":"ActioNet","first_seen":"2026-11-08","id":"jobvite:actionet-review:o2cAzfw7","title":"Enterprise Operations Manager  |  Req#4270"}
 {"company":"ActioNet","first_seen":"2026-11-08","id":"jobvite:actionet-review:o2q9AfwV","title":"Network Operations Engineer Tier 3 SR  |  Req#4604"}
@@ -87,7 +87,7 @@
 {"company":"ActioNet","first_seen":"2026-10-30","id":"jobvite:actionet-review:oOUWAfwY","title":"Help Desk Support (Technical Support Specialist)  |  Req#4747"}
 {"company":"ActioNet","first_seen":"2026-10-30","id":"jobvite:actionet-review:oPEZAfwM","title":"Program Manager  |  Req#4751"}
 {"company":"ActioNet","first_seen":"2026-10-30","id":"jobvite:actionet-review:oPpVAfwt","title":"Engineering and Installation Technician I  |  Req#4739"}
-{"company":"ActioNet","first_seen":"2026-11-08","id":"jobvite:actionet-review:oQEGAfwu","skills":["typescript"],"title":"Systems Administrator w TS/SCI CI Poly  |  Req#4687"}
+{"closed_at":"2026-12-09","company":"ActioNet","first_seen":"2026-11-08","id":"jobvite:actionet-review:oQEGAfwu","skills":["typescript"],"title":"Systems Administrator w TS/SCI CI Poly  |  Req#4687"}
 {"company":"ActioNet","first_seen":"2026-11-08","id":"jobvite:actionet-review:oQk3Afwx","title":"Desk Side Support Manager  |  Req#4767"}
 {"company":"ActioNet","employment":"contract","first_seen":"2026-11-08","id":"jobvite:actionet-review:oR2qAfwD","title":"Contract Role - Low Voltage Electrician  |  Req#4631"}
 {"company":"ActioNet","first_seen":"2026-12-02","id":"jobvite:actionet-review:oRN9Bfw8","title":"Help Desk Technician III  |  Req#4789"}
@@ -189,6 +189,7 @@
 {"company":"ActioNet","first_seen":"2026-11-08","id":"jobvite:actionet-review:owZQzfwE","title":"Mid Level Developer  |  Req#4506"}
 {"company":"ActioNet","first_seen":"2026-11-20","id":"jobvite:actionet-review:owa8Afw8","title":"Senior Project Accountant  |  Req#4779"}
 {"company":"ActioNet","first_seen":"2026-11-16","id":"jobvite:actionet-review:owm7zfwi","title":"Sr. Data Scientist  |  Req#4590"}
+{"company":"ActioNet","first_seen":"2026-12-09","id":"jobvite:actionet-review:owmcBfwp","skills":["typescript"],"title":"Systems Administrator w TS/SCI CI Poly"}
 {"company":"ActioNet","first_seen":"2026-11-08","id":"jobvite:actionet-review:owtIAfw1","title":"Sr. Network Engineer  |  Req#4694"}
 {"company":"ActioNet","first_seen":"2026-10-30","id":"jobvite:actionet-review:ox01AfwS","title":"ETL /Data Engineer  |  Req#4756"}
 {"company":"ActioNet","first_seen":"2026-12-04","id":"jobvite:actionet-review:oxVbBfwY","title":"Lead Wireless Engineer – Subject Matter Expert  |  Req#4816"}

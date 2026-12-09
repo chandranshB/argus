@@ -11,8 +11,7 @@
 {"company":"Amenity Health Services","employment":"full_time","first_seen":"2026-10-01","id":"paycom:46E5FA10CBF8C27F597B74536739706E:205471","location":"AUSTIN, TX 78746","title":"Registered Nurse - Night Shift"}
 {"closed_at":"2026-10-14","company":"Amenity Health Services","first_seen":"2026-10-01","id":"paycom:46E5FA10CBF8C27F597B74536739706E:207965","location":"United States","posted":"2024-08-09","team":"Health Care","title":"Clinical Laboratory Scientist (CLS)-PRN"}
 {"closed_at":"2026-11-25","company":"Amenity Health Services","employment":"full_time","first_seen":"2026-10-01","id":"paycom:46E5FA10CBF8C27F597B74536739706E:213865","location":"United States","posted":"2024-08-09","title":"Director of Nursing Services"}
-{"closed_at":"2026-09-09","company":"Amenity Health Services","first_seen":"2026-07-31","id":"paycom:46E5FA10CBF8C27F597B74536739706E:216005","location":"United States","posted":"2024-08-09","title":"Registered Nurse - ED (PRN)"}
-{"company":"Amenity Health Services","first_seen":"2026-10-01","id":"paycom:46E5FA10CBF8C27F597B74536739706E:218167","location":"AUSTIN, TX 78746","title":"Dietitian-Per Diem"}
+{"company":"Amenity Health Services","first_seen":"2026-10-01","id":"paycom:46E5FA10CBF8C27F597B74536739706E:218167","location":"AUSTIN, TX 78746","skills":["patient_care"],"title":"Dietitian-Per Diem"}
 {"company":"Amenity Health Services","employment":"full_time","first_seen":"2026-09-19","id":"paycom:46E5FA10CBF8C27F597B74536739706E:232283","location":"AUSTIN, TX 78746","title":"Medical Biller"}
 {"company":"Amenity Health Services","employment":"full_time","first_seen":"2026-09-25","id":"paycom:46E5FA10CBF8C27F597B74536739706E:234129","location":"AUSTIN, TX 78746","title":"Registered Nurse-PACU (Sign on Bonus)"}
 {"closed_at":"2026-11-25","company":"Amenity Health Services","employment":"full_time","first_seen":"2026-10-01","id":"paycom:46E5FA10CBF8C27F597B74536739706E:234805","location":"United States","posted":"2025-04-07","title":"Respiratory Therapy Lead"}
@@ -20,7 +19,8 @@
 {"closed_at":"2026-11-25","company":"Amenity Health Services","employment":"full_time","first_seen":"2026-10-04","id":"paycom:46E5FA10CBF8C27F597B74536739706E:235506","location":"United States","posted":"2024-08-09","title":"OR Attendant"}
 {"company":"Amenity Health Services","employment":"full_time","first_seen":"2026-11-25","id":"paycom:46E5FA10CBF8C27F597B74536739706E:242240","location":"AUSTIN, TX 78746","title":"Registered Nurse - Pre Op"}
 {"company":"Amenity Health Services","employment":"full_time","first_seen":"2026-11-25","id":"paycom:46E5FA10CBF8C27F597B74536739706E:242870","location":"AUSTIN, TX 78746","title":"Surgical Tech"}
-{"company":"Amenity Health Services","employment":"full_time","first_seen":"2026-11-25","id":"paycom:46E5FA10CBF8C27F597B74536739706E:247808","location":"AUSTIN, TX 78746","title":"Respiratory Therapist- Full Time"}
+{"company":"Amenity Health Services","employment":"full_time","first_seen":"2026-11-25","id":"paycom:46E5FA10CBF8C27F597B74536739706E:247808","location":"AUSTIN, TX 78746","skills":["patient_care"],"title":"Respiratory Therapist- Full Time"}
+{"company":"Amenity Health Services","employment":"full_time","first_seen":"2026-12-09","id":"paycom:46E5FA10CBF8C27F597B74536739706E:251324","location":"AUSTIN, TX 78746","title":"OR Nurse (Circulator)"}
 {"company":"Amenity Health Services","first_seen":"2026-10-01","id":"paycom:46E5FA10CBF8C27F597B74536739706E:55229","location":"AUSTIN, TX 78746","title":"Surgical Tech-  PRN"}
 {"closed_at":"2026-11-25","company":"Amenity Health Services","first_seen":"2026-10-01","id":"paycom:46E5FA10CBF8C27F597B74536739706E:77283","location":"United States","posted":"2024-08-09","title":"Sterile Processing Tech-PRN"}
-{"company":"Amenity Health Services","first_seen":"2026-10-01","id":"paycom:46E5FA10CBF8C27F597B74536739706E:80537","location":"AUSTIN, TX 78746","title":"CT/XRay Tech"}
+{"company":"Amenity Health Services","first_seen":"2026-10-01","id":"paycom:46E5FA10CBF8C27F597B74536739706E:80537","location":"AUSTIN, TX 78746","title":"XRay/CT Tech"}

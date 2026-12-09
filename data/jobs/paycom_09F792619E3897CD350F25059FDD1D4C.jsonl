@@ -357,7 +357,7 @@
 {"company":"Little General Store","first_seen":"2026-11-25","id":"paycom:09F792619E3897CD350F25059FDD1D4C:86250","location":"Little General Hamlin 5135 - Hamlin , WV 25523","reposts":3,"skills":["customer_service"],"title":"Store Clerks"}
 {"company":"Little General Store","first_seen":"2026-11-25","id":"paycom:09F792619E3897CD350F25059FDD1D4C:86260","location":"Arbys Harper Road 7790 - Beckley, WV 25801-2614","reposts":3,"title":"Arby's Clerk"}
 {"company":"Little General Store","first_seen":"2026-11-25","id":"paycom:09F792619E3897CD350F25059FDD1D4C:86955","location":"Little General Harper Road 3 7785 - Beckley, WV 25801","reposts":2,"title":"little general Store inc"}
-{"company":"Little General Store","first_seen":"2026-11-25","id":"paycom:09F792619E3897CD350F25059FDD1D4C:87187","location":"Arbys Sam Black 7597 - Crawley, WV 24931","reposts":3,"title":"Arby's Clerk"}
+{"closed_at":"2026-12-09","company":"Little General Store","first_seen":"2026-11-25","id":"paycom:09F792619E3897CD350F25059FDD1D4C:87187","location":"Arbys Sam Black 7597 - Crawley, WV 24931","reposts":3,"title":"Arby's Clerk"}
 {"company":"Little General Store","first_seen":"2026-11-25","id":"paycom:09F792619E3897CD350F25059FDD1D4C:87209","location":"Arbys Pineville 2010 - Pineville, WV 24874","reposts":3,"title":"Arby's Clerk"}
 {"company":"Little General Store","first_seen":"2026-11-25","id":"paycom:09F792619E3897CD350F25059FDD1D4C:87226","location":"Arbys Princeton 2227 - Princeton, WV 24740","reposts":3,"title":"Arby's Clerk"}
 {"company":"Little General Store","first_seen":"2026-11-25","id":"paycom:09F792619E3897CD350F25059FDD1D4C:87285","location":"Little General Glen Jean 2420 - Glen Jean , WV 25846","reposts":1,"title":"Food Pizza Clerk"}
@@ -390,7 +390,7 @@
 {"company":"Little General Store","first_seen":"2026-11-25","id":"paycom:09F792619E3897CD350F25059FDD1D4C:9082","location":"Little General Harper Rd 2270 - Beckley , WV 25801","reposts":2,"skills":["customer_service"],"title":"little general Store inc"}
 {"company":"Little General Store","first_seen":"2026-11-25","id":"paycom:09F792619E3897CD350F25059FDD1D4C:90847","location":"Arbys Bradley 2438 - Bradley, WV 25818","reposts":3,"title":"Arby's Clerk"}
 {"company":"Little General Store","first_seen":"2026-11-25","id":"paycom:09F792619E3897CD350F25059FDD1D4C:90947","location":"Little General Clarksburg 7520 - Clarksburg, WV 26301","title":"Retail Cashier"}
-{"company":"Little General Store","first_seen":"2026-11-25","id":"paycom:09F792619E3897CD350F25059FDD1D4C:90972","location":"BWW MacArthur 7900 - MacArthur, WV 25873","reposts":2,"title":"BWW CREW LEADER"}
+{"closed_at":"2026-12-09","company":"Little General Store","first_seen":"2026-11-25","id":"paycom:09F792619E3897CD350F25059FDD1D4C:90972","location":"BWW MacArthur 7900 - MacArthur, WV 25873","reposts":2,"title":"BWW CREW LEADER"}
 {"company":"Little General Store","first_seen":"2026-11-25","id":"paycom:09F792619E3897CD350F25059FDD1D4C:91205","location":"Burger King Beckley 7020 - Beckley, WV 25801","reposts":2,"skills":["customer_service"],"title":"Burger King Clerk"}
 {"company":"Little General Store","first_seen":"2026-11-25","id":"paycom:09F792619E3897CD350F25059FDD1D4C:91600","location":"Little General WSS 2210 - White Sulphur Springs , WV 24986","reposts":3,"skills":["customer_service"],"title":"Store Clerks"}
 {"company":"Little General Store","first_seen":"2026-11-25","id":"paycom:09F792619E3897CD350F25059FDD1D4C:91649","location":"Little General Oceana 2 5215 - Oceana , WV 24872","reposts":3,"skills":["customer_service"],"title":"Store Clerks"}
@@ -404,4 +404,6 @@
 {"company":"Little General Store","first_seen":"2026-12-03","id":"paycom:09F792619E3897CD350F25059FDD1D4C:93305","location":"Taco Bell Danville 7705 - Danville, WV 25053","skills":["customer_service"],"title":"Taco Bell Clerk"}
 {"company":"Little General Store","first_seen":"2026-12-04","id":"paycom:09F792619E3897CD350F25059FDD1D4C:93522","location":"Dunkin Kanawha City 7645 - Charleston, WV 25304","reposts":1,"title":"Dunkin Donut Clerks"}
 {"company":"Little General Store","first_seen":"2026-12-04","id":"paycom:09F792619E3897CD350F25059FDD1D4C:93607","location":"Dunkin Donuts-Nell Jean 7600 - Beckley, WV 25801","reposts":1,"title":"Dunkin Donut Clerks"}
+{"company":"Little General Store","first_seen":"2026-12-09","id":"paycom:09F792619E3897CD350F25059FDD1D4C:94112","location":"BWW MacArthur 7900 - MacArthur, WV 25873","title":"BWW CREW LEADER"}
+{"company":"Little General Store","first_seen":"2026-12-09","id":"paycom:09F792619E3897CD350F25059FDD1D4C:94146","location":"Arbys Sam Black 7597 - Crawley, WV 24931","reposts":2,"title":"Arby's Clerk"}
 {"company":"Little General Store","first_seen":"2026-11-25","id":"paycom:09F792619E3897CD350F25059FDD1D4C:9463","location":"Little General Sam Black 7595 - Crawley, WV 24931","reposts":3,"skills":["customer_service"],"title":"Store Clerks"}

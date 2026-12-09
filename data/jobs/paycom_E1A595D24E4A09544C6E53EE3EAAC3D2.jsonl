@@ -29,7 +29,7 @@
 {"closed_at":"2026-10-08","company":"Diamond Baseball Holdings","first_seen":"2026-10-04","id":"paycom:E1A595D24E4A09544C6E53EE3EAAC3D2:394673","location":"United States","posted":"2024-01-25","title":"Coordinator, Creative Services (58000)"}
 {"closed_at":"2026-12-02","company":"Diamond Baseball Holdings","first_seen":"2026-10-08","id":"paycom:E1A595D24E4A09544C6E53EE3EAAC3D2:395812","location":"Memphis, TN 38103","title":"Assistant, Field Operations (58040)"}
 {"closed_at":"2026-12-02","company":"Diamond Baseball Holdings","first_seen":"2026-10-08","id":"paycom:E1A595D24E4A09544C6E53EE3EAAC3D2:396011","location":"Trenton, NJ 08611","title":"Account Executive, Group Sales (58048)"}
-{"closed_at":"2026-12-02","company":"Diamond Baseball Holdings","first_seen":"2026-10-09","id":"paycom:E1A595D24E4A09544C6E53EE3EAAC3D2:396348","location":"Fredericksburg, VA 22401","title":"Director, Special Events (58062)"}
+{"company":"Diamond Baseball Holdings","first_seen":"2026-10-09","id":"paycom:E1A595D24E4A09544C6E53EE3EAAC3D2:396348","location":"Fredericksburg, VA 22401","title":"Director, Special Events (58062)"}
 {"closed_at":"2026-11-25","company":"Diamond Baseball Holdings","first_seen":"2026-10-14","id":"paycom:E1A595D24E4A09544C6E53EE3EAAC3D2:397655","location":"United States","posted":"2024-01-25","title":"Director, Ticket Sales (58105)"}
 {"closed_at":"2026-12-02","company":"Diamond Baseball Holdings","first_seen":"2026-10-18","id":"paycom:E1A595D24E4A09544C6E53EE3EAAC3D2:398736","location":"Manchester, NH 03101","title":"Manager, Culinary & Operations (58147)"}
 {"closed_at":"2026-11-25","company":"Diamond Baseball Holdings","first_seen":"2026-10-18","id":"paycom:E1A595D24E4A09544C6E53EE3EAAC3D2:398744","location":"United States","posted":"2024-01-25","title":"Executive Chef (58148)"}
@@ -115,3 +115,4 @@
 {"company":"Diamond Baseball Holdings","first_seen":"2026-12-06","id":"paycom:E1A595D24E4A09544C6E53EE3EAAC3D2:414667","location":"Lawrenceville, GA 30043","title":"Associate, Video Production & Operations (58671)"}
 {"company":"Diamond Baseball Holdings","employment":"internship","first_seen":"2026-12-08","id":"paycom:E1A595D24E4A09544C6E53EE3EAAC3D2:415023","location":"Trenton, NJ 08611","title":"Intern, Ticket Operations (58674)"}
 {"company":"Diamond Baseball Holdings","employment":"internship","first_seen":"2026-12-08","id":"paycom:E1A595D24E4A09544C6E53EE3EAAC3D2:415037","location":"Harrisburg, PA 17101","title":"Intern, Game Day (58673)"}
+{"company":"Diamond Baseball Holdings","first_seen":"2026-12-09","id":"paycom:E1A595D24E4A09544C6E53EE3EAAC3D2:415467","location":"San Bernardino, CA 92401","pay":[80000,90000,"USD"],"title":"Director, Food & Beverage (58697)"}

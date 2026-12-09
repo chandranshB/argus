@@ -6,10 +6,6 @@
 {"company":"Mobile Medical Response","first_seen":"2026-07-01","id":"paycom:0C971AC3E925897DCA47E33667D1E61B:431114","location":"Saginaw - Saginaw, MI 48601","title":"EMT Saginaw"}
 {"company":"Mobile Medical Response","first_seen":"2026-07-10","id":"paycom:0C971AC3E925897DCA47E33667D1E61B:434698","location":"Saginaw - Saginaw, MI 48601","title":"Paramedic Saginaw"}
 {"company":"Mobile Medical Response","first_seen":"2026-07-10","id":"paycom:0C971AC3E925897DCA47E33667D1E61B:434704","location":"West - Mt. Pleasant, MI 48858","title":"EMT West"}
-{"closed_at":"2026-09-09","company":"Mobile Medical Response","first_seen":"2026-07-10","id":"paycom:0C971AC3E925897DCA47E33667D1E61B:434708","location":"United States","posted":"2023-03-06","title":"Paramedic Bay"}
-{"closed_at":"2026-09-09","company":"Mobile Medical Response","first_seen":"2026-07-10","id":"paycom:0C971AC3E925897DCA47E33667D1E61B:434712","location":"United States","posted":"2023-03-06","title":"EMT Bay"}
-{"closed_at":"2026-09-09","company":"Mobile Medical Response","first_seen":"2026-07-10","id":"paycom:0C971AC3E925897DCA47E33667D1E61B:434716","location":"United States","posted":"2023-03-06","title":"Paramedic Arenac"}
-{"closed_at":"2026-09-09","company":"Mobile Medical Response","first_seen":"2026-07-10","id":"paycom:0C971AC3E925897DCA47E33667D1E61B:434721","location":"United States","posted":"2023-03-06","title":"EMT Arenac"}
 {"company":"Mobile Medical Response","first_seen":"2026-07-10","id":"paycom:0C971AC3E925897DCA47E33667D1E61B:434725","location":"Crawford - Grayling, MI 49738","title":"EMT Crawford"}
 {"company":"Mobile Medical Response","first_seen":"2026-10-04","id":"paycom:0C971AC3E925897DCA47E33667D1E61B:434730","location":"Lansing - Mason, MI 48854","title":"EMT Lansing"}
 {"company":"Mobile Medical Response","first_seen":"2026-07-10","id":"paycom:0C971AC3E925897DCA47E33667D1E61B:434734","location":"Lansing - Mason, MI 48854","title":"Paramedic Lansing"}
@@ -18,8 +14,6 @@
 {"company":"Mobile Medical Response","first_seen":"2026-07-10","id":"paycom:0C971AC3E925897DCA47E33667D1E61B:434746","location":"Northwest - Traverse City, MI 49686","title":"Paramedic Northwest"}
 {"company":"Mobile Medical Response","first_seen":"2026-07-10","id":"paycom:0C971AC3E925897DCA47E33667D1E61B:434750","location":"Northwest - Traverse City, MI 49686","title":"EMT Northwest"}
 {"company":"Mobile Medical Response","first_seen":"2026-07-11","id":"paycom:0C971AC3E925897DCA47E33667D1E61B:434865","location":"Crawford - Grayling, MI 49738","title":"Paramedic Crawford"}
-{"closed_at":"2026-09-09","company":"Mobile Medical Response","first_seen":"2026-07-11","id":"paycom:0C971AC3E925897DCA47E33667D1E61B:434870","location":"United States","posted":"2023-03-06","title":"Paramedic Tuscola"}
-{"closed_at":"2026-09-09","company":"Mobile Medical Response","first_seen":"2026-07-11","id":"paycom:0C971AC3E925897DCA47E33667D1E61B:434874","location":"United States","posted":"2023-03-06","title":"EMT Tuscola"}
 {"company":"Mobile Medical Response","first_seen":"2026-08-13","id":"paycom:0C971AC3E925897DCA47E33667D1E61B:446769","location":"Delta - Escanaba, MI 49829","title":"Paramedic Escanaba"}
 {"company":"Mobile Medical Response","first_seen":"2026-08-13","id":"paycom:0C971AC3E925897DCA47E33667D1E61B:446773","location":"Delta - Escanaba, MI 49829","title":"EMT Escanaba"}
 {"company":"Mobile Medical Response","employment":"full_time","first_seen":"2026-08-29","id":"paycom:0C971AC3E925897DCA47E33667D1E61B:452881","location":"Lansing - Mason, MI 48854","title":"Carevan Technician Lansing"}
@@ -43,4 +37,5 @@
 {"company":"Mobile Medical Response","employment":"internship","first_seen":"2026-11-25","id":"paycom:0C971AC3E925897DCA47E33667D1E61B:476198","location":"Saginaw - Saginaw, MI 48601","title":"Recruitment and Marketing Intern"}
 {"closed_at":"2026-12-08","company":"Mobile Medical Response","first_seen":"2026-11-25","id":"paycom:0C971AC3E925897DCA47E33667D1E61B:478562","location":"MMR State Street - Saginaw, MI 48603","skills":["medical_coding"],"title":"Medical Coding Extern"}
 {"company":"Mobile Medical Response","first_seen":"2026-12-04","id":"paycom:0C971AC3E925897DCA47E33667D1E61B:481203","location":"MMR State Street - Saginaw, MI 48603","skills":["accounts_receivable","customer_service"],"title":"Supervisor of Billing and Accounts Receivable"}
+{"company":"Mobile Medical Response","employment":"part_time","first_seen":"2026-12-09","id":"paycom:0C971AC3E925897DCA47E33667D1E61B:482054","location":"Saginaw - Saginaw, MI 48601","reposts":1,"title":"Receptionist"}
 {"company":"Mobile Medical Response","first_seen":"2026-10-04","id":"paycom:0C971AC3E925897DCA47E33667D1E61B:71100","location":"West - Mt. Pleasant, MI 48858","title":"Paramedic West"}

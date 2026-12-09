@@ -26,7 +26,7 @@
 {"closed_at":"2026-11-08","company":"Nutanix","first_seen":"2026-10-30","id":"jobvite:nutanix:o4POAfw1","title":"Member of Technical Staff 2"}
 {"company":"Nutanix","first_seen":"2026-11-30","id":"jobvite:nutanix:o4y9Bfw6","title":"Manager, Worldwide Support"}
 {"company":"Nutanix","first_seen":"2026-11-20","id":"jobvite:nutanix:o518Afwy","title":"SRE 2 Enterprise Tech Support (Virtualization & Networking)"}
-{"company":"Nutanix","first_seen":"2026-11-08","id":"jobvite:nutanix:o5HuAfwA","title":"Member of Technical Staff 2- Service Provider"}
+{"closed_at":"2026-12-09","company":"Nutanix","first_seen":"2026-11-08","id":"jobvite:nutanix:o5HuAfwA","title":"Member of Technical Staff 2- Service Provider"}
 {"company":"Nutanix","first_seen":"2026-12-01","id":"jobvite:nutanix:o5X8Afwu","title":"AI Sales Specialist"}
 {"company":"Nutanix","first_seen":"2026-10-30","id":"jobvite:nutanix:o5vOAfwI","title":"Director, Customer Experience (Federal)"}
 {"company":"Nutanix","first_seen":"2026-12-04","id":"jobvite:nutanix:o676AfwD","skills":["kubernetes"],"title":"Backend Engineer 2 - Kubernetes Development Platform"}
@@ -114,7 +114,7 @@
 {"company":"Nutanix","first_seen":"2026-11-24","id":"jobvite:nutanix:oHz8AfwI","reposts":5,"title":"Sr. Systems Sales Engineer"}
 {"closed_at":"2026-12-03","company":"Nutanix","first_seen":"2026-10-30","id":"jobvite:nutanix:oI7QAfwZ","title":"Cloud Automation & Governance Engineer"}
 {"company":"Nutanix","first_seen":"2026-11-08","id":"jobvite:nutanix:oI9FAfwQ","title":"Staff Consulting Architect - AI Infrastructure"}
-{"company":"Nutanix","first_seen":"2026-11-08","id":"jobvite:nutanix:oIJVAfwG","title":"SRE II Enterprise Tech Support (Virtualization & Networking)"}
+{"company":"Nutanix","first_seen":"2026-11-08","id":"jobvite:nutanix:oIJVAfwG","title":"Systems Reliability Engineer II"}
 {"company":"Nutanix","first_seen":"2026-11-25","id":"jobvite:nutanix:oIS0AfwU","title":"Senior Systems Engineer"}
 {"company":"Nutanix","first_seen":"2026-11-08","id":"jobvite:nutanix:oIWEAfwC","title":"Enterprise Account Manager - NYC"}
 {"company":"Nutanix","first_seen":"2026-10-30","id":"jobvite:nutanix:oIfUAfwb","title":"Sr. Staff Consulting Architect"}
@@ -138,7 +138,7 @@
 {"closed_at":"2026-12-08","company":"Nutanix","first_seen":"2026-10-30","id":"jobvite:nutanix:oLmVAfwm","title":"Forward Deployed Engineer - Ph.D. Early Career - AI Inference"}
 {"closed_at":"2026-12-07","company":"Nutanix","first_seen":"2026-12-04","id":"jobvite:nutanix:oLraBfwH","skills":["c++","python"],"title":"Member of Technical staff 3[4-6 years]-Software Development [C++/Python, Storage]"}
 {"closed_at":"2026-12-07","company":"Nutanix","first_seen":"2026-11-25","id":"jobvite:nutanix:oLw6AfwH","reposts":1,"title":"Member of Technical Staff 2"}
-{"company":"Nutanix","first_seen":"2026-10-30","id":"jobvite:nutanix:oLzYAfwC","skills":["python"],"title":"Member of Technical staff 3 [5-9 years]- SDET Python Automation[Virtualisation/Networking/Storage & Kubernates]"}
+{"company":"Nutanix","first_seen":"2026-10-30","id":"jobvite:nutanix:oLzYAfwC","skills":["python","kubernetes"],"title":"Member of Technical staff 3 [5-9 years]- SDET Python Automation[Virtualisation/Networking/Storage & Kubernetes]"}
 {"company":"Nutanix","first_seen":"2026-11-16","id":"jobvite:nutanix:oM46Afwg","title":"Commercial Account Manager - Orange County"}
 {"closed_at":"2026-12-04","company":"Nutanix","first_seen":"2026-11-25","id":"jobvite:nutanix:oMBxAfwe","reposts":5,"title":"Sr. Systems Sales Engineer"}
 {"company":"Nutanix","first_seen":"2026-11-25","id":"jobvite:nutanix:oML3AfwU","title":"Software Engineer on Hybrid Cloud DataStore (2+ years of experience)"}
@@ -150,6 +150,7 @@
 {"closed_at":"2026-11-26","company":"Nutanix","first_seen":"2026-10-30","id":"jobvite:nutanix:oMtWAfwv","title":"Commercial Marketing Manager"}
 {"company":"Nutanix","first_seen":"2026-12-08","id":"jobvite:nutanix:oNf4Afwq","title":"Systems Engineer - GSI"}
 {"company":"Nutanix","first_seen":"2026-12-06","id":"jobvite:nutanix:oNl6Afwy","title":"Staff Engineer - NKP"}
+{"company":"Nutanix","first_seen":"2026-12-09","id":"jobvite:nutanix:oNvbBfwO","title":"Regional Director - SLED Northeast"}
 {"company":"Nutanix","first_seen":"2026-11-08","id":"jobvite:nutanix:oO81Afwh","title":"AI Agent Engineer (Brazil)"}
 {"closed_at":"2026-12-01","company":"Nutanix","first_seen":"2026-11-25","id":"jobvite:nutanix:oOD0AfwL","title":"Sales Director - Public Sector (England & Wales)"}
 {"closed_at":"2026-12-04","company":"Nutanix","first_seen":"2026-11-20","id":"jobvite:nutanix:oOE7AfwT","title":"Enterprise Facilitator (People Development & Culture team)"}
@@ -174,15 +175,17 @@
 {"closed_at":"2026-11-08","company":"Nutanix","first_seen":"2026-10-30","id":"jobvite:nutanix:oS4zAfwP","title":"Staff Consulting Architect – Virtualization, Network & Security (NC2)"}
 {"company":"Nutanix","first_seen":"2026-12-03","id":"jobvite:nutanix:oSHaBfw4","title":"Senior Financial Analyst"}
 {"company":"Nutanix","first_seen":"2026-11-08","id":"jobvite:nutanix:oSK3AfwZ","title":"Learning Experience Designer"}
+{"company":"Nutanix","first_seen":"2026-12-09","id":"jobvite:nutanix:oSr5AfwI","skills":["rust"],"title":"Junior Rust Engineer (Virtualisation/Systems Engineering)"}
 {"company":"Nutanix","first_seen":"2026-12-02","id":"jobvite:nutanix:oSz9BfwV","title":"Inside Account Executive - UK&I"}
 {"closed_at":"2026-11-20","company":"Nutanix","first_seen":"2026-10-30","id":"jobvite:nutanix:oT92zfwn","title":"Systems Reliability Engineer - Enterprise Tech Support (Virtualization & Networking)"}
 {"company":"Nutanix","first_seen":"2026-10-30","id":"jobvite:nutanix:oTW1Afwa","title":"Senior Staff Customer Experience Manager"}
 {"company":"Nutanix","first_seen":"2026-12-01","id":"jobvite:nutanix:oTX8Afwi","title":"AI Sales Specialist"}
+{"company":"Nutanix","first_seen":"2026-12-09","id":"jobvite:nutanix:oTcTAfwi","title":"Software Engineer 4 - Database Management Services"}
 {"company":"Nutanix","first_seen":"2026-12-03","id":"jobvite:nutanix:oTqaBfwO","title":"Inside Systems Engineer"}
 {"closed_at":"2026-11-20","company":"Nutanix","first_seen":"2026-11-12","id":"jobvite:nutanix:oTr1AfwF","title":"Advisory Public Sector Account Manager"}
 {"company":"Nutanix","first_seen":"2026-10-30","id":"jobvite:nutanix:oTyLAfww","skills":["linux"],"title":"Engineering Manager- Linux & Kernel"}
 {"closed_at":"2026-11-25","company":"Nutanix","first_seen":"2026-10-30","id":"jobvite:nutanix:oU6CAfwW","title":"Support Partner Program Manager."}
-{"company":"Nutanix","first_seen":"2026-11-25","id":"jobvite:nutanix:oUJ8Afw5","title":"Commercial Account Manager"}
+{"company":"Nutanix","first_seen":"2026-11-25","id":"jobvite:nutanix:oUJ8Afw5","title":"Advisory Commercial Account Manager - Philippines"}
 {"company":"Nutanix","first_seen":"2026-10-30","id":"jobvite:nutanix:oUQKAfwO","title":"Finance Manager"}
 {"company":"Nutanix","first_seen":"2026-10-30","id":"jobvite:nutanix:oUgFAfw9","title":"Commercial Account Manager - Northern California"}
 {"company":"Nutanix","first_seen":"2026-11-19","id":"jobvite:nutanix:oUw7AfwR","title":"Senior Solutions Analyst, People Technology"}
@@ -190,7 +193,7 @@
 {"closed_at":"2026-11-27","company":"Nutanix","first_seen":"2026-11-25","id":"jobvite:nutanix:oVoSAfwv","reposts":1,"title":"Member of Technical Staff 2"}
 {"company":"Nutanix","first_seen":"2026-12-03","id":"jobvite:nutanix:oVq9BfwP","reposts":1,"title":"Inside Account Executive"}
 {"company":"Nutanix","first_seen":"2026-12-08","id":"jobvite:nutanix:oW3bBfwv","reposts":1,"title":"Sales Development Representative"}
-{"company":"Nutanix","first_seen":"2026-10-30","id":"jobvite:nutanix:oW8GAfw4","title":"Operational Strategist"}
+{"closed_at":"2026-12-09","company":"Nutanix","first_seen":"2026-10-30","id":"jobvite:nutanix:oW8GAfw4","title":"Operational Strategist"}
 {"company":"Nutanix","first_seen":"2026-11-25","id":"jobvite:nutanix:oWCxAfwp","reposts":1,"title":"Systems Sales Engineer"}
 {"closed_at":"2026-11-10","company":"Nutanix","first_seen":"2026-11-08","id":"jobvite:nutanix:oWI1AfwZ","title":"Principal Talent Advisor"}
 {"company":"Nutanix","first_seen":"2026-11-25","id":"jobvite:nutanix:oWJ1Afw0","title":"Technical Instructional Designer"}
@@ -198,7 +201,8 @@
 {"closed_at":"2026-11-21","company":"Nutanix","first_seen":"2026-10-30","id":"jobvite:nutanix:oWXZAfwc","title":"Demand Intake Manager"}
 {"company":"Nutanix","first_seen":"2026-11-19","id":"jobvite:nutanix:oXCVAfwO","title":"Systems Reliability Engineer II"}
 {"company":"Nutanix","first_seen":"2026-11-08","id":"jobvite:nutanix:oXaFAfw6","title":"Senior Manager - Consulting"}
-{"company":"Nutanix","first_seen":"2026-11-25","id":"jobvite:nutanix:oXh7AfwF","title":"Sales Development Representative (UK&I)"}
+{"closed_at":"2026-12-09","company":"Nutanix","first_seen":"2026-11-25","id":"jobvite:nutanix:oXh7AfwF","title":"Sales Development Representative (UK&I)"}
+{"company":"Nutanix","first_seen":"2026-12-09","id":"jobvite:nutanix:oXr5AfwN","title":"Junior Software Engineer (Virtualisation/Systems Engineering)"}
 {"closed_at":"2026-12-02","company":"Nutanix","first_seen":"2026-11-08","id":"jobvite:nutanix:oXtZAfwJ","title":"Channel Sales Manager"}
 {"closed_at":"2026-11-18","company":"Nutanix","first_seen":"2026-10-30","id":"jobvite:nutanix:oY4YAfwk","title":"Head of Marketing, Canada"}
 {"company":"Nutanix","first_seen":"2026-12-04","id":"jobvite:nutanix:oY76Afwv","skills":["kubernetes"],"title":"Backend Engineer 3 - Kubernetes Development Platform"}
@@ -230,6 +234,7 @@
 {"closed_at":"2026-11-08","company":"Nutanix","first_seen":"2026-10-30","id":"jobvite:nutanix:oc8HAfwl","title":"Principal Product Manager, AHV Virtualization Platform"}
 {"company":"Nutanix","first_seen":"2026-11-08","id":"jobvite:nutanix:ocF1Afwc","title":"Associate, Corporate Strategy"}
 {"company":"Nutanix","first_seen":"2026-11-08","id":"jobvite:nutanix:ock3AfwT","title":"Senior Account Manager - SLED"}
+{"company":"Nutanix","first_seen":"2026-12-09","id":"jobvite:nutanix:ockcBfw3","title":"Senior Serviceability Engineer - Networking"}
 {"closed_at":"2026-11-08","company":"Nutanix","first_seen":"2026-10-30","id":"jobvite:nutanix:ocsNAfwL","skills":["kubernetes"],"title":"Nutanix Education IT Technical Trainer – Kubernetes/Virtualization"}
 {"closed_at":"2026-11-08","company":"Nutanix","first_seen":"2026-10-30","id":"jobvite:nutanix:odIEAfwT","title":"Channel Chief - APJ"}
 {"company":"Nutanix","first_seen":"2026-10-30","id":"jobvite:nutanix:odbWAfwE","title":"Technical Program Manager - Customer Trust & Governance - Public Sector/Government"}
@@ -306,9 +311,11 @@
 {"closed_at":"2026-12-08","company":"Nutanix","first_seen":"2026-10-30","id":"jobvite:nutanix:opQOAfwn","title":"Member of Technical Staff 2"}
 {"company":"Nutanix","first_seen":"2026-10-30","id":"jobvite:nutanix:opgLAfwK","title":"Revenue Enablement - Sales Trainer"}
 {"closed_at":"2026-11-18","company":"Nutanix","first_seen":"2026-11-08","id":"jobvite:nutanix:opqNAfwW","title":"Advisory Enterprise Account Manager"}
+{"company":"Nutanix","first_seen":"2026-12-09","id":"jobvite:nutanix:opvaBfwp","title":"Senior Product Manager, Sales AI & Agentic Workflows"}
 {"company":"Nutanix","first_seen":"2026-12-02","id":"jobvite:nutanix:oq59BfwZ","title":"Channel Sales Manager"}
 {"company":"Nutanix","first_seen":"2026-10-30","id":"jobvite:nutanix:oq9QAfwJ","title":"Benefits Program Manager (LATAM, Canada & Global Wellbeing)"}
-{"closed_at":"2026-12-02","company":"Nutanix","first_seen":"2026-11-08","id":"jobvite:nutanix:oq9lAfwe","skills":["linux"],"title":"SRE II (Enterprise Technical Support Linux Virtualizations | Network) 4-10yrs Pune"}
+{"company":"Nutanix","first_seen":"2026-11-08","id":"jobvite:nutanix:oq9lAfwe","skills":["linux"],"title":"SRE II (Enterprise Technical Support Linux Virtualizations | Network) 4-9yrs Pune"}
+{"company":"Nutanix","first_seen":"2026-12-09","id":"jobvite:nutanix:oqbcBfw8","title":"Finance Transformation Manager"}
 {"closed_at":"2026-11-08","company":"Nutanix","first_seen":"2026-10-30","id":"jobvite:nutanix:oqcVAfwR","title":"DevOps Engineer (Hybrid Cloud development)"}
 {"company":"Nutanix","first_seen":"2026-11-25","id":"jobvite:nutanix:oqeCAfwA","title":"Senior Systems Engineer - Global Accounts (m/f/d)"}
 {"company":"Nutanix","first_seen":"2026-11-25","id":"jobvite:nutanix:or2IAfwv","reposts":5,"title":"Sr. Systems Sales Engineer"}
@@ -338,7 +345,7 @@
 {"company":"Nutanix","first_seen":"2026-12-01","id":"jobvite:nutanix:otr5Afwj","title":"Senior Software Engineer (Distributed Systems Engineering)"}
 {"company":"Nutanix","first_seen":"2026-11-08","id":"jobvite:nutanix:otwQAfw9","title":"Advisory Enterprise Account Manager"}
 {"company":"Nutanix","first_seen":"2026-11-08","id":"jobvite:nutanix:ouV1AfwK","title":"Principal Product  Manager – Modern Storage Platform"}
-{"company":"Nutanix","first_seen":"2026-10-30","id":"jobvite:nutanix:oumWAfw6","title":"Senior Serviceability Engineer - Networking"}
+{"closed_at":"2026-12-09","company":"Nutanix","first_seen":"2026-10-30","id":"jobvite:nutanix:oumWAfw6","title":"Senior Serviceability Engineer - Networking"}
 {"closed_at":"2026-11-24","company":"Nutanix","first_seen":"2026-10-30","id":"jobvite:nutanix:ov0KAfwz","skills":["payroll"],"title":"Payroll Accountant"}
 {"company":"Nutanix","first_seen":"2026-12-01","id":"jobvite:nutanix:ovjNAfwV","reposts":1,"title":"Senior Engineering Manager"}
 {"company":"Nutanix","first_seen":"2026-11-08","id":"jobvite:nutanix:ovkHAfwQ","title":"People Services Advisor / Senior People Services Advisor"}

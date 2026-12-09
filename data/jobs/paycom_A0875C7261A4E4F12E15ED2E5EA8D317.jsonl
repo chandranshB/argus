@@ -4,8 +4,6 @@
 {"company":"Brodart","first_seen":"2026-08-15","id":"paycom:A0875C7261A4E4F12E15ED2E5EA8D317:569424","location":"ARCH - SUP - Williamsport, PA 17701","title":"PRODUCT SPECIALIST - CATALOG"}
 {"closed_at":"2026-11-25","company":"Brodart","first_seen":"2026-10-24","id":"paycom:A0875C7261A4E4F12E15ED2E5EA8D317:572138","location":"United States","posted":"2025-05-05","title":"CLERK 1 - ONBOARDING ACCOUNT SETUP"}
 {"company":"Brodart","first_seen":"2026-10-08","id":"paycom:A0875C7261A4E4F12E15ED2E5EA8D317:572455","location":"ARCH - Williamsport, PA 17701","title":"PROCESSOR III (PRIII)"}
-{"closed_at":"2026-09-09","company":"Brodart","first_seen":"2026-08-22","id":"paycom:A0875C7261A4E4F12E15ED2E5EA8D317:573521","location":"United States","posted":"2015-06-16","title":"MATERIAL HANDLER IV (MDHIV)"}
-{"closed_at":"2026-09-09","company":"Brodart","first_seen":"2026-08-25","id":"paycom:A0875C7261A4E4F12E15ED2E5EA8D317:574138","location":"United States","posted":"2015-06-16","title":"METADATA ASSOCIATE (METAASS)"}
 {"closed_at":"2026-10-08","company":"Brodart","first_seen":"2026-08-26","id":"paycom:A0875C7261A4E4F12E15ED2E5EA8D317:574662","location":"United States","posted":"2015-06-16","title":"PRODUCTION TRAINING LEAD (PROTL)"}
 {"company":"Brodart","first_seen":"2026-10-01","id":"paycom:A0875C7261A4E4F12E15ED2E5EA8D317:574784","location":"ARCH - Williamsport, PA 17701","title":"PROCESSOR II (PRCII)"}
 {"closed_at":"2026-10-10","company":"Brodart","first_seen":"2026-10-01","id":"paycom:A0875C7261A4E4F12E15ED2E5EA8D317:575737","location":"United States","posted":"2015-06-16","title":"MACHINE OPERATOR I - MANUFACTURING (MO1MFG)"}
@@ -23,7 +21,7 @@
 {"closed_at":"2026-10-16","company":"Brodart","first_seen":"2026-10-13","id":"paycom:A0875C7261A4E4F12E15ED2E5EA8D317:590810","location":"United States","posted":"2015-06-16","skills":["customer_service"],"title":"CUSTOMER SERVICE CLERK (CLERK)"}
 {"closed_at":"2026-10-18","company":"Brodart","first_seen":"2026-10-13","id":"paycom:A0875C7261A4E4F12E15ED2E5EA8D317:590855","location":"United States","posted":"2015-06-16","title":"MATERIAL HANDLER IV (MDHIV)"}
 {"closed_at":"2026-11-25","company":"Brodart","first_seen":"2026-10-23","id":"paycom:A0875C7261A4E4F12E15ED2E5EA8D317:591968","location":"United States","posted":"2015-06-16","title":"QA INSPECTOR (QAINSC)"}
-{"company":"Brodart","first_seen":"2026-10-22","id":"paycom:A0875C7261A4E4F12E15ED2E5EA8D317:592909","location":"ARCH - Williamsport, PA 17701","skills":["data_entry"],"title":"DATA ENTRY RECEIVING II (DERII)"}
+{"closed_at":"2026-12-09","company":"Brodart","first_seen":"2026-10-22","id":"paycom:A0875C7261A4E4F12E15ED2E5EA8D317:592909","location":"ARCH - Williamsport, PA 17701","skills":["data_entry"],"title":"DATA ENTRY RECEIVING II (DERII)"}
 {"closed_at":"2026-11-25","company":"Brodart","first_seen":"2026-10-23","id":"paycom:A0875C7261A4E4F12E15ED2E5EA8D317:593122","location":"United States","posted":"2015-06-16","title":"ACCOUNTANT III GENERAL (ACCIII)"}
 {"closed_at":"2026-11-25","company":"Brodart","first_seen":"2026-10-29","id":"paycom:A0875C7261A4E4F12E15ED2E5EA8D317:594590","location":"United States","posted":"2015-06-16","title":"MATERIAL HANDLER I (MTHDI)"}
 {"closed_at":"2026-12-04","company":"Brodart","first_seen":"2026-11-25","id":"paycom:A0875C7261A4E4F12E15ED2E5EA8D317:595095","location":"ARCH - Williamsport, PA 17701","reposts":1,"title":"MATERIAL HANDLER III (MHIII) PACKING"}
@@ -33,5 +31,5 @@
 {"closed_at":"2026-12-01","company":"Brodart","first_seen":"2026-11-25","id":"paycom:A0875C7261A4E4F12E15ED2E5EA8D317:599922","location":"ARCH - Williamsport, PA 17701","title":"ASSEMBLER IV"}
 {"closed_at":"2026-12-01","company":"Brodart","first_seen":"2026-11-25","id":"paycom:A0875C7261A4E4F12E15ED2E5EA8D317:600678","location":"ARCH - Williamsport, PA 17701","title":"MATERIAL HANDLER II (MTHII)"}
 {"company":"Brodart","first_seen":"2026-11-30","id":"paycom:A0875C7261A4E4F12E15ED2E5EA8D317:601707","location":"ARCH - Williamsport, PA 17701","reposts":1,"title":"MATERIAL HANDLER III (MHIII) STACKS"}
-{"company":"Brodart","first_seen":"2026-12-01","id":"paycom:A0875C7261A4E4F12E15ED2E5EA8D317:601781","location":"ARCH - Williamsport, PA 17701","title":"GROUP LEADER II PRODUCTION 2ND SHIFT (GRPLDII)"}
+{"closed_at":"2026-12-09","company":"Brodart","first_seen":"2026-12-01","id":"paycom:A0875C7261A4E4F12E15ED2E5EA8D317:601781","location":"ARCH - Williamsport, PA 17701","title":"GROUP LEADER II PRODUCTION 2ND SHIFT (GRPLDII)"}
 {"closed_at":"2026-12-08","company":"Brodart","first_seen":"2026-12-02","id":"paycom:A0875C7261A4E4F12E15ED2E5EA8D317:602238","location":"FOURTH ST - Williamsport, PA 17701","reposts":1,"title":"MATERIAL HANDLER"}

@@ -12,7 +12,7 @@
 {"closed_at":"2026-11-16","company":"Gwynedd Manufacturing","employment":"full_time","first_seen":"2026-07-30","id":"paycom:FDDD0938A19741AB40F5F7110BA2010C:291020","location":"United States","posted":"2025-05-05","title":"Weapon Quality Inspector"}
 {"company":"Gwynedd Manufacturing","employment":"full_time","first_seen":"2026-07-30","id":"paycom:FDDD0938A19741AB40F5F7110BA2010C:291031","title":"Production Planner"}
 {"company":"Gwynedd Manufacturing","employment":"full_time","first_seen":"2026-11-25","id":"paycom:FDDD0938A19741AB40F5F7110BA2010C:291597","reposts":1,"title":"Manufacturing Engineer"}
-{"company":"Gwynedd Manufacturing","employment":"full_time","first_seen":"2026-08-07","id":"paycom:FDDD0938A19741AB40F5F7110BA2010C:291846","title":"Weapon Assembly Technician (First Shift)"}
+{"closed_at":"2026-12-09","company":"Gwynedd Manufacturing","employment":"full_time","first_seen":"2026-08-07","id":"paycom:FDDD0938A19741AB40F5F7110BA2010C:291846","title":"Weapon Assembly Technician (First Shift)"}
 {"closed_at":"2026-10-10","company":"Gwynedd Manufacturing","employment":"full_time","first_seen":"2026-08-14","id":"paycom:FDDD0938A19741AB40F5F7110BA2010C:292804","location":"United States","posted":"2025-05-05","team":"Marketing","title":"Designer"}
 {"company":"Gwynedd Manufacturing","employment":"full_time","first_seen":"2026-08-20","id":"paycom:FDDD0938A19741AB40F5F7110BA2010C:293454","title":"CNC Programmer"}
 {"closed_at":"2026-10-10","company":"Gwynedd Manufacturing","employment":"full_time","first_seen":"2026-08-26","id":"paycom:FDDD0938A19741AB40F5F7110BA2010C:294265","location":"United States","posted":"2025-05-05","title":"Human Resources Director"}
@@ -39,3 +39,5 @@
 {"company":"Gwynedd Manufacturing","employment":"full_time","first_seen":"2026-11-25","id":"paycom:FDDD0938A19741AB40F5F7110BA2010C:301940","title":"Operations Engineer"}
 {"company":"Gwynedd Manufacturing","employment":"full_time","first_seen":"2026-11-25","id":"paycom:FDDD0938A19741AB40F5F7110BA2010C:302196","title":"Quality Document Control Coordinator"}
 {"company":"Gwynedd Manufacturing","employment":"full_time","first_seen":"2026-12-04","id":"paycom:FDDD0938A19741AB40F5F7110BA2010C:302683","title":"Electrician"}
+{"company":"Gwynedd Manufacturing","employment":"full_time","first_seen":"2026-12-09","id":"paycom:FDDD0938A19741AB40F5F7110BA2010C:302839","skills":["customer_service"],"title":"Customer Service Representative"}
+{"company":"Gwynedd Manufacturing","employment":"full_time","first_seen":"2026-12-09","id":"paycom:FDDD0938A19741AB40F5F7110BA2010C:302850","title":"Weapon Assembly Technician (Second Shift)"}
