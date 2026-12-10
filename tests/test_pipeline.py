@@ -167,6 +167,55 @@ class TestPipeline(unittest.TestCase):
         self.assertEqual([s for s in data.get("icims", {}) if "." not in s], [])
         self.assertEqual([s for s in data.get("paylocity", {}) if s.isdigit()], [])
 
+    def test_adp_pagination_and_workday_pod_lock_and_dayforce_403_fallback(self):
+        import requests
+
+        import scraper
+
+        # Workday pod-level lock groups tenants on the same pod
+        self.assertIs(
+            scraper._wd_host_lock("acme.wd5.myworkdayjobs.com"),
+            scraper._wd_host_lock("beta.wd5.myworkdayjobs.com"),
+        )
+
+        # ADP pagination fetches past 20-item page cap using $skip=21
+        page1 = {
+            "jobRequisitions": [{"itemID": f"j{i}", "requisitionTitle": f"Role {i}"} for i in range(1, 21)],
+            "meta": {"totalNumber": 22},
+        }
+        page2 = {
+            "jobRequisitions": [{"itemID": f"j{i}", "requisitionTitle": f"Role {i}"} for i in range(21, 23)],
+            "meta": {"totalNumber": 22},
+        }
+        seen_urls = []
+
+        def fake_get(u, **kw):
+            seen_urls.append(u)
+            return page2 if "$skip=21" in u else page1
+
+        with patch.object(scraper, "get", side_effect=fake_get):
+            jobs = scraper.adp("cid123", "Acme")
+        self.assertEqual(len(jobs), 22)
+        self.assertTrue(any("$skip=21" in u for u in seen_urls))
+
+        # Dayforce 403 falls back to HTML JSON-LD if stealth_get also fails
+        err_resp = requests.Response()
+        err_resp.status_code = 403
+        http_403 = requests.exceptions.HTTPError(response=err_resp)
+        html_ok = requests.Response()
+        html_ok.status_code = 200
+        html_ok._content = (
+            b'<script type="application/ld+json">'
+            b'{"@type":"JobPosting","title":"Nurse","url":"https://jobs.dayforcehcm.com/1"}'
+            b'</script>'
+        )
+        with patch.object(scraper, "get", side_effect=http_403), \
+             patch.object(scraper, "stealth_get", side_effect=RuntimeError("blocked")), \
+             patch.object(scraper.S, "get", return_value=html_ok):
+            df_jobs = scraper.dayforce("acme/portal", "Acme")
+        self.assertEqual(len(df_jobs), 1)
+        self.assertEqual(df_jobs[0]["title"], "Nurse")
+
 
 if __name__ == "__main__":
     unittest.main()

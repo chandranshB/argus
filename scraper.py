@@ -660,11 +660,12 @@ _WD_HOST_LOCKS = {}
 
 
 def _wd_host_lock(host):
+    pod = host.split(".", 1)[1] if ".myworkdayjobs.com" in host and "." in host else host
     with _WD_LOCKS_GUARD:
-        lk = _WD_HOST_LOCKS.get(host)
+        lk = _WD_HOST_LOCKS.get(pod)
         if lk is None:
             lk = threading.Lock()
-            _WD_HOST_LOCKS[host] = lk
+            _WD_HOST_LOCKS[pod] = lk
         return lk
 
 
@@ -678,15 +679,24 @@ def workday(s, name):  # s = "<tenant>.<pod>.myworkdayjobs.com/<site>"; the list
         if facets:
             payload["appliedFacets"] = facets
         with host_lock:
-            res = body(lambda: S.post(url, json=payload, timeout=TIMEOUT))
-            time.sleep(0.1)
+            try:
+                res = body(lambda: S.post(url, json=payload, timeout=TIMEOUT), tries=2)
+            except requests.exceptions.HTTPError as e:
+                code = e.response.status_code if e.response is not None else 0
+                if off == 0 and code in (429, 403):
+                    r = stealth_post(url, json=payload, headers={"Accept": "application/json", "Content-Type": "application/json"})
+                    r.raise_for_status()
+                    res = r.json()
+                else:
+                    raise
+            time.sleep(0.15)
             return res
 
     def collect_query(first_d, facets=None):
         tot = min(first_d.get("total", 0) or 0, WD_CAP)
         if tot <= 20:
             return [first_d]
-        rest = pmap(lambda o: page(o, facets), range(20, min(tot, 2000), 20), 3)
+        rest = pmap(lambda o: page(o, facets), range(20, min(tot, 2000), 20), 2)
         return [first_d, *rest]
 
     def fetch_partitioned(d, base_facets, depth=0):
@@ -1530,9 +1540,42 @@ def join(s, name):  # join.com/companies/<slug> via __NEXT_DATA__ + candidate-ap
 
 
 def adp(s, name):  # workforcenow.adp.com career center
-    d = get(f"https://workforcenow.adp.com/mascsr/default/careercenter/public/events/staffing/v1/job-requisitions?cid={s}&timeStamp=1")
+    base_url = f"https://workforcenow.adp.com/mascsr/default/careercenter/public/events/staffing/v1/job-requisitions?cid={s}&timeStamp=1"
+
+    def fetch_page(skip=None):
+        u = f"{base_url}&$skip={skip}" if skip is not None else base_url
+        try:
+            return get(u)
+        except requests.exceptions.HTTPError as e:
+            if e.response is not None and e.response.status_code == 403:
+                r = stealth_get(u, headers={"Accept": "application/json"})
+                r.raise_for_status()
+                return r.json()
+            raise
+
+    d = fetch_page()
+    reqs = list(d.get("jobRequisitions") or [])
+    total_num = int((d.get("meta") or {}).get("totalNumber") or len(reqs) or 0)
+    seen_ids = {r.get("itemID") for r in reqs if r.get("itemID")}
+    skip = 1 + len(reqs)
+    while reqs and len(reqs) < min(total_num, 2000) and skip <= total_num:
+        page_d = fetch_page(skip)
+        batch = page_d.get("jobRequisitions") or []
+        if not batch:
+            break
+        added = 0
+        for r in batch:
+            jid = r.get("itemID")
+            if jid and jid not in seen_ids:
+                seen_ids.add(jid)
+                reqs.append(r)
+                added += 1
+        if added == 0:
+            break
+        skip += len(batch)
+
     out = []
-    for r in d.get("jobRequisitions") or []:
+    for r in reqs:
         jid = r.get("itemID")
         title = r.get("requisitionTitle")
         if not jid or not title:
@@ -1833,9 +1876,15 @@ def dayforce(s, name):  # s = "{client}/{board_code}"
     except requests.exceptions.HTTPError as e:
         code = e.response.status_code if e.response is not None else 0
         if code == 403:
-            r = stealth_get(url, params=params, headers={"Accept": "application/json"})
-            r.raise_for_status()
-            data = r.json()
+            try:
+                r = stealth_get(url, params=params, headers={"Accept": "application/json"})
+                r.raise_for_status()
+                data = r.json()
+            except Exception:
+                r_html = S.get(f"https://jobs.dayforcehcm.com/en-US/{client}/{board_code}", timeout=TIMEOUT)
+                if r_html.ok:
+                    return _extract_jsonld_jobs(r_html.text, "dayforce", f"dayforce:{s}", name or client, "https://jobs.dayforcehcm.com")
+                raise
         elif code == 400:
             r = S.get(f"https://jobs.dayforcehcm.com/en-US/{client}/{board_code}", timeout=TIMEOUT)
             if r.ok:
@@ -6311,7 +6360,7 @@ def verdict(jobs, err, prev, strikes):
 # The number is how many boards of that provider are fetched at the same time (conservative defaults, not published limits); a provider not listed
 # here (Arbeitnow, every feed, Amazon, Microsoft...) gets one worker, i.e. one board at a time. Workable and Arbeitnow also pause a second between requests.
 LANE_OF = {"microsoft": "eightfold"}  # Microsoft's careers site is Eightfold-hosted: one lane, one site at a time, so their bot protection never sees a burst
-LANES = {"greenhouse": 24, "lever": 16, "ashby": 16, "smartrecruiters": 12, "workday": 4, "teamtailor": 4, "oracle": 16, "workable": 2, "personio": 12, "recruitee": 2, "phenom": 4, "apple": 1, "pinpoint": 8, "breezy": 8, "bamboohr": 16, "rippling": 8, "join": 16, "adp": 16, "jazzhr": 16, "jobvite": 8, "trakstar_hire": 8, "jobscore": 8, "zoho": 16, "icims": 8, "ultipro": 16, "dayforce": 16, "paylocity": 24, "paycom": 24, "applicantpro": 8, "isolved": 8, "betterteam": 8, "gohire": 8, "freshteam": 4, "gem": 4, "recooty": 4, "csod": 4, "taleo": 2, "bullhorn": 8, "successfactors": 8, "avature": 8, "recruiterflow": 8, "manatal": 8, "loxo": 8, "careerplug": 8, "comeet": 8, "crelate": 8, "clearcompany": 8, "pageup": 8, "catsone": 8, "talentlyft": 8, "jobadder": 8, "jobsoid": 8, "tribepad": 8, "applicantstack": 8, "factorial": 4, "hireology": 12, "feishu": 12, "moka": 12, "beisen": 8, "tencent": 4, "bytedance": 4, "netease": 4, "jd": 4, "unitree": 2, "baidu": 4, "arbeitsagentur": 4, "mycareersfuture": 4, "freehire": 4, "yc": 16, "workatastartup": 4, "jibe": 8, "talentbrew": 8, "aidevboard": 2, "larajobs": 2, "fourdayweek": 2, "nodesk": 2, "remotepython": 2, "nofluffjobs": 2, "landingjobs": 2, "cryptocurrencyjobs": 2, "cryptojobslist": 2, "golangprojects": 2, "dover": 8, "hibob": 12, "homerun": 8, "dvinci": 12, "traffit": 8, "softgarden": 12, "darwinbox": 8, "keka": 8, "gupy": 8, "tiktok": 2, "workable_marketplace": 1, "welcometothejungle": 2, "mercor": 2, "eures": 4, "seek": 2, "bdjobs": 2, "pythonorg": 2, "eightythousandhours": 2, "hnhiring": 2, "brassring": 4, "neogov": 4, "ukg": 8, "paycor": 8, "rexx": 8, "varbi": 8, "jobylon": 8, "umantis": 8, "talentsoft": 8, "jsonld": 4, "uber": 1, "builtin": 2, "naukri": 2, "bayt": 2, "hellowork": 2, "jobbankca": 2, "googlejobs": 1, "applitrack": 4, "greeting": 8, "herp": 8, "hiringthing": 8, "hrmos": 8, "ninehire": 8, "onlyfy": 8, "pandape": 8, "peopleadmin": 4, "talentio": 8, "wantedly": 4, "wintalent": 4, "jobsch": 2, "manfred": 2, "thehub": 2, "wanted": 2, "programathor": 2, "brightermonday": 2, "jobberman": 2, "emploitic": 2, "jobs_cz": 2, "infojobs_es": 1, "google": 1, "meta": 1, "tesla": 1, "wellfound": 1}
+LANES = {"greenhouse": 24, "lever": 16, "ashby": 16, "smartrecruiters": 12, "workday": 2, "teamtailor": 4, "oracle": 16, "workable": 2, "personio": 12, "recruitee": 2, "phenom": 4, "apple": 1, "pinpoint": 8, "breezy": 8, "bamboohr": 16, "rippling": 8, "join": 16, "adp": 6, "jazzhr": 16, "jobvite": 8, "trakstar_hire": 8, "jobscore": 8, "zoho": 16, "icims": 8, "ultipro": 16, "dayforce": 16, "paylocity": 24, "paycom": 24, "applicantpro": 8, "isolved": 8, "betterteam": 8, "gohire": 8, "freshteam": 4, "gem": 4, "recooty": 4, "csod": 4, "taleo": 2, "bullhorn": 8, "successfactors": 8, "avature": 8, "recruiterflow": 8, "manatal": 8, "loxo": 8, "careerplug": 8, "comeet": 8, "crelate": 8, "clearcompany": 8, "pageup": 8, "catsone": 8, "talentlyft": 8, "jobadder": 8, "jobsoid": 8, "tribepad": 8, "applicantstack": 8, "factorial": 4, "hireology": 12, "feishu": 12, "moka": 12, "beisen": 8, "tencent": 4, "bytedance": 4, "netease": 4, "jd": 4, "unitree": 2, "baidu": 4, "arbeitsagentur": 4, "mycareersfuture": 4, "freehire": 4, "yc": 16, "workatastartup": 4, "jibe": 8, "talentbrew": 8, "aidevboard": 2, "larajobs": 2, "fourdayweek": 2, "nodesk": 2, "remotepython": 2, "nofluffjobs": 2, "landingjobs": 2, "cryptocurrencyjobs": 2, "cryptojobslist": 2, "golangprojects": 2, "dover": 8, "hibob": 12, "homerun": 8, "dvinci": 12, "traffit": 8, "softgarden": 12, "darwinbox": 8, "keka": 8, "gupy": 8, "tiktok": 2, "workable_marketplace": 1, "welcometothejungle": 2, "mercor": 2, "eures": 4, "seek": 2, "bdjobs": 2, "pythonorg": 2, "eightythousandhours": 2, "hnhiring": 2, "brassring": 4, "neogov": 4, "ukg": 8, "paycor": 8, "rexx": 8, "varbi": 8, "jobylon": 8, "umantis": 8, "talentsoft": 8, "jsonld": 4, "uber": 1, "builtin": 2, "naukri": 2, "bayt": 2, "hellowork": 2, "jobbankca": 2, "googlejobs": 1, "applitrack": 4, "greeting": 8, "herp": 8, "hiringthing": 8, "hrmos": 8, "ninehire": 8, "onlyfy": 8, "pandape": 8, "peopleadmin": 4, "talentio": 8, "wantedly": 4, "wintalent": 4, "jobsch": 2, "manfred": 2, "thehub": 2, "wanted": 2, "programathor": 2, "brightermonday": 2, "jobberman": 2, "emploitic": 2, "jobs_cz": 2, "infojobs_es": 1, "google": 1, "meta": 1, "tesla": 1, "wellfound": 1}
 RUN_BUDGET = 150 * 60  # seconds: graceful cutoff so in-flight tasks finish, disk saves, and shards exit cleanly within CI limits
 
 
@@ -6631,17 +6680,22 @@ def main():
     month_ago = (dt.date.fromisoformat(today) - dt.timedelta(days=30)).isoformat()
     quarantined = 0
     active_tasks = []
+    _DEAD_TOKENS = ("404", "410", "NameResolutionError", "422", "S22", "permission denied")
     for t in tasks:
         h = health.get(t[0])
         why_str = str(h.get("why", "")) if h else ""
-        if h and h.get("strikes", 0) >= 2 and any(x in why_str for x in ("404", "410", "NameResolutionError")):
+        strikes = h.get("strikes", 0) if h else 0
+        had_open = open_n.get(t[0], 0) > 0
+        is_dead = any(x in why_str for x in _DEAD_TOKENS) and strikes >= (2 if had_open else 1)
+        is_dead_403 = "403" in why_str and not had_open and strikes >= 3
+        if h and (is_dead or is_dead_403):
             last_try = h.get("last_try") or h.get("last_ok") or ""
             if last_try >= month_ago:
                 quarantined += 1
                 continue
         active_tasks.append(t)
     if quarantined:
-        print(f"Quarantined {quarantined} dead 404/410/DNS boards (30d backoff)", flush=True)
+        print(f"Quarantined {quarantined} dead 404/410/422/DNS/403 boards (30d backoff)", flush=True)
 
     results, unfinished = run_all(active_tasks, budget=args.budget)
 
@@ -6653,7 +6707,8 @@ def main():
         why = verdict(jobs, err, open_n.get(scope, 0), h.get("strikes", 0))
         if why:
             failed.append((scope, why))
-            perm = any(x in str(err or "") for x in ("404", "410", "NameResolutionError"))
+            err_s = str(err or "")
+            perm = any(x in err_s for x in _DEAD_TOKENS) or ("403" in err_s and open_n.get(scope, 0) == 0)
             strikes = h.get("strikes", 0) + (not err or perm)
             new_health[scope] = {"strikes": strikes, "last_ok": h.get("last_ok", ""), "last_try": today, "why": why}
             err_rows.append(json.dumps({"ts": today, "scope": scope, "why": why, "elapsed": round(elapsed, 2), "strikes": strikes}, sort_keys=True))
@@ -6692,10 +6747,11 @@ def main():
     save(db, target_scopes)
     if target_scopes is None:
         log_history(db, pruned, today)
-    combined_health = {**health, **new_health}
+    is_shard = target_scopes is not None and (args.total_shards > 1 or args.feeds_only)
+    health_payload = new_health if is_shard else {**health, **new_health}
     health_file = Path(f"data/health-feeds-{args.shard}.json") if args.feeds_only else (Path(f"data/health-{args.shard}.json") if args.total_shards > 1 else HEALTH)
-    health_file.write_text(chr(10).join(json.dumps({"b": k, **v}, sort_keys=True) for k, v in sorted(combined_health.items())) + chr(10), encoding="utf-8", newline=chr(10))  # one board per line
-    if target_scopes is not None and (args.total_shards > 1 or args.feeds_only):
+    health_file.write_text(chr(10).join(json.dumps({"b": k, **v}, sort_keys=True) for k, v in sorted(health_payload.items())) + chr(10), encoding="utf-8", newline=chr(10))  # one board per line
+    if is_shard:
         shard_out = Path(f"data/shards/shard-feeds-{args.shard}") if args.feeds_only else Path(f"data/shards/shard-{args.shard}")
         shard_out.mkdir(parents=True, exist_ok=True)
         modified_scopes = set(fetched.keys())
@@ -6705,7 +6761,7 @@ def main():
             if src.exists():
                 shutil.copy(src, shard_out / f"{name}.jsonl")
         (shard_out / "health.json").write_text(
-            chr(10).join(json.dumps({"b": k, **v}, sort_keys=True) for k, v in sorted(combined_health.items())) + chr(10),
+            chr(10).join(json.dumps({"b": k, **v}, sort_keys=True) for k, v in sorted(new_health.items())) + chr(10),
             encoding="utf-8", newline=chr(10)
         )
         if err_rows:

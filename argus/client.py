@@ -21,16 +21,16 @@ class Client(requests.Session):
     waits = (1, 3)  # seconds before 2nd and 3rd retry
 
     def request(self, *a, **kw):
-        for attempt in range(4):
+        for attempt in range(3):
             w = self.waits[attempt] if attempt < len(self.waits) else None
             try:
                 r = super().request(*a, **kw)
-                if getattr(r, "status_code", None) == 429 and attempt < 3:
+                if getattr(r, "status_code", None) == 429 and attempt < 2:
                     rot = rotate_ip()
                     if rot:
                         kw["proxies"] = {"http": rot, "https": rot}
                     ra = r.headers.get("Retry-After")
-                    wait_s = min(60, int(ra)) if ra and ra.isdigit() else 5 * (2 ** attempt)
+                    wait_s = min(15, int(ra)) if ra and ra.isdigit() else 4 * (2 ** attempt)
                     time.sleep(wait_s)
                     continue
                 return r
