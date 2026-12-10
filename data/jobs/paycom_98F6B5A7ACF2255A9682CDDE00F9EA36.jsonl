@@ -59,15 +59,15 @@
 {"company":"TK Health","first_seen":"2026-11-25","id":"paycom:98F6B5A7ACF2255A9682CDDE00F9EA36:143457","location":"Brown WI - Green Bay, WI 54311","reposts":2,"title":"LPN"}
 {"closed_at":"2026-12-04","company":"TK Health","first_seen":"2026-11-25","id":"paycom:98F6B5A7ACF2255A9682CDDE00F9EA36:143578","location":"Tulsa County Jail - Tulsa, OK 74103","reposts":2,"title":"RN"}
 {"company":"TK Health","first_seen":"2026-12-01","id":"paycom:98F6B5A7ACF2255A9682CDDE00F9EA36:143588","location":"Monroe County Jail TN - Madisonville, TN 37354","reposts":1,"title":"Mental Health Counselor"}
-{"company":"TK Health","first_seen":"2026-11-25","id":"paycom:98F6B5A7ACF2255A9682CDDE00F9EA36:143610","location":"Rogers County Jail - Claremore, OK 74017","reposts":2,"title":"LPN"}
+{"closed_at":"2026-12-10","company":"TK Health","first_seen":"2026-11-25","id":"paycom:98F6B5A7ACF2255A9682CDDE00F9EA36:143610","location":"Rogers County Jail - Claremore, OK 74017","reposts":2,"title":"LPN"}
 {"company":"TK Health","first_seen":"2026-11-25","id":"paycom:98F6B5A7ACF2255A9682CDDE00F9EA36:143621","location":"Jefferson County Jail TX - Beaumont, TX 77705","reposts":2,"title":"LVN"}
 {"closed_at":"2026-12-01","company":"TK Health","first_seen":"2026-11-26","id":"paycom:98F6B5A7ACF2255A9682CDDE00F9EA36:143665","location":"Kaufman County Jail - Kaufman, TX 75142","reposts":3,"title":"LVN"}
 {"closed_at":"2026-12-03","company":"TK Health","first_seen":"2026-11-27","id":"paycom:98F6B5A7ACF2255A9682CDDE00F9EA36:143690","location":"Liberty County Jail - Liberty, TX 77575","reposts":3,"title":"LVN"}
 {"closed_at":"2026-11-28","company":"TK Health","first_seen":"2026-11-27","id":"paycom:98F6B5A7ACF2255A9682CDDE00F9EA36:143697","location":"Multi Site Float [261] - Oklahoma City, OK 73106","reposts":1,"title":"Float LPN"}
-{"company":"TK Health","first_seen":"2026-12-01","id":"paycom:98F6B5A7ACF2255A9682CDDE00F9EA36:143734","location":"Kaufman County Jail - Kaufman, TX 75142","reposts":1,"title":"Mental Health Counselor"}
+{"closed_at":"2026-12-10","company":"TK Health","first_seen":"2026-12-01","id":"paycom:98F6B5A7ACF2255A9682CDDE00F9EA36:143734","location":"Kaufman County Jail - Kaufman, TX 75142","reposts":1,"title":"Mental Health Counselor"}
 {"company":"TK Health","first_seen":"2026-12-01","id":"paycom:98F6B5A7ACF2255A9682CDDE00F9EA36:143740","location":"Autauga County Jail - Prattville, AL 36067","title":"HSA"}
 {"company":"TK Health","first_seen":"2026-12-02","id":"paycom:98F6B5A7ACF2255A9682CDDE00F9EA36:143748","location":"Livingston County IL - Pontiac , IL 61764","reposts":5,"title":"LPN"}
-{"company":"TK Health","first_seen":"2026-12-02","id":"paycom:98F6B5A7ACF2255A9682CDDE00F9EA36:143992","location":"Clay County Jail MO - Liberty, MO 64068","reposts":1,"title":"RN"}
+{"closed_at":"2026-12-10","company":"TK Health","first_seen":"2026-12-02","id":"paycom:98F6B5A7ACF2255A9682CDDE00F9EA36:143992","location":"Clay County Jail MO - Liberty, MO 64068","reposts":1,"title":"RN"}
 {"company":"TK Health","first_seen":"2026-12-02","id":"paycom:98F6B5A7ACF2255A9682CDDE00F9EA36:143998","location":"Gibson IN - Princeton, IN 47670","reposts":5,"title":"LPN"}
 {"company":"TK Health","first_seen":"2026-12-02","id":"paycom:98F6B5A7ACF2255A9682CDDE00F9EA36:144002","location":"Pulaski County Jail - Little Rock, AR 72204","reposts":5,"skills":["patient_care"],"title":"LPN"}
 {"company":"TK Health","first_seen":"2026-12-02","id":"paycom:98F6B5A7ACF2255A9682CDDE00F9EA36:144006","location":"Pulaski County Jail - Little Rock, AR 72204","reposts":1,"skills":["patient_care"],"title":"RN"}
@@ -85,3 +85,6 @@
 {"closed_at":"2026-12-09","company":"TK Health","first_seen":"2026-12-08","id":"paycom:98F6B5A7ACF2255A9682CDDE00F9EA36:144660","location":"Liberty County Jail - Liberty, TX 77575","title":"Administrative Assistant"}
 {"company":"TK Health","first_seen":"2026-12-09","id":"paycom:98F6B5A7ACF2255A9682CDDE00F9EA36:144718","location":"Cumberland County Jail TN - Crossville, TN 38555","reposts":6,"skills":["patient_care"],"title":"LPN"}
 {"company":"TK Health","first_seen":"2026-12-09","id":"paycom:98F6B5A7ACF2255A9682CDDE00F9EA36:144722","location":"Scott County Jail TN - Huntsville, TN 37756","reposts":6,"skills":["patient_care"],"title":"LPN"}
+{"company":"TK Health","first_seen":"2026-12-10","id":"paycom:98F6B5A7ACF2255A9682CDDE00F9EA36:144747","location":"Butler County Jail - El Dorado, KS 67042","reposts":6,"title":"LPN"}
+{"company":"TK Health","first_seen":"2026-12-10","id":"paycom:98F6B5A7ACF2255A9682CDDE00F9EA36:144834","location":"Pulaski County Jail - Little Rock, AR 72204","reposts":4,"title":"RN"}
+{"company":"TK Health","first_seen":"2026-12-10","id":"paycom:98F6B5A7ACF2255A9682CDDE00F9EA36:144841","location":"McCurtain County Jail - Idabel, OK 74745","reposts":6,"title":"LPN"}

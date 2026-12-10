@@ -28,7 +28,6 @@
 {"company":"JM Eagle","first_seen":"2026-10-01","id":"paycom:D557FB5BC3482210A2CF7555F3F0F072:120215","location":"NH","title":"District Sales Manager (New Hampshire)"}
 {"company":"JM Eagle","first_seen":"2026-10-01","id":"paycom:D557FB5BC3482210A2CF7555F3F0F072:120268","location":"ME","title":"District Sales Manager (Maine)"}
 {"company":"JM Eagle","first_seen":"2026-10-01","id":"paycom:D557FB5BC3482210A2CF7555F3F0F072:120325","location":"PA","title":"District Sales Manager (Pennsylvania)"}
-{"closed_at":"2026-09-10","company":"JM Eagle","first_seen":"2026-05-24","id":"paycom:D557FB5BC3482210A2CF7555F3F0F072:122499","location":"United States","posted":"2025-05-12","title":"Accounting Analyst"}
 {"company":"JM Eagle","first_seen":"2026-10-01","id":"paycom:D557FB5BC3482210A2CF7555F3F0F072:122556","location":"Ashtabula, OH 44004","title":"Control Engineer"}
 {"company":"JM Eagle","first_seen":"2026-10-01","id":"paycom:D557FB5BC3482210A2CF7555F3F0F072:122854","location":"PUEBLO WEST, CO 81007","title":"Class A Over the Road Driver - Pueblo, CO"}
 {"company":"JM Eagle","first_seen":"2026-10-01","id":"paycom:D557FB5BC3482210A2CF7555F3F0F072:122858","location":"SUNNYSIDE, WA 98944","title":"Class A Over the Road Driver - Sunnyside, WA"}
@@ -87,7 +86,7 @@
 {"company":"JM Eagle","first_seen":"2026-10-01","id":"paycom:D557FB5BC3482210A2CF7555F3F0F072:138379","location":"LOS ANGELES, CA 90045","skills":["hris"],"title":"HRIS / HR Generalist"}
 {"closed_at":"2026-11-08","company":"JM Eagle","first_seen":"2026-10-04","id":"paycom:D557FB5BC3482210A2CF7555F3F0F072:138389","location":"United States","posted":"2024-10-17","title":"Safety Coordinator"}
 {"company":"JM Eagle","first_seen":"2026-08-01","id":"paycom:D557FB5BC3482210A2CF7555F3F0F072:139043","location":"LOS ANGELES, CA 90045","title":"Accounting Analyst"}
-{"company":"JM Eagle","first_seen":"2026-08-06","id":"paycom:D557FB5BC3482210A2CF7555F3F0F072:139300","location":"PERRIS, CA 92570","title":"Fittings Operator A"}
+{"closed_at":"2026-12-10","company":"JM Eagle","first_seen":"2026-08-06","id":"paycom:D557FB5BC3482210A2CF7555F3F0F072:139300","location":"PERRIS, CA 92570","title":"Fittings Operator A"}
 {"company":"JM Eagle","first_seen":"2026-11-25","id":"paycom:D557FB5BC3482210A2CF7555F3F0F072:139306","location":"PERRIS, CA 92570","reposts":1,"title":"Extruder Operator"}
 {"company":"JM Eagle","first_seen":"2026-08-12","id":"paycom:D557FB5BC3482210A2CF7555F3F0F072:139623","location":"LOS ANGELES, CA 90045","title":"Director of Purchasing"}
 {"company":"JM Eagle","first_seen":"2026-08-13","id":"paycom:D557FB5BC3482210A2CF7555F3F0F072:139667","location":"COLUMBIA, MO 65202","title":"Tool & Die Operator"}
@@ -147,6 +146,10 @@
 {"company":"JM Eagle","first_seen":"2026-12-02","id":"paycom:D557FB5BC3482210A2CF7555F3F0F072:145334","location":"VISALIA, CA 93291","title":"Extrusion Technician C"}
 {"company":"JM Eagle","first_seen":"2026-12-04","id":"paycom:D557FB5BC3482210A2CF7555F3F0F072:145477","location":"FONTANA, CA 92337","reposts":1,"title":"Electrical Technician"}
 {"company":"JM Eagle","employment":"full_time","first_seen":"2026-12-08","id":"paycom:D557FB5BC3482210A2CF7555F3F0F072:145552","location":"WHARTON, TX 77488","title":"Tool & Die Technician"}
-{"company":"JM Eagle","employment":"full_time","first_seen":"2026-12-08","id":"paycom:D557FB5BC3482210A2CF7555F3F0F072:145567","location":"VISALIA, CA 93291","title":"Maintenance Mechanic"}
+{"closed_at":"2026-12-10","company":"JM Eagle","employment":"full_time","first_seen":"2026-12-08","id":"paycom:D557FB5BC3482210A2CF7555F3F0F072:145567","location":"VISALIA, CA 93291","title":"Maintenance Mechanic"}
 {"company":"JM Eagle","first_seen":"2026-12-09","id":"paycom:D557FB5BC3482210A2CF7555F3F0F072:145636","location":"Los Angeles, CA 90045","title":"Brokerage Manager"}
+{"company":"JM Eagle","employment":"full_time","first_seen":"2026-12-10","id":"paycom:D557FB5BC3482210A2CF7555F3F0F072:145664","location":"VISALIA, CA 93291","reposts":2,"title":"Shipping & Receiving Loader"}
+{"company":"JM Eagle","first_seen":"2026-12-10","id":"paycom:D557FB5BC3482210A2CF7555F3F0F072:145673","location":"LOS ANGELES, CA 90045","title":"Senior Cyber Security Specialist"}
+{"company":"JM Eagle","employment":"full_time","first_seen":"2026-12-10","id":"paycom:D557FB5BC3482210A2CF7555F3F0F072:145683","location":"VISALIA, CA 93291","title":"Maintenance Mechanic"}
+{"company":"JM Eagle","first_seen":"2026-12-10","id":"paycom:D557FB5BC3482210A2CF7555F3F0F072:145694","location":"LOS ANGELES, CA 90045","skills":["erp"],"title":"Senior Manager Business Applications"}
 {"company":"JM Eagle","first_seen":"2026-10-01","id":"paycom:D557FB5BC3482210A2CF7555F3F0F072:99169","location":"LOS ANGELES, CA 90045","title":"Account Manager"}

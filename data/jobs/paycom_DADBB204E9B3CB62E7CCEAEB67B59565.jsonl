@@ -79,7 +79,7 @@
 {"company":"Wistron","employment":"full_time","first_seen":"2026-11-25","id":"paycom:DADBB204E9B3CB62E7CCEAEB67B59565:115310","location":"Fort Worth, TX 76177","title":"Inspector - IQC III"}
 {"closed_at":"2026-12-02","company":"Wistron","employment":"full_time","first_seen":"2026-10-27","id":"paycom:DADBB204E9B3CB62E7CCEAEB67B59565:118283","location":"Fort Worth, TX 76177","title":"POD Maintenance Technician"}
 {"closed_at":"2026-12-09","company":"Wistron","employment":"full_time","first_seen":"2026-11-25","id":"paycom:DADBB204E9B3CB62E7CCEAEB67B59565:118410","location":"Fort Worth, TX 76177","title":"POD Maintenance Technician"}
-{"company":"Wistron","employment":"full_time","first_seen":"2026-11-25","id":"paycom:DADBB204E9B3CB62E7CCEAEB67B59565:118443","location":"Fort Worth, TX 76177","title":"POD Maintenance Technician"}
+{"closed_at":"2026-12-10","company":"Wistron","employment":"full_time","first_seen":"2026-11-25","id":"paycom:DADBB204E9B3CB62E7CCEAEB67B59565:118443","location":"Fort Worth, TX 76177","title":"POD Maintenance Technician"}
 {"company":"Wistron","employment":"full_time","first_seen":"2026-11-25","id":"paycom:DADBB204E9B3CB62E7CCEAEB67B59565:118476","location":"Fort Worth, TX 76177","title":"POD Maintenance Technician"}
 {"company":"Wistron","employment":"full_time","first_seen":"2026-11-25","id":"paycom:DADBB204E9B3CB62E7CCEAEB67B59565:118509","location":"Fort Worth, TX 76177","title":"POD Maintenance Technician"}
 {"company":"Wistron","employment":"full_time","first_seen":"2026-11-25","id":"paycom:DADBB204E9B3CB62E7CCEAEB67B59565:118542","location":"Fort Worth, TX 76177","title":"POD Maintenance Technician"}
@@ -107,12 +107,13 @@
 {"company":"Wistron","employment":"full_time","first_seen":"2026-12-01","id":"paycom:DADBB204E9B3CB62E7CCEAEB67B59565:126035","location":"Fort Worth, TX 76177","title":"Automation Technician"}
 {"closed_at":"2026-12-02","company":"Wistron","employment":"full_time","first_seen":"2026-12-01","id":"paycom:DADBB204E9B3CB62E7CCEAEB67B59565:126038","location":"Fort Worth, TX 76177","title":"Automation Technician"}
 {"closed_at":"2026-12-02","company":"Wistron","employment":"full_time","first_seen":"2026-12-01","id":"paycom:DADBB204E9B3CB62E7CCEAEB67B59565:126109","location":"Fort Worth, TX 76177","reposts":1,"title":"Machine Operator I - PCBA PD"}
+{"company":"Wistron","employment":"full_time","first_seen":"2026-12-10","id":"paycom:DADBB204E9B3CB62E7CCEAEB67B59565:127035","location":"Fort Worth, TX 76177","title":"Tooling Technician"}
+{"company":"Wistron","employment":"full_time","first_seen":"2026-12-10","id":"paycom:DADBB204E9B3CB62E7CCEAEB67B59565:127531","location":"Fort Worth, TX 76177","title":"ATE (Automatic Testing Engineering) Machine Operator"}
 {"company":"Wistron","employment":"full_time","first_seen":"2026-06-21","id":"paycom:DADBB204E9B3CB62E7CCEAEB67B59565:13943","location":"Fort Worth, TX 76177","title":"GPU Server Test Software Engineer"}
 {"company":"Wistron","employment":"full_time","first_seen":"2026-07-23","id":"paycom:DADBB204E9B3CB62E7CCEAEB67B59565:3974","location":"Fort Worth, TX 76177","title":"Quality Assurance Engineer"}
 {"company":"Wistron","employment":"full_time","first_seen":"2026-11-25","id":"paycom:DADBB204E9B3CB62E7CCEAEB67B59565:69405","location":"Fort Worth, TX 76177","title":"MRO Buyer"}
 {"closed_at":"2026-12-03","company":"Wistron","employment":"full_time","first_seen":"2026-10-29","id":"paycom:DADBB204E9B3CB62E7CCEAEB67B59565:69408","location":"Fort Worth, TX 76177","title":"MRO Buyer"}
 {"closed_at":"2026-12-03","company":"Wistron","employment":"full_time","first_seen":"2026-11-25","id":"paycom:DADBB204E9B3CB62E7CCEAEB67B59565:69411","location":"Fort Worth, TX 76177","title":"MRO Buyer"}
-{"closed_at":"2026-09-10","company":"Wistron","first_seen":"2026-06-03","id":"paycom:DADBB204E9B3CB62E7CCEAEB67B59565:69455","location":"United States","posted":"2025-09-02","team":"Manufacturing","title":"Quality Inspector"}
 {"closed_at":"2026-11-25","company":"Wistron","employment":"full_time","first_seen":"2026-06-05","id":"paycom:DADBB204E9B3CB62E7CCEAEB67B59565:69658","location":"United States","posted":"2025-09-02","team":"Engineering","title":"Application and Data Engineer"}
 {"company":"Wistron","employment":"full_time","first_seen":"2026-06-10","id":"paycom:DADBB204E9B3CB62E7CCEAEB67B59565:70455","location":"Fort Worth, TX 76177","title":"Product Engineer"}
 {"company":"Wistron","employment":"full_time","first_seen":"2026-11-25","id":"paycom:DADBB204E9B3CB62E7CCEAEB67B59565:70668","title":"Product Engineer"}
@@ -135,4 +136,3 @@
 {"company":"Wistron","employment":"full_time","first_seen":"2026-11-25","id":"paycom:DADBB204E9B3CB62E7CCEAEB67B59565:91699","location":"Fort Worth, TX 76177","skills":["procurement"],"title":"Purchasing Specialist"}
 {"company":"Wistron","employment":"full_time","first_seen":"2026-07-23","id":"paycom:DADBB204E9B3CB62E7CCEAEB67B59565:91719","location":"Fort Worth, TX 76177","title":"Materials Control Planner"}
 {"closed_at":"2026-12-08","company":"Wistron","employment":"full_time","first_seen":"2026-08-03","id":"paycom:DADBB204E9B3CB62E7CCEAEB67B59565:94699","location":"Fort Worth, TX 76177","title":"Equipment Engineer Supervisor"}
-{"closed_at":"2026-09-10","company":"Wistron","employment":"full_time","first_seen":"2026-08-10","id":"paycom:DADBB204E9B3CB62E7CCEAEB67B59565:99722","location":"United States","posted":"2025-09-02","skills":["forklift"],"team":"Warehouse","title":"Warehouse Forklift Operator"}

@@ -1,7 +1,7 @@
 {"company":"Encord","employment":"full_time","first_seen":"2026-11-24","id":"yc:encord:113039","location":"London, England, GB","pay":[150000,200000,"GBP"],"title":"Principal Engineer - Backend"}
 {"company":"Encord","employment":"full_time","first_seen":"2026-11-24","id":"yc:encord:120536","location":"London / San Francisco / New York","pay":[220000,320000,"USD"],"title":"Account Executive"}
 {"closed_at":"2026-12-04","company":"Encord","employment":"full_time","first_seen":"2026-11-24","id":"yc:encord:120537","location":"New York","pay":[180000,230000,"USD"],"title":"Senior DevOps Engineer"}
-{"company":"Encord","employment":"full_time","first_seen":"2026-11-24","id":"yc:encord:120538","location":"New York / San Francisco","pay":[110000,130000,"USD"],"title":"Customer Engineer"}
+{"closed_at":"2026-12-10","company":"Encord","employment":"full_time","first_seen":"2026-11-24","id":"yc:encord:120538","location":"New York / San Francisco","pay":[110000,130000,"USD"],"title":"Customer Engineer"}
 {"company":"Encord","employment":"full_time","first_seen":"2026-11-24","id":"yc:encord:120541","location":"San Francisco / London","title":"Special Forces"}
 {"company":"Encord","employment":"full_time","first_seen":"2026-11-24","id":"yc:encord:120542","location":"London","title":"Senior Software Engineer, Backend"}
 {"closed_at":"2026-12-08","company":"Encord","employment":"full_time","first_seen":"2026-11-24","id":"yc:encord:120545","location":"London","title":"Financial Analyst"}
@@ -23,6 +23,10 @@
 {"company":"Encord","employment":"full_time","first_seen":"2026-11-24","id":"yc:encord:122587","location":"London","title":"Senior Cloud Security Engineer"}
 {"company":"Encord","employment":"full_time","first_seen":"2026-11-24","id":"yc:encord:123582","location":"London","title":"Senior Security Engineer, GRC & Customer Trust"}
 {"company":"Encord","employment":"full_time","first_seen":"2026-11-28","id":"yc:encord:125756","location":"London","title":"Senior Engineer, High Performance Data Systems"}
+{"company":"Encord","employment":"full_time","first_seen":"2026-12-10","id":"yc:encord:129049","location":"London / San Francisco / New York","title":"Revenue Associate, Enablement"}
+{"company":"Encord","employment":"full_time","first_seen":"2026-12-10","id":"yc:encord:129050","location":"San Francisco","pay":[320000,420000,"USD"],"title":"Regional Sales Director, West Coast"}
+{"company":"Encord","employment":"full_time","first_seen":"2026-12-10","id":"yc:encord:129051","location":"London","title":"Regional Sales Director, EMEA"}
+{"company":"Encord","employment":"full_time","first_seen":"2026-12-10","id":"yc:encord:129052","location":"London","title":"Revenue Associate, RevOps"}
 {"company":"Encord","employment":"full_time","first_seen":"2026-11-24","id":"yc:encord:53936","location":"London","title":"Backend Software Engineer"}
 {"company":"Encord","employment":"full_time","first_seen":"2026-11-24","id":"yc:encord:53938","location":"London","title":"Full-Stack Engineer"}
 {"company":"Encord","employment":"full_time","first_seen":"2026-11-24","id":"yc:encord:53943","location":"San Francisco, CA, US","pay":[175000,300000,"USD"],"title":"Account Executive, Multimodal"}

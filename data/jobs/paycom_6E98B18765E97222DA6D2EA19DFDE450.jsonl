@@ -141,6 +141,7 @@
 {"company":"American Advanced Management","employment":"full_time","first_seen":"2026-07-24","id":"paycom:6E98B18765E97222DA6D2EA19DFDE450:326063","location":"Stockton, CA 95203","title":"RN STAFF 4 (ER- FT NOC)"}
 {"company":"American Advanced Management","employment":"full_time","first_seen":"2026-07-29","id":"paycom:6E98B18765E97222DA6D2EA19DFDE450:327887","location":"Kentfield, CA 94904-1418","title":"Materials Management Tech"}
 {"company":"American Advanced Management","first_seen":"2026-07-31","id":"paycom:6E98B18765E97222DA6D2EA19DFDE450:328906","location":"Murray, UT 84107","skills":["patient_care"],"title":"THERAPIST - OCCUPATIONAL"}
+{"company":"American Advanced Management","first_seen":"2026-12-10","id":"paycom:6E98B18765E97222DA6D2EA19DFDE450:329408","location":"San Francisco, CA 94117-1019","title":"Phlebotomist (Per Diem) - San Francisco"}
 {"company":"American Advanced Management","employment":"full_time","first_seen":"2026-08-04","id":"paycom:6E98B18765E97222DA6D2EA19DFDE450:330811","location":"Kentfield, CA 94904-1418","title":"Professional Development Coordinator"}
 {"company":"American Advanced Management","first_seen":"2026-08-06","id":"paycom:6E98B18765E97222DA6D2EA19DFDE450:331835","location":"San Francisco, CA 94117-1019","title":"NOC Clinical House Supervisor - Per Diem"}
 {"company":"American Advanced Management","employment":"full_time","first_seen":"2026-08-07","id":"paycom:6E98B18765E97222DA6D2EA19DFDE450:332162","location":"Stockton, CA 95203","title":"CATH LAB MANAGER"}
@@ -164,7 +165,6 @@
 {"company":"American Advanced Management","first_seen":"2026-09-01","id":"paycom:6E98B18765E97222DA6D2EA19DFDE450:343336","location":"Kentfield, CA 94904-1418","title":"Professional Development"}
 {"company":"American Advanced Management","first_seen":"2026-09-01","id":"paycom:6E98B18765E97222DA6D2EA19DFDE450:343617","location":"San Francisco, CA 94117-1019","title":"Receptionist Per Diem"}
 {"company":"American Advanced Management","first_seen":"2026-09-04","id":"paycom:6E98B18765E97222DA6D2EA19DFDE450:345631","location":"Murray, UT 84107","title":"PRACTITIONER - RESP (RRT)"}
-{"closed_at":"2026-09-10","company":"American Advanced Management","employment":"part_time","first_seen":"2026-09-06","id":"paycom:6E98B18765E97222DA6D2EA19DFDE450:346325","location":"United States","posted":"2025-04-28","team":"Certified Nurse Assistant","title":"CNA"}
 {"closed_at":"2026-11-25","company":"American Advanced Management","employment":"part_time","first_seen":"2026-09-13","id":"paycom:6E98B18765E97222DA6D2EA19DFDE450:347986","location":"United States","posted":"2025-04-28","team":"Certified Nurse Assistant","title":"CNA - Part Time"}
 {"closed_at":"2026-10-09","company":"American Advanced Management","employment":"full_time","first_seen":"2026-09-13","id":"paycom:6E98B18765E97222DA6D2EA19DFDE450:348434","location":"United States","posted":"2025-04-28","title":"ADMITTING CLERK (FT - PM)"}
 {"closed_at":"2026-10-10","company":"American Advanced Management","employment":"full_time","first_seen":"2026-09-15","id":"paycom:6E98B18765E97222DA6D2EA19DFDE450:349371","location":"United States","posted":"2025-04-28","title":"MATERIALS MANAGEMENT MANAGER"}
@@ -253,3 +253,6 @@
 {"company":"American Advanced Management","employment":"full_time","first_seen":"2026-12-09","id":"paycom:6E98B18765E97222DA6D2EA19DFDE450:380045","location":"San Francisco, CA 94117-1019","title":"COORD - QUALITY"}
 {"company":"American Advanced Management","employment":"part_time","first_seen":"2026-12-09","id":"paycom:6E98B18765E97222DA6D2EA19DFDE450:380110","location":"Stockton, CA 95203","posted":"1 day ago","title":"ADMITTING CLERK (PT - AM)"}
 {"company":"American Advanced Management","employment":"full_time","first_seen":"2026-12-09","id":"paycom:6E98B18765E97222DA6D2EA19DFDE450:380143","location":"Stockton, CA 95203","posted":"1 day ago","reposts":1,"title":"ADMITTING CLERK (FT - PM)"}
+{"company":"American Advanced Management","employment":"full_time","first_seen":"2026-12-10","id":"paycom:6E98B18765E97222DA6D2EA19DFDE450:380391","location":"Mesa, AZ 85203","reposts":1,"title":"CERTIFIED NURSE ASSISTANT (FT)"}
+{"company":"American Advanced Management","first_seen":"2026-12-10","id":"paycom:6E98B18765E97222DA6D2EA19DFDE450:380437","location":"Mesa, AZ 85203","title":"CERTIFIED NURSE ASSISTANT (PRN)"}
+{"company":"American Advanced Management","employment":"full_time","first_seen":"2026-12-10","id":"paycom:6E98B18765E97222DA6D2EA19DFDE450:380447","location":"Mesa, AZ 85203","title":"REGISTERED NURSE (FT)"}

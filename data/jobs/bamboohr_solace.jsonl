@@ -9,7 +9,7 @@
 {"company":"Solace","employment":"full_time","first_seen":"2026-10-30","id":"bamboohr:solace:784","remote":true,"team":"Sales Engineers","title":"Solutions Engineer"}
 {"company":"Solace","employment":"full_time","first_seen":"2026-11-08","id":"bamboohr:solace:788","remote":true,"team":"Sales","title":"Sales Director - Atlanta"}
 {"company":"Solace","employment":"full_time","first_seen":"2026-11-08","id":"bamboohr:solace:791","location":"Singapore , Singapore","team":"Sales","title":"Sales Development Representative - Japan/Korean Speaking"}
-{"company":"Solace","employment":"full_time","first_seen":"2026-10-30","id":"bamboohr:solace:794","location":"Ottawa, Ontario","team":"R&D","title":"Senior Software Developer"}
+{"closed_at":"2026-12-10","company":"Solace","employment":"full_time","first_seen":"2026-10-30","id":"bamboohr:solace:794","location":"Ottawa, Ontario","team":"R&D","title":"Senior Software Developer"}
 {"company":"Solace","employment":"full_time","first_seen":"2026-11-08","id":"bamboohr:solace:795","location":"Ottawa, Ontario","team":"R&D","title":"Senior Principal Software Developer - AI Integration"}
 {"company":"Solace","employment":"full_time","first_seen":"2026-11-08","id":"bamboohr:solace:796","location":"Gangnam-gu, Seoul","team":"Support","title":"Technical Support Engineer - Korea"}
 {"closed_at":"2026-12-08","company":"Solace","employment":"full_time","first_seen":"2026-11-08","id":"bamboohr:solace:797","remote":true,"team":"Professional Services","title":"Professional Services - USA"}
@@ -18,8 +18,8 @@
 {"closed_at":"2026-11-16","company":"Solace","employment":"contract","first_seen":"2026-11-08","id":"bamboohr:solace:805","location":"Ottawa, Ontario","team":"R&D","title":"Intermediate Software Developer - 10 Month Contract"}
 {"closed_at":"2026-11-26","company":"Solace","employment":"full_time","first_seen":"2026-11-08","id":"bamboohr:solace:806","remote":true,"team":"R&D","title":"Senior Software Developer, Dataplane Adapters"}
 {"company":"Solace","employment":"full_time","first_seen":"2026-11-08","id":"bamboohr:solace:808","remote":true,"team":"Sales Engineers","title":"US Federal Solutions Engineer"}
-{"company":"Solace","employment":"full_time","first_seen":"2026-11-08","id":"bamboohr:solace:809","remote":true,"team":"Marketing","title":"Senior Web Director"}
-{"company":"Solace","employment":"full_time","first_seen":"2026-11-08","id":"bamboohr:solace:810","remote":true,"team":"Marketing","title":"Senior Web Director"}
+{"closed_at":"2026-12-10","company":"Solace","employment":"full_time","first_seen":"2026-11-08","id":"bamboohr:solace:809","remote":true,"team":"Marketing","title":"Senior Web Director"}
+{"closed_at":"2026-12-10","company":"Solace","employment":"full_time","first_seen":"2026-11-08","id":"bamboohr:solace:810","remote":true,"team":"Marketing","title":"Senior Web Director"}
 {"company":"Solace","employment":"full_time","first_seen":"2026-11-24","id":"bamboohr:solace:811","remote":true,"team":"Sales Engineers","title":"Solutions Engineer"}
 {"closed_at":"2026-12-04","company":"Solace","employment":"full_time","first_seen":"2026-11-08","id":"bamboohr:solace:812","remote":true,"team":"Professional Services","title":"Agentic AI Senior Consultant - Europe"}
 {"closed_at":"2026-12-04","company":"Solace","employment":"full_time","first_seen":"2026-11-08","id":"bamboohr:solace:813","location":"Ottawa, Ontario","team":"Legal","title":"Contracts Administrator"}
@@ -45,3 +45,4 @@
 {"company":"Solace","employment":"full_time","first_seen":"2026-12-02","id":"bamboohr:solace:834","remote":true,"team":"R&D","title":"Principal Product Manager - Platform Compliance & Security"}
 {"company":"Solace","employment":"full_time","first_seen":"2026-12-03","id":"bamboohr:solace:835","remote":true,"skills":["kafka"],"team":"Marketing","title":"Senior Product Marketing Manager, Kafka and Data Streaming"}
 {"company":"Solace","employment":"full_time","first_seen":"2026-12-03","id":"bamboohr:solace:836","remote":true,"skills":["kafka"],"team":"Marketing","title":"Senior Product Marketing Manager, Kafka and Data Streaming"}
+{"company":"Solace","employment":"full_time","first_seen":"2026-12-10","id":"bamboohr:solace:838","remote":true,"team":"R&D","title":"Principal Developer Advocate"}

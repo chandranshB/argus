@@ -12,9 +12,9 @@
 {"company":"Lava Island","employment":"part_time","first_seen":"2026-10-30","id":"bamboohr:lavaisland:227","location":"Tucson, Arizona","team":"Guest Experience Team","title":"Crew Member - Park or Cafe (Weekday)"}
 {"company":"Lava Island","employment":"part_time","first_seen":"2026-10-30","id":"bamboohr:lavaisland:230","location":"Aurora, Colorado","team":"Guest Experience Team","title":"Crew Member - Park or Cafe (Weekday)"}
 {"company":"Lava Island","employment":"part_time","first_seen":"2026-10-30","id":"bamboohr:lavaisland:231","location":"Englewood, Colorado","team":"Guest Experience Team","title":"Crew Member - Park or Cafe (Weekday)"}
-{"company":"Lava Island","employment":"full_time","first_seen":"2026-10-30","id":"bamboohr:lavaisland:233","location":"Tucson, Arizona","team":"Leadership Team","title":"Assistant Manager"}
+{"closed_at":"2026-12-10","company":"Lava Island","employment":"full_time","first_seen":"2026-10-30","id":"bamboohr:lavaisland:233","location":"Tucson, Arizona","team":"Leadership Team","title":"Assistant Manager"}
 {"company":"Lava Island","employment":"full_time","first_seen":"2026-10-30","id":"bamboohr:lavaisland:260","location":"Aurora, Colorado","team":"Active Play Solutions (APS)","title":"Pre-Fab Operator"}
-{"company":"Lava Island","employment":"full_time","first_seen":"2026-11-16","id":"bamboohr:lavaisland:274","remote":true,"team":"Magma Core Solutions (MCS)","title":"Low Voltage Systems Lead (Travel)"}
+{"closed_at":"2026-12-10","company":"Lava Island","employment":"full_time","first_seen":"2026-11-16","id":"bamboohr:lavaisland:274","remote":true,"team":"Magma Core Solutions (MCS)","title":"Low Voltage Systems Lead (Travel)"}
 {"closed_at":"2026-11-08","company":"Lava Island","employment":"full_time","first_seen":"2026-10-30","id":"bamboohr:lavaisland:277","location":"Kildeer, Illinois","team":"Leadership Team","title":"Assistant Manager"}
 {"company":"Lava Island","employment":"full_time","first_seen":"2026-10-30","id":"bamboohr:lavaisland:279","remote":true,"team":"Magma Core Solutions (MCS)","title":"Low Voltage Technician (Travel)"}
 {"company":"Lava Island","employment":"part_time","first_seen":"2026-10-30","id":"bamboohr:lavaisland:280","location":"Billings, Montana","team":"Guest Experience Team","title":"Crew Member"}
@@ -29,6 +29,7 @@
 {"closed_at":"2026-11-21","company":"Lava Island","employment":"full_time","first_seen":"2026-10-30","id":"bamboohr:lavaisland:294","location":"Lawrenceville, Georgia","team":"Leadership Team","title":"Assistant Manager"}
 {"closed_at":"2026-11-08","company":"Lava Island","employment":"full_time","first_seen":"2026-10-30","id":"bamboohr:lavaisland:295","location":"Lewisville, Texas","team":"Leadership Team","title":"Assistant Manager"}
 {"closed_at":"2026-11-08","company":"Lava Island","employment":"full_time","first_seen":"2026-10-30","id":"bamboohr:lavaisland:296","remote":true,"team":"HQ Events","title":"Party Coordinator"}
+{"company":"Lava Island","employment":"full_time","first_seen":"2026-12-10","id":"bamboohr:lavaisland:300","location":"Denver, Colorado","team":"HQ Support Team","title":"Senior Accounting and Finance Manager, Construction and Manufacturing"}
 {"closed_at":"2026-11-17","company":"Lava Island","employment":"full_time","first_seen":"2026-10-30","id":"bamboohr:lavaisland:301","location":"Denver, Colorado","team":"Magma Core Solutions (MCS)","title":"Commercial Project Manager"}
 {"closed_at":"2026-11-16","company":"Lava Island","employment":"full_time","first_seen":"2026-10-30","id":"bamboohr:lavaisland:302","location":"Denver, Colorado","team":"Magma Core Solutions (MCS)","title":"Construction Coordinator"}
 {"closed_at":"2026-11-09","company":"Lava Island","employment":"full_time","first_seen":"2026-10-30","id":"bamboohr:lavaisland:303","location":"Eden Prairie, Minnesota","team":"Leadership Team","title":"Operations Manager"}
@@ -70,9 +71,9 @@
 {"company":"Lava Island","employment":"full_time","first_seen":"2026-11-17","id":"bamboohr:lavaisland:343","remote":true,"reposts":2,"team":"Magma Core Solutions (MCS)","title":"Commercial Construction Foreman"}
 {"company":"Lava Island","employment":"full_time","first_seen":"2026-11-17","id":"bamboohr:lavaisland:344","location":"Denver, Colorado","team":"HQ Support Team","title":"Director of Real Estate"}
 {"company":"Lava Island","employment":"full_time","first_seen":"2026-11-20","id":"bamboohr:lavaisland:345","location":"Alpharetta, Georgia","reposts":3,"team":"Leadership Team","title":"Assistant Manager"}
-{"company":"Lava Island","employment":"full_time","first_seen":"2026-11-24","id":"bamboohr:lavaisland:346","remote":true,"team":"Magma Core Solutions (MCS)","title":"Low Voltage Systems Lead (Travel)"}
+{"closed_at":"2026-12-10","company":"Lava Island","employment":"full_time","first_seen":"2026-11-24","id":"bamboohr:lavaisland:346","remote":true,"team":"Magma Core Solutions (MCS)","title":"Low Voltage Systems Lead (Travel)"}
 {"company":"Lava Island","employment":"full_time","first_seen":"2026-11-24","id":"bamboohr:lavaisland:347","remote":true,"reposts":1,"team":"HQ Events","title":"Party Coordinator (Full-Commission Only)"}
-{"company":"Lava Island","employment":"full_time","first_seen":"2026-11-24","id":"bamboohr:lavaisland:348","remote":true,"team":"Magma Core Solutions (MCS)","title":"Low Voltage Systems Lead (Travel)"}
+{"closed_at":"2026-12-10","company":"Lava Island","employment":"full_time","first_seen":"2026-11-24","id":"bamboohr:lavaisland:348","remote":true,"team":"Magma Core Solutions (MCS)","title":"Low Voltage Systems Lead (Travel)"}
 {"company":"Lava Island","employment":"full_time","first_seen":"2026-11-24","id":"bamboohr:lavaisland:349","remote":true,"team":"Magma Core Solutions (MCS)","title":"Low Voltage Technician (Travel)"}
 {"company":"Lava Island","employment":"full_time","first_seen":"2026-12-01","id":"bamboohr:lavaisland:350","location":"Lawrenceville, Georgia","team":"Leadership Team","title":"General Manager"}
 {"company":"Lava Island","employment":"full_time","first_seen":"2026-12-09","id":"bamboohr:lavaisland:351","remote":true,"team":"HQ Support Team","title":"Customer Relations & Event Support Specialist"}

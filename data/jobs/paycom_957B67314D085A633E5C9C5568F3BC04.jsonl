@@ -171,8 +171,8 @@
 {"company":"MIRACORP","employment":"full_time","first_seen":"2026-11-25","id":"paycom:957B67314D085A633E5C9C5568F3BC04:441448","location":"New York, NY 10007","title":"GSA R8 Vertical Transportation Specialist II (53812)"}
 {"company":"MIRACORP","employment":"full_time","first_seen":"2026-11-25","id":"paycom:957B67314D085A633E5C9C5568F3BC04:441457","location":"Los Angeles, CA 90012","title":"GSA Safety and Occupational Health Specialist (53813)"}
 {"company":"MIRACORP","employment":"full_time","first_seen":"2026-11-25","id":"paycom:957B67314D085A633E5C9C5568F3BC04:441465","location":"San Francisco, CA 94102","title":"GSA Safety and Occupational Health Specialist (53814)"}
-{"company":"MIRACORP","employment":"full_time","first_seen":"2026-11-25","id":"paycom:957B67314D085A633E5C9C5568F3BC04:441473","location":"San Antonio , TX 78205","title":"GSA Fire Protection Engineer (53815)"}
-{"company":"MIRACORP","employment":"full_time","first_seen":"2026-11-25","id":"paycom:957B67314D085A633E5C9C5568F3BC04:441481","location":"Phoenix, AZ 85004","title":"GSA Fire Protection Engineer (53816)"}
+{"company":"MIRACORP","employment":"full_time","first_seen":"2026-11-25","id":"paycom:957B67314D085A633E5C9C5568F3BC04:441473","location":"San Antonio , TX 78205","remote":true,"title":"Fire Protection Engineer (53815)"}
+{"company":"MIRACORP","employment":"full_time","first_seen":"2026-11-25","id":"paycom:957B67314D085A633E5C9C5568F3BC04:441481","location":"Phoenix, AZ 85004","remote":true,"title":"Fire Protection Engineer (53816)"}
 {"company":"MIRACORP","employment":"full_time","first_seen":"2026-12-01","id":"paycom:957B67314D085A633E5C9C5568F3BC04:442205","location":"Shaw AFB, SC 29152","title":"DOD 28 OWS Weather Forecaster (53861)"}
 {"company":"MIRACORP","employment":"full_time","first_seen":"2026-12-02","id":"paycom:957B67314D085A633E5C9C5568F3BC04:442395","location":"Redding, CA 96003","title":"Administrative Assistant (53875)"}
 {"company":"MIRACORP","employment":"part_time","first_seen":"2026-12-03","id":"paycom:957B67314D085A633E5C9C5568F3BC04:442508","location":"Alexandria, VA 22314; Remote, VA 99999","remote":true,"title":"Federal Compensation Specialist (53887)"}
@@ -180,4 +180,4 @@
 {"company":"MIRACORP","employment":"full_time","first_seen":"2026-12-08","id":"paycom:957B67314D085A633E5C9C5568F3BC04:443375","location":"Washington, DC 20597","title":"Program Manager II (53936)"}
 {"company":"MIRACORP","employment":"full_time","first_seen":"2026-12-08","id":"paycom:957B67314D085A633E5C9C5568F3BC04:443571","location":"Philadelphia, PA 19106","title":"Project Manager II (53947)"}
 {"company":"MIRACORP","employment":"full_time","first_seen":"2026-12-08","id":"paycom:957B67314D085A633E5C9C5568F3BC04:443650","location":"Phoenix, AZ 85009","title":"Senior Transmission Project Manager (53957)"}
-{"company":"MIRACORP","employment":"full_time","first_seen":"2026-12-09","id":"paycom:957B67314D085A633E5C9C5568F3BC04:443785","remote":true,"title":"GSA Fire Protection Engineer (53970)"}
+{"company":"MIRACORP","employment":"full_time","first_seen":"2026-12-09","id":"paycom:957B67314D085A633E5C9C5568F3BC04:443785","remote":true,"title":"Fire Protection Engineer (53970)"}

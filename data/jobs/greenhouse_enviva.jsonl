@@ -106,8 +106,8 @@
 {"company":"Enviva","first_seen":"2026-12-01","id":"greenhouse:enviva:8214227003","location":"Hamlet, NC","posted":"2026-11-30","reposts":3,"skills":["spark"],"team":"Operations","title":"Control Room Operator"}
 {"company":"Enviva","first_seen":"2026-12-01","id":"greenhouse:enviva:8214239003","location":"Hamlet, NC","posted":"2026-11-30","team":"Operations","title":"Pellet Mill Operator - Night"}
 {"company":"Enviva","first_seen":"2026-11-25","id":"greenhouse:enviva:8214353003","location":"Cottondale, FL","posted":"2026-11-25","reposts":2,"skills":["preventive_maintenance"],"team":"Operations","title":"Chip Mill Operator"}
-{"company":"Enviva","first_seen":"2026-11-25","id":"greenhouse:enviva:8214488003","location":"Cottondale, FL","posted":"2026-11-25","reposts":8,"team":"Operations","title":"Pellet Mill Operator"}
-{"company":"Enviva","first_seen":"2026-11-25","id":"greenhouse:enviva:8214495003","location":"Cottondale, FL","posted":"2026-11-25","skills":["excel","project_management"],"team":"Operations","title":"Quality Technician"}
+{"closed_at":"2026-12-10","company":"Enviva","first_seen":"2026-11-25","id":"greenhouse:enviva:8214488003","location":"Cottondale, FL","posted":"2026-11-25","reposts":8,"team":"Operations","title":"Pellet Mill Operator"}
+{"closed_at":"2026-12-10","company":"Enviva","first_seen":"2026-11-25","id":"greenhouse:enviva:8214495003","location":"Cottondale, FL","posted":"2026-11-25","skills":["excel","project_management"],"team":"Operations","title":"Quality Technician"}
 {"company":"Enviva","first_seen":"2026-11-25","id":"greenhouse:enviva:8215337003","location":"Ahoskie, NC","posted":"2026-11-25","reposts":4,"team":"Operations","title":"Mobile Equipment Operator"}
 {"company":"Enviva","first_seen":"2026-11-25","id":"greenhouse:enviva:8215339003","location":"Ahoskie, NC","posted":"2026-11-25","reposts":5,"skills":["preventive_maintenance","welding","osha"],"team":"Operations","title":"Mechanical Technician"}
 {"company":"Enviva","first_seen":"2026-11-25","id":"greenhouse:enviva:8215347003","location":"Ahoskie, NC","posted":"2026-11-25","reposts":5,"skills":["preventive_maintenance","welding","osha"],"team":"Operations","title":"Mechanical Technician"}
@@ -124,5 +124,7 @@
 {"company":"Enviva","first_seen":"2026-12-03","id":"greenhouse:enviva:8222498003","location":"Ahoskie, NC","posted":"2026-12-02","reposts":3,"skills":["spark"],"team":"Operations","title":"Control Room Operator"}
 {"company":"Enviva","first_seen":"2026-12-03","id":"greenhouse:enviva:8222652003","location":"Faison, NC","posted":"2026-12-02","reposts":3,"skills":["spark"],"team":"Operations","title":"Control Room Operator"}
 {"company":"Enviva","first_seen":"2026-12-03","id":"greenhouse:enviva:8222669003","location":"Faison, NC","posted":"2026-12-02","reposts":4,"team":"Operations","title":"Shift Supervisor","years":2}
-{"company":"Enviva","first_seen":"2026-12-08","id":"greenhouse:enviva:8225400003","location":"Waycross, GA","posted":"2026-12-08","skills":["osha"],"team":"Operations","title":"Scale House Operator","years":1}
+{"closed_at":"2026-12-10","company":"Enviva","first_seen":"2026-12-08","id":"greenhouse:enviva:8225400003","location":"Waycross, GA","posted":"2026-12-08","skills":["osha"],"team":"Operations","title":"Scale House Operator","years":1}
 {"company":"Enviva","first_seen":"2026-12-09","id":"greenhouse:enviva:8228824003","location":"Epes, AL","posted":"2026-12-09","reposts":5,"skills":["preventive_maintenance","welding","osha"],"team":"Operations","title":"Mechanical Technician"}
+{"company":"Enviva","first_seen":"2026-12-10","id":"greenhouse:enviva:8229759003","location":"Cottondale, FL","posted":"2026-12-09","reposts":4,"team":"Operations","title":"Hammer Mill Operator"}
+{"company":"Enviva","first_seen":"2026-12-10","id":"greenhouse:enviva:8229782003","location":"Cottondale, FL","posted":"2026-12-09","reposts":7,"skills":["osha"],"team":"Operations","title":"Electrical Technician"}

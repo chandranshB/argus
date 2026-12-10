@@ -17,7 +17,7 @@
 {"company":"Huntleigh USA","first_seen":"2026-10-01","id":"paycom:0764A8492067FBC1649C6BCF249495EB:186449","location":"DULLES, VA 20166","title":"DISPATCH"}
 {"company":"Huntleigh USA","first_seen":"2026-10-01","id":"paycom:0764A8492067FBC1649C6BCF249495EB:187042","location":"AUSTIN, TX 78719","title":"PASSENGER SERVICE AGENT (International)"}
 {"company":"Huntleigh USA","first_seen":"2026-10-01","id":"paycom:0764A8492067FBC1649C6BCF249495EB:190501","location":"PHOENIX, AZ 85034","title":"EXTERIOR AIRCRAFT WAXER"}
-{"company":"Huntleigh USA","first_seen":"2026-10-01","id":"paycom:0764A8492067FBC1649C6BCF249495EB:190508","location":"PHOENIX, AZ 85034","title":"INTERNATIONAL (TURN) CABIN CLEANER"}
+{"closed_at":"2026-12-10","company":"Huntleigh USA","first_seen":"2026-10-01","id":"paycom:0764A8492067FBC1649C6BCF249495EB:190508","location":"PHOENIX, AZ 85034","title":"INTERNATIONAL (TURN) CABIN CLEANER"}
 {"closed_at":"2026-11-25","company":"Huntleigh USA","employment":"part_time","first_seen":"2026-10-01","id":"paycom:0764A8492067FBC1649C6BCF249495EB:194432","location":"United States","posted":"2025-05-05","title":"PASSENGER SERVICES AGENT (PART TIME)"}
 {"company":"Huntleigh USA","first_seen":"2026-10-01","id":"paycom:0764A8492067FBC1649C6BCF249495EB:196085","location":"DULLES, VA 20166","title":"BAGGAGE SERVICE OFFICE SUPERVISOR"}
 {"company":"Huntleigh USA","employment":"part_time","first_seen":"2026-10-01","id":"paycom:0764A8492067FBC1649C6BCF249495EB:198572","location":"ANCHORAGE, AK 99502","title":"PART TIME PASSENGER SERVICES AGENT"}
@@ -80,13 +80,13 @@
 {"company":"Huntleigh USA","first_seen":"2026-10-21","id":"paycom:0764A8492067FBC1649C6BCF249495EB:246143","location":"WINDSOR LOCKS, CT 06096","title":"PASSENGER SERVICE ATTENDANT"}
 {"company":"Huntleigh USA","first_seen":"2026-11-25","id":"paycom:0764A8492067FBC1649C6BCF249495EB:247036","location":"Sacramento, CA 95837","title":"JANITOR (FULL TIME)"}
 {"company":"Huntleigh USA","first_seen":"2026-10-24","id":"paycom:0764A8492067FBC1649C6BCF249495EB:247049","location":"Sacramento, CA 95837","title":"CABIN SERVICES (FULL TIME)"}
-{"company":"Huntleigh USA","first_seen":"2026-10-29","id":"paycom:0764A8492067FBC1649C6BCF249495EB:247762","location":"St. Louis, MO 63145","title":"PT CABIN CLEANER"}
-{"company":"Huntleigh USA","first_seen":"2026-10-29","id":"paycom:0764A8492067FBC1649C6BCF249495EB:247854","location":"St. Louis, MO 63145","title":"PT PASSENGER SERVICE AGENT"}
+{"closed_at":"2026-12-10","company":"Huntleigh USA","first_seen":"2026-10-29","id":"paycom:0764A8492067FBC1649C6BCF249495EB:247762","location":"St. Louis, MO 63145","title":"PT CABIN CLEANER"}
+{"closed_at":"2026-12-10","company":"Huntleigh USA","first_seen":"2026-10-29","id":"paycom:0764A8492067FBC1649C6BCF249495EB:247854","location":"St. Louis, MO 63145","title":"PT PASSENGER SERVICE AGENT"}
 {"company":"Huntleigh USA","first_seen":"2026-11-25","id":"paycom:0764A8492067FBC1649C6BCF249495EB:248490","location":"PITTSBURGH, PA 15231","title":"JANITOR (OVERNIGHT)"}
 {"company":"Huntleigh USA","employment":"full_time","first_seen":"2026-11-25","id":"paycom:0764A8492067FBC1649C6BCF249495EB:248987","location":"EAST BOSTON, MA 02128","skills":["payroll"],"title":"Payroll & Billing Specialist"}
 {"company":"Huntleigh USA","first_seen":"2026-11-25","id":"paycom:0764A8492067FBC1649C6BCF249495EB:250778","location":"HOUSTON, TX 77032","title":"CABIN CLEANER SUPERVISOR (FT)"}
 {"company":"Huntleigh USA","first_seen":"2026-11-25","id":"paycom:0764A8492067FBC1649C6BCF249495EB:250787","location":"HOUSTON, TX 77032","title":"CABIN CLEANER MANAGER (FT)"}
-{"company":"Huntleigh USA","first_seen":"2026-11-25","id":"paycom:0764A8492067FBC1649C6BCF249495EB:250828","location":"St. Louis, MO 63145","title":"CHARTER SCREENER (PT PRN)"}
+{"closed_at":"2026-12-10","company":"Huntleigh USA","first_seen":"2026-11-25","id":"paycom:0764A8492067FBC1649C6BCF249495EB:250828","location":"St. Louis, MO 63145","title":"CHARTER SCREENER (PT PRN)"}
 {"company":"Huntleigh USA","first_seen":"2026-11-25","id":"paycom:0764A8492067FBC1649C6BCF249495EB:251701","location":"BIRMINGHAM, AL 35212","reposts":1,"title":"PASSENGER SERVICES AGENT (FULL TIME)"}
 {"closed_at":"2026-12-05","company":"Huntleigh USA","first_seen":"2026-11-25","id":"paycom:0764A8492067FBC1649C6BCF249495EB:253711","location":"FORT LAUDERDALE, FL 33315","title":"WHEELCHAIR AGENT"}
 {"company":"Huntleigh USA","first_seen":"2026-11-25","id":"paycom:0764A8492067FBC1649C6BCF249495EB:254099","location":"LAS VEGAS, NV 89120","title":"SHUTTLE DRIVER (AIRLINE  CREW TRANSPORTATION)"}
@@ -94,9 +94,13 @@
 {"company":"Huntleigh USA","first_seen":"2026-12-01","id":"paycom:0764A8492067FBC1649C6BCF249495EB:255497","location":"CLEVELAND, OH 44135","title":"DISPATCH (FULL TIME)"}
 {"company":"Huntleigh USA","first_seen":"2026-12-01","id":"paycom:0764A8492067FBC1649C6BCF249495EB:255594","location":"CLEVELAND, OH 44135","title":"PASSENGER SERVICE AGENT"}
 {"company":"Huntleigh USA","first_seen":"2026-12-01","id":"paycom:0764A8492067FBC1649C6BCF249495EB:255614","location":"CLEVELAND, OH 44135","title":"Vendor Behind Counter (VBC) Agent - Full-Time"}
-{"company":"Huntleigh USA","first_seen":"2026-12-02","id":"paycom:0764A8492067FBC1649C6BCF249495EB:255853","location":"St. Louis, MO 63145","title":"PASSENGER SERVICE AGENT"}
-{"company":"Huntleigh USA","first_seen":"2026-12-04","id":"paycom:0764A8492067FBC1649C6BCF249495EB:256507","location":"St. Louis, MO 63145","title":"PASSENGER SERVICE AGENT"}
+{"closed_at":"2026-12-10","company":"Huntleigh USA","first_seen":"2026-12-02","id":"paycom:0764A8492067FBC1649C6BCF249495EB:255853","location":"St. Louis, MO 63145","title":"PASSENGER SERVICE AGENT"}
+{"closed_at":"2026-12-10","company":"Huntleigh USA","first_seen":"2026-12-04","id":"paycom:0764A8492067FBC1649C6BCF249495EB:256507","location":"St. Louis, MO 63145","title":"PASSENGER SERVICE AGENT"}
 {"company":"Huntleigh USA","employment":"part_time","first_seen":"2026-12-04","id":"paycom:0764A8492067FBC1649C6BCF249495EB:256552","location":"HUNTSVILLE, AL 35824","reposts":1,"title":"WHEELCHAIR AGENT (PART TIME)"}
+{"company":"Huntleigh USA","first_seen":"2026-12-10","id":"paycom:0764A8492067FBC1649C6BCF249495EB:257068","location":"St. Louis, MO 63145","title":"PASSENGER SERVICE AGENT (FULL TIME)"}
+{"company":"Huntleigh USA","first_seen":"2026-12-10","id":"paycom:0764A8492067FBC1649C6BCF249495EB:257082","location":"St. Louis, MO 63145","title":"Charter Screener (PT PRN)"}
+{"company":"Huntleigh USA","employment":"part_time","first_seen":"2026-12-10","id":"paycom:0764A8492067FBC1649C6BCF249495EB:257090","location":"St. Louis, MO 63145","title":"Passenger Service Agent (PART TIME)"}
+{"company":"Huntleigh USA","employment":"part_time","first_seen":"2026-12-10","id":"paycom:0764A8492067FBC1649C6BCF249495EB:257103","location":"St. Louis, MO 63145","title":"CABIN CLEANER (PART TIME)"}
 {"company":"Huntleigh USA","first_seen":"2026-11-25","id":"paycom:0764A8492067FBC1649C6BCF249495EB:28612","location":"Irving, TX 75062","reposts":1,"title":"CHARTER SCREENER"}
 {"company":"Huntleigh USA","first_seen":"2026-11-25","id":"paycom:0764A8492067FBC1649C6BCF249495EB:28677","location":"PANAMA CITY, FL 32409","title":"WHEELCHAIR AGENT"}
 {"company":"Huntleigh USA","first_seen":"2026-11-25","id":"paycom:0764A8492067FBC1649C6BCF249495EB:32204","location":"NORFOLK, VA 23518","title":"Janitor/Evening Shift"}

@@ -6,7 +6,7 @@
 {"company":"Sunayu","employment":"full_time","first_seen":"2026-11-08","id":"bamboohr:sunayu:411","location":"Annapolis Junction, Maryland","skills":["typescript"],"title":"MD-ISSE - TS/SCI w/ Polygraph"}
 {"company":"Sunayu","employment":"full_time","first_seen":"2026-11-08","id":"bamboohr:sunayu:412","location":"Annapolis Junction, Maryland","skills":["typescript"],"title":"MD-Database Engineer - TS/SCI w/ Polygraph"}
 {"company":"Sunayu","employment":"full_time","first_seen":"2026-11-08","id":"bamboohr:sunayu:414","location":"Annapolis Junction, Maryland","skills":["typescript"],"title":"MD-Technology Instructor - TS/SCI w/ Polygraph"}
-{"company":"Sunayu","employment":"full_time","first_seen":"2026-11-08","id":"bamboohr:sunayu:415","location":"Annapolis Junction, Maryland","skills":["typescript"],"title":"MD-Systems Administrator(Windows) - TS/SCI w/ Polygraph"}
+{"closed_at":"2026-12-10","company":"Sunayu","employment":"full_time","first_seen":"2026-11-08","id":"bamboohr:sunayu:415","location":"Annapolis Junction, Maryland","skills":["typescript"],"title":"MD-Systems Administrator(Windows) - TS/SCI w/ Polygraph"}
 {"closed_at":"2026-11-10","company":"Sunayu","employment":"full_time","first_seen":"2026-11-08","id":"bamboohr:sunayu:424","location":"Bethesda, Maryland","skills":["typescript"],"title":"DevOps Engineer - TS/SCI"}
 {"company":"Sunayu","employment":"full_time","first_seen":"2026-11-08","id":"bamboohr:sunayu:425","location":"Bethesda, Maryland","skills":["typescript"],"title":"Senior DevOps Engineer - TS/SCI"}
 {"closed_at":"2026-11-10","company":"Sunayu","employment":"full_time","first_seen":"2026-10-30","id":"bamboohr:sunayu:426","location":"Bethesda, Maryland","skills":["typescript"],"title":"Systems Engineer HPC&GPU Infrastructure - TS/SCI"}
@@ -31,7 +31,7 @@
 {"closed_at":"2026-11-13","company":"Sunayu","employment":"full_time","first_seen":"2026-10-30","id":"bamboohr:sunayu:447","location":"Camp Springs, Maryland","title":"ServiceNow Architect-Secret"}
 {"closed_at":"2026-11-08","company":"Sunayu","employment":"full_time","first_seen":"2026-10-30","id":"bamboohr:sunayu:448","location":"Contractor Site, Maryland","skills":["typescript"],"title":"MD-Systems Engineer - TS/SCI w/ Polygraph"}
 {"closed_at":"2026-11-13","company":"Sunayu","employment":"full_time","first_seen":"2026-10-30","id":"bamboohr:sunayu:449","location":"Camp Springs, Maryland","title":"Project Manager-Secret"}
-{"company":"Sunayu","employment":"full_time","first_seen":"2026-11-08","id":"bamboohr:sunayu:450","location":"Washington, District of Columbia","title":"Network Engineer-Secret"}
+{"closed_at":"2026-12-10","company":"Sunayu","employment":"full_time","first_seen":"2026-11-08","id":"bamboohr:sunayu:450","location":"Washington, District of Columbia","title":"Network Engineer-Secret"}
 {"company":"Sunayu","employment":"full_time","first_seen":"2026-11-08","id":"bamboohr:sunayu:451","location":"Bethesda, Maryland","skills":["typescript"],"title":"Senior Security Architect - TS/SCI"}
 {"company":"Sunayu","employment":"full_time","first_seen":"2026-11-10","id":"bamboohr:sunayu:453","location":"Bethesda, Maryland","skills":["linux","typescript"],"title":"DevOps Platform Engineer/Linux Systems Administrator - TS/SCI"}
 {"closed_at":"2026-11-13","company":"Sunayu","employment":"full_time","first_seen":"2026-11-10","id":"bamboohr:sunayu:454","location":"JB Andrews, Maryland","team":"N/A","title":"Operations Watch Specialist - Secret"}
@@ -40,7 +40,7 @@
 {"company":"Sunayu","employment":"full_time","first_seen":"2026-11-16","id":"bamboohr:sunayu:457","location":"Bethesda, Maryland","skills":["typescript"],"title":"Staff Software Engineer - TS/SCI"}
 {"company":"Sunayu","employment":"full_time","first_seen":"2026-11-17","id":"bamboohr:sunayu:458","location":"Arlington, Virginia","skills":["typescript"],"team":"N/A","title":"Project Manager - TS/SCI"}
 {"company":"Sunayu","employment":"full_time","first_seen":"2026-11-17","id":"bamboohr:sunayu:459","location":"Bethesda, Maryland","skills":["typescript"],"title":"Front-End Software Engineer - TS/SCI"}
-{"company":"Sunayu","employment":"full_time","first_seen":"2026-11-19","id":"bamboohr:sunayu:460","location":"JB Andrews, Maryland","team":"N/A","title":"Help Desk Technician - Secret"}
+{"closed_at":"2026-12-10","company":"Sunayu","employment":"full_time","first_seen":"2026-11-19","id":"bamboohr:sunayu:460","location":"JB Andrews, Maryland","team":"N/A","title":"Help Desk Technician - Secret"}
 {"company":"Sunayu","employment":"full_time","first_seen":"2026-12-02","id":"bamboohr:sunayu:461","location":"Annapolis Junction, Maryland","skills":["typescript"],"title":"MD-Oracle Database Administrator - TS/SCI w/ Polygraph"}
 {"company":"Sunayu","employment":"full_time","first_seen":"2026-12-02","id":"bamboohr:sunayu:462","location":"JB Andrews, Maryland","title":"Senior Network Engineer-Secret"}
 {"company":"Sunayu","employment":"full_time","first_seen":"2026-12-02","id":"bamboohr:sunayu:463","location":"Bethesda, Maryland","skills":["typescript"],"title":"Principal Front-End Software Engineer - TS/SCI"}
@@ -48,3 +48,6 @@
 {"company":"Sunayu","employment":"full_time","first_seen":"2026-12-02","id":"bamboohr:sunayu:465","location":"Bethesda, Maryland","skills":["typescript"],"title":"Principal Software Engineer - TS/SCI"}
 {"company":"Sunayu","employment":"full_time","first_seen":"2026-12-03","id":"bamboohr:sunayu:466","location":"Arlington, Virginia","skills":["typescript"],"team":"N/A","title":"IT Systems Engineer - TS/SCI"}
 {"company":"Sunayu","employment":"full_time","first_seen":"2026-12-09","id":"bamboohr:sunayu:467","location":"Annapolis Junction, Maryland","skills":["typescript"],"title":"MD-Splunk Engineer- TS/SCI w/ Polygraph"}
+{"company":"Sunayu","employment":"full_time","first_seen":"2026-12-10","id":"bamboohr:sunayu:468","location":"Washington, District of Columbia","team":"N/A","title":"Network Engineer-Secret"}
+{"company":"Sunayu","employment":"full_time","first_seen":"2026-12-10","id":"bamboohr:sunayu:469","location":"Annapolis Junction, Maryland","skills":["typescript"],"title":"MD-SIEM - TS/SCI w/ Polygraph"}
+{"company":"Sunayu","employment":"full_time","first_seen":"2026-12-10","id":"bamboohr:sunayu:470","location":"Aurora, Colorado","skills":["typescript"],"title":"CO-Systems Administrator - TS/SCI w/ Polygraph"}

@@ -11,7 +11,7 @@
 {"company":"Asure","employment":"full_time","first_seen":"2026-11-08","id":"bamboohr:asuresoftware:1082","location":"Tampa, Florida","team":"Sales & Marketing","title":"Director, Reseller Sales"}
 {"company":"Asure","employment":"full_time","first_seen":"2026-11-08","id":"bamboohr:asuresoftware:1083","remote":true,"skills":["erp"],"team":"Sales & Marketing","title":"Strategic Alliances Executive - Tax (ERP)"}
 {"company":"Asure","employment":"full_time","first_seen":"2026-10-19","id":"bamboohr:asuresoftware:1084","remote":true,"skills":["erp"],"team":"Sales & Marketing","title":"Strategic Alliances Executive - Tax (ERP)"}
-{"company":"Asure","employment":"full_time","first_seen":"2026-10-19","id":"bamboohr:asuresoftware:1086","location":"Nashville, Tennessee","team":"Operations","title":"Implementation Specialist I"}
+{"closed_at":"2026-12-10","company":"Asure","employment":"full_time","first_seen":"2026-10-19","id":"bamboohr:asuresoftware:1086","location":"Nashville, Tennessee","team":"Operations","title":"Implementation Specialist I"}
 {"company":"Asure","employment":"full_time","first_seen":"2026-11-08","id":"bamboohr:asuresoftware:1093","remote":true,"team":"Sales & Marketing","title":"Retirement Solutions Executive"}
 {"closed_at":"2026-11-18","company":"Asure","employment":"full_time","first_seen":"2026-10-19","id":"bamboohr:asuresoftware:1097","location":"Santa Ana, California","skills":["payroll"],"team":"Operations","title":"Payroll Specialist I"}
 {"company":"Asure","employment":"full_time","first_seen":"2026-11-08","id":"bamboohr:asuresoftware:1100","location":"Rochester, New York","skills":["payroll"],"team":"Operations","title":"Payroll Specialist II"}
@@ -49,14 +49,14 @@
 {"company":"Asure","employment":"full_time","first_seen":"2026-11-08","id":"bamboohr:asuresoftware:1170","location":"Tampa, Florida","team":"HR Consulting","title":"Client Success Specialist"}
 {"company":"Asure","employment":"full_time","first_seen":"2026-11-08","id":"bamboohr:asuresoftware:1171","location":"Phoenix, Arizona","team":"HR Consulting","title":"HR Consultant"}
 {"closed_at":"2026-11-24","company":"Asure","employment":"full_time","first_seen":"2026-11-08","id":"bamboohr:asuresoftware:1172","location":"Tampa, Florida","team":"Org Transformation & Human Resources","title":"Senior Recruiter - Sales"}
-{"company":"Asure","employment":"full_time","first_seen":"2026-11-08","id":"bamboohr:asuresoftware:1173","location":"Virginia Beach, Virginia","team":"Operations","title":"Implementation Specialist I"}
+{"closed_at":"2026-12-10","company":"Asure","employment":"full_time","first_seen":"2026-11-08","id":"bamboohr:asuresoftware:1173","location":"Virginia Beach, Virginia","team":"Operations","title":"Implementation Specialist I"}
 {"company":"Asure","employment":"full_time","first_seen":"2026-11-08","id":"bamboohr:asuresoftware:1176","location":"Cherry Hill, New Jersey","team":"Sales & Marketing","title":"Mid-Market Sales Executive - Public Sector"}
 {"company":"Asure","employment":"full_time","first_seen":"2026-11-08","id":"bamboohr:asuresoftware:1177","location":"Rochester, New York","team":"Sales & Marketing","title":"Mid-Market Sales Executive"}
 {"company":"Asure","employment":"full_time","first_seen":"2026-11-08","id":"bamboohr:asuresoftware:1178","location":"Santa Ana, California","team":"Sales & Marketing","title":"Mid-Market Sales Executive"}
 {"company":"Asure","employment":"full_time","first_seen":"2026-11-08","id":"bamboohr:asuresoftware:1179","location":"Tampa, Florida","team":"Sales & Marketing","title":"Mid-Market Sales Executive"}
 {"company":"Asure","employment":"full_time","first_seen":"2026-11-10","id":"bamboohr:asuresoftware:1180","location":"Nashville, Tennessee","reposts":1,"skills":["payroll"],"team":"Operations","title":"Payroll Specialist II"}
 {"company":"Asure","employment":"full_time","first_seen":"2026-11-10","id":"bamboohr:asuresoftware:1181","location":"Rochester, New York","reposts":1,"skills":["payroll"],"team":"Operations","title":"Payroll Specialist II"}
-{"company":"Asure","employment":"full_time","first_seen":"2026-11-24","id":"bamboohr:asuresoftware:1183","remote":true,"reposts":2,"team":"Sales & Marketing","title":"HCM Sales Executive"}
+{"closed_at":"2026-12-10","company":"Asure","employment":"full_time","first_seen":"2026-11-24","id":"bamboohr:asuresoftware:1183","remote":true,"reposts":2,"team":"Sales & Marketing","title":"HCM Sales Executive"}
 {"company":"Asure","employment":"full_time","first_seen":"2026-11-11","id":"bamboohr:asuresoftware:1184","location":"Santa Ana, California","team":"Operations","title":"Tax Filing Specialist I"}
 {"company":"Asure","employment":"full_time","first_seen":"2026-12-04","id":"bamboohr:asuresoftware:1185","location":"Tampa, Florida","team":"Sales & Marketing","title":"Inside Sales Manager (Digital Sales)"}
 {"closed_at":"2026-12-03","company":"Asure","employment":"part_time","first_seen":"2026-11-18","id":"bamboohr:asuresoftware:1188","location":"High Point, North Carolina","team":"Operations","title":"Distribution Specialist (Part-Time)"}
@@ -66,6 +66,7 @@
 {"company":"Asure","employment":"full_time","first_seen":"2026-11-25","id":"bamboohr:asuresoftware:1192","location":"Rochester, New York","reposts":2,"team":"Sales & Marketing","title":"HCM Sales Executive"}
 {"company":"Asure","employment":"full_time","first_seen":"2026-12-03","id":"bamboohr:asuresoftware:1196","location":"Austin, Texas","team":"R&D","title":"Senior Information Security Analyst"}
 {"company":"Asure","employment":"full_time","first_seen":"2026-12-04","id":"bamboohr:asuresoftware:1197","remote":true,"team":"Sales & Marketing","title":"Benefits Producer"}
+{"company":"Asure","employment":"full_time","first_seen":"2026-12-10","id":"bamboohr:asuresoftware:1198","location":"Tampa, Florida","team":"Operations","title":"Implementation Specialist I - Mid Market"}
 {"company":"Asure","employment":"full_time","first_seen":"2026-10-19","id":"bamboohr:asuresoftware:774","remote":true,"team":"Sales & Marketing","title":"Director - HCM Sales"}
 {"company":"Asure","employment":"full_time","first_seen":"2026-10-19","id":"bamboohr:asuresoftware:823","location":"San Diego, California","team":"Sales & Marketing","title":"HCM Sales Executive"}
 {"company":"Asure","employment":"full_time","first_seen":"2026-11-08","id":"bamboohr:asuresoftware:909","location":"Austin, Texas","team":"R&D","title":"Software Engineer"}

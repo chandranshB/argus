@@ -9,7 +9,7 @@
 {"company":"3-Dimensional Services Group","employment":"full_time","first_seen":"2026-09-15","id":"paycom:A6399B394D8650BEAD46B7381C3571E1:150237","location":"UDM - Lapeer, MI 48446","title":"Program Manager"}
 {"closed_at":"2026-11-25","company":"3-Dimensional Services Group","employment":"full_time","first_seen":"2026-09-17","id":"paycom:A6399B394D8650BEAD46B7381C3571E1:150284","location":"United States","posted":"2026-02-17","team":"Warehouse","title":"MATERIAL HANLDER/DRIVER"}
 {"company":"3-Dimensional Services Group","first_seen":"2026-11-25","id":"paycom:A6399B394D8650BEAD46B7381C3571E1:150728","location":"UPS - Rochester Hills, MI 48309","title":"CNC Programmer"}
-{"company":"3-Dimensional Services Group","first_seen":"2026-10-04","id":"paycom:A6399B394D8650BEAD46B7381C3571E1:150745","location":"3D - Rochester Hills, MI 48309","title":"Materials Buyer"}
+{"closed_at":"2026-12-10","company":"3-Dimensional Services Group","first_seen":"2026-10-04","id":"paycom:A6399B394D8650BEAD46B7381C3571E1:150745","location":"3D - Rochester Hills, MI 48309","title":"Materials Buyer"}
 {"company":"3-Dimensional Services Group","first_seen":"2026-10-05","id":"paycom:A6399B394D8650BEAD46B7381C3571E1:150792","location":"UDM2 - LAPEER, MI 48446","title":"Quality Engineer"}
 {"closed_at":"2026-10-10","company":"3-Dimensional Services Group","first_seen":"2026-10-08","id":"paycom:A6399B394D8650BEAD46B7381C3571E1:150797","location":"United States","posted":"2026-02-17","title":"Quality Coordinator"}
 {"company":"3-Dimensional Services Group","employment":"full_time","first_seen":"2026-10-08","id":"paycom:A6399B394D8650BEAD46B7381C3571E1:150803","location":"UDM - Lapeer, MI 48446","title":"CNC Programmer"}
@@ -26,4 +26,7 @@
 {"company":"3-Dimensional Services Group","first_seen":"2026-11-25","id":"paycom:A6399B394D8650BEAD46B7381C3571E1:152466","location":"UDM - Lapeer, MI 48446","reposts":1,"title":"CNC Operator - 2nd Shift"}
 {"company":"3-Dimensional Services Group","employment":"full_time","first_seen":"2026-12-02","id":"paycom:A6399B394D8650BEAD46B7381C3571E1:152775","location":"UPS - Rochester Hills, MI 48309","title":"CMM OPERATOR"}
 {"company":"3-Dimensional Services Group","employment":"full_time","first_seen":"2026-12-04","id":"paycom:A6399B394D8650BEAD46B7381C3571E1:152996","location":"UPS2 - Rochester Hills, MI 48309","title":"ENTRY LEVEL QUALITY ASSISTANT"}
+{"company":"3-Dimensional Services Group","employment":"full_time","first_seen":"2026-12-10","id":"paycom:A6399B394D8650BEAD46B7381C3571E1:153142","location":"3D - Rochester Hills, MI 48309; UPS - Rochester Hills, MI 48309","reposts":1,"title":"DRIVER"}
+{"company":"3-Dimensional Services Group","employment":"full_time","first_seen":"2026-12-10","id":"paycom:A6399B394D8650BEAD46B7381C3571E1:153181","location":"UDM3 - LAPEER, MI 48446","reposts":1,"skills":["welding"],"title":"Maintenance Technician"}
+{"company":"3-Dimensional Services Group","employment":"full_time","first_seen":"2026-12-10","id":"paycom:A6399B394D8650BEAD46B7381C3571E1:153201","location":"3D - Rochester Hills, MI 48309; UDM - Lapeer, MI 48446","title":"Materials Buyer"}
 {"company":"3-Dimensional Services Group","employment":"full_time","first_seen":"2026-10-01","id":"paycom:A6399B394D8650BEAD46B7381C3571E1:5357","title":"General Application"}

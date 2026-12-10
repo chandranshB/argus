@@ -103,7 +103,7 @@
 {"closed_at":"2026-11-20","company":"EMED Group","employment":"full_time","first_seen":"2026-11-16","id":"bamboohr:emedgroup:2886","remote":true,"team":"Logistics","title":"Demand and Capacity Planner - South Region"}
 {"closed_at":"2026-12-03","company":"EMED Group","employment":"full_time","first_seen":"2026-11-17","id":"bamboohr:emedgroup:2887","remote":true,"skills":["employee_relations"],"team":"HR","title":"Employee Relations Advisor"}
 {"closed_at":"2026-11-20","company":"EMED Group","employment":"full_time","first_seen":"2026-11-18","id":"bamboohr:emedgroup:2888","remote":true,"team":"Business Intelligence","title":"BI Analyst"}
-{"company":"EMED Group","employment":"full_time","first_seen":"2026-11-18","id":"bamboohr:emedgroup:2889","location":"Nottingham, Nottingham","reposts":18,"team":"Operations","title":"Ambulance Care Assistant"}
+{"closed_at":"2026-12-10","company":"EMED Group","employment":"full_time","first_seen":"2026-11-18","id":"bamboohr:emedgroup:2889","location":"Nottingham, Nottingham","reposts":18,"team":"Operations","title":"Ambulance Care Assistant"}
 {"closed_at":"2026-11-20","company":"EMED Group","employment":"full_time","first_seen":"2026-11-18","id":"bamboohr:emedgroup:2891","location":"Crewe, Cheshire East","reposts":18,"team":"Operations","title":"Ambulance Care Assistant"}
 {"company":"EMED Group","employment":"full_time","first_seen":"2026-11-20","id":"bamboohr:emedgroup:2893","location":"Bristol, Bristol, City of","team":"Fleet","title":"Mechanic (Fleet)"}
 {"company":"EMED Group","employment":"full_time","first_seen":"2026-11-24","id":"bamboohr:emedgroup:2894","location":"Leicester, Leicestershire","reposts":22,"team":"Operations","title":"Ambulance Care Assistant"}
@@ -112,7 +112,7 @@
 {"company":"EMED Group","employment":"full_time","first_seen":"2026-11-24","id":"bamboohr:emedgroup:2897","location":"Littlehampton, West Sussex","reposts":2,"team":"Central Ops","title":"Call Handler"}
 {"company":"EMED Group","employment":"full_time","first_seen":"2026-11-25","id":"bamboohr:emedgroup:2898","location":"Wellington, Somerset","team":"Fleet","title":"Fleet Assistant"}
 {"company":"EMED Group","employment":"full_time","first_seen":"2026-11-25","id":"bamboohr:emedgroup:2899","location":"Redhill, Surrey","reposts":3,"team":"Central Ops","title":"Call Handler"}
-{"company":"EMED Group","employment":"full_time","first_seen":"2026-11-26","id":"bamboohr:emedgroup:2900","location":"Banbury, Oxfordshire","reposts":24,"team":"Operations","title":"Ambulance Care Assistant"}
+{"closed_at":"2026-12-10","company":"EMED Group","employment":"full_time","first_seen":"2026-11-26","id":"bamboohr:emedgroup:2900","location":"Banbury, Oxfordshire","reposts":24,"team":"Operations","title":"Ambulance Care Assistant"}
 {"company":"EMED Group","employment":"full_time","first_seen":"2026-11-26","id":"bamboohr:emedgroup:2901","location":"Aylesbury, Buckinghamshire","reposts":24,"team":"Operations","title":"Ambulance Care Assistant"}
 {"company":"EMED Group","employment":"full_time","first_seen":"2026-11-26","id":"bamboohr:emedgroup:2902","location":"Abingdon, Oxfordshire","reposts":24,"team":"Operations","title":"Ambulance Care Assistant"}
 {"company":"EMED Group","first_seen":"2026-11-26","id":"bamboohr:emedgroup:2903","location":"Durham","team":"Operations","title":"Ambulance Care Assistant - Mental Health (Bank)"}
@@ -128,3 +128,6 @@
 {"company":"EMED Group","employment":"full_time","first_seen":"2026-12-08","id":"bamboohr:emedgroup:2914","location":"Banbury, Oxfordshire","reposts":2,"team":"Central Ops","title":"Controller/Planner"}
 {"company":"EMED Group","first_seen":"2026-12-08","id":"bamboohr:emedgroup:2915","location":"Gloucester, Gloucestershire","team":"Operations","title":"Ambulance Care Assistant - Mental Health (Bank)"}
 {"company":"EMED Group","first_seen":"2026-12-08","id":"bamboohr:emedgroup:2916","location":"Bristol, Bristol, City of","team":"Operations","title":"Ambulance Care Assistant - Mental Health (Bank)"}
+{"company":"EMED Group","employment":"full_time","first_seen":"2026-12-10","id":"bamboohr:emedgroup:2917","location":"Keynsham, Bristol, City of","skills":["patient_care"],"team":"Operations","title":"Team Leader - Patient Care"}
+{"company":"EMED Group","employment":"full_time","first_seen":"2026-12-10","id":"bamboohr:emedgroup:2918","location":"Nottingham, Nottingham","reposts":25,"team":"Operations","title":"Ambulance Care Assistant"}
+{"company":"EMED Group","employment":"full_time","first_seen":"2026-12-10","id":"bamboohr:emedgroup:2919","remote":true,"team":"HR","title":"In-House Legal Counsel"}
