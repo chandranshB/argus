@@ -267,7 +267,7 @@
 {"closed_at":"2026-11-25","company":"GMV","employment":"full_time","first_seen":"2026-10-29","id":"csod:gmv:4/5162","location":"Spain","posted":"2026-10-29","title":"Administrative Accountant","url":"https://gmv.csod.com/ux/ats/careersite/4/home/requisition/5162?c=gmv"}
 {"closed_at":"2026-11-25","company":"GMV","employment":"full_time","first_seen":"2026-10-29","id":"csod:gmv:4/5163","location":"Spain","posted":"2026-10-29","title":"Junior electronic systems engineer - Telecommunications","url":"https://gmv.csod.com/ux/ats/careersite/4/home/requisition/5163?c=gmv"}
 {"company":"GMV","first_seen":"2026-11-25","id":"csod:gmv:4047","location":"Tres Cantos, Madrid, ES","posted":"2026-01-12","title":"SW Technical Lead"}
-{"company":"GMV","first_seen":"2026-11-25","id":"csod:gmv:4055","location":"Tres Cantos, Madrid, ES","posted":"2026-08-26","title":"RF Navigation Payloads Technical Lead"}
+{"closed_at":"2026-12-10","company":"GMV","first_seen":"2026-11-25","id":"csod:gmv:4055","location":"Tres Cantos, Madrid, ES","posted":"2026-08-26","title":"RF Navigation Payloads Technical Lead"}
 {"company":"GMV","first_seen":"2026-11-25","id":"csod:gmv:4108","location":"Tres Cantos, Madrid, ES","posted":"2026-08-27","title":"Validation and verification software engineer for Galileo"}
 {"company":"GMV","first_seen":"2026-11-25","id":"csod:gmv:4172","location":"Tres Cantos, Madrid, ES","posted":"2026-09-29","title":"Senior Integration and V&V Engineer"}
 {"company":"GMV","first_seen":"2026-11-25","id":"csod:gmv:4196","location":"Tres Cantos, Madrid, ES","posted":"2026-05-25","title":"Senior Systems Engineer / IV&V Lead for Space Missions"}
@@ -353,7 +353,7 @@
 {"company":"GMV","first_seen":"2026-11-25","id":"csod:gmv:4973","location":"Tres Cantos, Madrid, ES","posted":"2026-09-29","title":"Cybersecurity Engineer for Space Surveillance"}
 {"company":"GMV","employment":"contract","first_seen":"2026-11-25","id":"csod:gmv:4976","location":"Darmstadt, Hesse, DE","posted":"2026-08-13","title":"Contract Officer"}
 {"company":"GMV","first_seen":"2026-11-25","id":"csod:gmv:4977","location":"Darmstadt, Hesse, DE; Gilching, Baviera, DE","posted":"2026-08-13","title":"Subcontractor Programme Manager"}
-{"company":"GMV","first_seen":"2026-11-25","id":"csod:gmv:4979","location":"Tres Cantos, Madrid, ES","posted":"2026-11-16","title":"Digital Identity & Cryptography Project Manager"}
+{"closed_at":"2026-12-10","company":"GMV","first_seen":"2026-11-25","id":"csod:gmv:4979","location":"Tres Cantos, Madrid, ES","posted":"2026-11-16","title":"Digital Identity & Cryptography Project Manager"}
 {"company":"GMV","first_seen":"2026-11-25","id":"csod:gmv:4980","location":"Tres Cantos, Madrid, ES","posted":"2026-08-12","title":"Systems Engineer – Space Systems Verification"}
 {"company":"GMV","first_seen":"2026-11-25","id":"csod:gmv:4982","location":"Nottingham, GB","posted":"2026-08-17","title":"Subcontractor Programme Manager"}
 {"company":"GMV","first_seen":"2026-11-25","id":"csod:gmv:4989","location":"Tres Cantos, Madrid, ES","posted":"2026-08-19","skills":["angular"],"title":"Frontend Software Engineer (Angular)"}
@@ -490,3 +490,7 @@
 {"company":"GMV","first_seen":"2026-12-04","id":"csod:gmv:5228","location":"Tres Cantos, Madrid, ES","posted":"2026-12-04","reposts":1,"title":"Technical Support Specialist"}
 {"company":"GMV","first_seen":"2026-12-08","id":"csod:gmv:5231","location":"Warsaw, Warsaw, PL","posted":"2026-12-07","title":"Systems Analyst - copy"}
 {"company":"GMV","first_seen":"2026-12-10","id":"csod:gmv:5233","location":"Tres Cantos, Madrid, ES; Sevilla, Sevilla, ES","posted":"2026-12-09","title":"Software Engineer for Mission Planning"}
+{"company":"GMV","first_seen":"2026-12-10","id":"csod:gmv:5237","location":"Tres Cantos, Madrid, ES","posted":"2026-12-10","title":"Real-Time Software Developer"}
+{"company":"GMV","first_seen":"2026-12-10","id":"csod:gmv:5238","location":"Gilching, Baviera, DE","posted":"2026-12-10","title":"Flight Dynamics Engineer"}
+{"company":"GMV","first_seen":"2026-12-10","id":"csod:gmv:5239","location":"Tres Cantos, Madrid, ES","posted":"2026-12-10","title":"V&V and Simulator Development Engineer"}
+{"company":"GMV","first_seen":"2026-12-10","id":"csod:gmv:5241","location":"Tres Cantos, Madrid, ES","posted":"2026-12-10","title":"Critical Systems Engineer"}
