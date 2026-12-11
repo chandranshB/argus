@@ -17,6 +17,7 @@
 {"company":"Three Bears Alaska","first_seen":"2026-12-10","id":"adp:c9e3e6f6-e2c1-4bb0-a570-40b5dbb90c3d:9201306163384_1","location":"Tok, AK","posted":"2026-09-18","reposts":8,"title":"Cashier"}
 {"company":"Three Bears Alaska","first_seen":"2026-12-10","id":"adp:c9e3e6f6-e2c1-4bb0-a570-40b5dbb90c3d:9201306166480_1","location":"Kenai, AK","posted":"2026-09-18","reposts":8,"title":"Cashier"}
 {"company":"Three Bears Alaska","first_seen":"2026-12-10","id":"adp:c9e3e6f6-e2c1-4bb0-a570-40b5dbb90c3d:9201308894108_1","location":"Wasilla, AK","posted":"2026-09-26","title":"Pricing Analyst"}
+{"company":"Three Bears Alaska","first_seen":"2026-12-11","id":"adp:c9e3e6f6-e2c1-4bb0-a570-40b5dbb90c3d:9201309581346_1","location":"Delta Junction, AK","posted":"2026-09-29","reposts":5,"title":"Cashier"}
 {"company":"Three Bears Alaska","first_seen":"2026-12-10","id":"adp:c9e3e6f6-e2c1-4bb0-a570-40b5dbb90c3d:9201309946776_1","location":"Ninilchik, AK","posted":"2026-09-30","reposts":6,"title":"Deli Clerk"}
 {"company":"Three Bears Alaska","first_seen":"2026-12-10","id":"adp:c9e3e6f6-e2c1-4bb0-a570-40b5dbb90c3d:9201310530229_1","location":"Anchorage, AK","pay":[35360,37440,"USD"],"posted":"2026-09-30","reposts":3,"title":"Warehouse Clerk"}
 {"company":"Three Bears Alaska","first_seen":"2026-12-10","id":"adp:c9e3e6f6-e2c1-4bb0-a570-40b5dbb90c3d:9201310620457_1","location":"Tok, AK","posted":"2026-10-01","reposts":6,"title":"Deli Clerk"}
@@ -45,7 +46,7 @@
 {"company":"Three Bears Alaska","first_seen":"2026-10-30","id":"adp:c9e3e6f6-e2c1-4bb0-a570-40b5dbb90c3d:9201317818681_1","location":"Unalaska, AK","posted":"2026-10-22","title":"Chill/Freeze PIC"}
 {"closed_at":"2026-11-08","company":"Three Bears Alaska","first_seen":"2026-10-30","id":"adp:c9e3e6f6-e2c1-4bb0-a570-40b5dbb90c3d:9201318030304_1","location":"Chugiak, AK","posted":"2026-10-22","title":"Assistant Produce PIC"}
 {"closed_at":"2026-11-08","company":"Three Bears Alaska","first_seen":"2026-10-30","id":"adp:c9e3e6f6-e2c1-4bb0-a570-40b5dbb90c3d:9201318032069_1","location":"Chugiak, AK","posted":"2026-10-22","title":"Kiosk Clerk"}
-{"company":"Three Bears Alaska","first_seen":"2026-10-30","id":"adp:c9e3e6f6-e2c1-4bb0-a570-40b5dbb90c3d:9201318074806_1","location":"Wasilla, AK","posted":"2026-10-22","title":"Deli Clerk"}
+{"closed_at":"2026-12-11","company":"Three Bears Alaska","first_seen":"2026-10-30","id":"adp:c9e3e6f6-e2c1-4bb0-a570-40b5dbb90c3d:9201318074806_1","location":"Wasilla, AK","posted":"2026-10-22","title":"Deli Clerk"}
 {"company":"Three Bears Alaska","first_seen":"2026-10-30","id":"adp:c9e3e6f6-e2c1-4bb0-a570-40b5dbb90c3d:9201319435313_15","location":"Wasilla, AK","posted":"2026-10-27","title":"Warehouse Clerk"}
 {"company":"Three Bears Alaska","first_seen":"2026-12-10","id":"adp:c9e3e6f6-e2c1-4bb0-a570-40b5dbb90c3d:9201319469697_3","location":"Trapper Creek, AK","posted":"2026-10-26","reposts":3,"title":"Liquor Clerk"}
 {"company":"Three Bears Alaska","first_seen":"2026-10-30","id":"adp:c9e3e6f6-e2c1-4bb0-a570-40b5dbb90c3d:9201320322850_125","location":"Chugiak, AK","posted":"2026-10-29","title":"Liquor Clerk"}
@@ -95,11 +96,12 @@
 {"company":"Three Bears Alaska","first_seen":"2026-12-03","id":"adp:c9e3e6f6-e2c1-4bb0-a570-40b5dbb90c3d:9203199604446_147","location":"Fairbanks, AK","posted":"2026-12-03","reposts":8,"title":"Cashier"}
 {"closed_at":"2026-12-04","company":"Three Bears Alaska","first_seen":"2026-12-03","id":"adp:c9e3e6f6-e2c1-4bb0-a570-40b5dbb90c3d:9203199604446_55","location":"Cooper Landing, AK","posted":"2026-12-03","title":"Cash Audit"}
 {"company":"Three Bears Alaska","first_seen":"2026-11-28","id":"adp:c9e3e6f6-e2c1-4bb0-a570-40b5dbb90c3d:9203199604446_7","location":"Palmer, AK","posted":"2026-11-28","title":"Meat Cutter"}
-{"company":"Three Bears Alaska","first_seen":"2026-12-04","id":"adp:c9e3e6f6-e2c1-4bb0-a570-40b5dbb90c3d:9203199612389_12","location":"Ketchikan, AK","posted":"2026-12-03","reposts":2,"title":"Assistant Store Manager"}
+{"closed_at":"2026-12-11","company":"Three Bears Alaska","first_seen":"2026-12-04","id":"adp:c9e3e6f6-e2c1-4bb0-a570-40b5dbb90c3d:9203199612389_12","location":"Ketchikan, AK","posted":"2026-12-03","reposts":2,"title":"Assistant Store Manager"}
 {"company":"Three Bears Alaska","first_seen":"2026-12-03","id":"adp:c9e3e6f6-e2c1-4bb0-a570-40b5dbb90c3d:9203199612389_92","location":"Houston, AK","posted":"2026-12-03","reposts":5,"title":"Deli Clerk"}
 {"company":"Three Bears Alaska","first_seen":"2026-12-10","id":"adp:c9e3e6f6-e2c1-4bb0-a570-40b5dbb90c3d:9203203651193_60","location":"Wasilla, AK","posted":"2026-12-09","reposts":8,"title":"Cashier"}
 {"company":"Three Bears Alaska","first_seen":"2026-12-04","id":"adp:c9e3e6f6-e2c1-4bb0-a570-40b5dbb90c3d:9203203651193_8","location":"Big Lake, AK","posted":"2026-12-05","reposts":7,"title":"Stocker"}
 {"company":"Three Bears Alaska","first_seen":"2026-12-05","id":"adp:c9e3e6f6-e2c1-4bb0-a570-40b5dbb90c3d:9203203651818_7","location":"Ninilchik, AK","posted":"2026-12-05","reposts":9,"title":"Cashier"}
+{"company":"Three Bears Alaska","first_seen":"2026-12-11","id":"adp:c9e3e6f6-e2c1-4bb0-a570-40b5dbb90c3d:9203203660651_108","location":"Butte, MT","pay":[124800,145600,"USD"],"posted":"2026-12-11","title":"Pharmacist"}
 {"company":"Three Bears Alaska","first_seen":"2026-12-08","id":"adp:c9e3e6f6-e2c1-4bb0-a570-40b5dbb90c3d:9203203660651_15","location":"Fairbanks, AK","posted":"2026-12-07","reposts":3,"title":"Assistant C-Store Manager"}
 {"company":"Three Bears Alaska","first_seen":"2026-12-10","id":"adp:c9e3e6f6-e2c1-4bb0-a570-40b5dbb90c3d:9203203660651_65","location":"Wasilla, AK","posted":"2026-12-09","reposts":3,"title":"Outpost Clerk"}
 {"company":"Three Bears Alaska","first_seen":"2026-12-08","id":"adp:c9e3e6f6-e2c1-4bb0-a570-40b5dbb90c3d:9203203733255_17","location":"North Pole, AK","posted":"2026-12-08","reposts":8,"title":"Cashier"}

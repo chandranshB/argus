@@ -26,9 +26,9 @@
 {"company":"Zip","employment":"full_time","first_seen":"2026-11-24","id":"yc:zip:115071","location":"Remote (US)","remote":true,"skills":["procurement","salesforce"],"title":"Commercial Account Executive"}
 {"company":"Zip","employment":"full_time","first_seen":"2026-11-24","id":"yc:zip:115072","location":"Australia / Sydney","skills":["procurement","salesforce"],"title":"Senior Support Engineer"}
 {"company":"Zip","employment":"contract","first_seen":"2026-11-24","id":"yc:zip:115073","location":"London","skills":["procurement","salesforce"],"title":"Workplace Operations Specialist - UK (Contract)"}
-{"company":"Zip","employment":"full_time","first_seen":"2026-11-24","id":"yc:zip:115074","location":"Toronto","skills":["procurement","salesforce"],"title":"Senior Technical Enablement Manager"}
+{"closed_at":"2026-12-10","company":"Zip","employment":"full_time","first_seen":"2026-11-24","id":"yc:zip:115074","location":"Toronto","skills":["procurement","salesforce"],"title":"Senior Technical Enablement Manager"}
 {"company":"Zip","employment":"full_time","first_seen":"2026-11-24","id":"yc:zip:115075","location":"New York City","skills":["procurement","salesforce"],"title":"Commercial Account Executive"}
-{"company":"Zip","employment":"full_time","first_seen":"2026-11-24","id":"yc:zip:115077","location":"Remote (US)","remote":true,"skills":["procurement","salesforce"],"title":"Senior Technical Enablement Manager"}
+{"closed_at":"2026-12-10","company":"Zip","employment":"full_time","first_seen":"2026-11-24","id":"yc:zip:115077","location":"Remote (US)","remote":true,"skills":["procurement","salesforce"],"title":"Senior Technical Enablement Manager"}
 {"closed_at":"2026-12-04","company":"Zip","employment":"full_time","first_seen":"2026-11-24","id":"yc:zip:115078","location":"London","skills":["procurement","salesforce"],"title":"Senior Manager, Commercial Sales"}
 {"company":"Zip","employment":"full_time","first_seen":"2026-11-24","id":"yc:zip:115079","location":"San Francisco","skills":["procurement","salesforce"],"title":"Business Operations Manager"}
 {"company":"Zip","employment":"full_time","first_seen":"2026-11-24","id":"yc:zip:115080","location":"Remote (US)","remote":true,"skills":["erp","procurement","salesforce"],"title":"Senior ERP Solutions Consultant - German Fluency"}
@@ -38,7 +38,7 @@
 {"company":"Zip","employment":"full_time","first_seen":"2026-11-24","id":"yc:zip:115087","location":"Toronto","skills":["procurement","salesforce"],"title":"Software Engineer, Core Infrastructure (Mid-Senior level)"}
 {"company":"Zip","employment":"full_time","first_seen":"2026-11-24","id":"yc:zip:115088","location":"Remote (US)","remote":true,"skills":["procurement","salesforce"],"title":"Enterprise Architect (Pre-Sales)"}
 {"company":"Zip","employment":"full_time","first_seen":"2026-11-24","id":"yc:zip:115089","location":"San Francisco","skills":["procurement","salesforce"],"title":"Principal Product Manager, AI"}
-{"company":"Zip","employment":"full_time","first_seen":"2026-11-24","id":"yc:zip:115097","location":"New York City / Remote - Jacksonville / Remote - Washington DC / Remote - Philadelphia / Remote - Charlotte / Remote - Atlanta / Remote - Boston","remote":true,"skills":["procurement","salesforce"],"title":"VP, Namer Strategic Sales"}
+{"closed_at":"2026-12-10","company":"Zip","employment":"full_time","first_seen":"2026-11-24","id":"yc:zip:115097","location":"New York City / Remote - Jacksonville / Remote - Washington DC / Remote - Philadelphia / Remote - Charlotte / Remote - Atlanta / Remote - Boston","remote":true,"skills":["procurement","salesforce"],"title":"VP, Namer Strategic Sales"}
 {"company":"Zip","employment":"full_time","first_seen":"2026-11-24","id":"yc:zip:115100","location":"San Francisco / New York City","skills":["procurement","salesforce"],"title":"Head of Business Data"}
 {"company":"Zip","employment":"full_time","first_seen":"2026-11-24","id":"yc:zip:115103","location":"Remote - Dallas / Remote - Houston / Remote (US)","remote":true,"skills":["procurement","salesforce"],"title":"Enterprise Account Executive"}
 {"company":"Zip","employment":"full_time","first_seen":"2026-11-24","id":"yc:zip:115104","location":"Remote (US)","remote":true,"skills":["procurement","salesforce"],"title":"Enterprise Account Executive - Southeast"}
@@ -119,6 +119,7 @@
 {"company":"Zip","employment":"full_time","first_seen":"2026-12-04","id":"yc:zip:127907","location":"London","skills":["procurement","salesforce"],"title":"Manager, Commercial Sales - UK"}
 {"company":"Zip","employment":"full_time","first_seen":"2026-12-08","id":"yc:zip:128727","location":"San Francisco","skills":["procurement","salesforce"],"title":"Global Benefits Manager"}
 {"company":"Zip","employment":"full_time","first_seen":"2026-12-10","id":"yc:zip:129063","location":"Remote (US)","remote":true,"reposts":1,"skills":["procurement","salesforce"],"title":"Enterprise Account Executive"}
+{"company":"Zip","employment":"full_time","first_seen":"2026-12-10","id":"yc:zip:129480","location":"Remote (US)","remote":true,"skills":["procurement","salesforce"],"title":"Enterprise Account Manager"}
 {"company":"Zip","employment":"full_time","first_seen":"2026-11-24","id":"yc:zip:49179","location":"San Francisco, CA","skills":["procurement","salesforce"],"title":"Software Engineer"}
 {"company":"Zip","employment":"full_time","first_seen":"2026-11-24","id":"yc:zip:65589","location":"San Francisco, CA, US","skills":["procurement","salesforce"],"title":"Senior Frontend Engineer"}
 {"company":"Zip","employment":"full_time","first_seen":"2026-11-24","id":"yc:zip:74111","location":"San Francisco, CA, US","skills":["procurement","salesforce"],"title":"Engineering Manager, Products"}

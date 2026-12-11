@@ -127,9 +127,9 @@
 {"closed_at":"2026-12-10","company":"MEDIKO","first_seen":"2026-12-01","id":"paycom:3248063155518C9783D48310465EC5FA:561104","location":"Catawba County Detention - Newton, NC 28658","title":"Registered Nurse MID Shift"}
 {"company":"MEDIKO","first_seen":"2026-12-08","id":"paycom:3248063155518C9783D48310465EC5FA:562665","location":"Accomack County Jail - Accomack, VA 23301","title":"Licensed Practical Nurse PM SHIFT"}
 {"company":"MEDIKO","first_seen":"2026-12-08","id":"paycom:3248063155518C9783D48310465EC5FA:562674","location":"Accomack County Jail - Accomack, VA 23301","title":"Licensed Practical Nurse PM SHIFT - PT"}
-{"company":"MEDIKO","first_seen":"2026-12-08","id":"paycom:3248063155518C9783D48310465EC5FA:562685","location":"Catawba County Detention - Newton, NC 28658","title":"Certified Medical Assistant NC AM SHIFT - PT"}
+{"company":"MEDIKO","employment":"part_time","first_seen":"2026-12-08","id":"paycom:3248063155518C9783D48310465EC5FA:562685","location":"Catawba County Detention - Newton, NC 28658","title":"Certified Medical Assistant CCMA Required Part Time"}
 {"company":"MEDIKO","first_seen":"2026-12-08","id":"paycom:3248063155518C9783D48310465EC5FA:562697","location":"Pender County Jail - Burgaw, NC 28425","title":"Licensed Practical Nurse AM SHIFT - PT"}
-{"company":"MEDIKO","first_seen":"2026-12-08","id":"paycom:3248063155518C9783D48310465EC5FA:562704","location":"Union County Detention Center - Monroe, NC 28112","title":"Licensed Practical Nurse AM SHIFT - PT"}
+{"company":"MEDIKO","first_seen":"2026-12-08","id":"paycom:3248063155518C9783D48310465EC5FA:562704","location":"Union County Detention Center - Monroe, NC 28112","title":"Licensed Practical Nurse Weekend Days"}
 {"company":"MEDIKO","first_seen":"2026-12-08","id":"paycom:3248063155518C9783D48310465EC5FA:562717","location":"Athens Clarke County Jail - Athens, GA 30605","reposts":1,"skills":["patient_care"],"title":"Registered Nurse Day SHIFT"}
 {"company":"MEDIKO","first_seen":"2026-12-08","id":"paycom:3248063155518C9783D48310465EC5FA:562726","location":"Athens Clarke County Jail - Athens, GA 30605","reposts":1,"skills":["patient_care"],"title":"Registered Nurse Night SHIFT"}
 {"company":"MEDIKO","first_seen":"2026-12-08","id":"paycom:3248063155518C9783D48310465EC5FA:562737","location":"Athens Clarke County Jail - Athens, GA 30605","title":"Licensed Practical Nurse PM SHIFT"}
@@ -223,3 +223,10 @@
 {"company":"MEDIKO","first_seen":"2026-12-10","id":"paycom:3248063155518C9783D48310465EC5FA:564187","location":"Lynnwood City Jail - Lynwood, WA 98036","skills":["patient_care"],"title":"Registered Nurse AM SHIFT"}
 {"company":"MEDIKO","first_seen":"2026-12-10","id":"paycom:3248063155518C9783D48310465EC5FA:564199","location":"Lynnwood City Jail - Lynwood, WA 98036","reposts":1,"skills":["patient_care"],"title":"Registered Nurse PM SHIFT"}
 {"company":"MEDIKO","first_seen":"2026-12-10","id":"paycom:3248063155518C9783D48310465EC5FA:564210","location":"Lynnwood City Jail - Lynwood, WA 98036","reposts":2,"title":"Health Services Administrator RN"}
+{"company":"MEDIKO","first_seen":"2026-12-10","id":"paycom:3248063155518C9783D48310465EC5FA:564639","location":"Dauphin County Prison - Harrisburg, PA 17111","title":"Licensed Practical Nurse MAT AM SHIFT"}
+{"company":"MEDIKO","first_seen":"2026-12-10","id":"paycom:3248063155518C9783D48310465EC5FA:564657","location":"Catawba County Detention - Newton, NC 28658","skills":["patient_care"],"title":"Registered Nurse AM SHIFT"}
+{"company":"MEDIKO","first_seen":"2026-12-10","id":"paycom:3248063155518C9783D48310465EC5FA:564673","location":"Rockbridge Regional Jail - Lexington, VA 24450","title":"Licensed Mental Health Professional AM SHIFT"}
+{"company":"MEDIKO","first_seen":"2026-12-10","id":"paycom:3248063155518C9783D48310465EC5FA:564984","location":"MEDIKO Corporate - HENRICO, VA 23233","title":"Chief Financial Officer"}
+{"company":"MEDIKO","first_seen":"2026-12-10","id":"paycom:3248063155518C9783D48310465EC5FA:564995","location":"Accomack County Jail - Accomack, VA 23301","reposts":1,"title":"Licensed Practical Nurse - PRN"}
+{"company":"MEDIKO","first_seen":"2026-12-10","id":"paycom:3248063155518C9783D48310465EC5FA:565019","location":"Accomack County Jail - Accomack, VA 23301","title":"PRN Licensed Mental Health Professional"}
+{"company":"MEDIKO","first_seen":"2026-12-10","id":"paycom:3248063155518C9783D48310465EC5FA:565023","location":"Athens Clarke County Jail - Athens, GA 30605","title":"Licensed Mental Health Professional - PRN"}

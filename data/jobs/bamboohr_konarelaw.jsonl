@@ -2,9 +2,9 @@
 {"company":"Konare Law","employment":"full_time","first_seen":"2026-11-08","id":"bamboohr:konarelaw:174","location":"Frederick, Maryland","team":"IT Department","title":"AI Automation Engineer / Developer"}
 {"company":"Konare Law","first_seen":"2026-10-30","id":"bamboohr:konarelaw:182","location":"Coral Gables, Florida","team":"Legal Team","title":"2027 Summer Associate"}
 {"company":"Konare Law","first_seen":"2026-10-30","id":"bamboohr:konarelaw:183","location":"San Diego, California","team":"Legal Team","title":"2027 Summer Associate"}
-{"company":"Konare Law","employment":"full_time","first_seen":"2026-11-08","id":"bamboohr:konarelaw:195","location":"San Diego, California","team":"Legal Team","title":"Legal Assistant"}
+{"closed_at":"2026-12-11","company":"Konare Law","employment":"full_time","first_seen":"2026-11-08","id":"bamboohr:konarelaw:195","location":"San Diego, California","team":"Legal Team","title":"Legal Assistant"}
 {"closed_at":"2026-12-09","company":"Konare Law","employment":"full_time","first_seen":"2026-11-08","id":"bamboohr:konarelaw:198","location":"Timonium, Maryland","skills":["bilingual","spanish"],"team":"Linguistic","title":"Interpreter/Translator (Bilingual English/Spanish/French/Haitian Creole)"}
-{"company":"Konare Law","employment":"full_time","first_seen":"2026-11-08","id":"bamboohr:konarelaw:199","location":"Spring, Texas","team":"Legal Team","title":"Immigration Paralegal (Houston, Texas)"}
+{"closed_at":"2026-12-11","company":"Konare Law","employment":"full_time","first_seen":"2026-11-08","id":"bamboohr:konarelaw:199","location":"Spring, Texas","team":"Legal Team","title":"Immigration Paralegal (Houston, Texas)"}
 {"closed_at":"2026-12-08","company":"Konare Law","employment":"full_time","first_seen":"2026-11-08","id":"bamboohr:konarelaw:200","location":"Frederick, Maryland","skills":["bilingual"],"team":"Finance & Accounting","title":"Accounting Specialist (Bilingual)"}
 {"closed_at":"2026-12-09","company":"Konare Law","employment":"full_time","first_seen":"2026-10-30","id":"bamboohr:konarelaw:202","location":"Frederick, Maryland","team":"Legal Team","title":"Legal Assistant"}
 {"company":"Konare Law","first_seen":"2026-10-30","id":"bamboohr:konarelaw:203","location":"Frederick, Maryland","team":"Legal Team","title":"2027 Summer Associate"}
@@ -16,7 +16,7 @@
 {"company":"Konare Law","employment":"full_time","first_seen":"2026-10-30","id":"bamboohr:konarelaw:209","location":"Coral Gables, Florida","team":"Attorneys","title":"Associate Immigration Attorney - Removal Defense"}
 {"closed_at":"2026-12-08","company":"Konare Law","employment":"full_time","first_seen":"2026-10-30","id":"bamboohr:konarelaw:210","location":"San Diego, California","team":"Attorneys","title":"Associate Immigration Attorney - Removal Defense"}
 {"company":"Konare Law","employment":"full_time","first_seen":"2026-11-08","id":"bamboohr:konarelaw:212","location":"Timonium, Maryland","team":"Admin","title":"Client Service Coordinator"}
-{"company":"Konare Law","employment":"full_time","first_seen":"2026-11-08","id":"bamboohr:konarelaw:213","location":"Frederick, Maryland","team":"Legal Team","title":"Immigration Paralegal"}
+{"closed_at":"2026-12-11","company":"Konare Law","employment":"full_time","first_seen":"2026-11-08","id":"bamboohr:konarelaw:213","location":"Frederick, Maryland","team":"Legal Team","title":"Immigration Paralegal"}
 {"closed_at":"2026-11-12","company":"Konare Law","employment":"full_time","first_seen":"2026-11-08","id":"bamboohr:konarelaw:214","location":"Frederick, Maryland","team":"Admin","title":"Front Desk Receptionist"}
 {"company":"Konare Law","employment":"full_time","first_seen":"2026-11-12","id":"bamboohr:konarelaw:215","location":"Frederick, Maryland","team":"Admin","title":"Front Desk Receptionist"}
 {"company":"Konare Law","employment":"full_time","first_seen":"2026-11-20","id":"bamboohr:konarelaw:216","location":"Frederick, Maryland","skills":["talent_acquisition"],"team":"Human Resources","title":"Talent Acquisition Specialist"}
@@ -30,3 +30,6 @@
 {"company":"Konare Law","employment":"full_time","first_seen":"2026-12-08","id":"bamboohr:konarelaw:224","location":"Frederick, Maryland","team":"Legal Team","title":"Federal Litigation Attorney — Immigration"}
 {"company":"Konare Law","employment":"full_time","first_seen":"2026-12-09","id":"bamboohr:konarelaw:225","location":"Frederick, Maryland","team":"Legal Team","title":"Legal Assistant"}
 {"company":"Konare Law","employment":"full_time","first_seen":"2026-12-09","id":"bamboohr:konarelaw:226","location":"Timonium, Maryland","skills":["bilingual"],"team":"Linguistic","title":"Interpreter/Translator (Bilingual English/French/Haitian Creole)"}
+{"company":"Konare Law","employment":"full_time","first_seen":"2026-12-11","id":"bamboohr:konarelaw:227","location":"Frederick, Maryland","team":"Legal Team","title":"Immigration Paralegal"}
+{"company":"Konare Law","employment":"full_time","first_seen":"2026-12-11","id":"bamboohr:konarelaw:228","location":"San Diego, California","reposts":1,"team":"Legal Team","title":"Legal Assistant"}
+{"company":"Konare Law","employment":"full_time","first_seen":"2026-12-11","id":"bamboohr:konarelaw:229","remote":true,"team":"Legal Team","title":"Immigration Paralegal (Houston, Texas)"}

@@ -1,4 +1,4 @@
-{"company":"Torq","first_seen":"2026-10-30","id":"greenhouse:torq:5796560004","location":"United States","posted":"2026-02-06","skills":["forecasting"],"team":"Sales","title":"Named Accounts Regional Sales Manager - Chicago","years":5}
+{"closed_at":"2026-12-11","company":"Torq","first_seen":"2026-10-30","id":"greenhouse:torq:5796560004","location":"United States","posted":"2026-02-06","skills":["forecasting"],"team":"Sales","title":"Named Accounts Regional Sales Manager - Chicago","years":5}
 {"closed_at":"2026-10-08","company":"Torq","first_seen":"2026-10-01","id":"greenhouse:torq:5806980004","location":"Tel Aviv","posted":"2026-02-18","team":"Product","title":"Technical Product Manager"}
 {"company":"Torq","first_seen":"2026-10-30","id":"greenhouse:torq:5811127004","location":"United States","posted":"2026-02-23","skills":["forecasting"],"team":"Sales","title":"Named Accounts Regional Sales Manager - Ohio Valley","years":5}
 {"closed_at":"2026-11-08","company":"Torq","first_seen":"2026-10-30","id":"greenhouse:torq:5980405004","location":"Washington, D.C.","posted":"2026-04-23","skills":["agile"],"team":"Marketing","title":"Director, Analyst Relations","years":8}
@@ -55,3 +55,5 @@
 {"company":"Torq","first_seen":"2026-12-03","id":"greenhouse:torq:6275098004","location":"United States","posted":"2026-12-02","skills":["forecasting"],"team":"Sales","title":"Major Accounts Regional Sales Manager - Florida"}
 {"company":"Torq","first_seen":"2026-12-07","id":"greenhouse:torq:6281540004","location":"Tel Aviv","posted":"2026-12-07","skills":["aws","java","ci/cd","kubernetes","docker"],"team":"R&D","title":"Senior Software Engineer- Cloud Infrastructure","years":10}
 {"company":"Torq","first_seen":"2026-12-09","id":"greenhouse:torq:6283185004","location":"Spain","posted":"2026-12-09","team":"Customers","title":"Customer Success Engineering Manager (EMEA)","years":3}
+{"company":"Torq","first_seen":"2026-12-11","id":"greenhouse:torq:6286148004","location":"Spain","posted":"2026-12-10","skills":["forecasting","salesforce","spanish"],"team":"Sales","title":"Regional Sales Manager, Spain"}
+{"company":"Torq","first_seen":"2026-12-11","id":"greenhouse:torq:6286151004","location":"Sweden","posted":"2026-12-10","skills":["forecasting","salesforce"],"team":"Sales","title":"Regional Sales Manager, Nordics"}

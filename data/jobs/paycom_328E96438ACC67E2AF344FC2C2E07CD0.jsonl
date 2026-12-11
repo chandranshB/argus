@@ -3,7 +3,7 @@
 {"closed_at":"2026-10-09","company":"Mr. Greens","employment":"full_time","first_seen":"2026-10-01","id":"paycom:328E96438ACC67E2AF344FC2C2E07CD0:335127","location":"United States","posted":"2025-07-11","skills":["cdl"],"team":"Transportation","title":"Class A CDL Drivers"}
 {"closed_at":"2026-10-09","company":"Mr. Greens","employment":"full_time","first_seen":"2026-10-01","id":"paycom:328E96438ACC67E2AF344FC2C2E07CD0:336152","location":"United States","posted":"2025-07-11","team":"Sales","title":"Inside Sales Representative"}
 {"closed_at":"2026-10-09","company":"Mr. Greens","employment":"full_time","first_seen":"2026-08-15","id":"paycom:328E96438ACC67E2AF344FC2C2E07CD0:341834","location":"United States","posted":"2025-07-11","team":"Transportation","title":"Driver"}
-{"company":"Mr. Greens","employment":"full_time","first_seen":"2026-10-01","id":"paycom:328E96438ACC67E2AF344FC2C2E07CD0:343339","location":"Fine Foods - Hallandale Beach, FL 33009-2175","title":"Protein Buyer"}
+{"closed_at":"2026-12-11","company":"Mr. Greens","employment":"full_time","first_seen":"2026-10-01","id":"paycom:328E96438ACC67E2AF344FC2C2E07CD0:343339","location":"Fine Foods - Hallandale Beach, FL 33009-2175","title":"Protein Buyer"}
 {"closed_at":"2026-10-13","company":"Mr. Greens","first_seen":"2026-08-29","id":"paycom:328E96438ACC67E2AF344FC2C2E07CD0:346127","location":"United States","posted":"2025-07-11","team":"Warehouse","title":"Night Crew Selector"}
 {"closed_at":"2026-11-25","company":"Mr. Greens","first_seen":"2026-09-09","id":"paycom:328E96438ACC67E2AF344FC2C2E07CD0:350247","location":"United States","posted":"2025-07-11","team":"Sales","title":"Sales Representative - Galveston, TX"}
 {"closed_at":"2026-10-14","company":"Mr. Greens","employment":"full_time","first_seen":"2026-09-21","id":"paycom:328E96438ACC67E2AF344FC2C2E07CD0:353031","location":"United States","posted":"2025-07-11","title":"IT Support Specialist"}
@@ -60,9 +60,9 @@
 {"company":"Mr. Greens","employment":"full_time","first_seen":"2026-11-25","id":"paycom:328E96438ACC67E2AF344FC2C2E07CD0:364964","location":"ATX - Austin, TX 78758","title":"Warehouse Supervisor"}
 {"closed_at":"2026-12-03","company":"Mr. Greens","first_seen":"2026-11-25","id":"paycom:328E96438ACC67E2AF344FC2C2E07CD0:365084","location":"Dallas - Arlington, TX 76011","reposts":2,"title":"Night Crew Selector"}
 {"company":"Mr. Greens","first_seen":"2026-11-25","id":"paycom:328E96438ACC67E2AF344FC2C2E07CD0:365181","location":"Houston - Houston, TX 77007","reposts":2,"title":"Night Crew Selector"}
-{"company":"Mr. Greens","employment":"full_time","first_seen":"2026-11-25","id":"paycom:328E96438ACC67E2AF344FC2C2E07CD0:365253","location":"Dallas - Arlington, TX 76011","reposts":1,"title":"Driver"}
+{"closed_at":"2026-12-11","company":"Mr. Greens","employment":"full_time","first_seen":"2026-11-25","id":"paycom:328E96438ACC67E2AF344FC2C2E07CD0:365253","location":"Dallas - Arlington, TX 76011","reposts":1,"title":"Driver"}
 {"closed_at":"2026-12-03","company":"Mr. Greens","first_seen":"2026-11-25","id":"paycom:328E96438ACC67E2AF344FC2C2E07CD0:365257","location":"Dallas - Arlington, TX 76011","reposts":1,"title":"Custodian"}
-{"company":"Mr. Greens","first_seen":"2026-11-25","id":"paycom:328E96438ACC67E2AF344FC2C2E07CD0:365307","location":"ATX - Austin, TX 78758","reposts":2,"skills":["customer_service"],"title":"Customer Service Representative"}
+{"closed_at":"2026-12-11","company":"Mr. Greens","first_seen":"2026-11-25","id":"paycom:328E96438ACC67E2AF344FC2C2E07CD0:365307","location":"ATX - Austin, TX 78758","reposts":2,"skills":["customer_service"],"title":"Customer Service Representative"}
 {"closed_at":"2026-12-04","company":"Mr. Greens","first_seen":"2026-11-25","id":"paycom:328E96438ACC67E2AF344FC2C2E07CD0:365428","location":"SNA - San Antonio, TX 78223","reposts":2,"title":"Night Crew Selector"}
 {"company":"Mr. Greens","first_seen":"2026-11-27","id":"paycom:328E96438ACC67E2AF344FC2C2E07CD0:365623","location":"ATX - Austin, TX 78758","title":"Sales Representative Austin Area"}
 {"closed_at":"2026-12-08","company":"Mr. Greens","first_seen":"2026-11-27","id":"paycom:328E96438ACC67E2AF344FC2C2E07CD0:365627","location":"Dallas - Arlington, TX 76011","reposts":2,"title":"Day Crew Selector"}
@@ -78,3 +78,5 @@
 {"company":"Mr. Greens","first_seen":"2026-12-08","id":"paycom:328E96438ACC67E2AF344FC2C2E07CD0:367269","location":"SNA - San Antonio, TX 78223","title":"Outside Sales Representative"}
 {"company":"Mr. Greens","first_seen":"2026-12-08","id":"paycom:328E96438ACC67E2AF344FC2C2E07CD0:367517","location":"ATX - Austin, TX 78758","skills":["bilingual"],"title":"Bilingual Human Resources Generalist"}
 {"company":"Mr. Greens","first_seen":"2026-12-10","id":"paycom:328E96438ACC67E2AF344FC2C2E07CD0:367757","location":"Central Florida - Plant City, FL 33566","reposts":2,"title":"Router"}
+{"company":"Mr. Greens","employment":"full_time","first_seen":"2026-12-11","id":"paycom:328E96438ACC67E2AF344FC2C2E07CD0:367865","location":"Fine Foods - Hallandale Beach, FL 33009-2175","title":"Protein Production Manager"}
+{"company":"Mr. Greens","first_seen":"2026-12-11","id":"paycom:328E96438ACC67E2AF344FC2C2E07CD0:367953","location":"SEF - Miami, FL 33167","title":"Night Router"}

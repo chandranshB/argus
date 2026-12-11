@@ -37,7 +37,7 @@
 {"company":"Enterprise Management Solutions","employment":"full_time","first_seen":"2026-11-08","id":"bamboohr:ems:313","location":"Baltimore, Maryland","title":"Chief Human Resources Officer"}
 {"company":"Enterprise Management Solutions","employment":"full_time","first_seen":"2026-11-23","id":"bamboohr:ems:319","location":"Baltimore, Maryland","title":"Front Desk Security Guard"}
 {"company":"Enterprise Management Solutions","employment":"full_time","first_seen":"2026-11-23","id":"bamboohr:ems:323","location":"Baltimore, Maryland","title":"Medical Receptionist"}
-{"company":"Enterprise Management Solutions","first_seen":"2026-11-24","id":"bamboohr:ems:327","remote":true,"team":"Patient Access","title":"Patient Access Specialist 1"}
+{"closed_at":"2026-12-10","company":"Enterprise Management Solutions","first_seen":"2026-11-24","id":"bamboohr:ems:327","remote":true,"team":"Patient Access","title":"Patient Access Specialist 1"}
 {"closed_at":"2026-11-25","company":"Enterprise Management Solutions","first_seen":"2026-11-24","id":"bamboohr:ems:328","remote":true,"team":"Patient Access","title":"Patient Access Specialist 2"}
 {"company":"Enterprise Management Solutions","employment":"part_time","first_seen":"2026-11-08","id":"bamboohr:ems:329","location":"Baltimore, Maryland","team":"Special Police","title":"Special Police Officer 1"}
 {"company":"Enterprise Management Solutions","employment":"full_time","first_seen":"2026-11-08","id":"bamboohr:ems:338","location":"Baltimore, Maryland","title":"General Manager - Catering Operations"}
@@ -45,9 +45,9 @@
 {"company":"Enterprise Management Solutions","first_seen":"2026-11-08","id":"bamboohr:ems:360","location":"Baltimore, Maryland","title":"Co-Occurring Disorder Counselor 26"}
 {"company":"Enterprise Management Solutions","first_seen":"2026-11-08","id":"bamboohr:ems:364","location":"Baltimore, Maryland","title":"Co-Occurring Disorder Counselor 27"}
 {"closed_at":"2026-11-25","company":"Enterprise Management Solutions","first_seen":"2026-11-23","id":"bamboohr:ems:367","remote":true,"title":"Integrated Support Coordinator"}
-{"company":"Enterprise Management Solutions","employment":"contract","first_seen":"2026-11-08","id":"bamboohr:ems:368","location":"Baltimore, Maryland","title":"Program Assistant Intern 1"}
-{"company":"Enterprise Management Solutions","employment":"contract","first_seen":"2026-11-08","id":"bamboohr:ems:369","location":"Baltimore, Maryland","title":"Program Assistant Intern 2"}
-{"company":"Enterprise Management Solutions","employment":"contract","first_seen":"2026-11-08","id":"bamboohr:ems:383","location":"Baltimore, Maryland","title":"Program Assistant Intern 3"}
+{"closed_at":"2026-12-10","company":"Enterprise Management Solutions","employment":"contract","first_seen":"2026-11-08","id":"bamboohr:ems:368","location":"Baltimore, Maryland","title":"Program Assistant Intern 1"}
+{"closed_at":"2026-12-10","company":"Enterprise Management Solutions","employment":"contract","first_seen":"2026-11-08","id":"bamboohr:ems:369","location":"Baltimore, Maryland","title":"Program Assistant Intern 2"}
+{"closed_at":"2026-12-10","company":"Enterprise Management Solutions","employment":"contract","first_seen":"2026-11-08","id":"bamboohr:ems:383","location":"Baltimore, Maryland","title":"Program Assistant Intern 3"}
 {"company":"Enterprise Management Solutions","employment":"full_time","first_seen":"2026-11-17","id":"bamboohr:ems:392","location":"Baltimore, Maryland","title":"Chief Information Security Officer (CISO)"}
 {"company":"Enterprise Management Solutions","first_seen":"2026-11-08","id":"bamboohr:ems:405","remote":true,"title":"Athlete Representation Sales Consultant"}
 {"closed_at":"2026-11-24","company":"Enterprise Management Solutions","first_seen":"2026-11-23","id":"bamboohr:ems:407","remote":true,"title":"Moving Services Sales Consultant"}
@@ -80,14 +80,14 @@
 {"company":"Enterprise Management Solutions","employment":"full_time","first_seen":"2026-11-08","id":"bamboohr:ems:507","location":"Parkton, Maryland","team":"Outpatient Mental Health","title":"Mental Health Counselor - Seventh District Elementary School"}
 {"company":"Enterprise Management Solutions","employment":"full_time","first_seen":"2026-11-08","id":"bamboohr:ems:508","location":"Freeland, Maryland","team":"Outpatient Mental Health","title":"Mental Health Counselor - Prettyboy Elementary School"}
 {"company":"Enterprise Management Solutions","employment":"part_time","first_seen":"2026-11-08","id":"bamboohr:ems:512","location":"Baltimore, Maryland","title":"Cook 6"}
-{"company":"Enterprise Management Solutions","employment":"full_time","first_seen":"2026-11-08","id":"bamboohr:ems:531","location":"Baltimore, Maryland","title":"Managing Director of Business Services, Logistics & Ventures"}
+{"closed_at":"2026-12-10","company":"Enterprise Management Solutions","employment":"full_time","first_seen":"2026-11-08","id":"bamboohr:ems:531","location":"Baltimore, Maryland","title":"Managing Director of Business Services, Logistics & Ventures"}
 {"company":"Enterprise Management Solutions","employment":"full_time","first_seen":"2026-11-08","id":"bamboohr:ems:532","location":"Baltimore, Maryland","title":"Executive Director of Clinical Healthcare Operations"}
 {"company":"Enterprise Management Solutions","employment":"full_time","first_seen":"2026-11-08","id":"bamboohr:ems:534","location":"Baltimore, Maryland","team":"Facilities Management","title":"Managing Director of Property, Facilities & Asset Management"}
 {"company":"Enterprise Management Solutions","employment":"full_time","first_seen":"2026-11-08","id":"bamboohr:ems:547","location":"Baltimore, Maryland","team":"Residential Treatment Program","title":"Addictions Counselor 7"}
 {"company":"Enterprise Management Solutions","employment":"full_time","first_seen":"2026-11-08","id":"bamboohr:ems:548","location":"Baltimore, Maryland","team":"Residential Treatment Program","title":"Addictions Counselor 8"}
 {"closed_at":"2026-11-24","company":"Enterprise Management Solutions","employment":"part_time","first_seen":"2026-11-08","id":"bamboohr:ems:551","location":"Baltimore, Maryland","title":"Moving Team Lead"}
 {"company":"Enterprise Management Solutions","employment":"part_time","first_seen":"2026-11-20","id":"bamboohr:ems:554","location":"Aylett, Virginia","title":"Center Manager"}
-{"company":"Enterprise Management Solutions","employment":"full_time","first_seen":"2026-11-20","id":"bamboohr:ems:558","location":"Baltimore, Maryland","team":"Bookkeeping","title":"Associate Staff Accountant"}
+{"closed_at":"2026-12-10","company":"Enterprise Management Solutions","employment":"full_time","first_seen":"2026-11-20","id":"bamboohr:ems:558","location":"Baltimore, Maryland","team":"Bookkeeping","title":"Associate Staff Accountant"}
 {"company":"Enterprise Management Solutions","employment":"contract","first_seen":"2026-11-08","id":"bamboohr:ems:565","location":"Baltimore, Maryland","reposts":1,"title":"Licensed Psychologist"}
 {"company":"Enterprise Management Solutions","employment":"contract","first_seen":"2026-11-08","id":"bamboohr:ems:566","location":"Baltimore, Maryland","title":"Licensed Marriage and Family Therapist"}
 {"company":"Enterprise Management Solutions","first_seen":"2026-11-08","id":"bamboohr:ems:570","remote":true,"title":"Operations Manager - Next Churchill Business Inc."}
@@ -101,7 +101,7 @@
 {"company":"Enterprise Management Solutions","employment":"part_time","first_seen":"2026-11-23","id":"bamboohr:ems:587","location":"Aylett, Virginia","title":"Operations Manager – King William"}
 {"company":"Enterprise Management Solutions","employment":"full_time","first_seen":"2026-11-08","id":"bamboohr:ems:590","location":"Baltimore, Maryland","team":"Legal Operations","title":"Paralegal"}
 {"closed_at":"2026-11-24","company":"Enterprise Management Solutions","first_seen":"2026-11-08","id":"bamboohr:ems:600","remote":true,"title":"OMHC Prior Authorization Specialist"}
-{"company":"Enterprise Management Solutions","first_seen":"2026-11-08","id":"bamboohr:ems:603","remote":true,"title":"RRP Prior Authorization Specialist"}
+{"closed_at":"2026-12-10","company":"Enterprise Management Solutions","first_seen":"2026-11-08","id":"bamboohr:ems:603","remote":true,"title":"RRP Prior Authorization Specialist"}
 {"company":"Enterprise Management Solutions","first_seen":"2026-11-08","id":"bamboohr:ems:604","remote":true,"skills":["talent_acquisition"],"team":"Human Resources","title":"Talent Acquisition Specialist 5"}
 {"company":"Enterprise Management Solutions","employment":"part_time","first_seen":"2026-11-08","id":"bamboohr:ems:610","location":"Baltimore, Maryland","team":"Facilities Management","title":"Gardener 1"}
 {"company":"Enterprise Management Solutions","employment":"part_time","first_seen":"2026-11-08","id":"bamboohr:ems:611","location":"King william, Virginia","team":"Facilities Management","title":"Gardener 2"}
@@ -138,7 +138,7 @@
 {"company":"Enterprise Management Solutions","employment":"full_time","first_seen":"2026-11-20","id":"bamboohr:ems:651","location":"Parkton, Maryland","team":"Outpatient Mental Health","title":"Mental Health Counselor - Seventh District Elementary School"}
 {"closed_at":"2026-11-24","company":"Enterprise Management Solutions","first_seen":"2026-11-23","id":"bamboohr:ems:652","remote":true,"team":"Human Resources","title":"Compensation & Benefits Specialist"}
 {"company":"Enterprise Management Solutions","employment":"part_time","first_seen":"2026-11-23","id":"bamboohr:ems:653","location":"Baltimore, Maryland","title":"Family Nurse Practitioner"}
-{"company":"Enterprise Management Solutions","first_seen":"2026-11-23","id":"bamboohr:ems:654","location":"Baltimore, Maryland","team":"Facilities Management","title":"Housekeeper"}
+{"closed_at":"2026-12-10","company":"Enterprise Management Solutions","first_seen":"2026-11-23","id":"bamboohr:ems:654","location":"Baltimore, Maryland","team":"Facilities Management","title":"Housekeeper"}
 {"closed_at":"2026-11-24","company":"Enterprise Management Solutions","first_seen":"2026-11-23","id":"bamboohr:ems:655","remote":true,"team":"Patient Access","title":"Patient Access Specialist"}
 {"company":"Enterprise Management Solutions","employment":"full_time","first_seen":"2026-11-24","id":"bamboohr:ems:656","location":"Baltimore, Maryland","team":"Corporate and Professional Services Staffing","title":"Project and Office Manager"}
 {"closed_at":"2026-12-04","company":"Enterprise Management Solutions","first_seen":"2026-11-26","id":"bamboohr:ems:657","remote":true,"team":"Corporate and Professional Services Staffing","title":"Claims Processor"}
@@ -148,3 +148,4 @@
 {"company":"Enterprise Management Solutions","first_seen":"2026-12-02","id":"bamboohr:ems:663","remote":true,"team":"Corporate and Professional Services Staffing","title":"Assisted Living and Residential SUD Treatment Staff Records Compliance Specialist"}
 {"company":"Enterprise Management Solutions","first_seen":"2026-12-04","id":"bamboohr:ems:664","remote":true,"team":"Corporate and Professional Services Staffing","title":"PRP/BHH Staff Records Compliance Specialist"}
 {"company":"Enterprise Management Solutions","first_seen":"2026-12-04","id":"bamboohr:ems:665","remote":true,"team":"Corporate and Professional Services Staffing","title":"OMHC and Outpatient SUD Staff Records Compliance Specialist"}
+{"company":"Enterprise Management Solutions","employment":"full_time","first_seen":"2026-12-10","id":"bamboohr:ems:666","location":"Pikesville, Maryland","team":"Outpatient Mental Health","title":"Mental Health Counselor - Bedford Elementary School"}

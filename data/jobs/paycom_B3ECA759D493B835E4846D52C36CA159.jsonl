@@ -40,7 +40,7 @@
 {"closed_at":"2026-10-13","company":"Spinato's Pizzeria","first_seen":"2026-09-03","id":"paycom:B3ECA759D493B835E4846D52C36CA159:310909","location":"United States","posted":"2025-05-12","title":"North Phoenix - Sauté Cook"}
 {"closed_at":"2026-11-25","company":"Spinato's Pizzeria","first_seen":"2026-09-03","id":"paycom:B3ECA759D493B835E4846D52C36CA159:310966","location":"United States","posted":"2025-05-12","title":"Central Phoenix - Salad & Sandwich"}
 {"closed_at":"2026-11-25","company":"Spinato's Pizzeria","first_seen":"2026-09-04","id":"paycom:B3ECA759D493B835E4846D52C36CA159:311292","location":"United States","posted":"2025-05-12","title":"Scottsdale - Prep and Dishwasher"}
-{"company":"Spinato's Pizzeria","first_seen":"2026-09-15","id":"paycom:B3ECA759D493B835E4846D52C36CA159:313154","location":"CENTRAL PHOENIX - PHOENIX, AZ 85014","title":"Central Phoenix - Prep and Dishwasher"}
+{"closed_at":"2026-12-10","company":"Spinato's Pizzeria","first_seen":"2026-09-15","id":"paycom:B3ECA759D493B835E4846D52C36CA159:313154","location":"CENTRAL PHOENIX - PHOENIX, AZ 85014","title":"Central Phoenix - Prep and Dishwasher"}
 {"closed_at":"2026-10-10","company":"Spinato's Pizzeria","first_seen":"2026-10-09","id":"paycom:B3ECA759D493B835E4846D52C36CA159:313836","location":"United States","posted":"2025-05-12","skills":["social_media"],"title":"Social Media Manager"}
 {"company":"Spinato's Pizzeria","first_seen":"2026-10-04","id":"paycom:B3ECA759D493B835E4846D52C36CA159:316983","location":"Gilbert - Gilbert, AZ 85296","title":"Gilbert - Pizza Line Cook"}
 {"company":"Spinato's Pizzeria","first_seen":"2026-10-04","id":"paycom:B3ECA759D493B835E4846D52C36CA159:317012","location":"Gilbert - Gilbert, AZ 85296","title":"Gilbert - Salad & Sandwich"}
@@ -60,10 +60,10 @@
 {"company":"Spinato's Pizzeria","first_seen":"2026-10-24","id":"paycom:B3ECA759D493B835E4846D52C36CA159:322388","location":"CENTRAL PHOENIX - PHOENIX, AZ 85014","title":"Central Phoenix - Busser"}
 {"company":"Spinato's Pizzeria","first_seen":"2026-10-24","id":"paycom:B3ECA759D493B835E4846D52C36CA159:322459","location":"CENTRAL PHOENIX - PHOENIX, AZ 85014","title":"Central Phoenix - Host/Hostess"}
 {"company":"Spinato's Pizzeria","first_seen":"2026-11-25","id":"paycom:B3ECA759D493B835E4846D52C36CA159:323516","location":"TEMPE - TEMPE, AZ 85288","title":"Tempe - Hostess"}
-{"company":"Spinato's Pizzeria","first_seen":"2026-11-25","id":"paycom:B3ECA759D493B835E4846D52C36CA159:324604","location":"NORTH PHOENIX - PHOENIX, AZ 85022","reposts":1,"title":"North Phoenix - Prep and Dishwasher"}
-{"company":"Spinato's Pizzeria","first_seen":"2026-11-25","id":"paycom:B3ECA759D493B835E4846D52C36CA159:324676","location":"NORTH PHOENIX - PHOENIX, AZ 85022","reposts":1,"title":"North Phoenix - Sauté Cook"}
-{"company":"Spinato's Pizzeria","first_seen":"2026-11-25","id":"paycom:B3ECA759D493B835E4846D52C36CA159:324747","location":"NORTH PHOENIX - PHOENIX, AZ 85022","reposts":1,"title":"North Phoenix - Pizza Line Cook"}
-{"company":"Spinato's Pizzeria","first_seen":"2026-11-25","id":"paycom:B3ECA759D493B835E4846D52C36CA159:324820","location":"NORTH PHOENIX - PHOENIX, AZ 85022","title":"North Phoenix - Salad & Sandwich"}
+{"closed_at":"2026-12-10","company":"Spinato's Pizzeria","first_seen":"2026-11-25","id":"paycom:B3ECA759D493B835E4846D52C36CA159:324604","location":"NORTH PHOENIX - PHOENIX, AZ 85022","reposts":1,"title":"North Phoenix - Prep and Dishwasher"}
+{"closed_at":"2026-12-10","company":"Spinato's Pizzeria","first_seen":"2026-11-25","id":"paycom:B3ECA759D493B835E4846D52C36CA159:324676","location":"NORTH PHOENIX - PHOENIX, AZ 85022","reposts":1,"title":"North Phoenix - Sauté Cook"}
+{"closed_at":"2026-12-10","company":"Spinato's Pizzeria","first_seen":"2026-11-25","id":"paycom:B3ECA759D493B835E4846D52C36CA159:324747","location":"NORTH PHOENIX - PHOENIX, AZ 85022","reposts":1,"title":"North Phoenix - Pizza Line Cook"}
+{"closed_at":"2026-12-10","company":"Spinato's Pizzeria","first_seen":"2026-11-25","id":"paycom:B3ECA759D493B835E4846D52C36CA159:324820","location":"NORTH PHOENIX - PHOENIX, AZ 85022","title":"North Phoenix - Salad & Sandwich"}
 {"company":"Spinato's Pizzeria","first_seen":"2026-11-25","id":"paycom:B3ECA759D493B835E4846D52C36CA159:325120","location":"AHWATUKEE - PHOENIX, AZ 85048","title":"Ahwatukee - Pizza Line Cook"}
 {"closed_at":"2026-12-08","company":"Spinato's Pizzeria","first_seen":"2026-11-25","id":"paycom:B3ECA759D493B835E4846D52C36CA159:325137","location":"AHWATUKEE - PHOENIX, AZ 85048","title":"Ahwatukee - Salad & Sandwich"}
 {"company":"Spinato's Pizzeria","first_seen":"2026-11-25","id":"paycom:B3ECA759D493B835E4846D52C36CA159:325162","location":"AHWATUKEE - PHOENIX, AZ 85048","title":"Ahwatukee - Sauté Cook"}
@@ -75,5 +75,9 @@
 {"company":"Spinato's Pizzeria","first_seen":"2026-12-10","id":"paycom:B3ECA759D493B835E4846D52C36CA159:330600","location":"AHWATUKEE - PHOENIX, AZ 85048","reposts":1,"title":"Ahwatukee - Host/Hostess"}
 {"company":"Spinato's Pizzeria","first_seen":"2026-12-10","id":"paycom:B3ECA759D493B835E4846D52C36CA159:330642","location":"AHWATUKEE - PHOENIX, AZ 85048","reposts":1,"title":"Ahwatukee - Cashier"}
 {"company":"Spinato's Pizzeria","first_seen":"2026-12-10","id":"paycom:B3ECA759D493B835E4846D52C36CA159:330691","location":"AHWATUKEE - PHOENIX, AZ 85048","title":"Ahwatukee - Delivery Driver"}
+{"company":"Spinato's Pizzeria","first_seen":"2026-12-10","id":"paycom:B3ECA759D493B835E4846D52C36CA159:330894","location":"NORTH PHOENIX - PHOENIX, AZ 85022","reposts":2,"title":"North Phoenix - Pizza Line Cook"}
+{"company":"Spinato's Pizzeria","first_seen":"2026-12-10","id":"paycom:B3ECA759D493B835E4846D52C36CA159:330919","location":"NORTH PHOENIX - PHOENIX, AZ 85022","title":"North Phoenix - Prep and Dishwasher"}
+{"company":"Spinato's Pizzeria","first_seen":"2026-12-10","id":"paycom:B3ECA759D493B835E4846D52C36CA159:330976","location":"NORTH PHOENIX - PHOENIX, AZ 85022","title":"North Phoenix - Salad & Sandwich"}
+{"company":"Spinato's Pizzeria","first_seen":"2026-12-10","id":"paycom:B3ECA759D493B835E4846D52C36CA159:331017","location":"NORTH PHOENIX - PHOENIX, AZ 85022","reposts":2,"title":"North Phoenix - Sauté Cook"}
 {"company":"Spinato's Pizzeria","first_seen":"2026-10-01","id":"paycom:B3ECA759D493B835E4846D52C36CA159:51346","location":"Gilbert - Gilbert, AZ 85296","title":"Gilbert - Delivery Driver"}
 {"company":"Spinato's Pizzeria","first_seen":"2026-10-01","id":"paycom:B3ECA759D493B835E4846D52C36CA159:55954","location":"Concessions - Suns  - Phoenix, AZ 85004","skills":["customer_service","cash_handling"],"title":"Concessions - Cashier & Cook Positions"}

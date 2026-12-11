@@ -84,14 +84,14 @@
 {"company":"Kettle Cuisine","first_seen":"2026-11-25","id":"paycom:53B397C10660BE45440CC3D4039FC9A4:201706","location":"Lynn Plant - Lynn, MA 01901","remote":true,"title":"Vendor and Ingredient Specialist"}
 {"company":"Kettle Cuisine","first_seen":"2026-11-25","id":"paycom:53B397C10660BE45440CC3D4039FC9A4:201715","location":"Lynn Plant - Lynn, MA 01901","remote":true,"title":"Labeling Compliance Specialist"}
 {"company":"Kettle Cuisine","first_seen":"2026-11-25","id":"paycom:53B397C10660BE45440CC3D4039FC9A4:202066","location":"Green Bay Plant - Green Bay, WI 54303","reposts":1,"title":"Packaging Associate 2nd Shift"}
-{"closed_at":"2026-12-02","company":"Kettle Cuisine","first_seen":"2026-11-25","id":"paycom:53B397C10660BE45440CC3D4039FC9A4:202080","location":"Green Bay Plant - Green Bay, WI 54303","reposts":1,"title":"Kitchen Machine Operator - 3rd Shift"}
+{"company":"Kettle Cuisine","first_seen":"2026-11-25","id":"paycom:53B397C10660BE45440CC3D4039FC9A4:202080","location":"Green Bay Plant - Green Bay, WI 54303","reposts":1,"title":"Kitchen Machine Operator - 3rd Shift"}
 {"company":"Kettle Cuisine","first_seen":"2026-11-25","id":"paycom:53B397C10660BE45440CC3D4039FC9A4:202123","location":"Everett Plant - Everett, WA 98203","skills":["haccp"],"title":"Quality Assurance (QA) Technician (3rd Shift)"}
 {"company":"Kettle Cuisine","first_seen":"2026-11-25","id":"paycom:53B397C10660BE45440CC3D4039FC9A4:202141","location":"Everett Plant - Everett, WA 98203","title":"Quality Test Kitchen Assistant"}
 {"company":"Kettle Cuisine","first_seen":"2026-11-25","id":"paycom:53B397C10660BE45440CC3D4039FC9A4:202474","location":"Everett Plant - Everett, WA 98203","title":"Maintenance Mechanic (Day Shift 1A)"}
 {"company":"Kettle Cuisine","first_seen":"2026-11-25","id":"paycom:53B397C10660BE45440CC3D4039FC9A4:202483","location":"Everett Plant - Everett, WA 98203","title":"Maintenance Mechanic (Day Shift 2A)"}
-{"company":"Kettle Cuisine","first_seen":"2026-11-25","id":"paycom:53B397C10660BE45440CC3D4039FC9A4:202567","location":"Lynn Plant - Lynn, MA 01901","reposts":2,"title":"Operator-1"}
+{"closed_at":"2026-12-11","company":"Kettle Cuisine","first_seen":"2026-11-25","id":"paycom:53B397C10660BE45440CC3D4039FC9A4:202567","location":"Lynn Plant - Lynn, MA 01901","reposts":2,"title":"Operator-1"}
 {"company":"Kettle Cuisine","first_seen":"2026-11-25","id":"paycom:53B397C10660BE45440CC3D4039FC9A4:202582","location":"Everett Plant - Everett, WA 98203","title":"EHS Manager - Manufacturing"}
-{"company":"Kettle Cuisine","first_seen":"2026-11-25","id":"paycom:53B397C10660BE45440CC3D4039FC9A4:202750","location":"Green Bay Plant - Green Bay, WI 54303","reposts":1,"title":"Kitchen Machine Operator - 1st Shift"}
+{"closed_at":"2026-12-11","company":"Kettle Cuisine","first_seen":"2026-11-25","id":"paycom:53B397C10660BE45440CC3D4039FC9A4:202750","location":"Green Bay Plant - Green Bay, WI 54303","reposts":1,"title":"Kitchen Machine Operator - 1st Shift"}
 {"closed_at":"2026-12-05","company":"Kettle Cuisine","first_seen":"2026-11-25","id":"paycom:53B397C10660BE45440CC3D4039FC9A4:203150","location":"Lynn Plant - Lynn, MA 01901","remote":true,"title":"Regional Sales Manager - Western Region"}
 {"company":"Kettle Cuisine","first_seen":"2026-11-25","id":"paycom:53B397C10660BE45440CC3D4039FC9A4:203169","location":"Everett Plant - Everett, WA 98203","skills":["haccp"],"title":"Quality Assurance (QA) Technician (1st Shift)"}
 {"company":"Kettle Cuisine","first_seen":"2026-11-25","id":"paycom:53B397C10660BE45440CC3D4039FC9A4:203202","location":"Everett Plant - Everett, WA 98203","reposts":1,"skills":["haccp"],"title":"Quality Assurance (QA) Technician (2nd Shift)"}
@@ -106,3 +106,6 @@
 {"company":"Kettle Cuisine","employment":"full_time","first_seen":"2026-12-09","id":"paycom:53B397C10660BE45440CC3D4039FC9A4:205937","location":"Lynn Plant - Lynn, MA 01901","remote":true,"title":"National Sales Manager - Non-Commercial Foodservice"}
 {"company":"Kettle Cuisine","first_seen":"2026-12-09","id":"paycom:53B397C10660BE45440CC3D4039FC9A4:205959","location":"Lynn Plant - Lynn, MA 01901","remote":true,"title":"National Account Manager - Western Region Foodservice"}
 {"company":"Kettle Cuisine","first_seen":"2026-12-10","id":"paycom:53B397C10660BE45440CC3D4039FC9A4:206047","location":"Everett Plant - Everett, WA 98203","title":"Prep Associate (2nd Shift)"}
+{"company":"Kettle Cuisine","first_seen":"2026-12-11","id":"paycom:53B397C10660BE45440CC3D4039FC9A4:206125","location":"Lynn Plant - Lynn, MA 01901","title":"Maintenance Technician"}
+{"company":"Kettle Cuisine","employment":"full_time","first_seen":"2026-12-11","id":"paycom:53B397C10660BE45440CC3D4039FC9A4:206165","location":"Lynn Plant - Lynn, MA 01901","title":"Produce Prep Associate"}
+{"company":"Kettle Cuisine","first_seen":"2026-12-11","id":"paycom:53B397C10660BE45440CC3D4039FC9A4:206188","location":"Everett Plant - Everett, WA 98203","title":"PREP ASSOCIATE"}

@@ -34,7 +34,7 @@
 {"company":"City Bank","employment":"full_time","first_seen":"2026-11-25","id":"paycom:C1C5290F13485829F6B6536F5B714553:341263","location":"Main Bank - Lubbock, TX 79407","title":"Mortgage Lending Assistant"}
 {"company":"City Bank","employment":"full_time","first_seen":"2026-11-25","id":"paycom:C1C5290F13485829F6B6536F5B714553:341293","location":"Houston - City Centre - Houston, TX 77024","reposts":1,"title":"Commercial Lending Assistant"}
 {"closed_at":"2026-12-03","company":"City Bank","employment":"full_time","first_seen":"2026-11-25","id":"paycom:C1C5290F13485829F6B6536F5B714553:342688","location":"Operations Center - Lubbock, TX 79407","title":"Customer Xperience Representative"}
-{"company":"City Bank","employment":"full_time","first_seen":"2026-11-25","id":"paycom:C1C5290F13485829F6B6536F5B714553:343039","location":"Main Bank - Lubbock, TX 79407","reposts":2,"title":"Teller"}
+{"closed_at":"2026-12-11","company":"City Bank","employment":"full_time","first_seen":"2026-11-25","id":"paycom:C1C5290F13485829F6B6536F5B714553:343039","location":"Main Bank - Lubbock, TX 79407","reposts":2,"title":"Teller"}
 {"company":"City Bank","employment":"full_time","first_seen":"2026-11-25","id":"paycom:C1C5290F13485829F6B6536F5B714553:343265","location":"Operations Center - Lubbock, TX 79407","remote":true,"title":"Mortgage Underwriter"}
 {"closed_at":"2026-12-04","company":"City Bank","employment":"part_time","first_seen":"2026-11-25","id":"paycom:C1C5290F13485829F6B6536F5B714553:343383","location":"Main Bank - Lubbock, TX 79407","title":"Part-Time Teller Support Specialist"}
 {"company":"City Bank","employment":"full_time","first_seen":"2026-11-25","id":"paycom:C1C5290F13485829F6B6536F5B714553:343470","location":"Operations Center - Lubbock, TX 79407","title":"Exception Processing Specialist"}
@@ -47,3 +47,7 @@
 {"company":"City Bank","employment":"full_time","first_seen":"2026-12-02","id":"paycom:C1C5290F13485829F6B6536F5B714553:344685","location":"Operations Center - Lubbock, TX 79407","reposts":1,"title":"Exception Processing Specialist"}
 {"company":"City Bank","employment":"full_time","first_seen":"2026-12-08","id":"paycom:C1C5290F13485829F6B6536F5B714553:345729","location":"Forney Branch - Forney, TX 75126","reposts":4,"title":"Teller"}
 {"company":"City Bank","employment":"full_time","first_seen":"2026-12-08","id":"paycom:C1C5290F13485829F6B6536F5B714553:345734","location":"Forney Branch - Forney, TX 75126","reposts":4,"title":"Teller"}
+{"company":"City Bank","employment":"part_time","first_seen":"2026-12-11","id":"paycom:C1C5290F13485829F6B6536F5B714553:346043","location":"Main Bank - Lubbock, TX 79407","reposts":1,"title":"PT Teller"}
+{"company":"City Bank","employment":"full_time","first_seen":"2026-12-11","id":"paycom:C1C5290F13485829F6B6536F5B714553:346047","location":"El Paso  Mesa  - El Paso, TX 79932","reposts":4,"title":"Teller"}
+{"company":"City Bank","employment":"part_time","first_seen":"2026-12-11","id":"paycom:C1C5290F13485829F6B6536F5B714553:346096","location":"Forney Branch - Forney, TX 75126","reposts":1,"title":"PT Teller"}
+{"company":"City Bank","employment":"part_time","first_seen":"2026-12-11","id":"paycom:C1C5290F13485829F6B6536F5B714553:346102","location":"Forney Branch - Forney, TX 75126","reposts":4,"title":"Teller"}

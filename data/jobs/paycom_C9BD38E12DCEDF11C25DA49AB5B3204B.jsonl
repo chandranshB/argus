@@ -20,7 +20,7 @@
 {"company":"MMT Ambulance","first_seen":"2026-10-01","id":"paycom:C9BD38E12DCEDF11C25DA49AB5B3204B:465736","location":"Missouri Saint Louis - Saint Louis , MO 63134","title":"Operations Supervisor - Saint Louis"}
 {"company":"MMT Ambulance","first_seen":"2026-10-01","id":"paycom:C9BD38E12DCEDF11C25DA49AB5B3204B:467228","location":"Ohio Cincinnati - Blue Ash, OH 45242","title":"Paramedic - Cincinnati OH"}
 {"company":"MMT Ambulance","first_seen":"2026-06-10","id":"paycom:C9BD38E12DCEDF11C25DA49AB5B3204B:467249","location":"Ohio Oxford - Oxford, OH 45056","title":"Paramedic - McCullough Hyde Memorial Hospital"}
-{"company":"MMT Ambulance","first_seen":"2026-10-01","id":"paycom:C9BD38E12DCEDF11C25DA49AB5B3204B:468760","location":"Nebraska Lincoln - Lincoln, NE 68510","title":"Operations Supervisor-Lincoln NE"}
+{"closed_at":"2026-12-11","company":"MMT Ambulance","first_seen":"2026-10-01","id":"paycom:C9BD38E12DCEDF11C25DA49AB5B3204B:468760","location":"Nebraska Lincoln - Lincoln, NE 68510","title":"Operations Supervisor-Lincoln NE"}
 {"closed_at":"2026-11-25","company":"MMT Ambulance","first_seen":"2026-06-16","id":"paycom:C9BD38E12DCEDF11C25DA49AB5B3204B:469803","location":"United States","posted":"2025-05-12","title":"Fleet Mechanic - Cincinnati"}
 {"company":"MMT Ambulance","first_seen":"2026-10-01","id":"paycom:C9BD38E12DCEDF11C25DA49AB5B3204B:471920","location":"Georgia Albany - Albany, GA 31701","title":"Paramedic (Full Time) - Albany, GA"}
 {"company":"MMT Ambulance","employment":"part_time","first_seen":"2026-10-01","id":"paycom:C9BD38E12DCEDF11C25DA49AB5B3204B:471929","location":"Georgia Albany - Albany, GA 31701","title":"Paramedic (Part Time) - Albany, GA"}
@@ -214,3 +214,5 @@
 {"company":"MMT Ambulance","first_seen":"2026-12-02","id":"paycom:C9BD38E12DCEDF11C25DA49AB5B3204B:554881","location":"Iowa Iowa City - Iowa City, IA 52240","title":"EMT- Iowa City"}
 {"closed_at":"2026-12-10","company":"MMT Ambulance","first_seen":"2026-12-03","id":"paycom:C9BD38E12DCEDF11C25DA49AB5B3204B:555375","location":"Ohio Cincinnati - Blue Ash, OH 45242; Ohio Dayton - West Carrollton, OH 45559","title":"Safety Coordinator"}
 {"company":"MMT Ambulance","first_seen":"2026-12-04","id":"paycom:C9BD38E12DCEDF11C25DA49AB5B3204B:555868","location":"South Carolina Lexington - West Columbia, SC 29169","title":"EMS Operations Supervisor - Lexington"}
+{"company":"MMT Ambulance","first_seen":"2026-12-11","id":"paycom:C9BD38E12DCEDF11C25DA49AB5B3204B:557147","location":"Wisconsin Sturtevant - Sturtevant, WI 53177","title":"EMT (Nights) -Sturtevant"}
+{"company":"MMT Ambulance","first_seen":"2026-12-11","id":"paycom:C9BD38E12DCEDF11C25DA49AB5B3204B:557191","location":"Missouri Saint Louis - Saint Louis , MO 63134","title":"Operations Supervisor (Nights) - St. Louis"}

@@ -1,6 +1,6 @@
 {"company":"Radware","first_seen":"2026-11-25","id":"taleo:radware:48861","location":"SE-Sweden","title":"Sales Engineer- Nordics"}
 {"company":"Radware","first_seen":"2026-11-30","id":"taleo:radware:49081","location":"IL-IL-Tel Aviv","title":"Software Expert"}
-{"closed_at":"2026-11-24","company":"Radware","first_seen":"2026-11-08","id":"taleo:radware:51612","location":"JP-JP-Tokyo","title":"Regional Sales Manager, Japan"}
+{"company":"Radware","first_seen":"2026-11-08","id":"taleo:radware:51612","location":"JP-JP-Tokyo","title":"Regional Sales Manager, Japan"}
 {"company":"Radware","first_seen":"2026-11-11","id":"taleo:radware:51753","location":"GB-GB-London","title":"Security Solution Architect EMEA & CALA"}
 {"closed_at":"2026-12-08","company":"Radware","first_seen":"2026-11-25","id":"taleo:radware:52173","location":"AU-Australia","title":"Regional Sales Manager, Australia"}
 {"closed_at":"2026-12-08","company":"Radware","first_seen":"2026-11-08","id":"taleo:radware:52556","location":"IT-IT-Roma","title":"Regional Director - Italy-"}
@@ -26,7 +26,7 @@
 {"closed_at":"2026-12-08","company":"Radware","first_seen":"2026-11-08","id":"taleo:radware:54596","location":"Israel, Netherlands","title":"Professional Services Engineer, EMEA- French Speaker"}
 {"company":"Radware","first_seen":"2026-11-08","id":"taleo:radware:54635","location":"US-Arizona","title":"Enterprise Account Executive"}
 {"closed_at":"2026-11-24","company":"Radware","first_seen":"2026-11-08","id":"taleo:radware:54676","location":"Uruguay","title":"Resident Engineer – Uruguay"}
-{"company":"Radware","first_seen":"2026-11-08","id":"taleo:radware:54695","location":"IL-IL-Tel Aviv","title":"Cloud Service Center Engineer"}
+{"closed_at":"2026-12-11","company":"Radware","first_seen":"2026-11-08","id":"taleo:radware:54695","location":"IL-IL-Tel Aviv","title":"Cloud Service Center Engineer"}
 {"closed_at":"2026-11-09","company":"Radware","first_seen":"2026-11-08","id":"taleo:radware:54735","location":"IL-IL-Tel Aviv","title":"Technical Support Engineer - Tier 2"}
 {"closed_at":"2026-12-08","company":"Radware","first_seen":"2026-11-08","id":"taleo:radware:54775","location":"CA-Ontario-Toronto","title":"Enterprise Account Executive - Canada"}
 {"company":"Radware","first_seen":"2026-11-24","id":"taleo:radware:54836","location":"IN-IN-Bengaluru","title":"Senior Software Engineer"}
@@ -42,7 +42,7 @@
 {"company":"Radware","first_seen":"2026-11-24","id":"taleo:radware:54975","location":"IN-IN-Bengaluru","title":"Automation Engineer"}
 {"company":"Radware","first_seen":"2026-11-24","id":"taleo:radware:54995","location":"IN-IN-Bengaluru","title":"Software Engineer"}
 {"company":"Radware","first_seen":"2026-11-15","id":"taleo:radware:55035","location":"IT-IT-Agrate Brianza","title":"Professional Services Engineer, Italy"}
-{"company":"Radware","first_seen":"2026-11-11","id":"taleo:radware:55055","location":"IL-IL-Tel Aviv","title":"FPGA Engineer"}
+{"closed_at":"2026-12-11","company":"Radware","first_seen":"2026-11-11","id":"taleo:radware:55055","location":"IL-IL-Tel Aviv","title":"FPGA Engineer"}
 {"company":"Radware","first_seen":"2026-11-24","id":"taleo:radware:55115","location":"IN-IN-Chennai","title":"Customer Success Analyst"}
 {"company":"Radware","first_seen":"2026-11-11","id":"taleo:radware:55215","location":"ES-ES-Madrid","title":"Technical Account Manager EMEA"}
 {"company":"Radware","first_seen":"2026-11-24","id":"taleo:radware:55235","location":"IN-IN-Chennai","title":"Senior Security Analyst"}
@@ -56,6 +56,7 @@
 {"company":"Radware","first_seen":"2026-11-24","id":"taleo:radware:55475","location":"IL-IL-Tel Aviv","title":"Site Reliability Team Lead"}
 {"company":"Radware","first_seen":"2026-11-25","id":"taleo:radware:55515","location":"IL-IL-Tel Aviv","title":"Cloud Operations Team Lead"}
 {"company":"Radware","first_seen":"2026-11-30","id":"taleo:radware:55556","location":"IL-IL-Tel Aviv","title":"Production Operations Group Lead"}
+{"company":"Radware","first_seen":"2026-12-11","id":"taleo:radware:55756","location":"IL-IL-Tel Aviv","title":"Cloud Service Center Engineer"}
 {"closed_at":"2026-11-08","company":"Radware","first_seen":"2026-10-04","id":"taleo:radware:enterprise/ex/48861","title":"48861","url":"https://radware.taleo.net/careersection/ex/jobdetail.ftl?job=250000CA"}
 {"closed_at":"2026-11-08","company":"Radware","first_seen":"2026-10-04","id":"taleo:radware:enterprise/ex/49081","location":"United States","title":"49081","url":"https://radware.taleo.net/careersection/ex/jobdetail.ftl?job=250000DC"}
 {"closed_at":"2026-11-08","company":"Radware","first_seen":"2026-05-24","id":"taleo:radware:enterprise/ex/49495","title":"49495","url":"https://radware.taleo.net/careersection/ex/jobdetail.ftl?job=250000FM"}

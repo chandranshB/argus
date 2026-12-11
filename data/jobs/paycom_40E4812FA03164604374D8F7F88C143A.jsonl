@@ -131,7 +131,7 @@
 {"company":"Texas Pipe and Supply","first_seen":"2026-11-25","id":"paycom:40E4812FA03164604374D8F7F88C143A:227626","location":"West Chester, OH 45014","reposts":2,"title":"Order Puller"}
 {"closed_at":"2026-12-01","company":"Texas Pipe and Supply","first_seen":"2026-11-25","id":"paycom:40E4812FA03164604374D8F7F88C143A:227641","location":"Bakersfield, CA 93308","reposts":2,"skills":["forklift"],"title":"Forklift Operator"}
 {"closed_at":"2026-11-25","company":"Texas Pipe and Supply","first_seen":"2026-10-21","id":"paycom:40E4812FA03164604374D8F7F88C143A:227681","location":"United States","posted":"2023-08-07","title":"HR Coordinator"}
-{"company":"Texas Pipe and Supply","employment":"full_time","first_seen":"2026-11-25","id":"paycom:40E4812FA03164604374D8F7F88C143A:227692","location":"Houston, TX 77051","reposts":1,"skills":["forklift"],"title":"Receiving"}
+{"closed_at":"2026-12-10","company":"Texas Pipe and Supply","employment":"full_time","first_seen":"2026-11-25","id":"paycom:40E4812FA03164604374D8F7F88C143A:227692","location":"Houston, TX 77051","reposts":1,"skills":["forklift"],"title":"Receiving"}
 {"closed_at":"2026-11-25","company":"Texas Pipe and Supply","first_seen":"2026-10-21","id":"paycom:40E4812FA03164604374D8F7F88C143A:227708","location":"United States","posted":"2023-08-07","title":"Maintenance Lead - MFG"}
 {"company":"Texas Pipe and Supply","first_seen":"2026-11-25","id":"paycom:40E4812FA03164604374D8F7F88C143A:227828","location":"Houston, TX 77051","title":"Desktop Support Specialist"}
 {"company":"Texas Pipe and Supply","employment":"full_time","first_seen":"2026-11-25","id":"paycom:40E4812FA03164604374D8F7F88C143A:227846","location":"Shreveport, LA 71107; Houston, TX 77051","title":"Desktop Support Specialist"}
@@ -160,7 +160,7 @@
 {"company":"Texas Pipe and Supply","first_seen":"2026-11-25","id":"paycom:40E4812FA03164604374D8F7F88C143A:229220","location":"St. Louis, MO 63134","reposts":2,"title":"Warehouse"}
 {"company":"Texas Pipe and Supply","employment":"full_time","first_seen":"2026-11-25","id":"paycom:40E4812FA03164604374D8F7F88C143A:229687","location":"Houston, TX 77051","reposts":1,"title":"Warehouse Packer"}
 {"company":"Texas Pipe and Supply","first_seen":"2026-11-25","id":"paycom:40E4812FA03164604374D8F7F88C143A:229694","location":"Bakersfield, CA 93308","reposts":2,"skills":["forklift"],"title":"Forklift Operator"}
-{"company":"Texas Pipe and Supply","first_seen":"2026-11-25","id":"paycom:40E4812FA03164604374D8F7F88C143A:229703","location":"Houston, TX 77051","title":"Dispatcher Lead"}
+{"closed_at":"2026-12-10","company":"Texas Pipe and Supply","first_seen":"2026-11-25","id":"paycom:40E4812FA03164604374D8F7F88C143A:229703","location":"Houston, TX 77051","title":"Dispatcher Lead"}
 {"company":"Texas Pipe and Supply","employment":"full_time","first_seen":"2026-11-25","id":"paycom:40E4812FA03164604374D8F7F88C143A:229726","location":"Houston, TX 77051","title":"Order Puller - Valve Dept."}
 {"company":"Texas Pipe and Supply","employment":"full_time","first_seen":"2026-11-25","id":"paycom:40E4812FA03164604374D8F7F88C143A:229774","location":"Houston, TX 77051","reposts":2,"title":"Order Puller"}
 {"company":"Texas Pipe and Supply","first_seen":"2026-11-25","id":"paycom:40E4812FA03164604374D8F7F88C143A:229807","location":"Shreveport, LA 71107","reposts":2,"title":"Shop Operator 1 - MFG"}
@@ -220,4 +220,9 @@
 {"company":"Texas Pipe and Supply","employment":"full_time","first_seen":"2026-12-09","id":"paycom:40E4812FA03164604374D8F7F88C143A:232498","location":"Houston, TX 77051","title":"Shop Painter - 2nd Shift"}
 {"company":"Texas Pipe and Supply","employment":"full_time","first_seen":"2026-12-10","id":"paycom:40E4812FA03164604374D8F7F88C143A:232562","location":"Houston, TX 77051","title":"Shop Operator 1 - 2nd Shift"}
 {"company":"Texas Pipe and Supply","employment":"full_time","first_seen":"2026-12-10","id":"paycom:40E4812FA03164604374D8F7F88C143A:232567","location":"Houston, TX 77051","title":"Mtl Handling 1 - 2nd Shift"}
-{"company":"Texas Pipe and Supply","employment":"full_time","first_seen":"2026-12-10","id":"paycom:40E4812FA03164604374D8F7F88C143A:232603","location":"Houston, TX 77051","reposts":2,"skills":["forklift"],"title":"Forklift Operator"}
+{"closed_at":"2026-12-10","company":"Texas Pipe and Supply","employment":"full_time","first_seen":"2026-12-10","id":"paycom:40E4812FA03164604374D8F7F88C143A:232603","location":"Houston, TX 77051","reposts":2,"skills":["forklift"],"title":"Forklift Operator"}
+{"company":"Texas Pipe and Supply","first_seen":"2026-12-10","id":"paycom:40E4812FA03164604374D8F7F88C143A:232690","title":"Desktop Specialist Lead"}
+{"company":"Texas Pipe and Supply","first_seen":"2026-12-10","id":"paycom:40E4812FA03164604374D8F7F88C143A:232720","location":"Houston, TX 77051","title":"Inbound Manager"}
+{"company":"Texas Pipe and Supply","first_seen":"2026-12-10","id":"paycom:40E4812FA03164604374D8F7F88C143A:232728","location":"Houston, TX 77051","title":"Outbound Manager"}
+{"company":"Texas Pipe and Supply","first_seen":"2026-12-10","id":"paycom:40E4812FA03164604374D8F7F88C143A:232751","location":"Hammond, IN 46320","reposts":2,"title":"Helper Pipeyard"}
+{"company":"Texas Pipe and Supply","first_seen":"2026-12-10","id":"paycom:40E4812FA03164604374D8F7F88C143A:232767","location":"Hammond, IN 46320","reposts":1,"title":"Dispatcher"}

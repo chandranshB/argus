@@ -2,7 +2,7 @@
 {"company":"Böhme","first_seen":"2026-11-08","id":"rippling:bohme:0432a40f-14f1-42ce-8a57-8994ee994a2a","location":"Ogden, UT","team":"Stores","title":"Copy of Assistant Manager"}
 {"company":"Böhme","first_seen":"2026-11-08","id":"rippling:bohme:05bed412-298d-481a-aa2b-a40906e322e9","location":"Ogden, UT","team":"Stores","title":"Copy of Newgate Sales Lead"}
 {"company":"Böhme","first_seen":"2026-11-12","id":"rippling:bohme:09a1ce0b-eb3f-46b8-a1c9-3963845b09c0","location":"Murray, UT","team":"Stores","title":"Fashion Place Stylist - Seasonal"}
-{"company":"Böhme","first_seen":"2026-11-25","id":"rippling:bohme:0c64c6ff-bfb1-42cb-b798-50cbd140f6f8","location":"Bozeman, MT","team":"Stores","title":"Stylist- Gallatin Crossing"}
+{"closed_at":"2026-12-11","company":"Böhme","first_seen":"2026-11-25","id":"rippling:bohme:0c64c6ff-bfb1-42cb-b798-50cbd140f6f8","location":"Bozeman, MT","team":"Stores","title":"Stylist- Gallatin Crossing"}
 {"closed_at":"2026-11-08","company":"Böhme","first_seen":"2026-10-19","id":"rippling:bohme:0edba8de-1175-4153-bb14-5fbf33b017d4","location":"Bozeman, MT","team":"Stores","title":"Assistant Manager"}
 {"closed_at":"2026-12-09","company":"Böhme","first_seen":"2026-11-10","id":"rippling:bohme:1ddf1b7d-ea77-4441-95cb-3e779d932001","location":"Draper, UT","skills":["customer_service"],"team":"Corporate","title":"Customer Service Representative"}
 {"closed_at":"2026-11-30","company":"Böhme","first_seen":"2026-10-21","id":"rippling:bohme:204fdb78-d3e4-41fa-b37f-420e193443b1","location":"Idaho Falls, ID","reposts":1,"team":"Stores","title":"Stylist"}
@@ -22,6 +22,7 @@
 {"closed_at":"2026-11-08","company":"Böhme","first_seen":"2026-10-19","id":"rippling:bohme:80d66f91-13cc-4f41-b6cc-c61e7dbdb0d0","location":"Bozeman, MT","team":"Stores","title":"Sales Lead"}
 {"company":"Böhme","first_seen":"2026-11-08","id":"rippling:bohme:851b9789-873e-4946-9d8e-16c4663698ef","location":"Gilbert, AZ","reposts":3,"team":"Stores","title":"Sales Lead"}
 {"closed_at":"2026-10-25","company":"Böhme","first_seen":"2026-10-20","id":"rippling:bohme:85a64a19-30ec-494b-ba60-ec608db85ea0","location":"Bozeman, MT","team":"Stores","title":"Stylist"}
+{"company":"Böhme","first_seen":"2026-12-11","id":"rippling:bohme:8692ac1b-221e-4181-9c54-df646076faa3","location":"Meridian, ID","reposts":7,"team":"Stores","title":"Sales Lead"}
 {"closed_at":"2026-11-11","company":"Böhme","first_seen":"2026-11-08","id":"rippling:bohme:8eb2381d-166a-44aa-82bb-bec376eaa802","location":"Orem, UT","team":"Stores","title":"Assistant Manager- University Place"}
 {"closed_at":"2026-10-20","company":"Böhme","first_seen":"2026-10-19","id":"rippling:bohme:8f9496c8-d69a-458b-842b-d2ee1c86f189","location":"Sandy, UT","team":"Stores","title":"Sales Associate"}
 {"closed_at":"2026-11-19","company":"Böhme","first_seen":"2026-11-16","id":"rippling:bohme:90b2a6c5-ee72-4e66-865c-729cf1fa44e6","location":"Bozeman, MT","team":"Stores","title":"Gallatin Crossing Assistant Manager"}
@@ -48,10 +49,11 @@
 {"company":"Böhme","first_seen":"2026-10-20","id":"rippling:bohme:cfb1fc75-2ec5-4afe-b09c-68d5cf435f98","location":"Murray, UT","team":"Stores","title":"Stylist Fashion Place"}
 {"closed_at":"2026-11-30","company":"Böhme","first_seen":"2026-11-10","id":"rippling:bohme:d3664a19-1a78-4ca6-ba9a-0a3ecdd0d5d5","location":"Idaho Falls, ID","team":"Stores","title":"Full Time Stock Lead"}
 {"company":"Böhme","first_seen":"2026-11-25","id":"rippling:bohme:d90f2df6-5974-4bc5-a078-900c078374c3","location":"Draper, UT","team":"Warehouse","title":"E- Commerce Fulfillment Associate"}
+{"company":"Böhme","first_seen":"2026-12-11","id":"rippling:bohme:da3a0c41-c20c-4c3c-a079-cbea54bc123b","location":"Bozeman, MT","reposts":3,"team":"Stores","title":"Stylist"}
 {"company":"Böhme","first_seen":"2026-10-21","id":"rippling:bohme:db20904e-bbdd-4673-a42b-1a96e22ea05b","location":"Gilbert, AZ","team":"Stores","title":"Stock Lead"}
 {"company":"Böhme","first_seen":"2026-10-20","id":"rippling:bohme:dc0f885a-1a52-4c65-9ad2-c353d593264a","location":"Missoula, MT","team":"Stores","title":"Stylist"}
 {"closed_at":"2026-12-01","company":"Böhme","first_seen":"2026-11-16","id":"rippling:bohme:df29face-b074-4a88-92b3-60e597808d07","location":"Bozeman, MT","team":"Stores","title":"Gallatin Crossing Stock Lead"}
-{"company":"Böhme","first_seen":"2026-11-16","id":"rippling:bohme:e44411f2-a337-4081-bd97-312e730309f6","location":"Bozeman, MT","team":"Stores","title":"Gallatin Crossing Sales Lead"}
+{"closed_at":"2026-12-11","company":"Böhme","first_seen":"2026-11-16","id":"rippling:bohme:e44411f2-a337-4081-bd97-312e730309f6","location":"Bozeman, MT","team":"Stores","title":"Gallatin Crossing Sales Lead"}
 {"company":"Böhme","first_seen":"2026-11-30","id":"rippling:bohme:e45e90bb-3f2e-47a5-ba52-e38c1297ad69","location":"Riverton, UT","reposts":3,"team":"Stores","title":"Stock Lead"}
 {"closed_at":"2026-11-16","company":"Böhme","first_seen":"2026-11-08","id":"rippling:bohme:ea46e0dd-f5dc-4425-9173-d35f42196569","location":"Bozeman, MT","reposts":3,"team":"Stores","title":"Sales Lead"}
 {"company":"Böhme","first_seen":"2026-11-08","id":"rippling:bohme:ec447665-0871-4d80-b9b4-2daf2748c128","location":"Farmington, UT","reposts":1,"team":"Stores","title":"Assistant manager"}

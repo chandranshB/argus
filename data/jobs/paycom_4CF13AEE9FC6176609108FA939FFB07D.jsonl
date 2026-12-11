@@ -49,10 +49,10 @@
 {"company":"Livestock Nutrition Center","first_seen":"2026-10-24","id":"paycom:4CF13AEE9FC6176609108FA939FFB07D:587781","location":"Overland Park, KS 66210","title":"Logistics Specialist"}
 {"company":"Livestock Nutrition Center","first_seen":"2026-10-24","id":"paycom:4CF13AEE9FC6176609108FA939FFB07D:587788","location":"Hereford, TX 79045","title":"Merchandiser"}
 {"closed_at":"2026-11-25","company":"Livestock Nutrition Center","first_seen":"2026-10-26","id":"paycom:4CF13AEE9FC6176609108FA939FFB07D:594013","location":"Quanah, TX 79252","title":"Processing Laborer"}
-{"company":"Livestock Nutrition Center","first_seen":"2026-10-29","id":"paycom:4CF13AEE9FC6176609108FA939FFB07D:595305","location":"Foreman, AR 71836","title":"Owner Operator Program"}
-{"company":"Livestock Nutrition Center","first_seen":"2026-11-25","id":"paycom:4CF13AEE9FC6176609108FA939FFB07D:595319","location":"Gonzales, TX 78629","title":"Owner Operator Program"}
-{"company":"Livestock Nutrition Center","first_seen":"2026-11-25","id":"paycom:4CF13AEE9FC6176609108FA939FFB07D:595328","location":"Quanah, TX 79252","title":"Owner Operator Program"}
-{"company":"Livestock Nutrition Center","first_seen":"2026-11-25","id":"paycom:4CF13AEE9FC6176609108FA939FFB07D:595335","location":"Lexington, NE 68850","title":"Owner Operator Program"}
+{"closed_at":"2026-12-10","company":"Livestock Nutrition Center","first_seen":"2026-10-29","id":"paycom:4CF13AEE9FC6176609108FA939FFB07D:595305","location":"Foreman, AR 71836","title":"Owner Operator Program"}
+{"closed_at":"2026-12-10","company":"Livestock Nutrition Center","first_seen":"2026-11-25","id":"paycom:4CF13AEE9FC6176609108FA939FFB07D:595319","location":"Gonzales, TX 78629","title":"Owner Operator Program"}
+{"closed_at":"2026-12-10","company":"Livestock Nutrition Center","first_seen":"2026-11-25","id":"paycom:4CF13AEE9FC6176609108FA939FFB07D:595328","location":"Quanah, TX 79252","title":"Owner Operator Program"}
+{"closed_at":"2026-12-10","company":"Livestock Nutrition Center","first_seen":"2026-11-25","id":"paycom:4CF13AEE9FC6176609108FA939FFB07D:595335","location":"Lexington, NE 68850","title":"Owner Operator Program"}
 {"closed_at":"2026-11-26","company":"Livestock Nutrition Center","first_seen":"2026-11-25","id":"paycom:4CF13AEE9FC6176609108FA939FFB07D:601308","location":"Hereford, TX 79045","title":"Loader Operator"}
 {"company":"Livestock Nutrition Center","first_seen":"2026-11-25","id":"paycom:4CF13AEE9FC6176609108FA939FFB07D:604027","location":"Lexington, NE 68850","reposts":1,"title":"Processing Laborer- Night shift"}
 {"company":"Livestock Nutrition Center","first_seen":"2026-11-25","id":"paycom:4CF13AEE9FC6176609108FA939FFB07D:612324","location":"Guthrie, OK 73044","reposts":2,"title":"Production Laborer"}
@@ -78,3 +78,7 @@
 {"company":"Livestock Nutrition Center","first_seen":"2026-12-04","id":"paycom:4CF13AEE9FC6176609108FA939FFB07D:636435","location":"Garden City, KS 67846","title":"Production Manager"}
 {"company":"Livestock Nutrition Center","first_seen":"2026-12-04","id":"paycom:4CF13AEE9FC6176609108FA939FFB07D:636442","location":"Overland Park, KS 66210","skills":["accounts_payable"],"title":"Accounts Payable Associate"}
 {"company":"Livestock Nutrition Center","first_seen":"2026-12-09","id":"paycom:4CF13AEE9FC6176609108FA939FFB07D:639344","location":"Foreman, AR 71836","title":"Production Manager"}
+{"company":"Livestock Nutrition Center","first_seen":"2026-12-10","id":"paycom:4CF13AEE9FC6176609108FA939FFB07D:645243","location":"Foreman, AR 71836","title":"Owner Operator Program"}
+{"company":"Livestock Nutrition Center","first_seen":"2026-12-10","id":"paycom:4CF13AEE9FC6176609108FA939FFB07D:645250","location":"Gonzales, TX 78629","title":"Owner Operator Program"}
+{"company":"Livestock Nutrition Center","first_seen":"2026-12-10","id":"paycom:4CF13AEE9FC6176609108FA939FFB07D:645257","location":"Quanah, TX 79252","title":"Owner Operator Program"}
+{"company":"Livestock Nutrition Center","first_seen":"2026-12-10","id":"paycom:4CF13AEE9FC6176609108FA939FFB07D:645264","location":"Lexington, NE 68850","title":"Owner Operator Program"}

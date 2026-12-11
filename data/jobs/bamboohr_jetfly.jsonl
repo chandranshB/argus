@@ -6,7 +6,7 @@
 {"company":"Jetfly","employment":"full_time","first_seen":"2026-11-08","id":"bamboohr:jetfly:243","remote":true,"team":"Sales","title":"Sales Executive - German Market"}
 {"company":"Jetfly","employment":"full_time","first_seen":"2026-11-08","id":"bamboohr:jetfly:250","location":"London, London, City of","team":"Sales","title":"Sales Executive UK - Based in London"}
 {"company":"Jetfly","employment":"full_time","first_seen":"2026-11-08","id":"bamboohr:jetfly:251","remote":true,"team":"Sales","title":"Sales Director - Danish Market"}
-{"company":"Jetfly","employment":"full_time","first_seen":"2026-11-08","id":"bamboohr:jetfly:252","remote":true,"team":"Sales","title":"Sales Executive - Irish Market"}
+{"closed_at":"2026-12-11","company":"Jetfly","employment":"full_time","first_seen":"2026-11-08","id":"bamboohr:jetfly:252","remote":true,"team":"Sales","title":"Sales Executive - Irish Market"}
 {"company":"Jetfly","employment":"full_time","first_seen":"2026-11-10","id":"bamboohr:jetfly:253","location":"Christchurch","team":"UK - Maintenance Center","title":"Licensed Aircraft Maintenance Engineer"}
 {"closed_at":"2026-11-18","company":"Jetfly","employment":"internship","first_seen":"2026-11-08","id":"bamboohr:jetfly:259","location":"Senningerberg","team":"Marketing","title":"Marketing Intern - Start March 2027"}
 {"closed_at":"2026-11-26","company":"Jetfly","employment":"internship","first_seen":"2026-11-08","id":"bamboohr:jetfly:260","location":"Senningerberg","team":"Sales Support","title":"Sales Intern - Start February 2027"}
@@ -21,3 +21,4 @@
 {"company":"Jetfly","employment":"full_time","first_seen":"2026-12-02","id":"bamboohr:jetfly:273","location":"Vantaa","team":"CAMO - MGT","title":"Airworthiness Engineer (Junior / Senior)"}
 {"company":"Jetfly","employment":"full_time","first_seen":"2026-12-04","id":"bamboohr:jetfly:274","location":"Vantaa","team":"Safety - MGT","title":"Safety Manager (AOC) & Security Manager"}
 {"company":"Jetfly","employment":"internship","first_seen":"2026-12-08","id":"bamboohr:jetfly:275","location":"Senningerberg","team":"Ground Operations","title":"Ground Operations Intern - Start January 2027"}
+{"company":"Jetfly","employment":"contract","first_seen":"2026-12-11","id":"bamboohr:jetfly:277","location":"Senningerberg","skills":["accounts_payable"],"team":"Accounting","title":"Accounts Payable Administrator (CDD)"}

@@ -161,7 +161,7 @@
 {"closed_at":"2026-10-13","company":"American Advanced Management","first_seen":"2026-08-22","id":"paycom:6E98B18765E97222DA6D2EA19DFDE450:338705","location":"United States","posted":"2025-04-28","title":"Dietary Aide - Per Diem"}
 {"company":"American Advanced Management","employment":"full_time","first_seen":"2026-11-25","id":"paycom:6E98B18765E97222DA6D2EA19DFDE450:338717","location":"Murray, UT 84107","title":"HR Assistant"}
 {"company":"American Advanced Management","employment":"full_time","first_seen":"2026-08-23","id":"paycom:6E98B18765E97222DA6D2EA19DFDE450:339032","location":"Kentfield, CA 94904-1418","title":"Housekeeper/EVS Aide"}
-{"company":"American Advanced Management","employment":"full_time","first_seen":"2026-08-29","id":"paycom:6E98B18765E97222DA6D2EA19DFDE450:341116","location":"Amarillo, TX 79106","title":"AIDE - DIETARY FT"}
+{"closed_at":"2026-12-10","company":"American Advanced Management","employment":"full_time","first_seen":"2026-08-29","id":"paycom:6E98B18765E97222DA6D2EA19DFDE450:341116","location":"Amarillo, TX 79106","title":"AIDE - DIETARY FT"}
 {"company":"American Advanced Management","first_seen":"2026-09-01","id":"paycom:6E98B18765E97222DA6D2EA19DFDE450:343336","location":"Kentfield, CA 94904-1418","title":"Professional Development"}
 {"company":"American Advanced Management","first_seen":"2026-09-01","id":"paycom:6E98B18765E97222DA6D2EA19DFDE450:343617","location":"San Francisco, CA 94117-1019","title":"Receptionist Per Diem"}
 {"company":"American Advanced Management","first_seen":"2026-09-04","id":"paycom:6E98B18765E97222DA6D2EA19DFDE450:345631","location":"Murray, UT 84107","title":"PRACTITIONER - RESP (RRT)"}
@@ -256,3 +256,5 @@
 {"company":"American Advanced Management","employment":"full_time","first_seen":"2026-12-10","id":"paycom:6E98B18765E97222DA6D2EA19DFDE450:380391","location":"Mesa, AZ 85203","reposts":1,"title":"CERTIFIED NURSE ASSISTANT (FT)"}
 {"company":"American Advanced Management","first_seen":"2026-12-10","id":"paycom:6E98B18765E97222DA6D2EA19DFDE450:380437","location":"Mesa, AZ 85203","title":"CERTIFIED NURSE ASSISTANT (PRN)"}
 {"company":"American Advanced Management","employment":"full_time","first_seen":"2026-12-10","id":"paycom:6E98B18765E97222DA6D2EA19DFDE450:380447","location":"Mesa, AZ 85203","title":"REGISTERED NURSE (FT)"}
+{"company":"American Advanced Management","employment":"full_time","first_seen":"2026-12-10","id":"paycom:6E98B18765E97222DA6D2EA19DFDE450:380673","location":"Stockton, CA 95203","reposts":1,"title":"RADIOLOGIC TECHNOLOGIST (FT-VARIABLE)"}
+{"company":"American Advanced Management","employment":"part_time","first_seen":"2026-12-10","id":"paycom:6E98B18765E97222DA6D2EA19DFDE450:380737","location":"Murray, UT 84107","title":"CASE MANAGER - RN"}

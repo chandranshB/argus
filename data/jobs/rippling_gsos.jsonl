@@ -1,5 +1,6 @@
 {"company":"Gsos","first_seen":"2026-12-04","id":"rippling:gsos:03108db6-4650-4aaf-9695-27a261fe2cd1","location":"Capitola, CA","team":"Physical, Occupational, and Hand Therapy","title":"Physical Therapist"}
 {"company":"Gsos","first_seen":"2026-12-04","id":"rippling:gsos:0436acdd-8788-485c-81ad-fd56097e5284","location":"Dublin, CA","team":"Physical, Occupational, and Hand Therapy","title":"Physical Therapist"}
+{"company":"Gsos","first_seen":"2026-12-10","id":"rippling:gsos:11843564-ea9a-4911-81f3-068b1f06ab06","location":"Capitola, CA","team":"Physical, Occupational, and Hand Therapy","title":"Certified Hand Therapist"}
 {"company":"Gsos","first_seen":"2026-12-04","id":"rippling:gsos:129d62b8-3c9d-480c-b5d5-603de7f44342","location":"Fremont, CA","team":"Physical, Occupational, and Hand Therapy","title":"Physical Therapy Assistant"}
 {"company":"Gsos","first_seen":"2026-12-04","id":"rippling:gsos:1de86d23-a724-40da-9a20-20b495046c88","location":"Watsonville, CA","team":"Clinic","title":"Medical Assistant"}
 {"company":"Gsos","first_seen":"2026-12-04","id":"rippling:gsos:21296f90-db6e-4e4f-966e-285f916abbad","location":"Hayward, CA","team":"Physical, Occupational, and Hand Therapy","title":"Physical Therapist"}
@@ -10,7 +11,7 @@
 {"closed_at":"2026-12-08","company":"Gsos","first_seen":"2026-12-04","id":"rippling:gsos:2be337d0-458d-42d0-aea3-cc62ac75d893","location":"Los Gatos, CA","team":"Imaging","title":"X-Ray Tech"}
 {"company":"Gsos","first_seen":"2026-12-10","id":"rippling:gsos:2ff1af54-9107-42b6-ba7e-b33a33d8967b","location":"Hayward, CA","team":"Front Desk","title":"Front Desk Receptionist"}
 {"company":"Gsos","first_seen":"2026-12-04","id":"rippling:gsos:3f689989-adb5-4b93-aa45-eee613de8d50","location":"Campbell, CA","team":"Physical, Occupational, and Hand Therapy","title":"Physical Therapist"}
-{"company":"Gsos","first_seen":"2026-12-04","id":"rippling:gsos:4efc907d-cff4-461b-bd8b-d41fdd5c1c81","location":"Los Gatos, CA","team":"Front Desk","title":"Front Desk Receptionist"}
+{"closed_at":"2026-12-10","company":"Gsos","first_seen":"2026-12-04","id":"rippling:gsos:4efc907d-cff4-461b-bd8b-d41fdd5c1c81","location":"Los Gatos, CA","team":"Front Desk","title":"Front Desk Receptionist"}
 {"company":"Gsos","first_seen":"2026-12-04","id":"rippling:gsos:6009fd5f-cdf6-445b-9874-08d4459d1a2d","location":"Walnut Creek, CA","team":"Clinic","title":"Clinic Lead"}
 {"company":"Gsos","first_seen":"2026-12-04","id":"rippling:gsos:60ad69e6-3227-4041-9745-c09a067cc58f","location":"Walnut Creek, CA","team":"Physical, Occupational, and Hand Therapy","title":"Occupational Therapist"}
 {"company":"Gsos","first_seen":"2026-12-10","id":"rippling:gsos:629bad7b-aa53-4872-9222-4a86afbaaa1d","location":"Hayward, CA","team":"Clinic","title":"Clinical Assistant (Float)"}
@@ -26,4 +27,4 @@
 {"company":"Gsos","first_seen":"2026-12-04","id":"rippling:gsos:ce289a0b-a262-42ca-976c-5983a6272ceb","location":"Fremont, CA","team":"Clinic","title":"Surgery Scheduler"}
 {"company":"Gsos","first_seen":"2026-12-04","id":"rippling:gsos:de59b25d-a354-40fc-b533-7fb2f1b0324b","location":"Fremont, CA","team":"Physical, Occupational, and Hand Therapy","title":"Physical Therapist"}
 {"company":"Gsos","first_seen":"2026-12-04","id":"rippling:gsos:e533974f-1998-4c83-96dd-d88ffba98341","location":"Capitola, CA","team":"Urgent Care","title":"Physician Assistant"}
-{"company":"Gsos","first_seen":"2026-12-04","id":"rippling:gsos:f71b2848-7f26-49b6-aeec-3e828da8f51a","location":"Walnut Creek, CA","team":"Imaging","title":"MRI Authorization Coordinator"}
+{"closed_at":"2026-12-10","company":"Gsos","first_seen":"2026-12-04","id":"rippling:gsos:f71b2848-7f26-49b6-aeec-3e828da8f51a","location":"Walnut Creek, CA","team":"Imaging","title":"MRI Authorization Coordinator"}
