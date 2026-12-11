@@ -15,9 +15,9 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        shard: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31]
-        total: [32]
-    timeout-minutes: 180
+        shard: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15]
+        total: [16]
+    timeout-minutes: 110
     steps:
       - uses: actions/checkout@v4
         with: { ref: main }
@@ -28,7 +28,7 @@ jobs:
       - env:
           TOR_PROXY: socks5h://127.0.0.1:9050
           TOR_CONTROL_PORT: "9051"
-        run: python test_scraper.py && python scraper.py --shard ${{ matrix.shard }} --total-shards ${{ matrix.total }} --ats-only --budget 9000
+        run: python test_scraper.py && python scraper.py --shard ${{ matrix.shard }} --total-shards ${{ matrix.total }} --ats-only --budget 5400
       - name: Upload Shard Artifacts
         if: always()
         uses: actions/upload-artifact@v4
@@ -43,9 +43,9 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        shard: [0, 1, 2, 3, 4, 5, 6, 7]
-        total: [8]
-    timeout-minutes: 330
+        shard: [0, 1, 2, 3]
+        total: [4]
+    timeout-minutes: 80
     steps:
       - uses: actions/checkout@v4
         with: { ref: main }
@@ -58,7 +58,7 @@ jobs:
           USAJOBS_EMAIL: ${{ secrets.USAJOBS_EMAIL }}
           TOR_PROXY: socks5h://127.0.0.1:9050
           TOR_CONTROL_PORT: "9051"
-        run: python scraper.py --feeds-only --shard ${{ matrix.shard }} --total-shards ${{ matrix.total }} --budget 18000
+        run: python scraper.py --feeds-only --shard ${{ matrix.shard }} --total-shards ${{ matrix.total }} --budget 3600
       - name: Upload Feed Artifacts
         if: always()
         uses: actions/upload-artifact@v4

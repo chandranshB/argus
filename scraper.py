@@ -660,12 +660,11 @@ _WD_HOST_LOCKS = {}
 
 
 def _wd_host_lock(host):
-    pod = host.split(".", 1)[1] if ".myworkdayjobs.com" in host and "." in host else host
     with _WD_LOCKS_GUARD:
-        lk = _WD_HOST_LOCKS.get(pod)
+        lk = _WD_HOST_LOCKS.get(host)
         if lk is None:
             lk = threading.Lock()
-            _WD_HOST_LOCKS[pod] = lk
+            _WD_HOST_LOCKS[host] = lk
         return lk
 
 
@@ -680,7 +679,7 @@ def workday(s, name):  # s = "<tenant>.<pod>.myworkdayjobs.com/<site>"; the list
             payload["appliedFacets"] = facets
         with host_lock:
             try:
-                res = body(lambda: S.post(url, json=payload, timeout=TIMEOUT), tries=2)
+                res = body(lambda: S.post(url, json=payload, timeout=TIMEOUT), tries=1)
             except requests.exceptions.HTTPError as e:
                 code = e.response.status_code if e.response is not None else 0
                 if off == 0 and code in (429, 403):
@@ -689,7 +688,7 @@ def workday(s, name):  # s = "<tenant>.<pod>.myworkdayjobs.com/<site>"; the list
                     res = r.json()
                 else:
                     raise
-            time.sleep(0.15)
+            time.sleep(0.05)
             return res
 
     def collect_query(first_d, facets=None):
@@ -933,8 +932,8 @@ def rss_day(s):
 
 
 def himalayas():  # remote jobs worldwide; 117k listed, so only the newest HIM_CAP (20 per page, cursor paging)
-    out, cur = [], None
-    while len(out) < HIM_CAP:
+    out, cur, deadline = [], None, time.time() + 1800
+    while len(out) < HIM_CAP and time.time() < deadline:
         d = get("https://himalayas.app/jobs/api", params={"limit": 20, **({"cursor": cur} if cur else {})})
         out += [job("himalayas", "himalayas", j["guid"].rstrip("/").rsplit("/", 1)[-1], clean_company(j["companyName"]), j["title"],
                     j["applicationLink"], ", ".join(j.get("locationRestrictions") or []) or "Worldwide", True, j.get("pubDate"),
@@ -4827,8 +4826,8 @@ def tiktok(s, name):  # TikTok / Life@TikTok careers API
 # ---------- additional global & regional feeds ----------
 
 def workable_marketplace():  # Workable public marketplace (jobs.workable.com/api/v1/jobs)
-    out, seen, token = [], set(), None
-    while len(out) < WORKABLE_MKT_CAP:
+    out, seen, token, deadline = [], set(), None, time.time() + 1800
+    while len(out) < WORKABLE_MKT_CAP and time.time() < deadline:
         params = {"query": "", "location": ""}
         if token:
             params["pageToken"] = token
@@ -6360,7 +6359,7 @@ def verdict(jobs, err, prev, strikes):
 # The number is how many boards of that provider are fetched at the same time (conservative defaults, not published limits); a provider not listed
 # here (Arbeitnow, every feed, Amazon, Microsoft...) gets one worker, i.e. one board at a time. Workable and Arbeitnow also pause a second between requests.
 LANE_OF = {"microsoft": "eightfold"}  # Microsoft's careers site is Eightfold-hosted: one lane, one site at a time, so their bot protection never sees a burst
-LANES = {"greenhouse": 24, "lever": 16, "ashby": 16, "smartrecruiters": 12, "workday": 2, "teamtailor": 4, "oracle": 16, "workable": 2, "personio": 12, "recruitee": 2, "phenom": 4, "apple": 1, "pinpoint": 8, "breezy": 8, "bamboohr": 16, "rippling": 8, "join": 16, "adp": 6, "jazzhr": 16, "jobvite": 8, "trakstar_hire": 8, "jobscore": 8, "zoho": 16, "icims": 8, "ultipro": 16, "dayforce": 16, "paylocity": 24, "paycom": 24, "applicantpro": 8, "isolved": 8, "betterteam": 8, "gohire": 8, "freshteam": 4, "gem": 4, "recooty": 4, "csod": 4, "taleo": 2, "bullhorn": 8, "successfactors": 8, "avature": 8, "recruiterflow": 8, "manatal": 8, "loxo": 8, "careerplug": 8, "comeet": 8, "crelate": 8, "clearcompany": 8, "pageup": 8, "catsone": 8, "talentlyft": 8, "jobadder": 8, "jobsoid": 8, "tribepad": 8, "applicantstack": 8, "factorial": 4, "hireology": 12, "feishu": 12, "moka": 12, "beisen": 8, "tencent": 4, "bytedance": 4, "netease": 4, "jd": 4, "unitree": 2, "baidu": 4, "arbeitsagentur": 4, "mycareersfuture": 4, "freehire": 4, "yc": 16, "workatastartup": 4, "jibe": 8, "talentbrew": 8, "aidevboard": 2, "larajobs": 2, "fourdayweek": 2, "nodesk": 2, "remotepython": 2, "nofluffjobs": 2, "landingjobs": 2, "cryptocurrencyjobs": 2, "cryptojobslist": 2, "golangprojects": 2, "dover": 8, "hibob": 12, "homerun": 8, "dvinci": 12, "traffit": 8, "softgarden": 12, "darwinbox": 8, "keka": 8, "gupy": 8, "tiktok": 2, "workable_marketplace": 1, "welcometothejungle": 2, "mercor": 2, "eures": 4, "seek": 2, "bdjobs": 2, "pythonorg": 2, "eightythousandhours": 2, "hnhiring": 2, "brassring": 4, "neogov": 4, "ukg": 8, "paycor": 8, "rexx": 8, "varbi": 8, "jobylon": 8, "umantis": 8, "talentsoft": 8, "jsonld": 4, "uber": 1, "builtin": 2, "naukri": 2, "bayt": 2, "hellowork": 2, "jobbankca": 2, "googlejobs": 1, "applitrack": 4, "greeting": 8, "herp": 8, "hiringthing": 8, "hrmos": 8, "ninehire": 8, "onlyfy": 8, "pandape": 8, "peopleadmin": 4, "talentio": 8, "wantedly": 4, "wintalent": 4, "jobsch": 2, "manfred": 2, "thehub": 2, "wanted": 2, "programathor": 2, "brightermonday": 2, "jobberman": 2, "emploitic": 2, "jobs_cz": 2, "infojobs_es": 1, "google": 1, "meta": 1, "tesla": 1, "wellfound": 1}
+LANES = {"greenhouse": 24, "lever": 16, "ashby": 16, "smartrecruiters": 12, "workday": 10, "teamtailor": 4, "oracle": 16, "workable": 2, "personio": 12, "recruitee": 2, "phenom": 4, "apple": 1, "pinpoint": 8, "breezy": 8, "bamboohr": 16, "rippling": 8, "join": 16, "adp": 6, "jazzhr": 16, "jobvite": 8, "trakstar_hire": 8, "jobscore": 8, "zoho": 16, "icims": 8, "ultipro": 16, "dayforce": 16, "paylocity": 24, "paycom": 24, "applicantpro": 8, "isolved": 8, "betterteam": 8, "gohire": 8, "freshteam": 4, "gem": 4, "recooty": 4, "csod": 4, "taleo": 2, "bullhorn": 8, "successfactors": 8, "avature": 8, "recruiterflow": 8, "manatal": 8, "loxo": 8, "careerplug": 8, "comeet": 8, "crelate": 8, "clearcompany": 8, "pageup": 8, "catsone": 8, "talentlyft": 8, "jobadder": 8, "jobsoid": 8, "tribepad": 8, "applicantstack": 8, "factorial": 4, "hireology": 12, "feishu": 12, "moka": 12, "beisen": 8, "tencent": 4, "bytedance": 4, "netease": 4, "jd": 4, "unitree": 2, "baidu": 4, "arbeitsagentur": 4, "mycareersfuture": 4, "freehire": 4, "yc": 16, "workatastartup": 4, "jibe": 8, "talentbrew": 8, "aidevboard": 2, "larajobs": 2, "fourdayweek": 2, "nodesk": 2, "remotepython": 2, "nofluffjobs": 2, "landingjobs": 2, "cryptocurrencyjobs": 2, "cryptojobslist": 2, "golangprojects": 2, "dover": 8, "hibob": 12, "homerun": 8, "dvinci": 12, "traffit": 8, "softgarden": 12, "darwinbox": 8, "keka": 8, "gupy": 8, "tiktok": 2, "workable_marketplace": 1, "welcometothejungle": 2, "mercor": 2, "eures": 4, "seek": 2, "bdjobs": 2, "pythonorg": 2, "eightythousandhours": 2, "hnhiring": 2, "brassring": 4, "neogov": 4, "ukg": 8, "paycor": 8, "rexx": 8, "varbi": 8, "jobylon": 8, "umantis": 8, "talentsoft": 8, "jsonld": 4, "uber": 1, "builtin": 2, "naukri": 2, "bayt": 2, "hellowork": 2, "jobbankca": 2, "googlejobs": 1, "applitrack": 4, "greeting": 8, "herp": 8, "hiringthing": 8, "hrmos": 8, "ninehire": 8, "onlyfy": 8, "pandape": 8, "peopleadmin": 4, "talentio": 8, "wantedly": 4, "wintalent": 4, "jobsch": 2, "manfred": 2, "thehub": 2, "wanted": 2, "programathor": 2, "brightermonday": 2, "jobberman": 2, "emploitic": 2, "jobs_cz": 2, "infojobs_es": 1, "google": 1, "meta": 1, "tesla": 1, "wellfound": 1}
 RUN_BUDGET = 150 * 60  # seconds: graceful cutoff so in-flight tasks finish, disk saves, and shards exit cleanly within CI limits
 
 

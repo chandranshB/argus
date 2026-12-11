@@ -172,8 +172,12 @@ class TestPipeline(unittest.TestCase):
 
         import scraper
 
-        # Workday pod-level lock groups tenants on the same pod
+        # Workday lock serializes the same tenant host, but lets distinct tenants run concurrently
         self.assertIs(
+            scraper._wd_host_lock("acme.wd5.myworkdayjobs.com"),
+            scraper._wd_host_lock("acme.wd5.myworkdayjobs.com"),
+        )
+        self.assertIsNot(
             scraper._wd_host_lock("acme.wd5.myworkdayjobs.com"),
             scraper._wd_host_lock("beta.wd5.myworkdayjobs.com"),
         )
