@@ -41,7 +41,7 @@
 {"closed_at":"2026-12-08","company":"Emanuel Medical Center","first_seen":"2026-11-25","id":"paycom:CA238BE253E335ECA168F5E2F7CEE6A2:68695","location":"Swainsboro, GA 30401","skills":["patient_care"],"title":"CNA (Hospital) 12 (2648)"}
 {"company":"Emanuel Medical Center","first_seen":"2026-11-25","id":"paycom:CA238BE253E335ECA168F5E2F7CEE6A2:68830","location":"Swainsboro, GA 30401","title":"Security Officer 7P-7A Every other Weekend (2653)"}
 {"company":"Emanuel Medical Center","first_seen":"2026-11-25","id":"paycom:CA238BE253E335ECA168F5E2F7CEE6A2:68840","location":"Swainsboro, GA 30401","title":"Security Officer 7A-7P Every other weekend (2654)"}
-{"company":"Emanuel Medical Center","first_seen":"2026-11-25","id":"paycom:CA238BE253E335ECA168F5E2F7CEE6A2:71242","location":"Swainsboro, GA 30401","title":"PCT-Nursing Home (2759)"}
+{"closed_at":"2026-12-11","company":"Emanuel Medical Center","first_seen":"2026-11-25","id":"paycom:CA238BE253E335ECA168F5E2F7CEE6A2:71242","location":"Swainsboro, GA 30401","title":"PCT-Nursing Home (2759)"}
 {"company":"Emanuel Medical Center","first_seen":"2026-11-25","id":"paycom:CA238BE253E335ECA168F5E2F7CEE6A2:71255","location":"Swainsboro, GA 30401","title":"Environmental Services I (2760)"}
 {"closed_at":"2026-12-08","company":"Emanuel Medical Center","first_seen":"2026-11-25","id":"paycom:CA238BE253E335ECA168F5E2F7CEE6A2:71586","location":"Swainsboro, GA 30401","title":"Environmental Services I (2770)"}
 {"company":"Emanuel Medical Center","first_seen":"2026-11-25","id":"paycom:CA238BE253E335ECA168F5E2F7CEE6A2:71608","location":"Swainsboro, GA 30401","title":"Ultrasound Registered PRN (2771)"}
@@ -56,3 +56,6 @@
 {"company":"Emanuel Medical Center","first_seen":"2026-12-08","id":"paycom:CA238BE253E335ECA168F5E2F7CEE6A2:73257","location":"Swainsboro, GA 30401","title":"RN PRN 12 ICU 7A (2833)"}
 {"company":"Emanuel Medical Center","first_seen":"2026-12-08","id":"paycom:CA238BE253E335ECA168F5E2F7CEE6A2:73266","location":"Swainsboro, GA 30401","title":"RN PRN 12 ICU 7P (2834)"}
 {"company":"Emanuel Medical Center","employment":"full_time","first_seen":"2026-12-08","id":"paycom:CA238BE253E335ECA168F5E2F7CEE6A2:73281","location":"Swainsboro, GA 30401","title":"RN 12 ICU 7P (2835)"}
+{"company":"Emanuel Medical Center","employment":"full_time","first_seen":"2026-12-11","id":"paycom:CA238BE253E335ECA168F5E2F7CEE6A2:73784","location":"Swainsboro, GA 30401","skills":["phlebotomy"],"title":"PHLEBOTOMIST Emanuel Physician Assoc (2865)"}
+{"company":"Emanuel Medical Center","first_seen":"2026-12-11","id":"paycom:CA238BE253E335ECA168F5E2F7CEE6A2:73796","location":"Swainsboro, GA 30401","title":"Environmental Services I (2866)"}
+{"company":"Emanuel Medical Center","first_seen":"2026-12-11","id":"paycom:CA238BE253E335ECA168F5E2F7CEE6A2:73809","location":"Swainsboro, GA 30401","title":"Environmental Services I (2867)"}

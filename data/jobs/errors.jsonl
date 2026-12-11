@@ -1,1 +1,1 @@
-{"elapsed": 49.2, "scope": "jobbankca", "strikes": 1, "ts": "2026-12-10", "why": "error: HTTPSConnectionPool(host='www.jobbank.gc.ca', port=443): Max retries exceeded with url: /jobsearch/jobsearch?searchstring=&sort=D&page=1 (Caused by ResponseError('too many 503 error responses'))"}
+{"elapsed": 18.05, "scope": "jobbankca", "strikes": 2, "ts": "2026-12-11", "why": "empty answer"}

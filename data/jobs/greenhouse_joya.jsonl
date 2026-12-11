@@ -434,11 +434,11 @@
 {"closed_at":"2026-11-12","company":"Joya","first_seen":"2026-11-08","id":"greenhouse:joya:8197452003","location":"Gardanne","posted":"2026-11-06","reposts":2,"team":"Joya - ADV","title":"Aide à domicile véhiculé H/F"}
 {"closed_at":"2026-11-12","company":"Joya","first_seen":"2026-11-08","id":"greenhouse:joya:8197453003","location":"Gardanne","posted":"2026-11-06","reposts":28,"team":"Joya - ADV","title":"Assistant de vie H/F"}
 {"closed_at":"2026-11-12","company":"Joya","first_seen":"2026-11-08","id":"greenhouse:joya:8197454003","location":"gardanne","posted":"2026-11-06","reposts":3,"team":"Joya - ADV","title":"Auxiliaire de vie H/F (13)"}
-{"company":"Joya","first_seen":"2026-11-08","id":"greenhouse:joya:8197468003","location":"Digne les bains","posted":"2026-11-06","reposts":86,"team":"Joya - ADV","title":"Aide à domicile H/F"}
-{"company":"Joya","first_seen":"2026-11-08","id":"greenhouse:joya:8197469003","location":"Bras d'Asse","posted":"2026-11-06","reposts":136,"team":"Joya - ADV","title":"Auxiliaire de Vie H/F"}
+{"closed_at":"2026-12-11","company":"Joya","first_seen":"2026-11-08","id":"greenhouse:joya:8197468003","location":"Digne les bains","posted":"2026-11-06","reposts":86,"team":"Joya - ADV","title":"Aide à domicile H/F"}
+{"closed_at":"2026-12-11","company":"Joya","first_seen":"2026-11-08","id":"greenhouse:joya:8197469003","location":"Bras d'Asse","posted":"2026-11-06","reposts":136,"team":"Joya - ADV","title":"Auxiliaire de Vie H/F"}
 {"company":"Joya","first_seen":"2026-11-08","id":"greenhouse:joya:8197470003","location":"Riez","posted":"2026-11-06","reposts":136,"team":"Joya - ADV","title":"Auxiliaire de Vie H/F"}
-{"company":"Joya","first_seen":"2026-11-08","id":"greenhouse:joya:8197473003","location":"Digne les bains","posted":"2026-11-06","reposts":136,"team":"Joya - ADV","title":"Auxiliaire de vie H/F"}
-{"company":"Joya","first_seen":"2026-11-08","id":"greenhouse:joya:8197474003","location":"Bras d'Asse","posted":"2026-11-06","reposts":86,"team":"Joya - ADV","title":"Aide à domicile H/F"}
+{"closed_at":"2026-12-11","company":"Joya","first_seen":"2026-11-08","id":"greenhouse:joya:8197473003","location":"Digne les bains","posted":"2026-11-06","reposts":136,"team":"Joya - ADV","title":"Auxiliaire de vie H/F"}
+{"closed_at":"2026-12-11","company":"Joya","first_seen":"2026-11-08","id":"greenhouse:joya:8197474003","location":"Bras d'Asse","posted":"2026-11-06","reposts":86,"team":"Joya - ADV","title":"Aide à domicile H/F"}
 {"company":"Joya","first_seen":"2026-11-08","id":"greenhouse:joya:8197477003","location":"Forcalquier","posted":"2026-11-06","reposts":1,"team":"Joya - ADV","title":"Aide à domicile"}
 {"company":"Joya","first_seen":"2026-11-08","id":"greenhouse:joya:8197478003","location":"Reillanne","posted":"2026-11-06","reposts":3,"skills":["sap"],"team":"Joya - ADV","title":"Auxiliaire de vie"}
 {"company":"Joya","first_seen":"2026-11-08","id":"greenhouse:joya:8197479003","location":"Forcalquier","posted":"2026-11-06","reposts":3,"skills":["sap"],"team":"Joya - ADV","title":"Auxiliaire de vie"}
@@ -632,3 +632,7 @@
 {"company":"Joya","first_seen":"2026-12-11","id":"greenhouse:joya:8231844003","location":"Vénissieux","posted":"2026-12-10","reposts":85,"team":"Joya - ADV","title":"Aide à domicile H/F"}
 {"company":"Joya","first_seen":"2026-12-11","id":"greenhouse:joya:8231845003","location":"Lyon 7ème","posted":"2026-12-10","reposts":126,"team":"Joya - ADV","title":"Auxiliaire de vie H/F"}
 {"company":"Joya","first_seen":"2026-12-11","id":"greenhouse:joya:8231849003","location":"Lyon 4ème","posted":"2026-12-10","reposts":126,"team":"Joya - ADV","title":"Auxiliaire de vie H/F"}
+{"company":"Joya","first_seen":"2026-12-11","id":"greenhouse:joya:8232304003","location":"Bras d'Asse","posted":"2026-12-11","reposts":129,"team":"Joya - ADV","title":"Auxiliaire de Vie H/F"}
+{"company":"Joya","first_seen":"2026-12-11","id":"greenhouse:joya:8232305003","location":"Digne les bains","posted":"2026-12-11","reposts":129,"team":"Joya - ADV","title":"Auxiliaire de vie H/F"}
+{"company":"Joya","first_seen":"2026-12-11","id":"greenhouse:joya:8232306003","location":"Digne les bains","posted":"2026-12-11","reposts":87,"team":"Joya - ADV","title":"Aide à domicile H/F"}
+{"company":"Joya","first_seen":"2026-12-11","id":"greenhouse:joya:8232307003","location":"Bras d'Asse","posted":"2026-12-11","reposts":87,"team":"Joya - ADV","title":"Aide à domicile H/F"}

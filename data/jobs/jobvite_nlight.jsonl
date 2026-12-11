@@ -41,7 +41,7 @@
 {"company":"nLIGHT","first_seen":"2026-11-08","id":"jobvite:nlight:oIfRAfw8","title":"Manufacturing Lead - (M-F 4P-12:30A)"}
 {"closed_at":"2026-11-12","company":"nLIGHT","first_seen":"2026-10-30","id":"jobvite:nlight:oJ0TAfwW","title":"Manufacturing Technician- (C Thurs-Sat bi-Wed 5A-5:15P)"}
 {"company":"nLIGHT","first_seen":"2026-12-10","id":"jobvite:nlight:oJoaBfwC","title":"Sr. Systems Engineer"}
-{"company":"nLIGHT","first_seen":"2026-12-10","id":"jobvite:nlight:oLvUAfwu","title":"Process Development Technician"}
+{"closed_at":"2026-12-11","company":"nLIGHT","first_seen":"2026-12-10","id":"jobvite:nlight:oLvUAfwu","title":"Process Development Technician"}
 {"closed_at":"2026-11-18","company":"nLIGHT","first_seen":"2026-11-08","id":"jobvite:nlight:oM5YAfw9","title":"Manufacturing Specialist - Day Shift (Mon-Fri 6A-2:30P)"}
 {"closed_at":"2026-12-10","company":"nLIGHT","first_seen":"2026-11-08","id":"jobvite:nlight:oMWEAfwG","title":"Mission Readiness Integrator"}
 {"company":"nLIGHT","first_seen":"2026-11-16","id":"jobvite:nlight:oMuHAfwh","title":"Wafer Fab Specialist - B Shift (Sun-Tues/Bi-Wed: 5P-5:15A)"}
@@ -82,7 +82,7 @@
 {"closed_at":"2026-11-16","company":"nLIGHT","first_seen":"2026-11-12","id":"jobvite:nlight:ocFZAfwa","title":"Manufacturing Test Technician - (A Sun-Tues bi-Wed 5A-5:15P)"}
 {"company":"nLIGHT","first_seen":"2026-11-25","id":"jobvite:nlight:ocf9BfwV","title":"Integration and Test Engineer"}
 {"company":"nLIGHT","first_seen":"2026-11-25","id":"jobvite:nlight:odltAfwl","title":"Vendor Quality Engineer"}
-{"company":"nLIGHT","first_seen":"2026-11-25","id":"jobvite:nlight:oe6zAfwd","title":"Quality Manager - Engineering & Programs"}
+{"closed_at":"2026-12-11","company":"nLIGHT","first_seen":"2026-11-25","id":"jobvite:nlight:oe6zAfwd","title":"Quality Manager - Engineering & Programs"}
 {"closed_at":"2026-11-12","company":"nLIGHT","first_seen":"2026-11-08","id":"jobvite:nlight:oeRMAfwb","title":"Project Controls Analyst"}
 {"company":"nLIGHT","first_seen":"2026-11-08","id":"jobvite:nlight:oeZzzfw5","title":"Electro-Optical Software Engineer"}
 {"closed_at":"2026-11-20","company":"nLIGHT","first_seen":"2026-11-08","id":"jobvite:nlight:oef1AfwO","title":"Manufacturing Specialist – Swing Shift (Mon–Fri, 2:00 PM–10:30 PM)"}
@@ -120,6 +120,7 @@
 {"company":"nLIGHT","first_seen":"2026-11-08","id":"jobvite:nlight:orfXAfwX","title":"Sr. Category Manager - Electronics"}
 {"company":"nLIGHT","first_seen":"2026-11-08","id":"jobvite:nlight:orr0yfwa","title":"Electro-Optical Technician"}
 {"company":"nLIGHT","first_seen":"2026-11-14","id":"jobvite:nlight:osO5AfwF","skills":["supply_chain"],"title":"Sr. Manager - Supply Chain Compliance"}
+{"company":"nLIGHT","employment":"contract","first_seen":"2026-12-11","id":"jobvite:nlight:ot3dBfw4","title":"Temporary HR Coordinator for Operations (12 months)"}
 {"company":"nLIGHT","first_seen":"2026-11-08","id":"jobvite:nlight:ot4CAfwt","title":"Manufacturing Technician - (Monday-Friday 4P-12:30A)"}
 {"company":"nLIGHT","employment":"internship","first_seen":"2026-12-10","id":"jobvite:nlight:otKbBfwJ","title":"Advanced Technology Intern"}
 {"company":"nLIGHT","first_seen":"2026-11-08","id":"jobvite:nlight:otUQAfwx","title":"Manufacturing Technician- (D Thurs-Sat bi-Wed 5P-5:15A)"}
