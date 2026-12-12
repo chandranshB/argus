@@ -4,7 +4,8 @@
 {"company":"The Siegel Group","first_seen":"2026-10-01","id":"paycom:E138880B99A9849500400126E1C358A1:365973","location":"Las Vegas, NV 89120","title":"Doughnutation"}
 {"company":"The Siegel Group","first_seen":"2026-11-25","id":"paycom:E138880B99A9849500400126E1C358A1:365993","location":"Las Vegas, NV 89120","title":"Doughnut Artist"}
 {"company":"The Siegel Group","first_seen":"2026-10-01","id":"paycom:E138880B99A9849500400126E1C358A1:368120","location":"Las Vegas, NV 89120","title":"Doughnut Chauffeur / Delivery Driver"}
-{"company":"The Siegel Group","first_seen":"2026-12-10","id":"paycom:E138880B99A9849500400126E1C358A1:368558","location":"Las Vegas, NV 89109","title":"Deli Attendant"}
+{"closed_at":"2026-12-12","company":"The Siegel Group","first_seen":"2026-12-10","id":"paycom:E138880B99A9849500400126E1C358A1:368558","location":"Las Vegas, NV 89109","title":"Deli Attendant"}
+{"company":"The Siegel Group","first_seen":"2026-12-12","id":"paycom:E138880B99A9849500400126E1C358A1:399077","location":"Cincinatti, OH 45246","reposts":3,"title":"Maintenance 1"}
 {"closed_at":"2026-11-25","company":"The Siegel Group","employment":"full_time","first_seen":"2026-10-01","id":"paycom:E138880B99A9849500400126E1C358A1:400163","location":"United States","posted":"2026-01-07","team":"Restaurant - Food Service","title":"Decorator - Bakery Production (Doughnut Artist)"}
 {"closed_at":"2026-10-13","company":"The Siegel Group","first_seen":"2026-10-01","id":"paycom:E138880B99A9849500400126E1C358A1:400428","location":"United States","posted":"2026-01-07","title":"Back of House (BOH) Production Supervisor - Doughnut Shop"}
 {"closed_at":"2026-11-25","company":"The Siegel Group","employment":"full_time","first_seen":"2026-10-01","id":"paycom:E138880B99A9849500400126E1C358A1:403672","location":"United States","posted":"2026-01-07","team":"Restaurant - Food Service","title":"Doughnut / Donut Fryer and Baker - Bakery Production Team Member"}
@@ -244,7 +245,7 @@
 {"company":"The Siegel Group","employment":"full_time","first_seen":"2026-12-01","id":"paycom:E138880B99A9849500400126E1C358A1:475019","location":"Tucson, AZ 85711","reposts":1,"title":"Maintenance 3"}
 {"closed_at":"2026-12-08","company":"The Siegel Group","first_seen":"2026-12-01","id":"paycom:E138880B99A9849500400126E1C358A1:475089","location":"Orlando, FL 32809","reposts":1,"title":"Property Manager"}
 {"company":"The Siegel Group","employment":"full_time","first_seen":"2026-12-01","id":"paycom:E138880B99A9849500400126E1C358A1:475125","location":"Las Vegas, NV 89169","title":"Digital Marketing Manager"}
-{"company":"The Siegel Group","first_seen":"2026-12-01","id":"paycom:E138880B99A9849500400126E1C358A1:475150","location":"Las Vegas, NV 89106","skills":["customer_service"],"title":"Customer Service Representative"}
+{"closed_at":"2026-12-12","company":"The Siegel Group","first_seen":"2026-12-01","id":"paycom:E138880B99A9849500400126E1C358A1:475150","location":"Las Vegas, NV 89106","skills":["customer_service"],"title":"Customer Service Representative"}
 {"company":"The Siegel Group","employment":"full_time","first_seen":"2026-12-01","id":"paycom:E138880B99A9849500400126E1C358A1:475223","location":"Hilo, HI 96720","title":"Assistant Head Hotdogger"}
 {"company":"The Siegel Group","employment":"full_time","first_seen":"2026-12-02","id":"paycom:E138880B99A9849500400126E1C358A1:475391","location":"Las Vegas, NV 89121","reposts":2,"title":"Maintenance 2"}
 {"company":"The Siegel Group","first_seen":"2026-12-03","id":"paycom:E138880B99A9849500400126E1C358A1:475542","location":"Scottsdale, AZ 85260-6424","title":"Doughnut Dealer"}

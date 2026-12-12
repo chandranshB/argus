@@ -65,7 +65,7 @@
 {"company":"401 Group of Companies","employment":"full_time","first_seen":"2026-11-08","id":"bamboohr:401auto:2334","location":"Kanata, Ontario","team":"Service","title":"310s Licensed Technician - Ottawa"}
 {"company":"401 Group of Companies","employment":"full_time","first_seen":"2026-11-08","id":"bamboohr:401auto:2338","location":"Wawa, Ontario","team":"Service","title":"Detailer/Lot Attendant - Mission Motors"}
 {"company":"401 Group of Companies","employment":"full_time","first_seen":"2026-11-08","id":"bamboohr:401auto:2346","location":"Barrie, Ontario","team":"Sales","title":"Regional General Manager / General Sales Manager"}
-{"company":"401 Group of Companies","employment":"full_time","first_seen":"2026-11-08","id":"bamboohr:401auto:2347","location":"Tecumseh, Ontario","team":"Sales","title":"Product Sales Specialist - Windsor Mitsubishi"}
+{"closed_at":"2026-12-12","company":"401 Group of Companies","employment":"full_time","first_seen":"2026-11-08","id":"bamboohr:401auto:2347","location":"Tecumseh, Ontario","team":"Sales","title":"Product Sales Specialist - Windsor Mitsubishi"}
 {"company":"401 Group of Companies","employment":"full_time","first_seen":"2026-11-08","id":"bamboohr:401auto:2348","location":"Owen Sound, Ontario","team":"Sales","title":"General Sales Manager - Baywest Nissan"}
 {"company":"401 Group of Companies","employment":"full_time","first_seen":"2026-11-08","id":"bamboohr:401auto:2349","location":"Owen Sound, Ontario","team":"Sales","title":"Product Sales Specialist - Baywest Nissan"}
 {"company":"401 Group of Companies","employment":"full_time","first_seen":"2026-11-08","id":"bamboohr:401auto:2351","location":"Kitchener, Ontario","team":"Body Shop","title":"Automotive Body Painter"}
@@ -75,7 +75,7 @@
 {"company":"401 Group of Companies","employment":"full_time","first_seen":"2026-11-08","id":"bamboohr:401auto:2361","location":"Winnipeg, Manitoba","team":"Service","title":"Red Seal Automotive Technician - The Auto Show Winnipeg"}
 {"company":"401 Group of Companies","employment":"full_time","first_seen":"2026-11-08","id":"bamboohr:401auto:2363","location":"Winnipeg, Manitoba","team":"Service","title":"Parts and Service Coordinator - The Auto Show Winnipeg"}
 {"company":"401 Group of Companies","employment":"full_time","first_seen":"2026-11-08","id":"bamboohr:401auto:2365","location":"Kitchener, Ontario","team":"Service","title":"Apprentice - Kitchener"}
-{"company":"401 Group of Companies","employment":"full_time","first_seen":"2026-11-08","id":"bamboohr:401auto:2366","location":"Hamilton, Ontario","team":"Sales","title":"General Manager - Hamilton"}
+{"closed_at":"2026-12-12","company":"401 Group of Companies","employment":"full_time","first_seen":"2026-11-08","id":"bamboohr:401auto:2366","location":"Hamilton, Ontario","team":"Sales","title":"General Manager - Hamilton"}
 {"company":"401 Group of Companies","employment":"full_time","first_seen":"2026-11-08","id":"bamboohr:401auto:2367","location":"Hamilton, Ontario","team":"Sales","title":"RV Sales Manager - Hamilton"}
 {"closed_at":"2026-12-04","company":"401 Group of Companies","employment":"full_time","first_seen":"2026-11-08","id":"bamboohr:401auto:2372","location":"Cambridge, Ontario","team":"BDC","title":"Business Development Representative"}
 {"company":"401 Group of Companies","employment":"full_time","first_seen":"2026-11-08","id":"bamboohr:401auto:2374","location":"Woodstock, Ontario","team":"Service","title":"310s Licensed Technician - Woodstock Volkswagen"}
@@ -186,3 +186,5 @@
 {"company":"401 Group of Companies","employment":"full_time","first_seen":"2026-12-08","id":"bamboohr:401auto:2495","location":"Windsor, Ontario","team":"Service","title":"Service Advisor - Windsor Genesis"}
 {"company":"401 Group of Companies","employment":"full_time","first_seen":"2026-12-08","id":"bamboohr:401auto:2496","location":"Windsor, Ontario","team":"Parts","title":"Parts Advisor - Windsor Genesis"}
 {"company":"401 Group of Companies","employment":"full_time","first_seen":"2026-12-11","id":"bamboohr:401auto:2497","location":"Cambridge, Ontario","team":"Sales","title":"Automotive Group Buyer"}
+{"company":"401 Group of Companies","employment":"full_time","first_seen":"2026-12-12","id":"bamboohr:401auto:2498","location":"Hamilton, Ontario","team":"Sales","title":"General Manager - Hamilton Automart"}
+{"company":"401 Group of Companies","employment":"full_time","first_seen":"2026-12-12","id":"bamboohr:401auto:2499","location":"Tecumseh, Ontario","team":"Sales","title":"Automotive Sales Person - Windsor Mitsubishi"}

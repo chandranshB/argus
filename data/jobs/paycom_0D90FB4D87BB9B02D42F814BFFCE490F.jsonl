@@ -11,7 +11,7 @@
 {"company":"Hudson Automotive Group","first_seen":"2026-11-25","id":"paycom:0D90FB4D87BB9B02D42F814BFFCE490F:381441","location":"Spartanburg Toyota - Spartanburg, SC 29301","title":"BDC Sales"}
 {"company":"Hudson Automotive Group","first_seen":"2026-11-25","id":"paycom:0D90FB4D87BB9B02D42F814BFFCE490F:386519","reposts":2,"title":"Sales Manager"}
 {"company":"Hudson Automotive Group","first_seen":"2026-11-25","id":"paycom:0D90FB4D87BB9B02D42F814BFFCE490F:387984","reposts":1,"title":"General Sales Manager"}
-{"company":"Hudson Automotive Group","first_seen":"2026-11-25","id":"paycom:0D90FB4D87BB9B02D42F814BFFCE490F:393977","location":"Ford of Spartanburg - Spartanburg, SC 29302","title":"BDC Sales"}
+{"closed_at":"2026-12-12","company":"Hudson Automotive Group","first_seen":"2026-11-25","id":"paycom:0D90FB4D87BB9B02D42F814BFFCE490F:393977","location":"Ford of Spartanburg - Spartanburg, SC 29302","title":"BDC Sales"}
 {"closed_at":"2026-11-25","company":"Hudson Automotive Group","first_seen":"2026-10-01","id":"paycom:0D90FB4D87BB9B02D42F814BFFCE490F:396738","location":"United States","posted":"2025-09-26","remote":true,"title":"Telecom Analyst"}
 {"closed_at":"2026-11-25","company":"Hudson Automotive Group","first_seen":"2026-10-01","id":"paycom:0D90FB4D87BB9B02D42F814BFFCE490F:400232","location":"United States","posted":"2025-09-26","title":"Body Shop Porter"}
 {"closed_at":"2026-11-25","company":"Hudson Automotive Group","first_seen":"2026-10-01","id":"paycom:0D90FB4D87BB9B02D42F814BFFCE490F:405952","location":"United States","posted":"2025-09-26","title":"Service Advisor/ Assistant Service Manager"}
@@ -19,9 +19,9 @@
 {"company":"Hudson Automotive Group","first_seen":"2026-10-01","id":"paycom:0D90FB4D87BB9B02D42F814BFFCE490F:413628","location":"Ford of Spartanburg - Spartanburg, SC 29302","title":"F&I Assistant Manager"}
 {"company":"Hudson Automotive Group","first_seen":"2026-11-25","id":"paycom:0D90FB4D87BB9B02D42F814BFFCE490F:414139","location":"Mercedes Benz of Cincinnati - Cincinnati, OH 45236","pay":[65000,85000,"USD"],"reposts":2,"title":"Automotive Technician"}
 {"company":"Hudson Automotive Group","first_seen":"2026-11-25","id":"paycom:0D90FB4D87BB9B02D42F814BFFCE490F:414578","location":"Johnson City Toyota - Johnson City, TN 37601","title":"BDC Sales"}
-{"company":"Hudson Automotive Group","first_seen":"2026-10-01","id":"paycom:0D90FB4D87BB9B02D42F814BFFCE490F:414875","location":"Toyota of North Charlotte - Huntersville, NC 28078","title":"Body Shop Paint Prepper"}
-{"company":"Hudson Automotive Group","first_seen":"2026-10-01","id":"paycom:0D90FB4D87BB9B02D42F814BFFCE490F:414931","location":"Toyota of North Charlotte - Huntersville, NC 28078","title":"Body Shop Tech"}
-{"company":"Hudson Automotive Group","first_seen":"2026-10-01","id":"paycom:0D90FB4D87BB9B02D42F814BFFCE490F:414941","location":"Toyota of North Charlotte - Huntersville, NC 28078","title":"Body Shop Technician Assistant"}
+{"closed_at":"2026-12-12","company":"Hudson Automotive Group","first_seen":"2026-10-01","id":"paycom:0D90FB4D87BB9B02D42F814BFFCE490F:414875","location":"Toyota of North Charlotte - Huntersville, NC 28078","title":"Body Shop Paint Prepper"}
+{"closed_at":"2026-12-12","company":"Hudson Automotive Group","first_seen":"2026-10-01","id":"paycom:0D90FB4D87BB9B02D42F814BFFCE490F:414931","location":"Toyota of North Charlotte - Huntersville, NC 28078","title":"Body Shop Tech"}
+{"closed_at":"2026-12-12","company":"Hudson Automotive Group","first_seen":"2026-10-01","id":"paycom:0D90FB4D87BB9B02D42F814BFFCE490F:414941","location":"Toyota of North Charlotte - Huntersville, NC 28078","title":"Body Shop Technician Assistant"}
 {"company":"Hudson Automotive Group","first_seen":"2026-10-01","id":"paycom:0D90FB4D87BB9B02D42F814BFFCE490F:417531","location":"HAG - Baton Rouge - BATON ROUGE, LA 70815","title":"Automotive Finance & Insurance Manager"}
 {"closed_at":"2026-10-10","company":"Hudson Automotive Group","first_seen":"2026-10-01","id":"paycom:0D90FB4D87BB9B02D42F814BFFCE490F:419062","location":"United States","posted":"2025-09-26","title":"Automotive Assistant Buyer"}
 {"company":"Hudson Automotive Group","first_seen":"2026-10-01","id":"paycom:0D90FB4D87BB9B02D42F814BFFCE490F:425839","location":"All Star Nissan  - Denham Springs , LA 70726","title":"Career Opportunities"}
@@ -479,3 +479,7 @@
 {"company":"Hudson Automotive Group","first_seen":"2026-12-10","id":"paycom:0D90FB4D87BB9B02D42F814BFFCE490F:524311","location":"Midlands Toyota - Columbia, SC 29203","skills":["bilingual"],"title":"Bilingual Sales Consultant"}
 {"company":"Hudson Automotive Group","first_seen":"2026-12-10","id":"paycom:0D90FB4D87BB9B02D42F814BFFCE490F:524330","location":"Hoover Toyota - Hoover, AL 35244","title":"BDC Sales"}
 {"company":"Hudson Automotive Group","first_seen":"2026-12-11","id":"paycom:0D90FB4D87BB9B02D42F814BFFCE490F:524548","location":"Wyatt Johnson Hyundai Mazda - Clarksville, TN 37040","pay":[70000,100000,"USD"],"reposts":7,"title":"Automotive Technician"}
+{"company":"Hudson Automotive Group","first_seen":"2026-12-12","id":"paycom:0D90FB4D87BB9B02D42F814BFFCE490F:524569","location":"Beaman GMC - Antioch , TN 37013","reposts":2,"title":"Parts Counterperson"}
+{"company":"Hudson Automotive Group","first_seen":"2026-12-12","id":"paycom:0D90FB4D87BB9B02D42F814BFFCE490F:524624","location":"Hudson Nissan of Charleston - Charleston, SC 29407","title":"IT Service Desk Manager"}
+{"company":"Hudson Automotive Group","first_seen":"2026-12-12","id":"paycom:0D90FB4D87BB9B02D42F814BFFCE490F:524678","location":"Hudson Nissan of North Charleston - North Charleston, SC 29406","pay":[70000,130000,"USD"],"reposts":8,"title":"Automotive Technician","years":3}
+{"company":"Hudson Automotive Group","first_seen":"2026-12-12","id":"paycom:0D90FB4D87BB9B02D42F814BFFCE490F:524754","location":"All Star Ford Prairieville - Prairieville, LA 70769","reposts":3,"title":"F&I Manager"}

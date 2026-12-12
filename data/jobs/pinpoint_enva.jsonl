@@ -25,8 +25,8 @@
 {"company":"Enva","first_seen":"2026-11-19","id":"pinpoint:enva:34a63cef-9b70-4519-ab26-8c664f32002f","location":"Dunniflats","skills":["customer_service"],"title":"HGV - ADR Class 1 Driver","years":2}
 {"company":"Enva","first_seen":"2026-11-18","id":"pinpoint:enva:3abd097b-03b1-4977-a056-ed955febfdd8","location":"Carryduff [IW]","skills":["customer_service"],"title":"HGV Driver Class 1"}
 {"company":"Enva","first_seen":"2026-11-08","id":"pinpoint:enva:3dddfac0-e28e-49dc-b94e-e7b194ceee94","location":"Colwick","skills":["data_entry"],"title":"Transport coordinator/Admin"}
-{"company":"Enva","first_seen":"2026-11-12","id":"pinpoint:enva:4063cf34-b644-461a-9d0c-552ede0bce85","location":"Duncrue [MacNabb]","title":"HGV Class 2 Driver"}
-{"company":"Enva","first_seen":"2026-11-11","id":"pinpoint:enva:41c89541-3bbb-4838-baee-c51ac4492609","location":"Grantham","title":"Telehandler"}
+{"closed_at":"2026-12-12","company":"Enva","first_seen":"2026-11-12","id":"pinpoint:enva:4063cf34-b644-461a-9d0c-552ede0bce85","location":"Duncrue [MacNabb]","title":"HGV Class 2 Driver"}
+{"closed_at":"2026-12-12","company":"Enva","first_seen":"2026-11-11","id":"pinpoint:enva:41c89541-3bbb-4838-baee-c51ac4492609","location":"Grantham","title":"Telehandler"}
 {"company":"Enva","first_seen":"2026-11-08","id":"pinpoint:enva:42ce9915-0c02-489c-9334-c063cc3b6099","location":"Perth","skills":["customer_service"],"title":"HGV Driver/Loader"}
 {"company":"Enva","first_seen":"2026-11-08","id":"pinpoint:enva:440d5f5e-2dd9-4d46-a233-e6c594fcd0c8","location":"Portlaoise","skills":["powerpoint"],"title":"Health and Safety Officer","years":2}
 {"company":"Enva","first_seen":"2026-11-09","id":"pinpoint:enva:47491f7b-3d7a-407b-9603-cab0c6e10867","location":"Cork","title":"Graduate Engineer Water & WasteWater"}
@@ -53,7 +53,7 @@
 {"closed_at":"2026-12-02","company":"Enva","first_seen":"2026-11-08","id":"pinpoint:enva:83fd47bb-c18f-4f24-8ab5-d0c8400cf627","location":"Stourbridge","title":"Fork Lift Driver [SDA Processing]"}
 {"closed_at":"2026-12-09","company":"Enva","first_seen":"2026-11-10","id":"pinpoint:enva:8c375d46-41ff-43c0-842a-c48e1a6f81a8","location":"Grantham","skills":["forklift"],"title":"Fork Lift Operative"}
 {"company":"Enva","first_seen":"2026-12-08","id":"pinpoint:enva:8ee13330-7ee0-44bf-8d7f-6b9f7f1bed88","location":"Linwood","skills":["time_management"],"title":"HGV Driver -Class 2 -SKIPS"}
-{"company":"Enva","first_seen":"2026-11-13","id":"pinpoint:enva:907d7a2f-49da-473d-b0cb-b3703b5ef85f","location":"Toomebridge","title":"General Operative - SDA"}
+{"closed_at":"2026-12-12","company":"Enva","first_seen":"2026-11-13","id":"pinpoint:enva:907d7a2f-49da-473d-b0cb-b3703b5ef85f","location":"Toomebridge","title":"General Operative - SDA"}
 {"company":"Enva","first_seen":"2026-10-19","id":"pinpoint:enva:93678971-2a54-400e-9523-47a4cd8d1222","location":"Rathcoole","title":"HGV Class C Driver & Industrial Jet Vac Specialist"}
 {"closed_at":"2026-11-27","company":"Enva","first_seen":"2026-10-19","id":"pinpoint:enva:94d2b920-da8d-4db0-8ed0-c09333565bce","location":"Dunniflats","skills":["time_management"],"title":"HGV Driver"}
 {"closed_at":"2026-11-14","company":"Enva","first_seen":"2026-11-08","id":"pinpoint:enva:98398aea-fe9c-477a-a004-3a2290553329","location":"Carryduff [IW]","skills":["forklift"],"title":"Mechanic"}

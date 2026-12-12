@@ -1,6 +1,6 @@
-{"company":"National Wire","first_seen":"2026-10-04","id":"paycom:BFDDF8192902F55A2AF5746BE749BCDD:284374","location":"National Wire LLC - Conroe, TX 77301","title":"Production Leadman"}
-{"company":"National Wire","employment":"full_time","first_seen":"2026-10-04","id":"paycom:BFDDF8192902F55A2AF5746BE749BCDD:290708","title":"Production Helper"}
-{"company":"National Wire","employment":"full_time","first_seen":"2026-10-04","id":"paycom:BFDDF8192902F55A2AF5746BE749BCDD:294655","location":"National Wire LLC - Conroe, TX 77301","skills":["forklift"],"title":"Forklift Operator"}
+{"closed_at":"2026-12-12","company":"National Wire","first_seen":"2026-10-04","id":"paycom:BFDDF8192902F55A2AF5746BE749BCDD:284374","location":"National Wire LLC - Conroe, TX 77301","title":"Production Leadman"}
+{"closed_at":"2026-12-12","company":"National Wire","employment":"full_time","first_seen":"2026-10-04","id":"paycom:BFDDF8192902F55A2AF5746BE749BCDD:290708","title":"Production Helper"}
+{"closed_at":"2026-12-12","company":"National Wire","employment":"full_time","first_seen":"2026-10-04","id":"paycom:BFDDF8192902F55A2AF5746BE749BCDD:294655","location":"National Wire LLC - Conroe, TX 77301","skills":["forklift"],"title":"Forklift Operator"}
 {"closed_at":"2026-12-09","company":"National Wire","employment":"full_time","first_seen":"2026-10-04","id":"paycom:BFDDF8192902F55A2AF5746BE749BCDD:298279","location":"National Wire LLC - Conroe, TX 77301","title":"Maintenance Manager"}
 {"closed_at":"2026-10-18","company":"National Wire","employment":"full_time","first_seen":"2026-09-22","id":"paycom:BFDDF8192902F55A2AF5746BE749BCDD:569755","location":"United States","posted":"2023-07-10","title":"Quality Control Technician - 2"}
 {"company":"National Wire","employment":"full_time","first_seen":"2026-10-04","id":"paycom:BFDDF8192902F55A2AF5746BE749BCDD:570347","location":"National Wire LLC - Conroe, TX 77301","title":"Machine Operator"}
@@ -11,3 +11,5 @@
 {"closed_at":"2026-12-05","company":"National Wire","employment":"full_time","first_seen":"2026-11-25","id":"paycom:BFDDF8192902F55A2AF5746BE749BCDD:582264","location":"National Wire LLC - Conroe, TX 77301","reposts":1,"title":"Inventory Specialist"}
 {"closed_at":"2026-12-04","company":"National Wire","employment":"full_time","first_seen":"2026-11-25","id":"paycom:BFDDF8192902F55A2AF5746BE749BCDD:584823","title":"Mechanic Helper"}
 {"company":"National Wire","employment":"full_time","first_seen":"2026-12-04","id":"paycom:BFDDF8192902F55A2AF5746BE749BCDD:586660","location":"National Wire LLC - Conroe, TX 77301","title":"Mechanic"}
+{"company":"National Wire","employment":"full_time","first_seen":"2026-12-12","id":"paycom:BFDDF8192902F55A2AF5746BE749BCDD:588160","location":"National Wire LLC - Conroe, TX 77301","skills":["supply_chain"],"title":"Supply Chain Manager"}
+{"company":"National Wire","employment":"full_time","first_seen":"2026-12-12","id":"paycom:BFDDF8192902F55A2AF5746BE749BCDD:588174","location":"National Wire LLC - Conroe, TX 77301","skills":["welding"],"title":"Operational Excellence Manager"}

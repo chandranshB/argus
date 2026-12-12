@@ -22,8 +22,8 @@
 {"closed_at":"2026-11-25","company":"GPRS","employment":"full_time","first_seen":"2026-10-08","id":"paycom:50E56B7399EA75003B44CEDE1FF806BE:573484","location":"United States","posted":"2025-05-05","title":"VPI Project Manager - Houston, TX"}
 {"closed_at":"2026-11-25","company":"GPRS","employment":"full_time","first_seen":"2026-10-14","id":"paycom:50E56B7399EA75003B44CEDE1FF806BE:575181","location":"United States","posted":"2025-05-05","team":"Construction","title":"GPR Project Manager - Salt Lake City, UT"}
 {"closed_at":"2026-11-25","company":"GPRS","employment":"full_time","first_seen":"2026-10-16","id":"paycom:50E56B7399EA75003B44CEDE1FF806BE:575653","location":"United States","posted":"2025-05-05","team":"Construction","title":"GPR Project Manager - San Jose, CA"}
-{"company":"GPRS","first_seen":"2026-10-16","id":"paycom:50E56B7399EA75003B44CEDE1FF806BE:575884","location":"Maumee, OH 43537","title":"Collections Team Lead"}
-{"company":"GPRS","employment":"full_time","first_seen":"2026-10-22","id":"paycom:50E56B7399EA75003B44CEDE1FF806BE:577046","location":"Raleigh, NC 27601","title":"Leak Detection Project Manager - Raleigh, NC"}
+{"closed_at":"2026-12-12","company":"GPRS","first_seen":"2026-10-16","id":"paycom:50E56B7399EA75003B44CEDE1FF806BE:575884","location":"Maumee, OH 43537","title":"Collections Team Lead"}
+{"closed_at":"2026-12-12","company":"GPRS","employment":"full_time","first_seen":"2026-10-22","id":"paycom:50E56B7399EA75003B44CEDE1FF806BE:577046","location":"Raleigh, NC 27601","title":"Leak Detection Project Manager - Raleigh, NC"}
 {"company":"GPRS","employment":"full_time","first_seen":"2026-10-29","id":"paycom:50E56B7399EA75003B44CEDE1FF806BE:579267","location":"Los Angeles, CA 90012","title":"GPR Project Manager - Los Angeles, CA"}
 {"closed_at":"2026-12-03","company":"GPRS","employment":"full_time","first_seen":"2026-11-25","id":"paycom:50E56B7399EA75003B44CEDE1FF806BE:579450","location":"Rochester, NY 14609","title":"GPR Project Manager - Rochester, NY"}
 {"closed_at":"2026-12-10","company":"GPRS","first_seen":"2026-11-25","id":"paycom:50E56B7399EA75003B44CEDE1FF806BE:579562","location":"Sylvania, OH 43560","title":"Safety Specialist"}
@@ -31,10 +31,10 @@
 {"company":"GPRS","first_seen":"2026-11-25","id":"paycom:50E56B7399EA75003B44CEDE1FF806BE:581226","location":"Mesa, AZ 85210-1136","title":"IT Support Technician"}
 {"closed_at":"2026-12-04","company":"GPRS","employment":"full_time","first_seen":"2026-11-25","id":"paycom:50E56B7399EA75003B44CEDE1FF806BE:581545","location":"Westchester, NY 10501","title":"GPR Project Manager - Westchester, NY"}
 {"company":"GPRS","employment":"full_time","first_seen":"2026-11-25","id":"paycom:50E56B7399EA75003B44CEDE1FF806BE:582218","location":"Kansas City, MO 64108","title":"VPI Project Manager - Kansas City, MO"}
-{"company":"GPRS","employment":"full_time","first_seen":"2026-11-25","id":"paycom:50E56B7399EA75003B44CEDE1FF806BE:582309","location":"Allentown, PA 18102","title":"GPR Project Manager - Allentown, PA"}
+{"closed_at":"2026-12-12","company":"GPRS","employment":"full_time","first_seen":"2026-11-25","id":"paycom:50E56B7399EA75003B44CEDE1FF806BE:582309","location":"Allentown, PA 18102","title":"GPR Project Manager - Allentown, PA"}
 {"company":"GPRS","first_seen":"2026-11-25","id":"paycom:50E56B7399EA75003B44CEDE1FF806BE:582924","location":"Maumee, OH 43537","skills":["payroll"],"title":"Payroll and Labor Compliance Representative"}
 {"company":"GPRS","employment":"full_time","first_seen":"2026-11-25","id":"paycom:50E56B7399EA75003B44CEDE1FF806BE:583100","location":"Sacramento, CA 95814","title":"GPR Project Manager - Sacramento, CA"}
-{"company":"GPRS","employment":"full_time","first_seen":"2026-11-25","id":"paycom:50E56B7399EA75003B44CEDE1FF806BE:583544","location":"Tolland, CT 06084","title":"GPR Project Manager - Tolland, CT"}
+{"closed_at":"2026-12-12","company":"GPRS","employment":"full_time","first_seen":"2026-11-25","id":"paycom:50E56B7399EA75003B44CEDE1FF806BE:583544","location":"Tolland, CT 06084","title":"GPR Project Manager - Tolland, CT"}
 {"company":"GPRS","first_seen":"2026-11-25","id":"paycom:50E56B7399EA75003B44CEDE1FF806BE:583847","location":"Maumee, OH 43537","skills":["salesforce"],"title":"Salesforce Administrator - Hybrid - Maumee, OH"}
 {"company":"GPRS","first_seen":"2026-11-25","id":"paycom:50E56B7399EA75003B44CEDE1FF806BE:583855","location":"OH; Dallas, TX 75201; Orlando, FL 32789","remote":true,"skills":["salesforce"],"title":"Salesforce Administrator - Remote"}
 {"company":"GPRS","employment":"full_time","first_seen":"2026-12-01","id":"paycom:50E56B7399EA75003B44CEDE1FF806BE:585336","location":"Virginia Beach, VA 23451","title":"GPR Project Manager - Virginia Beach, VA"}
@@ -51,3 +51,6 @@
 {"company":"GPRS","employment":"full_time","first_seen":"2026-12-10","id":"paycom:50E56B7399EA75003B44CEDE1FF806BE:587745","location":"San Antonio, TX 78205","title":"VPI Project Manager - San Antonio/Austin TX"}
 {"company":"GPRS","employment":"full_time","first_seen":"2026-12-10","id":"paycom:50E56B7399EA75003B44CEDE1FF806BE:587860","location":"Queens, NY 11106; Bronx, NY 10451","title":"VPI Project Manager - New York"}
 {"company":"GPRS","employment":"full_time","first_seen":"2026-12-10","id":"paycom:50E56B7399EA75003B44CEDE1FF806BE:587868","location":"State College, PA 16801","title":"VPI Project Manager - Central Pennsylvania"}
+{"company":"GPRS","employment":"full_time","first_seen":"2026-12-12","id":"paycom:50E56B7399EA75003B44CEDE1FF806BE:588253","location":"Orlando, FL 32789","title":"GPR Project Manager - Orlando, FL"}
+{"company":"GPRS","employment":"full_time","first_seen":"2026-12-12","id":"paycom:50E56B7399EA75003B44CEDE1FF806BE:588305","location":"Naples, FL 34101","title":"GPR Project Manager - Naples, FL"}
+{"company":"GPRS","employment":"full_time","first_seen":"2026-12-12","id":"paycom:50E56B7399EA75003B44CEDE1FF806BE:588314","location":"Atlanta, GA 30303","title":"GPR Project Manager - Atlanta, GA"}

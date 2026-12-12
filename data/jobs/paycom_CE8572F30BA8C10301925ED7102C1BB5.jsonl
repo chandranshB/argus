@@ -28,7 +28,7 @@
 {"closed_at":"2026-11-09","company":"Walsworth","first_seen":"2026-08-04","id":"paycom:CE8572F30BA8C10301925ED7102C1BB5:362100","location":"United States","posted":"2021-08-30","skills":["customer_service"],"title":"Customer Service Representative I (60699)"}
 {"closed_at":"2026-11-09","company":"Walsworth","first_seen":"2026-08-07","id":"paycom:CE8572F30BA8C10301925ED7102C1BB5:363478","location":"United States","posted":"2021-08-30","title":"Sales Coordinator (61390)"}
 {"company":"Walsworth","first_seen":"2026-08-14","id":"paycom:CE8572F30BA8C10301925ED7102C1BB5:365837","location":"Denver, CO - Denver, CO","title":"Sales Representative (61628)"}
-{"company":"Walsworth","first_seen":"2026-08-26","id":"paycom:CE8572F30BA8C10301925ED7102C1BB5:369157","location":"Marceline - Marceline, MO 64658","title":"PreMedia - Operator - 1st Shift (61744)"}
+{"closed_at":"2026-12-12","company":"Walsworth","first_seen":"2026-08-26","id":"paycom:CE8572F30BA8C10301925ED7102C1BB5:369157","location":"Marceline - Marceline, MO 64658","title":"PreMedia - Operator - 1st Shift (61744)"}
 {"closed_at":"2026-10-15","company":"Walsworth","first_seen":"2026-08-29","id":"paycom:CE8572F30BA8C10301925ED7102C1BB5:370104","location":"United States","posted":"2021-08-30","title":"Manager - Enterprise Planning & Optimization (61758)"}
 {"closed_at":"2026-11-09","company":"Walsworth","first_seen":"2026-08-29","id":"paycom:CE8572F30BA8C10301925ED7102C1BB5:370420","location":"United States","posted":"2021-08-30","title":"Bindery - Operator III (61790)"}
 {"company":"Walsworth","first_seen":"2026-08-29","id":"paycom:CE8572F30BA8C10301925ED7102C1BB5:370455","location":"Saint Joseph - St Joseph, MI 49085","title":"Bindery - Assistant (61791)"}
@@ -50,7 +50,7 @@
 {"closed_at":"2026-10-13","company":"Walsworth","first_seen":"2026-10-04","id":"paycom:CE8572F30BA8C10301925ED7102C1BB5:377813","location":"United States","posted":"2021-08-30","team":"General Labor","title":"Bindery - Assistant - 2nd shift (62136)"}
 {"closed_at":"2026-12-08","company":"Walsworth","first_seen":"2026-10-04","id":"paycom:CE8572F30BA8C10301925ED7102C1BB5:378065","location":"Corporate Headquarters - Marceline, MO 64628","skills":["accounts_payable"],"title":"Accounts Payable Staff (62125)"}
 {"closed_at":"2026-10-11","company":"Walsworth","first_seen":"2026-10-04","id":"paycom:CE8572F30BA8C10301925ED7102C1BB5:378078","location":"United States","posted":"2021-08-30","title":"Manager - Infrastructure & Operations (62138)"}
-{"company":"Walsworth","first_seen":"2026-11-25","id":"paycom:CE8572F30BA8C10301925ED7102C1BB5:378182","location":"Overland Park, Kansas - Overland Park, KS 66210","skills":["scrum"],"title":"Scrum Master - Project Manager  (62155)"}
+{"company":"Walsworth","first_seen":"2026-11-25","id":"paycom:CE8572F30BA8C10301925ED7102C1BB5:378182","location":"Overland Park, Kansas - Overland Park, KS 66210","skills":["scrum"],"title":"Associate Scrum Master - Project Manager  (62155)"}
 {"company":"Walsworth","first_seen":"2026-10-08","id":"paycom:CE8572F30BA8C10301925ED7102C1BB5:378365","location":"Brookfield - Brookfield, MO 64628","title":"Desktop Prepress - Technician (62178)"}
 {"company":"Walsworth","first_seen":"2026-10-13","id":"paycom:CE8572F30BA8C10301925ED7102C1BB5:379357","location":"Marceline - Marceline, MO 64658","title":"Bindery - Operator  (62242)"}
 {"company":"Walsworth","first_seen":"2026-10-13","id":"paycom:CE8572F30BA8C10301925ED7102C1BB5:379366","location":"Marceline - Marceline, MO 64658","title":"Bindery - Operator III (62243)"}
@@ -115,7 +115,7 @@
 {"company":"Walsworth","first_seen":"2026-12-01","id":"paycom:CE8572F30BA8C10301925ED7102C1BB5:390791","location":"Eau Claire - Eau Claire, WI 54701","title":"Shipping-Receiving Associate (62859)"}
 {"closed_at":"2026-12-03","company":"Walsworth","first_seen":"2026-12-02","id":"paycom:CE8572F30BA8C10301925ED7102C1BB5:390846","location":"Fulton - Fulton, MO 65251","title":"Web Press - Operator II (62875)"}
 {"company":"Walsworth","first_seen":"2026-12-03","id":"paycom:CE8572F30BA8C10301925ED7102C1BB5:391324","location":"Marceline - Marceline, MO 64658","title":"Sheetfed Press - Operator I (62900)"}
-{"company":"Walsworth","first_seen":"2026-12-04","id":"paycom:CE8572F30BA8C10301925ED7102C1BB5:391727","location":"Marceline - Marceline, MO 64658","title":"Folder/Cutter - Operator (62931)"}
+{"closed_at":"2026-12-12","company":"Walsworth","first_seen":"2026-12-04","id":"paycom:CE8572F30BA8C10301925ED7102C1BB5:391727","location":"Marceline - Marceline, MO 64658","title":"Folder/Cutter - Operator (62931)"}
 {"company":"Walsworth","first_seen":"2026-12-04","id":"paycom:CE8572F30BA8C10301925ED7102C1BB5:391740","location":"Marceline - Marceline, MO 64658","title":"Folder/Cutter - Operator (62932)"}
 {"company":"Walsworth","first_seen":"2026-12-04","id":"paycom:CE8572F30BA8C10301925ED7102C1BB5:391747","location":"Marceline - Marceline, MO 64658","title":"Folder/Cutter - Operator (62933)"}
 {"company":"Walsworth","first_seen":"2026-12-04","id":"paycom:CE8572F30BA8C10301925ED7102C1BB5:391769","location":"Marceline - Marceline, MO 64658","title":"Quality Technician  (62934)"}
@@ -126,3 +126,4 @@
 {"company":"Walsworth","first_seen":"2026-12-10","id":"paycom:CE8572F30BA8C10301925ED7102C1BB5:392711","location":"Eau Claire - Eau Claire, WI 54701","title":"Bindery - Operator II (62980)"}
 {"company":"Walsworth","first_seen":"2026-12-11","id":"paycom:CE8572F30BA8C10301925ED7102C1BB5:393024","location":"Fulton - Fulton, MO 65251","title":"Web Press - Operator II (62994)"}
 {"company":"Walsworth","first_seen":"2026-12-11","id":"paycom:CE8572F30BA8C10301925ED7102C1BB5:393032","location":"Fulton - Fulton, MO 65251","title":"Web Press - Bundler (62995)"}
+{"company":"Walsworth","first_seen":"2026-12-12","id":"paycom:CE8572F30BA8C10301925ED7102C1BB5:393122","location":"Eau Claire - Eau Claire, WI 54701","title":"Driver / Shipping-Receiving Associate (63002)"}

@@ -129,7 +129,7 @@
 {"company":"Ouihelp","first_seen":"2026-12-04","id":"greenhouse:ouihelp:8199034003","location":"Maisons-Alfort","posted":"2026-11-09","team":"Auxiliaires de vie","title":"Aide aux personnes âgées (H/F)"}
 {"company":"Ouihelp","first_seen":"2026-12-04","id":"greenhouse:ouihelp:8199037003","location":"Maisons-Alfort","posted":"2026-11-09","team":"Auxiliaires de vie","title":"Assistante de vie (H/F)"}
 {"company":"Ouihelp","first_seen":"2026-12-04","id":"greenhouse:ouihelp:8199040003","location":"Maisons-Alfort","posted":"2026-11-09","team":"Auxiliaires de vie","title":"Auxiliaire de vie (H/F)"}
-{"company":"Ouihelp","first_seen":"2026-12-04","id":"greenhouse:ouihelp:8199086003","location":"Rouen","posted":"2026-11-09","team":"Auxiliaires de vie","title":"Aide à domicile (H/F)"}
+{"closed_at":"2026-12-12","company":"Ouihelp","first_seen":"2026-12-04","id":"greenhouse:ouihelp:8199086003","location":"Rouen","posted":"2026-11-09","team":"Auxiliaires de vie","title":"Aide à domicile (H/F)"}
 {"company":"Ouihelp","first_seen":"2026-12-04","id":"greenhouse:ouihelp:8199092003","location":"Mesnil Esnard","posted":"2026-11-09","team":"Auxiliaires de vie","title":"Aide à domicile (H/F)"}
 {"company":"Ouihelp","first_seen":"2026-12-04","id":"greenhouse:ouihelp:8199098003","location":"Grand couronne","posted":"2026-11-09","team":"Auxiliaires de vie","title":"Aide à domicile (H/F)"}
 {"company":"Ouihelp","first_seen":"2026-12-04","id":"greenhouse:ouihelp:8199102003","location":"Rouen","posted":"2026-11-09","team":"Auxiliaires de vie","title":"Aide aux personnes âgées (H/F)"}
@@ -776,12 +776,12 @@
 {"company":"Ouihelp","first_seen":"2026-12-11","id":"greenhouse:ouihelp:8232329003","location":"Cavaillon","posted":"2026-12-11","reposts":17,"team":"Auxiliaires de vie","title":"Auxiliaire de vie H/F"}
 {"company":"Ouihelp","first_seen":"2026-12-11","id":"greenhouse:ouihelp:8232330003","location":"Avignon","posted":"2026-12-11","reposts":17,"team":"Auxiliaires de vie","title":"Auxiliaire de vie H/F"}
 {"company":"Ouihelp","first_seen":"2026-12-11","id":"greenhouse:ouihelp:8232331003","location":"Les Angles","posted":"2026-12-11","reposts":17,"team":"Auxiliaires de vie","title":"Auxiliaire de vie H/F"}
-{"company":"Ouihelp","first_seen":"2026-12-11","id":"greenhouse:ouihelp:8232332003","location":"Velleron","posted":"2026-12-11","reposts":17,"team":"Auxiliaires de vie","title":"Auxiliaire de vie H/F"}
+{"closed_at":"2026-12-12","company":"Ouihelp","first_seen":"2026-12-11","id":"greenhouse:ouihelp:8232332003","location":"Velleron","posted":"2026-12-11","reposts":17,"team":"Auxiliaires de vie","title":"Auxiliaire de vie H/F"}
 {"company":"Ouihelp","first_seen":"2026-12-11","id":"greenhouse:ouihelp:8232333003","location":"Barbentane","posted":"2026-12-11","reposts":17,"team":"Auxiliaires de vie","title":"Auxiliaire de vie H/F"}
 {"company":"Ouihelp","first_seen":"2026-12-11","id":"greenhouse:ouihelp:8232334003","location":"Saint Rémy de provence","posted":"2026-12-11","reposts":17,"team":"Auxiliaires de vie","title":"Auxiliaire de vie H/F"}
 {"company":"Ouihelp","first_seen":"2026-12-11","id":"greenhouse:ouihelp:8232337003","location":"Caumont sur durance","posted":"2026-12-11","reposts":17,"team":"Auxiliaires de vie","title":"Auxiliaire de vie H/F"}
-{"company":"Ouihelp","first_seen":"2026-12-11","id":"greenhouse:ouihelp:8232340003","location":"Caumont sur durance","posted":"2026-12-11","reposts":17,"team":"Auxiliaires de vie","title":"Auxiliaire de vie H/F"}
-{"company":"Ouihelp","first_seen":"2026-12-11","id":"greenhouse:ouihelp:8232341003","location":"Saint Rémy de provence","posted":"2026-12-11","reposts":17,"team":"Auxiliaires de vie","title":"Auxiliaire de vie H/F"}
+{"closed_at":"2026-12-12","company":"Ouihelp","first_seen":"2026-12-11","id":"greenhouse:ouihelp:8232340003","location":"Caumont sur durance","posted":"2026-12-11","reposts":17,"team":"Auxiliaires de vie","title":"Auxiliaire de vie H/F"}
+{"closed_at":"2026-12-12","company":"Ouihelp","first_seen":"2026-12-11","id":"greenhouse:ouihelp:8232341003","location":"Saint Rémy de provence","posted":"2026-12-11","reposts":17,"team":"Auxiliaires de vie","title":"Auxiliaire de vie H/F"}
 {"company":"Ouihelp","first_seen":"2026-12-11","id":"greenhouse:ouihelp:8232342003","location":"Avignon","posted":"2026-12-11","team":"Auxiliaires de vie","title":"Auxiliaire de vie H/F - Job étudiant"}
 {"company":"Ouihelp","first_seen":"2026-12-11","id":"greenhouse:ouihelp:8232343003","location":"Carpentas","posted":"2026-12-11","reposts":10,"team":"Auxiliaires de vie","title":"Aide à domicile H/F"}
 {"company":"Ouihelp","first_seen":"2026-12-11","id":"greenhouse:ouihelp:8232344003","location":"Carpentas","posted":"2026-12-11","reposts":1,"team":"Auxiliaires de vie","title":"Aide aux personnes âgées H/F"}
@@ -804,3 +804,4 @@
 {"company":"Ouihelp","first_seen":"2026-12-11","id":"greenhouse:ouihelp:8232383003","location":"Cogolin","posted":"2026-12-11","reposts":10,"team":"Auxiliaires de vie","title":"Aide à domicile H/F"}
 {"company":"Ouihelp","first_seen":"2026-12-11","id":"greenhouse:ouihelp:8232384003","location":"Bormes","posted":"2026-12-11","reposts":10,"team":"Auxiliaires de vie","title":"Aide à domicile H/F"}
 {"company":"Ouihelp","first_seen":"2026-12-11","id":"greenhouse:ouihelp:8232387003","location":"Garéoult","posted":"2026-12-11","reposts":6,"team":"Auxiliaires de vie","title":"Assistant de vie (H/F)"}
+{"company":"Ouihelp","first_seen":"2026-12-12","id":"greenhouse:ouihelp:8232650003","location":"Rouen","posted":"2026-12-11","reposts":19,"team":"Auxiliaires de vie","title":"Aide à domicile (H/F)"}

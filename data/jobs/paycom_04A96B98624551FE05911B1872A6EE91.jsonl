@@ -1,11 +1,11 @@
-{"company":"SMF","first_seen":"2026-10-01","id":"paycom:04A96B98624551FE05911B1872A6EE91:373683","location":"SMF Minonk - Minonk, IL 61760","title":"Machine Operator B"}
+{"closed_at":"2026-12-12","company":"SMF","first_seen":"2026-10-01","id":"paycom:04A96B98624551FE05911B1872A6EE91:373683","location":"SMF Minonk - Minonk, IL 61760","title":"Machine Operator B"}
 {"closed_at":"2026-11-16","company":"SMF","employment":"full_time","first_seen":"2026-10-01","id":"paycom:04A96B98624551FE05911B1872A6EE91:378008","location":"United States","posted":"2022-04-27","team":"Manufacturing","title":"Clean & Prep Operative - 2nd Shift"}
 {"closed_at":"2026-11-16","company":"SMF","first_seen":"2026-07-21","id":"paycom:04A96B98624551FE05911B1872A6EE91:387993","location":"United States","posted":"2025-04-28","team":"Installation - Maint - Repair","title":"Maintenance Technician, Senior"}
 {"closed_at":"2026-10-08","company":"SMF","employment":"full_time","first_seen":"2026-08-19","id":"paycom:04A96B98624551FE05911B1872A6EE91:397033","location":"United States","posted":"2025-04-28","team":"Manufacturing","title":"Material Handler"}
 {"closed_at":"2026-11-16","company":"SMF","first_seen":"2026-10-01","id":"paycom:04A96B98624551FE05911B1872A6EE91:397240","location":"United States","posted":"2022-04-27","team":"Manufacturing","title":"CNC Milling Machinist"}
 {"closed_at":"2026-12-02","company":"SMF","first_seen":"2026-08-21","id":"paycom:04A96B98624551FE05911B1872A6EE91:397666","location":"SMF Minonk - Minonk, IL 61760","title":"Production Welder"}
 {"company":"SMF","first_seen":"2026-10-01","id":"paycom:04A96B98624551FE05911B1872A6EE91:397686","location":"SMF Anderson - Anderson, SC 29626","title":"MIG Welder/Fabricator"}
-{"company":"SMF","first_seen":"2026-10-01","id":"paycom:04A96B98624551FE05911B1872A6EE91:399184","location":"SMF Minonk - Minonk, IL 61760","title":"Quality Inspector - 2nd Shift"}
+{"closed_at":"2026-12-12","company":"SMF","first_seen":"2026-10-01","id":"paycom:04A96B98624551FE05911B1872A6EE91:399184","location":"SMF Minonk - Minonk, IL 61760","title":"Quality Inspector - 2nd Shift"}
 {"company":"SMF","employment":"full_time","first_seen":"2026-09-13","id":"paycom:04A96B98624551FE05911B1872A6EE91:403220","location":"SMF Minonk - Minonk, IL 61760","skills":["welding"],"title":"Robotic Welding Technician"}
 {"company":"SMF","first_seen":"2026-09-13","id":"paycom:04A96B98624551FE05911B1872A6EE91:403699","location":"SMF Anderson - Anderson, SC 29626","title":"Brake Press Machine Operator"}
 {"company":"SMF","employment":"full_time","first_seen":"2026-09-13","id":"paycom:04A96B98624551FE05911B1872A6EE91:403891","location":"SMF Minonk - Minonk, IL 61760","skills":["welding"],"title":"Robotic Welding Technician Lead"}
@@ -30,3 +30,5 @@
 {"company":"SMF","employment":"full_time","first_seen":"2026-12-03","id":"paycom:04A96B98624551FE05911B1872A6EE91:421199","location":"SMF Minonk - Minonk, IL 61760","title":"2nd Shift Value Stream Manager / Production Supervisor"}
 {"company":"SMF","employment":"full_time","first_seen":"2026-12-04","id":"paycom:04A96B98624551FE05911B1872A6EE91:421618","location":"SMF Anderson - Anderson, SC 29626","title":"Inspection Supervisor"}
 {"company":"SMF","employment":"full_time","first_seen":"2026-12-11","id":"paycom:04A96B98624551FE05911B1872A6EE91:423036","location":"SMF Minonk - Minonk, IL 61760","title":"Material Handler - 2nd / 3rd Shift"}
+{"company":"SMF","first_seen":"2026-12-12","id":"paycom:04A96B98624551FE05911B1872A6EE91:423049","location":"SMF Minonk - Minonk, IL 61760","title":"Quality Inspector - 2nd Shift"}
+{"company":"SMF","employment":"full_time","first_seen":"2026-12-12","id":"paycom:04A96B98624551FE05911B1872A6EE91:423057","location":"SMF Minonk - Minonk, IL 61760","title":"Machine Operator - Plate Laser - 2nd Shift"}

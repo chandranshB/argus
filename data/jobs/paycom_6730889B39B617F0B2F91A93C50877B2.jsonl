@@ -173,7 +173,7 @@
 {"company":"City Electric Supply","first_seen":"2026-07-18","id":"paycom:6730889B39B617F0B2F91A93C50877B2:562823","location":"Staunton VA Branch - Staunton, VA 24401","title":"COUNTER SALES WAREHOUSE (47672)"}
 {"company":"City Electric Supply","first_seen":"2026-07-18","id":"paycom:6730889B39B617F0B2F91A93C50877B2:562978","location":"Woodstock Branch - Woodstock, IL 60098","title":"COUNTER SALES WAREHOUSE (47711)"}
 {"company":"City Electric Supply","first_seen":"2026-07-18","id":"paycom:6730889B39B617F0B2F91A93C50877B2:563001","location":"Sidney Branch - Sidney, OH 45365","title":"COUNTER SALES WAREHOUSE (47725)"}
-{"company":"City Electric Supply","first_seen":"2026-07-18","id":"paycom:6730889B39B617F0B2F91A93C50877B2:563222","location":"Highland Branch - Highland, IN 46322","title":"VAN DRIVER WAREHOUSE (47742)"}
+{"closed_at":"2026-12-12","company":"City Electric Supply","first_seen":"2026-07-18","id":"paycom:6730889B39B617F0B2F91A93C50877B2:563222","location":"Highland Branch - Highland, IN 46322","title":"VAN DRIVER WAREHOUSE (47742)"}
 {"company":"City Electric Supply","first_seen":"2026-07-18","id":"paycom:6730889B39B617F0B2F91A93C50877B2:563504","location":"Florida City Branch - Florida City, FL 33034","title":"VAN DRIVER WAREHOUSE (47712)"}
 {"company":"City Electric Supply","first_seen":"2026-07-18","id":"paycom:6730889B39B617F0B2F91A93C50877B2:564029","location":"Florida City Branch - Florida City, FL 33034","title":"COUNTER SALES WAREHOUSE (47759)"}
 {"company":"City Electric Supply","first_seen":"2026-07-18","id":"paycom:6730889B39B617F0B2F91A93C50877B2:564576","location":"Lake Geneva Branch - Lake Geneva, WI 53147","title":"COUNTER SALES WAREHOUSE (47794)"}
@@ -451,7 +451,7 @@
 {"company":"City Electric Supply","first_seen":"2026-11-25","id":"paycom:6730889B39B617F0B2F91A93C50877B2:613526","location":"Chula Vista Branch - Chula Vista, CA 91911","title":"VAN DRIVER WAREHOUSE (49713)"}
 {"company":"City Electric Supply","first_seen":"2026-11-25","id":"paycom:6730889B39B617F0B2F91A93C50877B2:613614","location":"Cherry Hill Branch - Cherry Hill, NJ 08003","title":"VAN DRIVER WAREHOUSE (49715)"}
 {"company":"City Electric Supply","first_seen":"2026-11-25","id":"paycom:6730889B39B617F0B2F91A93C50877B2:613689","location":"Duluth Branch - Norcross, GA 30071","title":"COUNTER SALES WAREHOUSE (49716)"}
-{"company":"City Electric Supply","first_seen":"2026-11-25","id":"paycom:6730889B39B617F0B2F91A93C50877B2:613715","location":"Seneca Branch - Seneca, SC 29672","title":"VAN DRIVER WAREHOUSE (49717)"}
+{"closed_at":"2026-12-12","company":"City Electric Supply","first_seen":"2026-11-25","id":"paycom:6730889B39B617F0B2F91A93C50877B2:613715","location":"Seneca Branch - Seneca, SC 29672","title":"VAN DRIVER WAREHOUSE (49717)"}
 {"company":"City Electric Supply","first_seen":"2026-11-25","id":"paycom:6730889B39B617F0B2F91A93C50877B2:613768","location":"Houston Westchase Branch - Houston, TX 77042","title":"COUNTER SALES WAREHOUSE (49726)"}
 {"closed_at":"2026-12-01","company":"City Electric Supply","first_seen":"2026-11-25","id":"paycom:6730889B39B617F0B2F91A93C50877B2:613775","location":"Gilbert South Branch - Gilbert, AZ 85297","title":"VAN DRIVER WAREHOUSE (49719)"}
 {"company":"City Electric Supply","first_seen":"2026-11-25","id":"paycom:6730889B39B617F0B2F91A93C50877B2:614017","location":"Lawrenceburg TN Branch - Lawrenceburg, TN 38464","title":"SALES REPRESENTATIVE - BRANCH (49738)"}
@@ -464,7 +464,7 @@
 {"company":"City Electric Supply","employment":"full_time","first_seen":"2026-11-25","id":"paycom:6730889B39B617F0B2F91A93C50877B2:614788","location":"Azle Branch - Azle, TX 76020","title":"BRANCH MANAGER (49785)"}
 {"company":"City Electric Supply","first_seen":"2026-11-25","id":"paycom:6730889B39B617F0B2F91A93C50877B2:614795","location":"Sherman Branch - Sherman, TX 75090","title":"COUNTER SALES WAREHOUSE (49783)"}
 {"company":"City Electric Supply","first_seen":"2026-11-25","id":"paycom:6730889B39B617F0B2F91A93C50877B2:614802","location":"Sherman Branch - Sherman, TX 75090","title":"OPERATIONS MANAGER (49782)"}
-{"company":"City Electric Supply","employment":"full_time","first_seen":"2026-11-25","id":"paycom:6730889B39B617F0B2F91A93C50877B2:614810","location":"Keller Branch - Keller, TX 76244","title":"BRANCH MANAGER (49786)"}
+{"closed_at":"2026-12-12","company":"City Electric Supply","employment":"full_time","first_seen":"2026-11-25","id":"paycom:6730889B39B617F0B2F91A93C50877B2:614810","location":"Keller Branch - Keller, TX 76244","title":"BRANCH MANAGER (49786)"}
 {"company":"City Electric Supply","first_seen":"2026-11-25","id":"paycom:6730889B39B617F0B2F91A93C50877B2:614848","location":"NC DIV Accounting Branch - Greensboro, NC 27405","title":"CREDIT ASSISTANT (49789)"}
 {"closed_at":"2026-12-03","company":"City Electric Supply","first_seen":"2026-11-25","id":"paycom:6730889B39B617F0B2F91A93C50877B2:614887","location":"NSD Solutions Center - Fuquay Varina, NC 27529","title":"WAREHOUSE NATIONAL SOLUTIONS CENTER (49791)"}
 {"company":"City Electric Supply","first_seen":"2026-11-25","id":"paycom:6730889B39B617F0B2F91A93C50877B2:614904","location":"Menomonee Falls Branch - Menomonee Falls, WI 53051","title":"SALES REPRESENTATIVE - BRANCH (49796)"}
@@ -568,7 +568,7 @@
 {"company":"City Electric Supply","first_seen":"2026-12-04","id":"paycom:6730889B39B617F0B2F91A93C50877B2:623061","location":"North Charleston Branch - North Charleston, SC 29405","title":"VAN DRIVER WAREHOUSE (50214)"}
 {"company":"City Electric Supply","first_seen":"2026-12-04","id":"paycom:6730889B39B617F0B2F91A93C50877B2:623095","location":"Hilliard Branch - Hilliard, OH 43026","title":"QUOTATION SPECIALIST (50239)"}
 {"company":"City Electric Supply","first_seen":"2026-12-04","id":"paycom:6730889B39B617F0B2F91A93C50877B2:623116","location":"Tifton Branch - Tifton, GA 31794","title":"COUNTER SALES WAREHOUSE (50236)"}
-{"company":"City Electric Supply","employment":"part_time","first_seen":"2026-12-04","id":"paycom:6730889B39B617F0B2F91A93C50877B2:623122","location":"Tifton Branch - Tifton, GA 31794","title":"VAN DRIVER WAREHOUSE - PART TIME (50235)"}
+{"closed_at":"2026-12-12","company":"City Electric Supply","employment":"part_time","first_seen":"2026-12-04","id":"paycom:6730889B39B617F0B2F91A93C50877B2:623122","location":"Tifton Branch - Tifton, GA 31794","title":"VAN DRIVER WAREHOUSE - PART TIME (50235)"}
 {"company":"City Electric Supply","first_seen":"2026-12-04","id":"paycom:6730889B39B617F0B2F91A93C50877B2:623144","location":"Toccoa Branch - Eastanollee, GA 30538","title":"VAN DRIVER WAREHOUSE (50061)"}
 {"company":"City Electric Supply","first_seen":"2026-12-05","id":"paycom:6730889B39B617F0B2F91A93C50877B2:623170","location":"Hagerstown Branch - Williamsport, MD 21795","title":"VAN DRIVER WAREHOUSE (50230)"}
 {"company":"City Electric Supply","first_seen":"2026-12-05","id":"paycom:6730889B39B617F0B2F91A93C50877B2:623178","location":"Beltsville Branch - Beltsville, MD 20705","title":"OPERATIONS MANAGER (50241)"}
@@ -586,13 +586,13 @@
 {"company":"City Electric Supply","first_seen":"2026-12-08","id":"paycom:6730889B39B617F0B2F91A93C50877B2:623537","location":"Northwest Las Vegas Branch - Las Vegas, NV 89108","title":"VAN DRIVER WAREHOUSE (50286)"}
 {"company":"City Electric Supply","first_seen":"2026-12-08","id":"paycom:6730889B39B617F0B2F91A93C50877B2:623598","location":"Mount Holly Branch - Hainesport, NJ 08036","title":"COUNTER SALES WAREHOUSE (50273)"}
 {"company":"City Electric Supply","first_seen":"2026-12-08","id":"paycom:6730889B39B617F0B2F91A93C50877B2:623605","location":"Dover Branch - Dover, DE 19901","title":"VAN DRIVER WAREHOUSE (50265)"}
-{"company":"City Electric Supply","first_seen":"2026-12-08","id":"paycom:6730889B39B617F0B2F91A93C50877B2:623718","location":"South Dennis Branch - S Dennis, MA 02660","title":"VAN DRIVER WAREHOUSE (50256)"}
+{"closed_at":"2026-12-12","company":"City Electric Supply","first_seen":"2026-12-08","id":"paycom:6730889B39B617F0B2F91A93C50877B2:623718","location":"South Dennis Branch - S Dennis, MA 02660","title":"VAN DRIVER WAREHOUSE (50256)"}
 {"company":"City Electric Supply","first_seen":"2026-12-08","id":"paycom:6730889B39B617F0B2F91A93C50877B2:623729","location":"Nashua Branch - Nashua, NH 03062","title":"OPERATIONS MANAGER (50304)"}
 {"closed_at":"2026-12-10","company":"City Electric Supply","first_seen":"2026-12-08","id":"paycom:6730889B39B617F0B2F91A93C50877B2:623755","location":"North Port Branch - North Port, FL 34289","title":"COUNTER SALES WAREHOUSE (50281)"}
 {"closed_at":"2026-12-10","company":"City Electric Supply","first_seen":"2026-12-09","id":"paycom:6730889B39B617F0B2F91A93C50877B2:623767","location":"Carrollwood - Tampa, FL 33634","title":"COUNTER SALES WAREHOUSE (50289)"}
 {"company":"City Electric Supply","first_seen":"2026-12-09","id":"paycom:6730889B39B617F0B2F91A93C50877B2:623774","location":"Citrus Springs Branch - Citrus Springs, FL 34434","title":"VAN DRIVER WAREHOUSE (50149)"}
 {"company":"City Electric Supply","first_seen":"2026-12-09","id":"paycom:6730889B39B617F0B2F91A93C50877B2:623789","location":"La Porte Branch - La Porte, IN 46350","title":"SALES REPRESENTATIVE - BRANCH (50307)"}
-{"company":"City Electric Supply","employment":"part_time","first_seen":"2026-12-09","id":"paycom:6730889B39B617F0B2F91A93C50877B2:623809","location":"Kearny Mesa - San Diego, CA 92111","title":"VAN DRIVER WAREHOUSE - PART TIME (50308)"}
+{"closed_at":"2026-12-12","company":"City Electric Supply","employment":"part_time","first_seen":"2026-12-09","id":"paycom:6730889B39B617F0B2F91A93C50877B2:623809","location":"Kearny Mesa - San Diego, CA 92111","title":"VAN DRIVER WAREHOUSE - PART TIME (50308)"}
 {"closed_at":"2026-12-11","company":"City Electric Supply","first_seen":"2026-12-09","id":"paycom:6730889B39B617F0B2F91A93C50877B2:623818","location":"Indian Land Branch - Indian Land, SC 29707","title":"BUSINESS DEVELOPMENT MANAGER - AUTOMATION (50310)"}
 {"company":"City Electric Supply","employment":"full_time","first_seen":"2026-12-10","id":"paycom:6730889B39B617F0B2F91A93C50877B2:623903","location":"Head Offices Dallas - Dallas, TX 75202","title":"POWER BI DEVELOPER (50317)"}
 {"company":"City Electric Supply","first_seen":"2026-12-10","id":"paycom:6730889B39B617F0B2F91A93C50877B2:623914","location":"Bedford Park Branch - Bedford Park, IL 60638","title":"COUNTER SALES WAREHOUSE (50294)"}
@@ -610,4 +610,13 @@
 {"company":"City Electric Supply","first_seen":"2026-12-11","id":"paycom:6730889B39B617F0B2F91A93C50877B2:624443","location":"Head Offices Dallas - Dallas, TX 75202","title":"HR ONBOARDING SPECIALIST TEAM LEAD (50354)"}
 {"company":"City Electric Supply","first_seen":"2026-12-11","id":"paycom:6730889B39B617F0B2F91A93C50877B2:624450","location":"Lawrenceville Branch - Lawrenceville, GA 30046","title":"VAN DRIVER WAREHOUSE (50355)"}
 {"company":"City Electric Supply","first_seen":"2026-12-11","id":"paycom:6730889B39B617F0B2F91A93C50877B2:624457","location":"Loganville Branch - Loganville, GA 30052","title":"COUNTER SALES WAREHOUSE (50357)"}
+{"company":"City Electric Supply","first_seen":"2026-12-12","id":"paycom:6730889B39B617F0B2F91A93C50877B2:624513","location":"Phoenix Airport Branch - Phoenix, AZ 85034","title":"COUNTER SALES WAREHOUSE (50346)"}
+{"company":"City Electric Supply","first_seen":"2026-12-12","id":"paycom:6730889B39B617F0B2F91A93C50877B2:624533","location":"Troutman Branch - Troutman, NC 28166","title":"VAN DRIVER WAREHOUSE (50363)"}
+{"company":"City Electric Supply","first_seen":"2026-12-12","id":"paycom:6730889B39B617F0B2F91A93C50877B2:624553","location":"Greenville OH - Greenville, OH 45331","title":"COUNTER SALES WAREHOUSE (50366)"}
+{"company":"City Electric Supply","first_seen":"2026-12-12","id":"paycom:6730889B39B617F0B2F91A93C50877B2:624563","location":"Oak Hill Branch - Austin, TX 78736","title":"COUNTER SALES WAREHOUSE (50368)"}
+{"company":"City Electric Supply","first_seen":"2026-12-12","id":"paycom:6730889B39B617F0B2F91A93C50877B2:624605","location":"Lake Oconee Branch - Eatonton, GA 31024","title":"OPERATIONS MANAGER (50371)"}
+{"company":"City Electric Supply","first_seen":"2026-12-12","id":"paycom:6730889B39B617F0B2F91A93C50877B2:624613","location":"Columbus East Branch - Columbus, OH 43219","title":"OPERATIONS MANAGER (50344)"}
+{"company":"City Electric Supply","first_seen":"2026-12-12","id":"paycom:6730889B39B617F0B2F91A93C50877B2:624639","location":"Medley Branch - Miami, FL 33166","title":"COUNTER SALES WAREHOUSE (50362)"}
+{"company":"City Electric Supply","first_seen":"2026-12-12","id":"paycom:6730889B39B617F0B2F91A93C50877B2:624647","location":"Head Offices Dallas - Dallas, TX 75202","title":"HR ONBOARDING SPECIALIST (50378)"}
+{"company":"City Electric Supply","first_seen":"2026-12-12","id":"paycom:6730889B39B617F0B2F91A93C50877B2:624656","location":"Head Offices Dallas - Dallas, TX 75202","title":"HR GENERALIST (50380)"}
 {"company":"City Electric Supply","first_seen":"2026-10-16","id":"paycom:6730889B39B617F0B2F91A93C50877B2:97714","location":"Youngsville Branch - Youngsville, NC 27596","title":"VAN DRIVER WAREHOUSE (29566)"}
