@@ -65,7 +65,7 @@
 {"closed_at":"2026-11-30","company":"Clopay","employment":"full_time","first_seen":"2026-10-24","id":"bamboohr:clopay:475","location":"Mason, Ohio","title":"Credit Director"}
 {"company":"Clopay","employment":"full_time","first_seen":"2026-10-26","id":"bamboohr:clopay:476","location":"Mason, Ohio","title":"Senior Mechanical Engineer"}
 {"company":"Clopay","employment":"full_time","first_seen":"2026-10-26","id":"bamboohr:clopay:477","location":"Troy, Ohio","title":"Customer Support Representative l"}
-{"company":"Clopay","employment":"full_time","first_seen":"2026-10-27","id":"bamboohr:clopay:478","location":"Richmond, Virginia","title":"Warehouse Worker"}
+{"closed_at":"2026-12-13","company":"Clopay","employment":"full_time","first_seen":"2026-10-27","id":"bamboohr:clopay:478","location":"Richmond, Virginia","title":"Warehouse Worker"}
 {"closed_at":"2026-12-04","company":"Clopay","employment":"full_time","first_seen":"2026-10-27","id":"bamboohr:clopay:480","location":"Pittsburgh, Pennsylvania","reposts":1,"title":"Local Truck Driver"}
 {"closed_at":"2026-11-30","company":"Clopay","employment":"full_time","first_seen":"2026-10-28","id":"bamboohr:clopay:481","location":"Portland, Oregon","title":"Warehouse Worker"}
 {"closed_at":"2026-11-16","company":"Clopay","employment":"full_time","first_seen":"2026-10-28","id":"bamboohr:clopay:482","location":"Mendota Heights, Minnesota","title":"Distribution Center Supervisor"}
@@ -91,7 +91,7 @@
 {"company":"Clopay","employment":"full_time","first_seen":"2026-11-08","id":"bamboohr:clopay:510","location":"Troy, Ohio","title":"Production Supervisor - 2nd shift"}
 {"company":"Clopay","employment":"full_time","first_seen":"2026-11-08","id":"bamboohr:clopay:511","location":"Goodyear, Arizona","title":"Manufacturing Engineer"}
 {"closed_at":"2026-12-01","company":"Clopay","employment":"full_time","first_seen":"2026-11-09","id":"bamboohr:clopay:514","location":"Mountaintop, Pennsylvania","title":"Electro Mechanical Technician - 2nd Shift 11/09/2026"}
-{"company":"Clopay","employment":"full_time","first_seen":"2026-11-10","id":"bamboohr:clopay:515","location":"Mason, Ohio","skills":["procurement"],"title":"Technical Procurement Specialist - New Product Development"}
+{"closed_at":"2026-12-13","company":"Clopay","employment":"full_time","first_seen":"2026-11-10","id":"bamboohr:clopay:515","location":"Mason, Ohio","skills":["procurement"],"title":"Technical Procurement Specialist - New Product Development"}
 {"closed_at":"2026-11-17","company":"Clopay","employment":"full_time","first_seen":"2026-11-10","id":"bamboohr:clopay:517","location":"Mountaintop, Pennsylvania","title":"Tool and Die Technician - 11/10/2026"}
 {"closed_at":"2026-12-04","company":"Clopay","employment":"full_time","first_seen":"2026-11-11","id":"bamboohr:clopay:518","location":"Puyallup, Washington","title":"Distribution Center Manager"}
 {"closed_at":"2026-12-02","company":"Clopay","employment":"full_time","first_seen":"2026-11-11","id":"bamboohr:clopay:519","location":"Billerica, Massachusetts","title":"Distribution Center Manager"}
@@ -138,3 +138,6 @@
 {"company":"Clopay","employment":"full_time","first_seen":"2026-12-10","id":"bamboohr:clopay:568","location":"Troy, Ohio","title":"Director of Quality, Continuous Improvement"}
 {"company":"Clopay","employment":"full_time","first_seen":"2026-12-10","id":"bamboohr:clopay:569","location":"Fair Lawn, New Jersey","reposts":2,"title":"Distribution Center Manager"}
 {"company":"Clopay","employment":"full_time","first_seen":"2026-12-11","id":"bamboohr:clopay:570","location":"Billerica, Massachusetts","reposts":2,"title":"Distribution Center Manager"}
+{"company":"Clopay","employment":"full_time","first_seen":"2026-12-13","id":"bamboohr:clopay:572","location":"Richmond, Virginia","reposts":7,"title":"Warehouse Worker"}
+{"company":"Clopay","employment":"full_time","first_seen":"2026-12-13","id":"bamboohr:clopay:573","location":"Mason, Ohio","skills":["procurement"],"title":"Technical Procurement Specialist - New Product Development"}
+{"company":"Clopay","employment":"full_time","first_seen":"2026-12-13","id":"bamboohr:clopay:574","location":"Lansing, Michigan","reposts":4,"title":"Local Truck Driver"}

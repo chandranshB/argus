@@ -1038,6 +1038,7 @@
 {"company":"Crunch Fitness","first_seen":"2026-11-17","id":"careerplug:crunch:3416553","location":"North Charleston","reposts":24,"title":"Personal Trainer"}
 {"company":"Crunch Fitness","first_seen":"2026-11-25","id":"careerplug:crunch:3416591","location":"North Charleston","reposts":29,"title":"Group Fitness Instructor"}
 {"company":"Crunch Fitness","first_seen":"2026-12-10","id":"careerplug:crunch:3417084","location":"Schaumburg","reposts":1,"title":"General Manager"}
+{"company":"Crunch Fitness","first_seen":"2026-12-13","id":"careerplug:crunch:3419661","location":"Wilmington NC","reposts":4,"title":"Group Fitness Instructor"}
 {"company":"Crunch Fitness","first_seen":"2026-11-25","id":"careerplug:crunch:3420684","location":"Mount Prospect","reposts":29,"title":"Assistant General Manager"}
 {"company":"Crunch Fitness","first_seen":"2026-11-25","id":"careerplug:crunch:3421636","location":"92nd & Wadsworth","reposts":29,"title":"Assistant General Manager"}
 {"company":"Crunch Fitness","first_seen":"2026-11-20","id":"careerplug:crunch:3421639","location":"Hampden","reposts":13,"title":"Assistant General Manager"}
@@ -1223,6 +1224,7 @@
 {"company":"Crunch Fitness","employment":"part_time","first_seen":"2026-11-25","id":"careerplug:crunch:3496517","location":"Cleveland","title":"Crunch Custodian (Part Time)"}
 {"company":"Crunch Fitness","first_seen":"2026-11-25","id":"careerplug:crunch:3496527","location":"Cleveland","title":"Fitness Sales Manager"}
 {"company":"Crunch Fitness","first_seen":"2026-11-25","id":"careerplug:crunch:3496725","location":"Long Beach","reposts":29,"title":"Group Fitness Instructor"}
+{"company":"Crunch Fitness","first_seen":"2026-12-13","id":"careerplug:crunch:3496948","location":"Canton Crossing","reposts":5,"title":"Assistant General Manager"}
 {"company":"Crunch Fitness","first_seen":"2026-11-25","id":"careerplug:crunch:3497074","location":"Richmond VA- Brook Rd","title":"Yoga Instructor"}
 {"company":"Crunch Fitness","first_seen":"2026-11-25","id":"careerplug:crunch:3497101","location":"Richmond VA- Brook Rd","reposts":29,"title":"Group Fitness Instructor"}
 {"company":"Crunch Fitness","first_seen":"2026-11-25","id":"careerplug:crunch:3497108","location":"Midlothian","title":"Yoga Instructor"}
@@ -1395,7 +1397,7 @@
 {"company":"Crunch Fitness","first_seen":"2026-11-25","id":"careerplug:crunch:3561907","location":"Omaha","reposts":27,"title":"Member Services Representative"}
 {"closed_at":"2026-12-01","company":"Crunch Fitness","first_seen":"2026-11-11","id":"careerplug:crunch:3563034","location":"AL-Auburn-36830","reposts":9,"title":"Personal Trainer"}
 {"company":"Crunch Fitness","first_seen":"2026-11-25","id":"careerplug:crunch:3563061","location":"Yuma","reposts":94,"title":"Personal Trainer"}
-{"company":"Crunch Fitness","first_seen":"2026-11-24","id":"careerplug:crunch:3563110","location":"Erie","reposts":78,"title":"Personal Trainer"}
+{"closed_at":"2026-12-13","company":"Crunch Fitness","first_seen":"2026-11-24","id":"careerplug:crunch:3563110","location":"Erie","reposts":78,"title":"Personal Trainer"}
 {"company":"Crunch Fitness","first_seen":"2026-11-25","id":"careerplug:crunch:3563151","location":"Fargo","title":"Personal Trainer- Fargo"}
 {"company":"Crunch Fitness","first_seen":"2026-11-25","id":"careerplug:crunch:3563166","location":"St. Cloud","title":"Personal Trainer- St Cloud"}
 {"company":"Crunch Fitness","first_seen":"2026-11-25","id":"careerplug:crunch:3563169","location":"Fort Wayne","reposts":94,"title":"Personal Trainer"}
@@ -1902,7 +1904,7 @@
 {"company":"Crunch Fitness","first_seen":"2026-11-08","id":"careerplug:crunch:3678940","location":"Crunch Green Bay","title":"Group Fitness Instructor"}
 {"company":"Crunch Fitness","first_seen":"2026-11-08","id":"careerplug:crunch:3679094","location":"Las Cruces","title":"Maintenance"}
 {"company":"Crunch Fitness","first_seen":"2026-11-08","id":"careerplug:crunch:3684040","location":"Mobile","title":"Facilities Operations Coordinator"}
-{"company":"Crunch Fitness","first_seen":"2026-11-08","id":"careerplug:crunch:3684047","location":"North Charleston","title":"Facilities Operations Coordinator"}
+{"closed_at":"2026-12-13","company":"Crunch Fitness","first_seen":"2026-11-08","id":"careerplug:crunch:3684047","location":"North Charleston","title":"Facilities Operations Coordinator"}
 {"company":"Crunch Fitness","first_seen":"2026-11-09","id":"careerplug:crunch:3685124","location":"Skibo Rd","title":"General Manager"}
 {"company":"Crunch Fitness","first_seen":"2026-11-09","id":"careerplug:crunch:3685144","location":"Skibo Rd","title":"Fitness Director"}
 {"company":"Crunch Fitness","first_seen":"2026-11-09","id":"careerplug:crunch:3685187","location":"Skibo Rd","title":"Assistant Fitness Director"}
@@ -2139,6 +2141,10 @@
 {"company":"Crunch Fitness","first_seen":"2026-12-12","id":"careerplug:crunch:3731626","location":"Fort Collins","reposts":6,"title":"Personal Training Director in Training"}
 {"company":"Crunch Fitness","first_seen":"2026-12-12","id":"careerplug:crunch:3731760","location":"Beaverton","reposts":2,"title":"Personal Training Director"}
 {"company":"Crunch Fitness","first_seen":"2026-12-12","id":"careerplug:crunch:3731803","location":"State College","reposts":2,"title":"Personal Training Director"}
+{"company":"Crunch Fitness","first_seen":"2026-12-13","id":"careerplug:crunch:3732649","location":"Canton Crossing","reposts":2,"skills":["customer_service"],"title":"Customer Service Representative"}
+{"company":"Crunch Fitness","first_seen":"2026-12-13","id":"careerplug:crunch:3732700","location":"Hattiesburg","title":"Facility Maintenance Technician"}
+{"company":"Crunch Fitness","first_seen":"2026-12-13","id":"careerplug:crunch:3732705","location":"Long Beach","title":"Facility Maintenance Technician"}
+{"company":"Crunch Fitness","first_seen":"2026-12-13","id":"careerplug:crunch:3732771","location":"Erie","reposts":36,"title":"Personal Trainer"}
 {"company":"Crunch Fitness","first_seen":"2026-11-25","id":"careerplug:crunch:39495","location":"Parkland","title":"Future Opening: Front Desk Attendant Crunch Fitness Parkland"}
 {"company":"Crunch Fitness","first_seen":"2026-11-25","id":"careerplug:crunch:475073","location":"Crunch Flatbush","title":"Future Opening: General Manager"}
 {"company":"Crunch Fitness","first_seen":"2026-11-25","id":"careerplug:crunch:62431","location":"Florence","title":"Future Opening: Personal Trainer"}

@@ -1,2 +1,1 @@
-{"elapsed": 100.23, "scope": "jobbankca", "strikes": 0, "ts": "2026-12-13", "why": "error: HTTPSConnectionPool(host='www.jobbank.gc.ca', port=443): Max retries exceeded with url: /jobsearch/jobsearch?searchstring=&sort=D&page=1 (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.jobbank.gc.ca', port=443) at 0x7092211781d0>, 'Connection to www.jobbank.gc.ca timed out. (connect timeout=10)'))"}
 {"elapsed": 3600, "scope": "himalayas", "strikes": 0, "ts": "2026-12-13", "why": "error: still running after 3600s"}
