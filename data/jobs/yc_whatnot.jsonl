@@ -44,7 +44,7 @@
 {"company":"Whatnot","employment":"full_time","first_seen":"2026-11-24","id":"yc:whatnot:110338","location":"Remote (US)","pay":[138000,153000,"USD"],"remote":true,"title":"Market Intelligence Manager / Sr Manager"}
 {"company":"Whatnot","employment":"full_time","first_seen":"2026-11-24","id":"yc:whatnot:110339","location":"Sydney, Australia / Melbourne, Australia","pay":[115000,130000,"USD"],"title":"Partnerships Associate, Australia"}
 {"closed_at":"2026-12-02","company":"Whatnot","employment":"full_time","first_seen":"2026-11-24","id":"yc:whatnot:110342","location":"London, UK / Berlin, Germany","title":"Performance Creative Lead, Europe"}
-{"company":"Whatnot","employment":"full_time","first_seen":"2026-11-24","id":"yc:whatnot:110343","location":"Dublin, Ireland / London, UK","pay":[173000,235000,"EUR"],"title":"Product Counsel, EMEA"}
+{"closed_at":"2026-12-13","company":"Whatnot","employment":"full_time","first_seen":"2026-11-24","id":"yc:whatnot:110343","location":"Dublin, Ireland / London, UK","pay":[173000,235000,"EUR"],"title":"Product Counsel, EMEA"}
 {"company":"Whatnot","employment":"full_time","first_seen":"2026-11-24","id":"yc:whatnot:110344","location":"Remote (US)","pay":[153000,235000,"USD"],"remote":true,"title":"Product Designer"}
 {"company":"Whatnot","employment":"full_time","first_seen":"2026-11-24","id":"yc:whatnot:110346","location":"San Francisco, CA / New York, NY / Los Angeles, CA / Seattle, WA / Remote (US)","pay":[153000,235000,"USD"],"remote":true,"title":"Product Designer, Payments"}
 {"company":"Whatnot","employment":"full_time","first_seen":"2026-11-24","id":"yc:whatnot:110347","location":"San Francisco, CA / New York, NY / Los Angeles, CA / Seattle, WA / Remote (US)","pay":[153000,235000,"USD"],"remote":true,"title":"Product Designer, Trust & Risk"}
@@ -61,7 +61,7 @@
 {"company":"Whatnot","employment":"full_time","first_seen":"2026-11-24","id":"yc:whatnot:110368","location":"San Francisco, CA / New York, NY / Los Angeles, CA / Seattle, WA / Remote (US)","pay":[207000,230000,"USD"],"remote":true,"title":"Senior Software Engineer"}
 {"company":"Whatnot","employment":"full_time","first_seen":"2026-11-24","id":"yc:whatnot:110369","location":"San Francisco, CA / Remote (US)","remote":true,"title":"Senior Software Engineer, CX"}
 {"company":"Whatnot","employment":"full_time","first_seen":"2026-11-24","id":"yc:whatnot:110370","location":"Remote (US)","pay":[520000,580000,"USD"],"remote":true,"title":"Senior Software Engineer, Observability"}
-{"company":"Whatnot","employment":"full_time","first_seen":"2026-11-24","id":"yc:whatnot:110372","location":"New York, NY / San Francisco, CA / Los Angeles, CA / Seattle, WA","pay":[155000,160000,"USD"],"title":"Software Engineer, 2027 New Grad"}
+{"closed_at":"2026-12-13","company":"Whatnot","employment":"full_time","first_seen":"2026-11-24","id":"yc:whatnot:110372","location":"New York, NY / San Francisco, CA / Los Angeles, CA / Seattle, WA","pay":[155000,160000,"USD"],"title":"Software Engineer, 2027 New Grad"}
 {"company":"Whatnot","employment":"full_time","first_seen":"2026-11-24","id":"yc:whatnot:110374","location":"San Francisco, CA / New York, NY / Los Angeles, CA / Seattle, WA / Remote (US)","pay":[200000,275000,"USD"],"remote":true,"title":"Software Engineer, Data Developer Platform"}
 {"company":"Whatnot","employment":"full_time","first_seen":"2026-11-24","id":"yc:whatnot:110375","location":"Remote (US)","pay":[190000,270000,"USD"],"remote":true,"title":"Software Engineer, Data Platform"}
 {"company":"Whatnot","employment":"full_time","first_seen":"2026-11-24","id":"yc:whatnot:110376","location":"Remote (US)","pay":[207000,230000,"USD"],"remote":true,"title":"Software Engineer, Design Systems"}
@@ -131,7 +131,7 @@
 {"company":"Whatnot","employment":"full_time","first_seen":"2026-11-24","id":"yc:whatnot:124305","location":"San Francisco, CA / New York, NY / Los Angeles, CA / Seattle, WA / Remote (US)","pay":[165000,260000,"USD"],"remote":true,"title":"Threat Detection and Response Engineer"}
 {"company":"Whatnot","employment":"full_time","first_seen":"2026-12-02","id":"yc:whatnot:126548","location":"Remote (US)","pay":[300000,360000,"USD"],"remote":true,"title":"Director, Strategic Finance"}
 {"company":"Whatnot","employment":"full_time","first_seen":"2026-12-02","id":"yc:whatnot:126549","location":"New York, NY / San Francisco, CA / Los Angeles, CA / Seattle, WA","pay":[180000,200000,"USD"],"skills":["ml"],"title":"Machine Learning Engineer, Applied AI"}
-{"company":"Whatnot","employment":"full_time","first_seen":"2026-12-03","id":"yc:whatnot:127040","location":"London, UK","title":"Senior Marketing Manager"}
+{"company":"Whatnot","employment":"full_time","first_seen":"2026-12-03","id":"yc:whatnot:127040","location":"London, UK / Berlin, Germany","title":"Senior Marketing Manager"}
 {"company":"Whatnot","employment":"full_time","first_seen":"2026-12-03","id":"yc:whatnot:127041","location":"New York, NY / San Francisco, CA / Los Angeles, CA","pay":[140000,185000,"USD"],"title":"Strategic Partnerships Manager"}
 {"company":"Whatnot","employment":"contract","first_seen":"2026-12-04","id":"yc:whatnot:127908","location":"Remote (US)","pay":[128000,150000,"EUR"],"remote":true,"title":"Interim Senior Communications Manager, Germany (Fixed-Term)"}
 {"company":"Whatnot","employment":"full_time","first_seen":"2026-12-05","id":"yc:whatnot:128228","location":"London, UK / Berlin, Germany","title":"Creator Marketing Manager, UK"}
@@ -140,3 +140,5 @@
 {"company":"Whatnot","employment":"full_time","first_seen":"2026-12-10","id":"yc:whatnot:129060","location":"London, UK","title":"Account Executive, UK"}
 {"company":"Whatnot","employment":"full_time","first_seen":"2026-12-10","id":"yc:whatnot:129061","location":"New York, NY / San Francisco, CA / Remote (US)","pay":[245000,290000,"USD"],"remote":true,"title":"Engineering Manager, Applied AI"}
 {"company":"Whatnot","employment":"full_time","first_seen":"2026-12-10","id":"yc:whatnot:129062","location":"Dublin, Ireland","pay":[117000,143000,"EUR"],"title":"Senior Analyst, Indirect Tax"}
+{"company":"Whatnot","employment":"full_time","first_seen":"2026-12-13","id":"yc:whatnot:130042","location":"New York, NY / San Francisco, CA / Los Angeles, CA","pay":[81000,125000,"USD"],"title":"Category Associate"}
+{"company":"Whatnot","employment":"full_time","first_seen":"2026-12-13","id":"yc:whatnot:130043","location":"New York, NY / San Francisco, CA / Los Angeles, CA / Remote (US)","pay":[167000,215000,"USD"],"remote":true,"title":"Category Lead"}
