@@ -9,9 +9,7 @@
 {"company":"Rehlko","first_seen":"2026-11-08","id":"workday:rehlko.wd12.myworkdayjobs.com/reh:/job/Cholet/Assembler-wire-fitter_R01440","location":"Cholet","title":"Assembler wire fitter"}
 {"company":"Rehlko","first_seen":"2026-10-30","id":"workday:rehlko.wd12.myworkdayjobs.com/reh:/job/Cholet/Assembler-wire-fitter_R01646","location":"Cholet","title":"Monteur câbleur"}
 {"company":"Rehlko","first_seen":"2026-12-05","id":"workday:rehlko.wd12.myworkdayjobs.com/reh:/job/Cholet/Design-technician--soreel_R05050","location":"Cholet","posted":"2026-11-19","title":"Design technician, soreel"}
-{"company":"Rehlko","first_seen":"2026-10-30","id":"workday:rehlko.wd12.myworkdayjobs.com/reh:/job/Cholet/Mgr-Production---Facilities--Soreel_R03909","location":"Cholet","title":"Mgr Production - Facilities, Soreel"}
 {"company":"Rehlko","first_seen":"2026-12-05","id":"workday:rehlko.wd12.myworkdayjobs.com/reh:/job/Cholet/Sr-Sales-Executive---Data-Centers--Soreel_R05200","location":"Cholet","posted":"2026-11-25","title":"Sales executive - Transportation"}
-{"company":"Rehlko","first_seen":"2026-10-30","id":"workday:rehlko.wd12.myworkdayjobs.com/reh:/job/Cholet/Staff-engineer--soreel-electrical-leader_R02698","location":"Cholet","title":"Responsable du bureau d’études électrotechniques ingénierie industrielle"}
 {"company":"Rehlko","first_seen":"2026-10-30","id":"workday:rehlko.wd12.myworkdayjobs.com/reh:/job/Cholet/Technicien-essais_R02642","location":"Cholet","title":"Technicien essais"}
 {"company":"Rehlko","first_seen":"2026-10-30","id":"workday:rehlko.wd12.myworkdayjobs.com/reh:/job/Cholet/Test-technician--soreel_R01439","location":"Cholet","title":"Test technician, soreel"}
 {"company":"Rehlko","first_seen":"2026-10-30","id":"workday:rehlko.wd12.myworkdayjobs.com/reh:/job/Crown-PointIN/Field-Service-Apprentice---Ohio_R04749","location":"Crown Point,IN","title":"Field Service Apprentice - Ohio"}
@@ -20,6 +18,7 @@
 {"company":"Rehlko","first_seen":"2026-10-30","id":"workday:rehlko.wd12.myworkdayjobs.com/reh:/job/Dagneux/Assembler-wire-fitter_R01437","location":"Dagneux","title":"Assembler wire fitter"}
 {"company":"Rehlko","first_seen":"2026-10-30","id":"workday:rehlko.wd12.myworkdayjobs.com/reh:/job/Dagneux/Production-Line-Leader_R02505","location":"Dagneux","title":"Responsable îlot de production"}
 {"company":"Rehlko","first_seen":"2026-10-30","id":"workday:rehlko.wd12.myworkdayjobs.com/reh:/job/Dagneux/Test-Technician--Soreel_R01442","location":"Dagneux","title":"Test Technician, Soreel"}
+{"company":"Rehlko","first_seen":"2026-12-14","id":"workday:rehlko.wd12.myworkdayjobs.com/reh:/job/Delhi/Operator_R05199","location":"Delhi","posted":"2026-12-14","title":"Operator"}
 {"company":"Rehlko","first_seen":"2026-10-30","id":"workday:rehlko.wd12.myworkdayjobs.com/reh:/job/FR_Villebon-Sur-Yvette_-Avenue-du-Qubec/Technician--ps-emea_R02302-1","location":"FR_Villebon-Sur-Yvette_ Avenue du Québec","title":"Technician, ps emea"}
 {"company":"Rehlko","first_seen":"2026-11-09","id":"workday:rehlko.wd12.myworkdayjobs.com/reh:/job/GB_Hebburn-Tyne-and-Wear/Senior-Project-Manager_R04341","location":"GB_Hebburn Tyne and Wear","title":"Senior Project Manager"}
 {"company":"Rehlko","first_seen":"2026-10-30","id":"workday:rehlko.wd12.myworkdayjobs.com/reh:/job/GR_Athens_Andrea-Siggrou-Ave/Sales---proposals-engineer_R04132","location":"GR_Athens_Andrea Siggrou Ave","title":"Sales & proposals engineer"}
@@ -80,6 +79,7 @@
 {"company":"Rehlko","first_seen":"2026-11-19","id":"workday:rehlko.wd12.myworkdayjobs.com/reh:/job/KohlerWI/Switchgear-Design-Engineer_R05135-1","location":"Kohler,WI","posted":"2026-11-18","title":"Switchgear Design Engineer"}
 {"company":"Rehlko","first_seen":"2026-11-19","id":"workday:rehlko.wd12.myworkdayjobs.com/reh:/job/KohlerWI/Test-Engineer---Switchgear_R05134","location":"Kohler,WI","posted":"2026-11-18","title":"Test Engineer - Switchgear"}
 {"company":"Rehlko","first_seen":"2026-10-30","id":"workday:rehlko.wd12.myworkdayjobs.com/reh:/job/Lagos/Sales-Engineer_R01130","location":"Lagos","title":"Sales Engineer"}
+{"company":"Rehlko","employment":"contract","first_seen":"2026-12-14","id":"workday:rehlko.wd12.myworkdayjobs.com/reh:/job/Legal-Counsel---Fixed-Term-Contract_R05270","posted":"2026-12-14","title":"Legal Counsel - Fixed Term Contract"}
 {"company":"Rehlko","first_seen":"2026-10-30","id":"workday:rehlko.wd12.myworkdayjobs.com/reh:/job/Liverpool/Cable-Routing-Engineer_R04007","location":"Liverpool","title":"Cable Routing Engineer"}
 {"company":"Rehlko","first_seen":"2026-11-19","id":"workday:rehlko.wd12.myworkdayjobs.com/reh:/job/Liverpool/Commissioning-and-Field-Service-Support-Manager_R05137","location":"Liverpool","posted":"2026-11-18","title":"Commissioning and Field Service Support Manager"}
 {"company":"Rehlko","first_seen":"2026-10-30","id":"workday:rehlko.wd12.myworkdayjobs.com/reh:/job/Liverpool/Electrical-Design-Engineer_R03666","location":"Liverpool","title":"Electrical Design Engineer"}
@@ -178,11 +178,12 @@
 {"company":"Rehlko","first_seen":"2026-10-30","id":"workday:rehlko.wd12.myworkdayjobs.com/reh:/job/Sunderland/Contruction-Manager_R04347","location":"Sunderland","title":"Contruction Manager"}
 {"company":"Rehlko","first_seen":"2026-10-30","id":"workday:rehlko.wd12.myworkdayjobs.com/reh:/job/Sunderland/Project-Manager_R04343","location":"Sunderland","title":"Project Manager"}
 {"company":"Rehlko","first_seen":"2026-10-30","id":"workday:rehlko.wd12.myworkdayjobs.com/reh:/job/Sunderland/Site-Manager---QTS-01---02_R04370","location":"Sunderland","title":"Site Manager - QTS 01 & 02"}
-{"company":"Rehlko","first_seen":"2026-11-13","id":"workday:rehlko.wd12.myworkdayjobs.com/reh:/job/Thebarton/Commissioning-coordinator_R04052","location":"Thebarton","posted":"2026-11-13","title":"Commissioning Coordinator"}
+{"company":"Rehlko","first_seen":"2026-11-13","id":"workday:rehlko.wd12.myworkdayjobs.com/reh:/job/Thebarton/Commissioning-coordinator_R04052","location":"Thebarton","title":"Commissioning Coordinator"}
 {"company":"Rehlko","first_seen":"2026-12-11","id":"workday:rehlko.wd12.myworkdayjobs.com/reh:/job/Thebarton/Electrical-Supervisor_R05076","location":"Thebarton","posted":"2026-12-11","title":"Electrical Supervisor"}
-{"company":"Rehlko","first_seen":"2026-11-13","id":"workday:rehlko.wd12.myworkdayjobs.com/reh:/job/Thebarton/Field-Service-Technicians_R04078","location":"Thebarton","posted":"2026-11-13","title":"Field Service Technicians"}
+{"company":"Rehlko","first_seen":"2026-11-13","id":"workday:rehlko.wd12.myworkdayjobs.com/reh:/job/Thebarton/Field-Service-Technicians_R04078","location":"Thebarton","title":"Field Service Technicians"}
 {"company":"Rehlko","first_seen":"2026-12-11","id":"workday:rehlko.wd12.myworkdayjobs.com/reh:/job/Thebarton/Senior-HSE-Coordinator_R05117","location":"Thebarton","posted":"2026-12-11","title":"Senior HSE Coordinator"}
 {"company":"Rehlko","first_seen":"2026-12-11","id":"workday:rehlko.wd12.myworkdayjobs.com/reh:/job/Thebarton/Site-manager_R04053","location":"Thebarton","posted":"2026-12-11","title":"Site Manager"}
+{"company":"Rehlko","first_seen":"2026-12-14","id":"workday:rehlko.wd12.myworkdayjobs.com/reh:/job/Thebarton/Technical-Support-Manager_R05230","location":"Thebarton","posted":"2026-12-14","title":"Technical Support Manager"}
 {"company":"Rehlko","first_seen":"2026-10-30","id":"workday:rehlko.wd12.myworkdayjobs.com/reh:/job/Tunis/Exploitation-Coordinator_R04854","location":"Tunis","title":"Exploitation Coordinator"}
 {"company":"Rehlko","first_seen":"2026-10-30","id":"workday:rehlko.wd12.myworkdayjobs.com/reh:/job/Tunis/Maintenance---Trainee_R01357","location":"Tunis","title":"Maintenance - Trainee"}
 {"company":"Rehlko","first_seen":"2026-10-30","id":"workday:rehlko.wd12.myworkdayjobs.com/reh:/job/Tunis/Maintenance-Technician_R04794","location":"Tunis","title":"Maintenance Technician"}

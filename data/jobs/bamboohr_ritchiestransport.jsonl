@@ -5,6 +5,7 @@
 {"company":"Ritchies","first_seen":"2026-11-08","id":"bamboohr:ritchiestransport:122","location":"Morrinsville","team":"Workshop","title":"Workshop Mechanic - Morrinsville"}
 {"closed_at":"2026-11-30","company":"Ritchies","first_seen":"2026-11-08","id":"bamboohr:ritchiestransport:124","location":"Whangarei","team":"Drivers","title":"Charter Driver"}
 {"company":"Ritchies","first_seen":"2026-11-08","id":"bamboohr:ritchiestransport:127","location":"Timaru","team":"Workshop","title":"Diesel Mechanic"}
+{"company":"Ritchies","first_seen":"2026-12-14","id":"bamboohr:ritchiestransport:129","location":"Albany, Auckland","team":"Depot Operations","title":"Control Centre Supervisor x 4"}
 {"company":"Ritchies","first_seen":"2026-11-08","id":"bamboohr:ritchiestransport:138","location":"Morrinsville","team":"Drivers","title":"Casual Charter Driver - Hamilton x 2"}
 {"company":"Ritchies","first_seen":"2026-11-08","id":"bamboohr:ritchiestransport:139","location":"Oruarangi Road, Mangere","team":"Drivers","title":"Casual Tour Drivers x 2"}
 {"company":"Ritchies","first_seen":"2026-11-08","id":"bamboohr:ritchiestransport:152","location":"Morrinsville","team":"Drivers","title":"Casual School Bus Driver  Te Aroha"}
@@ -86,12 +87,14 @@
 {"company":"Ritchies","first_seen":"2026-11-23","id":"bamboohr:ritchiestransport:326","location":"Ferry Road, Christchurch","team":"Drivers","title":"School Bus Driver - Port Levy"}
 {"company":"Ritchies","first_seen":"2026-11-23","id":"bamboohr:ritchiestransport:327","location":"Wellsford, Auckland","team":"Drivers","title":"School Bus Driver - Wellsford, Te Hana and Kaiwaka x 4"}
 {"company":"Ritchies","first_seen":"2026-11-27","id":"bamboohr:ritchiestransport:329","location":"Wellsford, Auckland","team":"Drivers","title":"Yard/Cleaning Person - Wellsford"}
-{"company":"Ritchies","first_seen":"2026-11-27","id":"bamboohr:ritchiestransport:330","location":"Ashburton","team":"Depot Leadership","title":"Operations Manager - Ashburton"}
+{"closed_at":"2026-12-14","company":"Ritchies","first_seen":"2026-11-27","id":"bamboohr:ritchiestransport:330","location":"Ashburton","team":"Depot Leadership","title":"Operations Manager - Ashburton"}
 {"closed_at":"2026-12-10","company":"Ritchies","first_seen":"2026-11-30","id":"bamboohr:ritchiestransport:331","location":"Kaitaia","team":"Facilities & Fleet Services","title":"Casual Cleaner - Kaitaia"}
 {"closed_at":"2026-12-13","company":"Ritchies","first_seen":"2026-12-03","id":"bamboohr:ritchiestransport:332","location":"Takanini, Auckland","team":"Depot Operations","title":"Depot Supervisor - Takanini"}
 {"company":"Ritchies","first_seen":"2026-12-06","id":"bamboohr:ritchiestransport:333","location":"Wellsford, Auckland","team":"Drivers","title":"Casual School Bus Driver - Hokianga and East Coast x 5"}
 {"company":"Ritchies","first_seen":"2026-12-06","id":"bamboohr:ritchiestransport:334","location":"Albany, Auckland","team":"Depot Operations","title":"Depot Supervisor Nightshift - Albany"}
 {"company":"Ritchies","first_seen":"2026-12-10","id":"bamboohr:ritchiestransport:337","location":"Westgate, Auckland","team":"Drivers","title":"SESTA Drivers - Westgate x 10"}
+{"company":"Ritchies","first_seen":"2026-12-14","id":"bamboohr:ritchiestransport:338","location":"Whangarei","team":"Drivers","title":"Tour Driver - Whangarei x 3"}
+{"company":"Ritchies","first_seen":"2026-12-14","id":"bamboohr:ritchiestransport:339","location":"Morrinsville","reposts":1,"team":"Drivers","title":"School Bus Driver - Morrinsville"}
 {"closed_at":"2026-11-18","company":"Ritchies","first_seen":"2026-11-08","id":"bamboohr:ritchiestransport:47","location":"Blenheim, Marlborough","team":"Drivers","title":"Casual Urban Bus Driver - Blenheim x 1"}
 {"closed_at":"2026-11-16","company":"Ritchies","first_seen":"2026-10-30","id":"bamboohr:ritchiestransport:54","location":"Albany, Auckland","team":"Drivers","title":"School Bus Driver - Albany"}
 {"closed_at":"2026-11-10","company":"Ritchies","first_seen":"2026-11-08","id":"bamboohr:ritchiestransport:75","location":"Warkworth, Auckland","team":"Drivers","title":"School Bus Driver Casual - Wellsford x 3"}

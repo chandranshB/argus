@@ -12,7 +12,7 @@
 {"company":"Comunilife","employment":"full_time","first_seen":"2026-10-01","id":"paycom:E9BEC8DADD6898D5616AA25B1FDADE8A:317532","location":"Bronx, NY 10457","title":"Maintenance Specialist-(HRA) SS Bronx"}
 {"company":"Comunilife","employment":"full_time","first_seen":"2026-10-01","id":"paycom:E9BEC8DADD6898D5616AA25B1FDADE8A:332861","location":"Bronx, NY 10451","title":"Deputy Director for IT Operations"}
 {"company":"Comunilife","employment":"full_time","first_seen":"2026-10-01","id":"paycom:E9BEC8DADD6898D5616AA25B1FDADE8A:332879","location":"Bronx, NY 10451","title":"Clinical Supervisor--(DHS) Safe Haven I"}
-{"company":"Comunilife","employment":"full_time","first_seen":"2026-11-25","id":"paycom:E9BEC8DADD6898D5616AA25B1FDADE8A:339106","location":"New York, NY 10032","title":"Counselor-(OMH) Community Residence"}
+{"closed_at":"2026-12-14","company":"Comunilife","employment":"full_time","first_seen":"2026-11-25","id":"paycom:E9BEC8DADD6898D5616AA25B1FDADE8A:339106","location":"New York, NY 10032","title":"Counselor-(OMH) Community Residence"}
 {"company":"Comunilife","employment":"full_time","first_seen":"2026-10-01","id":"paycom:E9BEC8DADD6898D5616AA25B1FDADE8A:354302","location":"Bronx, NY 10451","title":"Shift Supervisor-(DHS) Safe Haven I"}
 {"company":"Comunilife","employment":"full_time","first_seen":"2026-11-25","id":"paycom:E9BEC8DADD6898D5616AA25B1FDADE8A:359883","location":"New York, NY 10039","title":"Program Health Aide-Respite Care Lenox"}
 {"closed_at":"2026-11-25","company":"Comunilife","employment":"full_time","first_seen":"2026-10-01","id":"paycom:E9BEC8DADD6898D5616AA25B1FDADE8A:370541","location":"United States","posted":"2024-07-23","team":"General Labor","title":"Maintenance Specialist-El Rio LP"}
@@ -56,7 +56,7 @@
 {"company":"Comunilife","employment":"full_time","first_seen":"2026-10-01","id":"paycom:E9BEC8DADD6898D5616AA25B1FDADE8A:637225","location":"Bronx, NY 10460","title":"Security Guard-(DOHMH) El Rio"}
 {"company":"Comunilife","employment":"full_time","first_seen":"2026-06-09","id":"paycom:E9BEC8DADD6898D5616AA25B1FDADE8A:637242","location":"Bronx, NY 10460","title":"Maintenance Specialist-(HRA) West Farms"}
 {"company":"Comunilife","employment":"full_time","first_seen":"2026-06-13","id":"paycom:E9BEC8DADD6898D5616AA25B1FDADE8A:640345","location":"New York, NY 10039","title":"Medical Respite Case Manager"}
-{"company":"Comunilife","employment":"full_time","first_seen":"2026-06-19","id":"paycom:E9BEC8DADD6898D5616AA25B1FDADE8A:645316","location":"New York, NY 10032","title":"Counselor-(OMH) Community Residence"}
+{"closed_at":"2026-12-14","company":"Comunilife","employment":"full_time","first_seen":"2026-06-19","id":"paycom:E9BEC8DADD6898D5616AA25B1FDADE8A:645316","location":"New York, NY 10032","title":"Counselor-(OMH) Community Residence"}
 {"company":"Comunilife","employment":"full_time","first_seen":"2026-06-19","id":"paycom:E9BEC8DADD6898D5616AA25B1FDADE8A:645342","location":"Bronx, NY 10455","title":"Substance Abuse Counselor-(ESSHI) La Central"}
 {"company":"Comunilife","employment":"full_time","first_seen":"2026-10-01","id":"paycom:E9BEC8DADD6898D5616AA25B1FDADE8A:645381","location":"Bronx, NY 10455","title":"Security Guard-(HRA) Prospect"}
 {"company":"Comunilife","employment":"part_time","first_seen":"2026-06-27","id":"paycom:E9BEC8DADD6898D5616AA25B1FDADE8A:652156","location":"New York, NY 10039","title":"PT LPN-Respite Care Lenox"}
@@ -136,6 +136,8 @@
 {"company":"Comunilife","employment":"full_time","first_seen":"2026-12-10","id":"paycom:E9BEC8DADD6898D5616AA25B1FDADE8A:768220","location":"Long Island City, NY 11101","title":"Case Manager-(OMH) SS Queens 25"}
 {"company":"Comunilife","employment":"full_time","first_seen":"2026-12-10","id":"paycom:E9BEC8DADD6898D5616AA25B1FDADE8A:768227","location":"Bronx, NY 10451","title":"Case Manager-(OMH) SS Bronx  20"}
 {"company":"Comunilife","employment":"full_time","first_seen":"2026-12-10","id":"paycom:E9BEC8DADD6898D5616AA25B1FDADE8A:768244","location":"Brooklyn, NY 11206","title":"Case Manager-(OMH) SS Brooklyn  40"}
+{"company":"Comunilife","employment":"full_time","first_seen":"2026-12-14","id":"paycom:E9BEC8DADD6898D5616AA25B1FDADE8A:768344","location":"New York, NY 10032","title":"Case Manager - OMH Community Residence"}
+{"company":"Comunilife","employment":"full_time","first_seen":"2026-12-14","id":"paycom:E9BEC8DADD6898D5616AA25B1FDADE8A:768354","location":"New York, NY 10032","title":"Community Residence Direct Support Professional"}
 {"company":"Comunilife","employment":"full_time","first_seen":"2026-11-25","id":"paycom:E9BEC8DADD6898D5616AA25B1FDADE8A:79689","location":"Bronx, NY 10453","title":"Security Guard-(OMH) Walton"}
 {"company":"Comunilife","employment":"part_time","first_seen":"2026-10-01","id":"paycom:E9BEC8DADD6898D5616AA25B1FDADE8A:92764","location":"Bronx and Brooklyn, NY 10457","title":"Peer Bridger/Mentor-(OTDA)"}
 {"company":"Comunilife","employment":"full_time","first_seen":"2026-10-01","id":"paycom:E9BEC8DADD6898D5616AA25B1FDADE8A:93935","location":"Bronx and Brooklyn, NY 10457","title":"Substance Abuse Counselor-(OTDA)"}
