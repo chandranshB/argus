@@ -3,7 +3,7 @@
 {"company":"O'Dell HVAC Group","first_seen":"2026-11-08","id":"bamboohr:odellhvac:307","location":"Halifax, Nova Scotia","team":"Sales","title":"Engineering Sales"}
 {"company":"O'Dell HVAC Group","employment":"full_time","first_seen":"2026-11-08","id":"bamboohr:odellhvac:309","location":"Halifax, Nova Scotia","team":"Sales","title":"Contractor Sales"}
 {"closed_at":"2026-11-12","company":"O'Dell HVAC Group","employment":"full_time","first_seen":"2026-11-08","id":"bamboohr:odellhvac:312","location":"Bois-des-Filion, Quebec","skills":["bilingual","accounts_receivable"],"team":"Accounting","title":"Spécialiste bilingue des comptes clients / Bilingual Accounts Receivable Specialist"}
-{"closed_at":"2026-12-09","company":"O'Dell HVAC Group","first_seen":"2026-11-08","id":"bamboohr:odellhvac:315","location":"Kemptville, Ontario","team":"Operations","title":"Warehouse Associate"}
+{"company":"O'Dell HVAC Group","first_seen":"2026-11-08","id":"bamboohr:odellhvac:315","location":"Kemptville, Ontario","team":"Operations","title":"Warehouse Associate"}
 {"closed_at":"2026-12-01","company":"O'Dell HVAC Group","employment":"full_time","first_seen":"2026-11-08","id":"bamboohr:odellhvac:320","remote":true,"team":"IT","title":"Software Developer – NetSuite & Business Systems"}
 {"closed_at":"2026-11-13","company":"O'Dell HVAC Group","employment":"full_time","first_seen":"2026-11-08","id":"bamboohr:odellhvac:321","location":"Burlington, Ontario","skills":["crm"],"team":"IT","title":"Manager, Business Intelligence & CRM"}
 {"closed_at":"2026-11-28","company":"O'Dell HVAC Group","first_seen":"2026-11-08","id":"bamboohr:odellhvac:322","remote":true,"team":"Marketing","title":"Marketing Coordinator – Western Canada"}
@@ -20,4 +20,4 @@
 {"company":"O'Dell HVAC Group","first_seen":"2026-11-17","id":"bamboohr:odellhvac:334","location":"Ottawa, Ontario","skills":["bilingual"],"team":"Marketing","title":"Bilingual Customer Experience Representative"}
 {"company":"O'Dell HVAC Group","employment":"full_time","first_seen":"2026-12-10","id":"bamboohr:odellhvac:336","location":"Waterloo, Ontario","team":"Sales","title":"Aftermarket Parts Counter Sales"}
 {"company":"O'Dell HVAC Group","first_seen":"2026-12-10","id":"bamboohr:odellhvac:337","location":"Mississauga, Ontario","team":"Operations","title":"Warehouse Associate and Driver"}
-{"company":"O'Dell HVAC Group","first_seen":"2026-12-14","id":"bamboohr:odellhvac:338","location":"Kemptville, Ontario","reposts":1,"team":"Operations","title":"Warehouse Associate"}
+{"closed_at":"2026-12-15","company":"O'Dell HVAC Group","first_seen":"2026-12-14","id":"bamboohr:odellhvac:338","location":"Kemptville, Ontario","reposts":1,"team":"Operations","title":"Warehouse Associate"}

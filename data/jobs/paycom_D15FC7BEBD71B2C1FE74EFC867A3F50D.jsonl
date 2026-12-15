@@ -5,8 +5,8 @@
 {"company":"Gott's Roadside","first_seen":"2026-11-25","id":"paycom:D15FC7BEBD71B2C1FE74EFC867A3F50D:374880","location":"Gotts Roadside Walnut Creek - Walnut Creek, CA 94596","reposts":1,"title":"Back of House - Line Cook"}
 {"company":"Gott's Roadside","employment":"full_time","first_seen":"2026-11-25","id":"paycom:D15FC7BEBD71B2C1FE74EFC867A3F50D:381345","location":"Gotts Roadside Ferry Building - San Francisco, CA 94111","title":"Hourly Manager"}
 {"company":"Gott's Roadside","first_seen":"2026-05-27","id":"paycom:D15FC7BEBD71B2C1FE74EFC867A3F50D:389728","location":"Gotts Roadside Ferry Building - San Francisco, CA 94111","title":"Back of House - Line Cook"}
-{"company":"Gott's Roadside","employment":"full_time","first_seen":"2026-06-10","id":"paycom:D15FC7BEBD71B2C1FE74EFC867A3F50D:394171","location":"The Station - St Helena, CA 94574","title":"Shift Lead"}
-{"company":"Gott's Roadside","employment":"full_time","first_seen":"2026-11-25","id":"paycom:D15FC7BEBD71B2C1FE74EFC867A3F50D:398796","location":"The Station - St Helena, CA 94574","title":"Shift Lead"}
+{"closed_at":"2026-12-15","company":"Gott's Roadside","employment":"full_time","first_seen":"2026-06-10","id":"paycom:D15FC7BEBD71B2C1FE74EFC867A3F50D:394171","location":"The Station - St Helena, CA 94574","title":"Shift Lead"}
+{"closed_at":"2026-12-15","company":"Gott's Roadside","employment":"full_time","first_seen":"2026-11-25","id":"paycom:D15FC7BEBD71B2C1FE74EFC867A3F50D:398796","location":"The Station - St Helena, CA 94574","title":"Shift Lead"}
 {"closed_at":"2026-10-10","company":"Gott's Roadside","first_seen":"2026-07-18","id":"paycom:D15FC7BEBD71B2C1FE74EFC867A3F50D:406765","location":"United States","posted":"2025-04-28","team":"Restaurant - Food Service","title":"Production Line Cook"}
 {"closed_at":"2026-10-08","company":"Gott's Roadside","first_seen":"2026-07-29","id":"paycom:D15FC7BEBD71B2C1FE74EFC867A3F50D:412560","location":"United States","posted":"2025-04-28","title":"Back of House - Line Cook"}
 {"closed_at":"2026-10-08","company":"Gott's Roadside","first_seen":"2026-07-29","id":"paycom:D15FC7BEBD71B2C1FE74EFC867A3F50D:412567","location":"United States","posted":"2025-04-28","title":"Front of House - Cashier"}
@@ -32,3 +32,4 @@
 {"company":"Gott's Roadside","employment":"full_time","first_seen":"2026-11-25","id":"paycom:D15FC7BEBD71B2C1FE74EFC867A3F50D:443576","location":"Gotts Roadside St Helena - St Helena, CA 94574","title":"Hourly Manager"}
 {"company":"Gott's Roadside","first_seen":"2026-11-25","id":"paycom:D15FC7BEBD71B2C1FE74EFC867A3F50D:446135","location":"Gotts Roadside Santa Monica - Santa Monica, CA 90401","reposts":1,"skills":["customer_service"],"title":"Front of House - Cashier"}
 {"company":"Gott's Roadside","employment":"full_time","first_seen":"2026-12-13","id":"paycom:D15FC7BEBD71B2C1FE74EFC867A3F50D:450551","location":"Gotts Roadside Palo Alto - Palo Alto, CA 94301","title":"Hourly Manager"}
+{"company":"Gott's Roadside","first_seen":"2026-12-15","id":"paycom:D15FC7BEBD71B2C1FE74EFC867A3F50D:450743","location":"The Station - St Helena, CA 94574","reposts":1,"title":"Station Team Member"}

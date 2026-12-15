@@ -10,7 +10,7 @@
 {"company":"Phillip Jeffries","employment":"full_time","first_seen":"2026-10-30","id":"bamboohr:phillipj:932","remote":true,"team":"Customer Experience","title":"Customer Experience (CX) Agent"}
 {"company":"Phillip Jeffries","employment":"contract","first_seen":"2026-10-30","id":"bamboohr:phillipj:934","location":"Fairfield, New Jersey","title":"Picker / Packer - Temporary"}
 {"closed_at":"2026-11-08","company":"Phillip Jeffries","employment":"full_time","first_seen":"2026-10-30","id":"bamboohr:phillipj:935","location":"Fairfield, New Jersey","title":"Warehouse Packer"}
-{"company":"Phillip Jeffries","employment":"full_time","first_seen":"2026-10-30","id":"bamboohr:phillipj:936","location":"New York, New York","team":"Sales Domestic - Showroom","title":"Showroom Sales"}
+{"closed_at":"2026-12-15","company":"Phillip Jeffries","employment":"full_time","first_seen":"2026-10-30","id":"bamboohr:phillipj:936","location":"New York, New York","team":"Sales Domestic - Showroom","title":"Showroom Sales"}
 {"closed_at":"2026-11-18","company":"Phillip Jeffries","employment":"full_time","first_seen":"2026-10-30","id":"bamboohr:phillipj:937","location":"Fairfield, New Jersey","title":"Large Format Print Operator"}
 {"closed_at":"2026-11-18","company":"Phillip Jeffries","employment":"full_time","first_seen":"2026-10-30","id":"bamboohr:phillipj:938","location":"Fairfield, New Jersey","title":"Pre-Press Operator"}
 {"closed_at":"2026-11-24","company":"Phillip Jeffries","employment":"full_time","first_seen":"2026-10-30","id":"bamboohr:phillipj:939","location":"Atlanta, Georgia","team":"Sales Domestic - Showroom","title":"Showroom Sales"}
@@ -30,4 +30,6 @@
 {"company":"Phillip Jeffries","employment":"full_time","first_seen":"2026-12-02","id":"bamboohr:phillipj:960","location":"Fairfield, New Jersey","skills":["crm"],"title":"CRM Business Analyst"}
 {"company":"Phillip Jeffries","employment":"full_time","first_seen":"2026-12-02","id":"bamboohr:phillipj:961","location":"Dallas, Texas","team":"Sales Domestic - Showroom","title":"Showroom Sales (Dallas Showroom)"}
 {"company":"Phillip Jeffries","employment":"full_time","first_seen":"2026-12-05","id":"bamboohr:phillipj:962","location":"Fairfield, New Jersey","team":"Supply Chain","title":"Glue Machine Operator"}
-{"company":"Phillip Jeffries","employment":"full_time","first_seen":"2026-12-04","id":"bamboohr:phillipj:963","location":"Fairfield, New Jersey","title":"Showroom Project Associate"}
+{"closed_at":"2026-12-15","company":"Phillip Jeffries","employment":"full_time","first_seen":"2026-12-04","id":"bamboohr:phillipj:963","location":"Fairfield, New Jersey","title":"Showroom Project Associate"}
+{"company":"Phillip Jeffries","employment":"full_time","first_seen":"2026-12-15","id":"bamboohr:phillipj:964","remote":true,"team":"Sales Domestic","title":"Sales Representative (Residential Outside Sales)"}
+{"company":"Phillip Jeffries","employment":"full_time","first_seen":"2026-12-15","id":"bamboohr:phillipj:965","location":"Singapore","team":"Sales International","title":"Marketing Manager, Singapore"}

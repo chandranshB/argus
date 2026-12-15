@@ -1,3 +1,2 @@
-{"elapsed": 46.64, "scope": "jobbankca", "strikes": 1, "ts": "2026-12-14", "why": "dropped from 2377 to 25"}
-{"elapsed": 29.47, "scope": "builtin", "strikes": 0, "ts": "2026-12-14", "why": "error: Failed to perform, curl: (28) Connection timed out after 10000 milliseconds. See https://curl.se/libcurl/c/libcurl-errors.html first for more details."}
-{"elapsed": 3600, "scope": "himalayas", "strikes": 0, "ts": "2026-12-14", "why": "error: still running after 3600s"}
+{"elapsed": 27.85, "scope": "jobbankca", "strikes": 2, "ts": "2026-12-15", "why": "empty answer"}
+{"elapsed": 27.2, "scope": "aidevboard", "strikes": 1, "ts": "2026-12-15", "why": "dropped from 9045 to 2450"}

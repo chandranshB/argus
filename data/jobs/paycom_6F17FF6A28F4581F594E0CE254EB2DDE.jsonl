@@ -83,7 +83,7 @@
 {"company":"SRI Management","first_seen":"2026-09-01","id":"paycom:6F17FF6A28F4581F594E0CE254EB2DDE:337326","location":"Harpers Station Gainesville Memory Care - Gainesville, VA 20155","title":"Licensed Practical Nurse/ LPN FT"}
 {"company":"SRI Management","first_seen":"2026-11-25","id":"paycom:6F17FF6A28F4581F594E0CE254EB2DDE:337341","reposts":1,"title":"Licensed Practical Nurse/ LPN FT"}
 {"company":"SRI Management","first_seen":"2026-11-25","id":"paycom:6F17FF6A28F4581F594E0CE254EB2DDE:337759","location":"Larkspur at Twin Creeks - Allen, TX 75013","reposts":3,"title":"Housekeeper"}
-{"company":"SRI Management","first_seen":"2026-11-25","id":"paycom:6F17FF6A28F4581F594E0CE254EB2DDE:337765","location":"Hunt Trace Senior Living - Clermont, FL 34711","reposts":3,"title":"Culinary Assistant"}
+{"closed_at":"2026-12-15","company":"SRI Management","first_seen":"2026-11-25","id":"paycom:6F17FF6A28F4581F594E0CE254EB2DDE:337765","location":"Hunt Trace Senior Living - Clermont, FL 34711","reposts":3,"title":"Culinary Assistant"}
 {"closed_at":"2026-10-18","company":"SRI Management","first_seen":"2026-09-03","id":"paycom:6F17FF6A28F4581F594E0CE254EB2DDE:337950","location":"United States","posted":"2025-05-12","title":"Caregiver Full Time"}
 {"closed_at":"2026-12-01","company":"SRI Management","first_seen":"2026-11-25","id":"paycom:6F17FF6A28F4581F594E0CE254EB2DDE:337972","location":"The Colonnade at West Ashley - CHARLESTON, SC 29414","reposts":3,"title":"Cook"}
 {"closed_at":"2026-10-13","company":"SRI Management","first_seen":"2026-09-03","id":"paycom:6F17FF6A28F4581F594E0CE254EB2DDE:337981","location":"United States","posted":"2025-05-12","title":"Housekeeper"}
@@ -357,7 +357,7 @@
 {"company":"SRI Management","employment":"part_time","first_seen":"2026-12-02","id":"paycom:6F17FF6A28F4581F594E0CE254EB2DDE:357389","location":"Randall Residence of Decatur - Decatur, IL 62526","title":"Certified Nursing Assistant CNA 2nd Shift Full Time and Part Time"}
 {"company":"SRI Management","first_seen":"2026-12-02","id":"paycom:6F17FF6A28F4581F594E0CE254EB2DDE:357394","reposts":2,"title":"Director of Activities"}
 {"company":"SRI Management","first_seen":"2026-12-02","id":"paycom:6F17FF6A28F4581F594E0CE254EB2DDE:357401","reposts":2,"title":"Caregiver"}
-{"company":"SRI Management","first_seen":"2026-12-03","id":"paycom:6F17FF6A28F4581F594E0CE254EB2DDE:357461","location":"Anthem Lakes - Jacksonville, FL 32233","reposts":2,"title":"Concierge PT"}
+{"closed_at":"2026-12-15","company":"SRI Management","first_seen":"2026-12-03","id":"paycom:6F17FF6A28F4581F594E0CE254EB2DDE:357461","location":"Anthem Lakes - Jacksonville, FL 32233","reposts":2,"title":"Concierge PT"}
 {"closed_at":"2026-12-08","company":"SRI Management","first_seen":"2026-12-03","id":"paycom:6F17FF6A28F4581F594E0CE254EB2DDE:357476","location":"Sanders Glen - Westfield, IN 46074","reposts":1,"title":"Licensed Practical Nurse PRN"}
 {"company":"SRI Management","first_seen":"2026-12-03","id":"paycom:6F17FF6A28F4581F594E0CE254EB2DDE:357486","reposts":1,"title":"Culinary Assistant FT"}
 {"company":"SRI Management","first_seen":"2026-12-03","id":"paycom:6F17FF6A28F4581F594E0CE254EB2DDE:357494","title":"Certified Nursing Assistant FT"}
@@ -422,3 +422,7 @@
 {"company":"SRI Management","first_seen":"2026-12-12","id":"paycom:6F17FF6A28F4581F594E0CE254EB2DDE:359433","location":"Harbor at Harmony Crossing - Eatonton, GA 31024","reposts":1,"title":"Director of Nursing RN LPN"}
 {"company":"SRI Management","employment":"full_time","first_seen":"2026-12-12","id":"paycom:6F17FF6A28F4581F594E0CE254EB2DDE:359440","location":"The Legacy at Oak Hill - Austin, TX 78736","reposts":3,"title":"Director of Culinary Services"}
 {"company":"SRI Management","employment":"full_time","first_seen":"2026-12-12","id":"paycom:6F17FF6A28F4581F594E0CE254EB2DDE:359447","location":"Harbor at Harmony Crossing - Eatonton, GA 31024","reposts":2,"title":"Director of Sales"}
+{"company":"SRI Management","first_seen":"2026-12-15","id":"paycom:6F17FF6A28F4581F594E0CE254EB2DDE:359672","location":"Villages at Southlake - Lexington, SC 29072","reposts":4,"title":"Housekeeper"}
+{"company":"SRI Management","first_seen":"2026-12-15","id":"paycom:6F17FF6A28F4581F594E0CE254EB2DDE:359722","reposts":2,"title":"Culinary Assistant - Server"}
+{"company":"SRI Management","first_seen":"2026-12-15","id":"paycom:6F17FF6A28F4581F594E0CE254EB2DDE:359761","location":"Creekside at Three Rivers - Murfreesboro, TN 37128","reposts":8,"title":"Culinary Assistant"}
+{"company":"SRI Management","employment":"full_time","first_seen":"2026-12-15","id":"paycom:6F17FF6A28F4581F594E0CE254EB2DDE:359774","location":"The Heron of Longwood - Longwood, FL 32750","reposts":3,"title":"Director of Sales"}

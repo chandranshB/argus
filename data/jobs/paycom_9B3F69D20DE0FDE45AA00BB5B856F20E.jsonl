@@ -42,7 +42,7 @@
 {"company":"Apalachee Center","employment":"full_time","first_seen":"2026-10-01","id":"paycom:9B3F69D20DE0FDE45AA00BB5B856F20E:283073","location":"Madison, FL 32340","title":"Adult TCM (Madison)"}
 {"company":"Apalachee Center","employment":"full_time","first_seen":"2026-09-01","id":"paycom:9B3F69D20DE0FDE45AA00BB5B856F20E:285334","location":"Tallahassee, FL 32308","title":"FACT Therapist (Leon County)"}
 {"company":"Apalachee Center","employment":"full_time","first_seen":"2026-09-01","id":"paycom:9B3F69D20DE0FDE45AA00BB5B856F20E:285341","location":"Tallahassee, FL 32308","title":"FACT Care Manager (Leon County)"}
-{"company":"Apalachee Center","employment":"full_time","first_seen":"2026-11-25","id":"paycom:9B3F69D20DE0FDE45AA00BB5B856F20E:287200","location":"Tallahassee, FL 32308","title":"Care Coordinator"}
+{"closed_at":"2026-12-15","company":"Apalachee Center","employment":"full_time","first_seen":"2026-11-25","id":"paycom:9B3F69D20DE0FDE45AA00BB5B856F20E:287200","location":"Tallahassee, FL 32308","title":"Care Coordinator"}
 {"company":"Apalachee Center","employment":"full_time","first_seen":"2026-09-17","id":"paycom:9B3F69D20DE0FDE45AA00BB5B856F20E:289256","location":"Quincy, FL 32351","title":"Support Coordinator (Gadsden County)"}
 {"company":"Apalachee Center","employment":"full_time","first_seen":"2026-09-19","id":"paycom:9B3F69D20DE0FDE45AA00BB5B856F20E:289549","location":"Tallahassee, FL 32308","title":"Primary Care LPN"}
 {"company":"Apalachee Center","first_seen":"2026-10-01","id":"paycom:9B3F69D20DE0FDE45AA00BB5B856F20E:289780","location":"Tallahassee, FL 32308","title":"PRN MHA (Residential)"}
@@ -56,7 +56,7 @@
 {"company":"Apalachee Center","first_seen":"2026-10-01","id":"paycom:9B3F69D20DE0FDE45AA00BB5B856F20E:292042","location":"Tallahassee, FL 32308","title":"Inpatient MHA (Various Shifts)"}
 {"company":"Apalachee Center","employment":"full_time","first_seen":"2026-10-04","id":"paycom:9B3F69D20DE0FDE45AA00BB5B856F20E:293140","location":"Tallahassee, FL 32308","title":"CAT RN (Various Counties)"}
 {"closed_at":"2026-12-08","company":"Apalachee Center","employment":"full_time","first_seen":"2026-10-04","id":"paycom:9B3F69D20DE0FDE45AA00BB5B856F20E:293221","location":"Madison, FL 32340; Tallahassee, FL 32308; Monticello, FL 32344","title":"Psychiatric APRN (Outpatient & MAT) Various Counties"}
-{"company":"Apalachee Center","employment":"full_time","first_seen":"2026-10-09","id":"paycom:9B3F69D20DE0FDE45AA00BB5B856F20E:294684","location":"Tallahassee, FL 32308","title":"FACT Substance Abuse Specialist (Wakulla and Gadsden)"}
+{"closed_at":"2026-12-15","company":"Apalachee Center","employment":"full_time","first_seen":"2026-10-09","id":"paycom:9B3F69D20DE0FDE45AA00BB5B856F20E:294684","location":"Tallahassee, FL 32308","title":"FACT Substance Abuse Specialist (Wakulla and Gadsden)"}
 {"company":"Apalachee Center","employment":"full_time","first_seen":"2026-10-15","id":"paycom:9B3F69D20DE0FDE45AA00BB5B856F20E:295894","location":"Bristol, FL 32321","title":"CAT Care Manager (Liberty and Franklin Counties)"}
 {"company":"Apalachee Center","employment":"full_time","first_seen":"2026-10-16","id":"paycom:9B3F69D20DE0FDE45AA00BB5B856F20E:295992","location":"Tallahassee, FL 32308","title":"Inpatient RN (Various Shifts)"}
 {"company":"Apalachee Center","employment":"full_time","first_seen":"2026-10-18","id":"paycom:9B3F69D20DE0FDE45AA00BB5B856F20E:296142","location":"Tallahassee, FL 32308","title":"Inpatient Licensed Practical Nurse (LPN) Various Shifts"}
@@ -75,6 +75,7 @@
 {"company":"Apalachee Center","employment":"full_time","first_seen":"2026-11-25","id":"paycom:9B3F69D20DE0FDE45AA00BB5B856F20E:303606","location":"Tallahassee, FL 32308","title":"Milieu Therapist"}
 {"company":"Apalachee Center","employment":"full_time","first_seen":"2026-12-10","id":"paycom:9B3F69D20DE0FDE45AA00BB5B856F20E:306795","location":"Tallahassee, FL 32308","title":"Patient Registration Specialist #2274"}
 {"company":"Apalachee Center","employment":"full_time","first_seen":"2026-12-10","id":"paycom:9B3F69D20DE0FDE45AA00BB5B856F20E:307132","location":"Tallahassee, FL 32308","title":"Family Crisis Care Coordinator #3050"}
+{"company":"Apalachee Center","employment":"full_time","first_seen":"2026-12-15","id":"paycom:9B3F69D20DE0FDE45AA00BB5B856F20E:307719","location":"Quincy, FL 32351","title":"Substance Abuse Counselor #3152"}
 {"company":"Apalachee Center","employment":"full_time","first_seen":"2026-10-01","id":"paycom:9B3F69D20DE0FDE45AA00BB5B856F20E:92554","location":"Tallahassee, FL 32308","title":"Residential MHA (Various Shifts) Leon County"}
 {"closed_at":"2026-11-25","company":"Apalachee Center","first_seen":"2026-05-28","id":"paycom:9B3F69D20DE0FDE45AA00BB5B856F20E:94176","location":"United States","posted":"2025-05-12","title":"TCM Adult Gadsden"}
 {"company":"Apalachee Center","employment":"full_time","first_seen":"2026-10-01","id":"paycom:9B3F69D20DE0FDE45AA00BB5B856F20E:96415","location":"Tallahassee, FL 32348","title":"NAVIGATE Supported Employment and Education Specialist"}

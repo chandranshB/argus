@@ -50,5 +50,6 @@
 {"company":"The Jefferson Hotel","first_seen":"2026-12-04","id":"paycom:9B7339F76297F04319142E14DC3AAFA2:49313","location":"The Jefferson Hotel - RICHMOND, VA 23220","title":"Laundry Attendant"}
 {"closed_at":"2026-12-08","company":"The Jefferson Hotel","first_seen":"2026-12-04","id":"paycom:9B7339F76297F04319142E14DC3AAFA2:49370","location":"The Jefferson Hotel - RICHMOND, VA 23220","title":"Bell Staff"}
 {"closed_at":"2026-12-08","company":"The Jefferson Hotel","first_seen":"2026-12-04","id":"paycom:9B7339F76297F04319142E14DC3AAFA2:49374","location":"The Jefferson Hotel - RICHMOND, VA 23220","title":"Door Staff"}
-{"company":"The Jefferson Hotel","employment":"part_time","first_seen":"2026-12-08","id":"paycom:9B7339F76297F04319142E14DC3AAFA2:49604","location":"The Jefferson Hotel - RICHMOND, VA 23220","title":"Room Service Server Part Time"}
+{"closed_at":"2026-12-15","company":"The Jefferson Hotel","employment":"part_time","first_seen":"2026-12-08","id":"paycom:9B7339F76297F04319142E14DC3AAFA2:49604","location":"The Jefferson Hotel - RICHMOND, VA 23220","title":"Room Service Server Part Time"}
 {"company":"The Jefferson Hotel","employment":"full_time","first_seen":"2026-12-11","id":"paycom:9B7339F76297F04319142E14DC3AAFA2:50126","location":"The Jefferson Hotel - RICHMOND, VA 23220","title":"Overnight Floor Cleaner"}
+{"company":"The Jefferson Hotel","employment":"part_time","first_seen":"2026-12-15","id":"paycom:9B7339F76297F04319142E14DC3AAFA2:50380","location":"The Jefferson Hotel - RICHMOND, VA 23220","reposts":1,"title":"Turndown Attendant"}

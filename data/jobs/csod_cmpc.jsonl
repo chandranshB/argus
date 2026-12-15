@@ -4,7 +4,7 @@
 {"company":"CMPC","first_seen":"2026-11-25","id":"csod:cmpc:13847","location":"SAN ANDRES CHOLULA, PUEBLA, PUEBLA, MX","posted":"2024-09-10","reposts":1,"title":"&lt;"}
 {"company":"CMPC","first_seen":"2026-11-25","id":"csod:cmpc:1450","location":"PE","posted":"2021-02-19","reposts":1,"title":"&lt;"}
 {"company":"CMPC","first_seen":"2026-11-25","id":"csod:cmpc:16530","location":"Malvinas Argentinas, AR","posted":"2025-09-25","reposts":1,"title":"&lt;"}
-{"company":"CMPC","first_seen":"2026-11-25","id":"csod:cmpc:18723","location":"Laja, REGION DEL BIOBIO, CL","posted":"2026-08-21","reposts":2,"title":"Mecánico Lubricador - Planta Laja"}
+{"closed_at":"2026-12-15","company":"CMPC","first_seen":"2026-11-25","id":"csod:cmpc:18723","location":"Laja, REGION DEL BIOBIO, CL","posted":"2026-08-21","reposts":2,"title":"Mecánico Lubricador - Planta Laja"}
 {"company":"CMPC","first_seen":"2026-11-25","id":"csod:cmpc:18859","location":"Collipulli, REGIÓN DE LA ARAUCANÍA, CL","posted":"2026-10-13","title":"Ingeniero/a Procesos y Excelencia Sr"}
 {"closed_at":"2026-12-02","company":"CMPC","first_seen":"2026-11-25","id":"csod:cmpc:19003","location":"Coquimbo, CL","posted":"2026-11-25","title":"Administrador Zonal"}
 {"company":"CMPC","first_seen":"2026-11-25","id":"csod:cmpc:19080","location":"Santiago, REGION METROPOLITANA, CL","posted":"2026-10-13","title":"Programa de Prácticas y Memorias 2027: \"Mi Primer Papel\""}
@@ -47,9 +47,25 @@
 {"company":"CMPC","first_seen":"2026-12-10","id":"csod:cmpc:19492","location":"Los Angeles, REGION DEL BIOBIO, CL","posted":"2026-12-09","reposts":10,"title":"Nombre del cargo"}
 {"closed_at":"2026-12-10","company":"CMPC","first_seen":"2026-12-03","id":"csod:cmpc:19501","location":"Til Til, Metropolitana, CL","posted":"2026-12-02","title":"AUXILIAR EVENTUAL - Til Til"}
 {"company":"CMPC","first_seen":"2026-12-07","id":"csod:cmpc:19504","location":"Los Angeles, Bio Bio, CL","posted":"2026-12-06","title":"Ingeniero/a Gestión Base de Datos - Corporativo Los Ángeles"}
-{"company":"CMPC","first_seen":"2026-11-25","id":"csod:cmpc:19507","location":"Puente Alto, Metropolitana, CL","posted":"2026-11-25","title":"Supervisor/a Mantenimiento de Servicios Externos - Puente Alto"}
-{"company":"CMPC","first_seen":"2026-12-10","id":"csod:cmpc:19669","location":"Los Angeles, REGION DEL BIOBIO, CL","posted":"2026-12-09","reposts":10,"title":"Nombre del cargo"}
-{"closed_at":"2026-12-09","company":"CMPC","first_seen":"2026-11-27","id":"csod:cmpc:19687","location":"CL","posted":"2026-11-27","reposts":3,"title":"Nombre del cargo - copy"}
+{"company":"CMPC","first_seen":"2026-11-25","id":"csod:cmpc:19507","location":"Puente Alto, Metropolitana, CL","posted":"2026-12-14","title":"Supervisor/a Mantenimiento de Servicios Externos - Puente Alto"}
+{"company":"CMPC","first_seen":"2026-12-15","id":"csod:cmpc:19509","location":"Santiago, CL","posted":"2026-12-14","title":"Práctica: Actualización de estándares y procedimientos de procesos logísticos - Quilicura"}
+{"company":"CMPC","first_seen":"2026-12-15","id":"csod:cmpc:19517","location":"Santiago, CL","posted":"2026-12-14","title":"Práctica: Actualización de estándares y manual de operación Planta de agua - Laja"}
+{"company":"CMPC","first_seen":"2026-12-15","id":"csod:cmpc:19534","location":"Santiago, CL","posted":"2026-12-14","title":"Práctica: Reportabilidad de indicadores y estandarización procesos - Coronel"}
+{"company":"CMPC","first_seen":"2026-12-15","id":"csod:cmpc:19535","location":"Santiago, CL","posted":"2026-12-14","title":"Práctica: Apoyo a la Gestión de Higiene Industrial y Salud en el Trabajo - Laja"}
+{"company":"CMPC","first_seen":"2026-12-15","id":"csod:cmpc:19539","location":"Santiago, CL","posted":"2026-12-14","title":"Práctica: Gestion Comercial \"Ventas\" - Osorno"}
+{"company":"CMPC","first_seen":"2026-12-15","id":"csod:cmpc:19552","location":"Santiago, CL","posted":"2026-12-14","title":"Práctica: Evaluación sistema de depuración área secado - Planta Pacifico"}
+{"company":"CMPC","first_seen":"2026-12-15","id":"csod:cmpc:19568","location":"Santiago, CL","posted":"2026-12-14","title":"Práctica: Prevención de Riesgos - Quilicura"}
+{"company":"CMPC","first_seen":"2026-12-15","id":"csod:cmpc:19570","location":"Santiago, CL","posted":"2026-12-14","title":"Práctica: Generación de Nuevos Estándares de Control Operacional - Laja"}
+{"company":"CMPC","first_seen":"2026-12-15","id":"csod:cmpc:19582","location":"Santiago, CL","posted":"2026-12-14","title":"Práctica: Evaluar y revisar implementación del proyecto de Armado Automático - Puente Alto"}
+{"company":"CMPC","first_seen":"2026-12-15","id":"csod:cmpc:19586","location":"Santiago, CL","posted":"2026-12-14","title":"Práctica: Prevención de riesgos y gestión de seguridad operacional -  Puente Alto"}
+{"company":"CMPC","first_seen":"2026-12-15","id":"csod:cmpc:19589","location":"Santiago, CL","posted":"2026-12-14","title":"Práctica: Mejora Sistema Gestión Documental para Cumplimiento de Normas ISO 9001, ISO 22000 e ISO 45"}
+{"company":"CMPC","first_seen":"2026-12-15","id":"csod:cmpc:19593","location":"Santiago, CL","posted":"2026-12-14","title":"Práctica: Gestión de Datos Maestros de Activos Electromecánicos - Puente Alto"}
+{"company":"CMPC","first_seen":"2026-12-15","id":"csod:cmpc:19594","location":"Santiago, CL","posted":"2026-12-14","title":"Práctica: Analista de control de operaciones - Puente Alto"}
+{"company":"CMPC","first_seen":"2026-12-15","id":"csod:cmpc:19603","location":"Santiago, CL","posted":"2026-12-14","title":"Práctica: Proyectos de automatización de reportes - Quilicura"}
+{"company":"CMPC","first_seen":"2026-12-15","id":"csod:cmpc:19626","location":"Santiago, CL","posted":"2026-12-14","title":"Práctica: Apoyo Estandarización Procesos MP20 - Puente Alto"}
+{"company":"CMPC","first_seen":"2026-12-15","id":"csod:cmpc:19640","location":"CL","posted":"2026-12-14","title":"Práctica: Excelencia operacional - Laja"}
+{"closed_at":"2026-12-15","company":"CMPC","first_seen":"2026-12-10","id":"csod:cmpc:19669","location":"Los Angeles, REGION DEL BIOBIO, CL","posted":"2026-12-09","reposts":10,"title":"Nombre del cargo"}
+{"company":"CMPC","first_seen":"2026-11-27","id":"csod:cmpc:19687","location":"CL","posted":"2026-11-27","reposts":3,"title":"Nombre del cargo - copy"}
 {"company":"CMPC","first_seen":"2026-12-11","id":"csod:cmpc:19692","location":"Santiago, REGION METROPOLITANA, CL","posted":"2026-12-10","reposts":10,"title":"Nombre del cargo"}
 {"company":"CMPC","first_seen":"2026-12-14","id":"csod:cmpc:19694","location":"Los Angeles, Bio Bio, CL","posted":"2026-12-14","title":"Especialista Mecánico Generación - Los Ángeles"}
 {"company":"CMPC","first_seen":"2026-12-10","id":"csod:cmpc:19697","location":"Los Angeles, Bio Bio, CL","posted":"2026-12-09","reposts":10,"title":"Nombre del cargo"}
@@ -59,6 +75,7 @@
 {"company":"CMPC","first_seen":"2026-12-14","id":"csod:cmpc:19715","location":"CL","posted":"2026-12-14","title":"Encargado/a patio - Pudahuel"}
 {"company":"CMPC","first_seen":"2026-12-10","id":"csod:cmpc:19726","location":"Santiago, REGION METROPOLITANA, CL","posted":"2026-12-09","title":"CONSULTOR APRENDIZAJE Y DESARROLLO"}
 {"closed_at":"2026-12-12","company":"CMPC","first_seen":"2026-12-04","id":"csod:cmpc:19733","location":"Los Oivos, Lima, PE","posted":"2026-12-03","title":"Analista de Bodegas de Despacho"}
+{"company":"CMPC","first_seen":"2026-12-15","id":"csod:cmpc:19734","location":"Los Angeles, Bio Bio, CL","posted":"2026-12-14","reposts":12,"title":"Nombre del cargo"}
 {"company":"CMPC","first_seen":"2026-12-11","id":"csod:cmpc:19763","location":"Santiago, REGION METROPOLITANA, CL","posted":"2026-12-10","title":"Subgerente Compras"}
 {"company":"CMPC","first_seen":"2026-11-25","id":"csod:cmpc:3245","location":"MONTERREY 1, NUEVO LEÓN, MX","posted":"2021-11-24","reposts":1,"title":"&lt;"}
 {"company":"CMPC","first_seen":"2026-11-25","id":"csod:cmpc:3523","location":"Zarate, BUENOS AIRES, AR","posted":"2022-01-13","reposts":1,"title":"&lt;"}

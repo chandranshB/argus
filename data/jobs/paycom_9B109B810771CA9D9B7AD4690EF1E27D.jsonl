@@ -78,7 +78,7 @@
 {"company":"Five Star Holding","first_seen":"2026-11-25","id":"paycom:9B109B810771CA9D9B7AD4690EF1E27D:132192","location":"Houston, TX 77041-7736","reposts":2,"title":"Inspack Assistant (SBO)"}
 {"company":"Five Star Holding","first_seen":"2026-11-25","id":"paycom:9B109B810771CA9D9B7AD4690EF1E27D:133165","location":"Houston, TX 77041","skills":["preventive_maintenance"],"title":"Mechanic Technician (PFC)"}
 {"company":"Five Star Holding","employment":"full_time","first_seen":"2026-11-25","id":"paycom:9B109B810771CA9D9B7AD4690EF1E27D:133198","location":"Houston, TX 77041-2620","title":"Electronic Technician (FPK)"}
-{"company":"Five Star Holding","first_seen":"2026-11-25","id":"paycom:9B109B810771CA9D9B7AD4690EF1E27D:133362","location":"Houston, TX 77041","reposts":1,"title":"Inspack Assistant (PFC)"}
+{"closed_at":"2026-12-15","company":"Five Star Holding","first_seen":"2026-11-25","id":"paycom:9B109B810771CA9D9B7AD4690EF1E27D:133362","location":"Houston, TX 77041","reposts":1,"title":"Inspack Assistant (PFC)"}
 {"company":"Five Star Holding","first_seen":"2026-11-25","id":"paycom:9B109B810771CA9D9B7AD4690EF1E27D:134433","location":"Houston, TX 77041-2620","title":"Mechanic Technician (FPK)"}
 {"company":"Five Star Holding","first_seen":"2026-11-25","id":"paycom:9B109B810771CA9D9B7AD4690EF1E27D:135031","location":"Houston, TX 77041-2620","reposts":2,"title":"Inspector Assistant (FPK)"}
 {"closed_at":"2026-12-10","company":"Five Star Holding","first_seen":"2026-11-26","id":"paycom:9B109B810771CA9D9B7AD4690EF1E27D:135161","location":"Houston, TX 77041","title":"Production Supervisor (PFC)"}
@@ -104,3 +104,8 @@
 {"company":"Five Star Holding","employment":"full_time","first_seen":"2026-12-08","id":"paycom:9B109B810771CA9D9B7AD4690EF1E27D:138799","location":"Houston, TX 77041","reposts":1,"title":"Plant Technician (STP)"}
 {"company":"Five Star Holding","employment":"full_time","first_seen":"2026-12-10","id":"paycom:9B109B810771CA9D9B7AD4690EF1E27D:139849","location":"Houston, TX 77041","reposts":1,"title":"Extrusion Operator (PFC)"}
 {"company":"Five Star Holding","first_seen":"2026-12-10","id":"paycom:9B109B810771CA9D9B7AD4690EF1E27D:140248","location":"Houston, TX 77041","title":"Process Supervisor (STP)"}
+{"company":"Five Star Holding","employment":"full_time","first_seen":"2026-12-15","id":"paycom:9B109B810771CA9D9B7AD4690EF1E27D:141192","location":"Houston, TX 77041-7736","reposts":2,"title":"Conversion Operator (SBO)"}
+{"company":"Five Star Holding","employment":"full_time","first_seen":"2026-12-15","id":"paycom:9B109B810771CA9D9B7AD4690EF1E27D:141450","location":"Houston, TX 77041-7736","reposts":3,"title":"Extrusion Operator (SBO)"}
+{"company":"Five Star Holding","first_seen":"2026-12-15","id":"paycom:9B109B810771CA9D9B7AD4690EF1E27D:141468","location":"Houston, TX 77041-7736","reposts":1,"title":"Nonconforming Roll Inspector Assistant (SBO)"}
+{"company":"Five Star Holding","employment":"full_time","first_seen":"2026-12-15","id":"paycom:9B109B810771CA9D9B7AD4690EF1E27D:141500","location":"Houston, TX 77041-7736","reposts":1,"title":"Pelletizer Operator (SBO)"}
+{"company":"Five Star Holding","employment":"full_time","first_seen":"2026-12-15","id":"paycom:9B109B810771CA9D9B7AD4690EF1E27D:141852","location":"Houston, TX 77041","title":"Process Engineer (FIV)"}

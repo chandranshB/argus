@@ -35,7 +35,7 @@
 {"company":"Collingsworth General Hospital","first_seen":"2026-11-25","id":"paylocity:d29f8988-4ffc-49fd-9ebf-11c23c2a7083:4367425","location":"Van Horn","posted":"2026-08-27","title":"Emergency Medical Technician – Basic"}
 {"company":"Collingsworth General Hospital","first_seen":"2026-11-25","id":"paylocity:d29f8988-4ffc-49fd-9ebf-11c23c2a7083:4367474","location":"Van Horn","posted":"2026-08-27","title":"Emergency Medical Technician – Advanced"}
 {"company":"Collingsworth General Hospital","first_seen":"2026-11-25","id":"paylocity:d29f8988-4ffc-49fd-9ebf-11c23c2a7083:4367487","location":"Van Horn","posted":"2026-08-27","title":"Paramedic"}
-{"company":"Collingsworth General Hospital","first_seen":"2026-11-25","id":"paylocity:d29f8988-4ffc-49fd-9ebf-11c23c2a7083:4399932","location":"Shawnee","posted":"2026-12-08","skills":["payroll"],"title":"Payroll Specialist"}
+{"company":"Collingsworth General Hospital","first_seen":"2026-11-25","id":"paylocity:d29f8988-4ffc-49fd-9ebf-11c23c2a7083:4399932","location":"Shawnee","posted":"2026-12-14","skills":["payroll"],"title":"Payroll Specialist"}
 {"closed_at":"2026-12-03","company":"Collingsworth General Hospital","first_seen":"2026-11-25","id":"paylocity:d29f8988-4ffc-49fd-9ebf-11c23c2a7083:4412832","location":"Sabine County Hospital (Hemphill, TX)","posted":"2026-11-30","title":"RN (PRN)"}
 {"company":"Collingsworth General Hospital","first_seen":"2026-11-25","id":"paylocity:d29f8988-4ffc-49fd-9ebf-11c23c2a7083:4434438","location":"Collingsworth General Hospital","posted":"2026-12-11","title":"PRN-LVN - Hospital"}
 {"company":"Collingsworth General Hospital","first_seen":"2026-11-25","id":"paylocity:d29f8988-4ffc-49fd-9ebf-11c23c2a7083:4488783","location":"Collingsworth General Hospital","posted":"2026-12-11","title":"Nursing Assistant"}
@@ -61,8 +61,8 @@
 {"closed_at":"2026-12-02","company":"Collingsworth General Hospital","first_seen":"2026-11-25","id":"paylocity:d29f8988-4ffc-49fd-9ebf-11c23c2a7083:4659782","location":"Junction","posted":"2026-11-11","title":"Rad Technologist (X-Ray/CT Tech)"}
 {"company":"Collingsworth General Hospital","first_seen":"2026-11-25","id":"paylocity:d29f8988-4ffc-49fd-9ebf-11c23c2a7083:4666252","location":"Collingsworth","posted":"2026-12-11","title":"PRN Rad Technologist"}
 {"closed_at":"2026-12-08","company":"Collingsworth General Hospital","first_seen":"2026-11-25","id":"paylocity:d29f8988-4ffc-49fd-9ebf-11c23c2a7083:4669793","location":"Collingsworth","posted":"2026-11-30","title":"Medical Assistant (CLINIC)"}
-{"company":"Collingsworth General Hospital","first_seen":"2026-11-25","id":"paylocity:d29f8988-4ffc-49fd-9ebf-11c23c2a7083:4674435","location":"Shawnee","posted":"2026-12-08","title":"Human Resources Generalist"}
-{"company":"Collingsworth General Hospital","first_seen":"2026-11-25","id":"paylocity:d29f8988-4ffc-49fd-9ebf-11c23c2a7083:4679828","location":"Eldorado","posted":"2026-11-19","title":"Unit Secretary"}
+{"company":"Collingsworth General Hospital","first_seen":"2026-11-25","id":"paylocity:d29f8988-4ffc-49fd-9ebf-11c23c2a7083:4674435","location":"Shawnee","posted":"2026-12-14","title":"Human Resources Generalist"}
+{"closed_at":"2026-12-15","company":"Collingsworth General Hospital","first_seen":"2026-11-25","id":"paylocity:d29f8988-4ffc-49fd-9ebf-11c23c2a7083:4679828","location":"Eldorado","posted":"2026-11-19","title":"Unit Secretary"}
 {"company":"Collingsworth General Hospital","first_seen":"2026-11-25","id":"paylocity:d29f8988-4ffc-49fd-9ebf-11c23c2a7083:4679857","location":"Eldorado","posted":"2026-12-03","title":"Receptionist"}
 {"closed_at":"2026-12-01","company":"Collingsworth General Hospital","first_seen":"2026-11-25","id":"paylocity:d29f8988-4ffc-49fd-9ebf-11c23c2a7083:4684041","location":"Hemphill","posted":"2026-11-20","title":"Receptionist ( ER)"}
 {"company":"Collingsworth General Hospital","first_seen":"2026-11-25","id":"paylocity:d29f8988-4ffc-49fd-9ebf-11c23c2a7083:4693072","location":"Coleman","posted":"2026-12-08","reposts":1,"title":"Phlebotomist"}
@@ -87,7 +87,7 @@
 {"company":"Collingsworth General Hospital","first_seen":"2026-12-03","id":"paylocity:d29f8988-4ffc-49fd-9ebf-11c23c2a7083:4706252","location":"Hemphill","posted":"2026-12-02","title":"Physician Assistant Hospital (ER)"}
 {"company":"Collingsworth General Hospital","first_seen":"2026-12-03","id":"paylocity:d29f8988-4ffc-49fd-9ebf-11c23c2a7083:4706266","location":"Hemphill","posted":"2026-12-02","title":"Nurse Practitioner Hospital (ER)"}
 {"company":"Collingsworth General Hospital","first_seen":"2026-12-03","id":"paylocity:d29f8988-4ffc-49fd-9ebf-11c23c2a7083:4706290","location":"Hemphill","posted":"2026-12-02","reposts":2,"title":"Medical Laboratory Technician"}
-{"company":"Collingsworth General Hospital","first_seen":"2026-12-03","id":"paylocity:d29f8988-4ffc-49fd-9ebf-11c23c2a7083:4706299","location":"Hemphill","posted":"2026-12-02","title":"CNO"}
+{"closed_at":"2026-12-15","company":"Collingsworth General Hospital","first_seen":"2026-12-03","id":"paylocity:d29f8988-4ffc-49fd-9ebf-11c23c2a7083:4706299","location":"Hemphill","posted":"2026-12-02","title":"CNO"}
 {"company":"Collingsworth General Hospital","first_seen":"2026-12-03","id":"paylocity:d29f8988-4ffc-49fd-9ebf-11c23c2a7083:4706311","location":"Hemphill","posted":"2026-12-02","title":"RN (PRN)"}
 {"company":"Collingsworth General Hospital","first_seen":"2026-12-03","id":"paylocity:d29f8988-4ffc-49fd-9ebf-11c23c2a7083:4706333","location":"Hemphill","posted":"2026-12-02","reposts":1,"title":"RN (Nights 7 on/ 7 off)"}
 {"company":"Collingsworth General Hospital","first_seen":"2026-12-03","id":"paylocity:d29f8988-4ffc-49fd-9ebf-11c23c2a7083:4706373","location":"Hemphill","posted":"2026-12-02","title":"Physical Therapy Assistant (PRN)"}

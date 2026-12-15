@@ -689,7 +689,7 @@
 {"company":"Windsor","employment":"full_time","first_seen":"2026-11-25","id":"paycom:86a556299a52df9931cc3ed2fe9d6004:506967","location":"19 Columbus Easton - Columbus, OH 43219","reposts":1,"title":"Co-Manager"}
 {"company":"Windsor","first_seen":"2026-11-25","id":"paycom:86a556299a52df9931cc3ed2fe9d6004:507448","location":"29 Saint Peters - Saint Peters, MO 63376","reposts":1,"title":"Assistant Manager"}
 {"company":"Windsor","employment":"full_time","first_seen":"2026-11-25","id":"paycom:86a556299a52df9931cc3ed2fe9d6004:507535","location":"18 Coral Springs - Coral Springs, FL 33071","reposts":1,"title":"Assistant Manager"}
-{"company":"Windsor","first_seen":"2026-11-25","id":"paycom:86a556299a52df9931cc3ed2fe9d6004:507913","location":"13 Chattanooga - Chattanooga, TN 37421","reposts":1,"title":"Assistant Manager"}
+{"closed_at":"2026-12-15","company":"Windsor","first_seen":"2026-11-25","id":"paycom:86a556299a52df9931cc3ed2fe9d6004:507913","location":"13 Chattanooga - Chattanooga, TN 37421","reposts":1,"title":"Assistant Manager"}
 {"closed_at":"2026-11-25","company":"Windsor","employment":"full_time","first_seen":"2026-07-18","id":"paycom:86a556299a52df9931cc3ed2fe9d6004:508760","location":"United States","posted":"2025-05-12","team":"Corporate","title":"Director, Retail Marketing"}
 {"company":"Windsor","first_seen":"2026-11-25","id":"paycom:86a556299a52df9931cc3ed2fe9d6004:508910","location":"19 Youngstown - Boardman, OH 44512","reposts":1,"title":"Assistant Manager"}
 {"company":"Windsor","employment":"part_time","first_seen":"2026-11-25","id":"paycom:86a556299a52df9931cc3ed2fe9d6004:509811","location":"04 Glendale AZ - Glendale, AZ 85308","reposts":1,"title":"MIT (Manager in Training)"}
@@ -964,9 +964,9 @@
 {"company":"Windsor","first_seen":"2026-11-25","id":"paycom:86a556299a52df9931cc3ed2fe9d6004:552476","location":"17 Baltimore - Baltimore, MD 21236","reposts":1,"title":"Assistant Manager"}
 {"company":"Windsor","employment":"part_time","first_seen":"2026-11-25","id":"paycom:86a556299a52df9931cc3ed2fe9d6004:552544","location":"22 Louisville - Louisville, KY 40207","reposts":1,"title":"MIT (Manager in Training)"}
 {"company":"Windsor","first_seen":"2026-11-25","id":"paycom:86a556299a52df9931cc3ed2fe9d6004:552927","location":"31 Buffalo - Buffalo, NY 14225","reposts":1,"title":"Assistant Manager"}
-{"company":"Windsor","employment":"full_time","first_seen":"2026-11-25","id":"paycom:86a556299a52df9931cc3ed2fe9d6004:553006","location":"23 Salinas - Salinas, CA 93906","reposts":1,"title":"Store Manager"}
+{"closed_at":"2026-12-15","company":"Windsor","employment":"full_time","first_seen":"2026-11-25","id":"paycom:86a556299a52df9931cc3ed2fe9d6004:553006","location":"23 Salinas - Salinas, CA 93906","reposts":1,"title":"Store Manager"}
 {"company":"Windsor","first_seen":"2026-11-25","id":"paycom:86a556299a52df9931cc3ed2fe9d6004:553011","location":"23 Salinas - Salinas, CA 93906","reposts":1,"title":"Assistant Manager"}
-{"company":"Windsor","employment":"full_time","first_seen":"2026-11-25","id":"paycom:86a556299a52df9931cc3ed2fe9d6004:553018","location":"23 Santa Rosa - Santa Rosa, CA 95401","reposts":1,"title":"Store Manager"}
+{"closed_at":"2026-12-15","company":"Windsor","employment":"full_time","first_seen":"2026-11-25","id":"paycom:86a556299a52df9931cc3ed2fe9d6004:553018","location":"23 Santa Rosa - Santa Rosa, CA 95401","reposts":1,"title":"Store Manager"}
 {"company":"Windsor","first_seen":"2026-11-25","id":"paycom:86a556299a52df9931cc3ed2fe9d6004:553025","location":"23 Concord CA - Concord, CA 94520","reposts":1,"title":"Assistant Manager"}
 {"company":"Windsor","employment":"full_time","first_seen":"2026-11-25","id":"paycom:86a556299a52df9931cc3ed2fe9d6004:553029","location":"23 Concord CA - Concord, CA 94520","reposts":1,"title":"Co-Manager"}
 {"company":"Windsor","employment":"part_time","first_seen":"2026-11-25","id":"paycom:86a556299a52df9931cc3ed2fe9d6004:553034","location":"23 Concord CA - Concord, CA 94520","reposts":1,"title":"Stylist"}
@@ -1018,6 +1018,15 @@
 {"company":"Windsor","first_seen":"2026-12-11","id":"paycom:86a556299a52df9931cc3ed2fe9d6004:558433","location":"15 Lone Tree - Lone Tree, CO 80124","reposts":26,"title":"Assistant Manager"}
 {"company":"Windsor","first_seen":"2026-12-11","id":"paycom:86a556299a52df9931cc3ed2fe9d6004:558438","location":"15 Broomfield - Broomfield, CO 80021","reposts":26,"title":"Assistant Manager"}
 {"closed_at":"2026-12-13","company":"Windsor","first_seen":"2026-12-11","id":"paycom:86a556299a52df9931cc3ed2fe9d6004:558445","location":"15 Loveland - Loveland, CO 80538","reposts":26,"title":"Assistant Manager"}
+{"company":"Windsor","first_seen":"2026-12-15","id":"paycom:86a556299a52df9931cc3ed2fe9d6004:558730","location":"16 West Hartford - West Hartford, CT 06110","reposts":28,"title":"Assistant Manager"}
+{"company":"Windsor","employment":"full_time","first_seen":"2026-12-15","id":"paycom:86a556299a52df9931cc3ed2fe9d6004:558738","location":"28 Boca Raton - Boca Raton, FL 33431","reposts":13,"title":"Co-Manager"}
+{"company":"Windsor","first_seen":"2026-12-15","id":"paycom:86a556299a52df9931cc3ed2fe9d6004:558756","location":"33 Huntsville - Huntsville, AL 35801","reposts":28,"title":"Assistant Manager"}
+{"company":"Windsor","first_seen":"2026-12-15","id":"paycom:86a556299a52df9931cc3ed2fe9d6004:558763","location":"33 Destin - Destin, FL 32541","reposts":28,"title":"Assistant Manager"}
+{"company":"Windsor","first_seen":"2026-12-15","id":"paycom:86a556299a52df9931cc3ed2fe9d6004:558784","location":"28 Miami - Miami, FL 33172","reposts":28,"title":"Assistant Manager"}
+{"company":"Windsor","employment":"full_time","first_seen":"2026-12-15","id":"paycom:86a556299a52df9931cc3ed2fe9d6004:558802","location":"999 Corporate in Santa Fe Springs - Santa Fe Springs, CA 90670","skills":["social_media"],"title":"Temporary Senior Social Media Specialist, Influencer"}
+{"company":"Windsor","first_seen":"2026-12-15","id":"paycom:86a556299a52df9931cc3ed2fe9d6004:558883","location":"06 Novi - Novi, MI 48377","reposts":28,"title":"Assistant Manager"}
+{"company":"Windsor","first_seen":"2026-12-15","id":"paycom:86a556299a52df9931cc3ed2fe9d6004:558889","location":"33 Destin - Destin, FL 32541","reposts":28,"title":"Assistant Manager"}
+{"company":"Windsor","employment":"full_time","first_seen":"2026-12-15","id":"paycom:86a556299a52df9931cc3ed2fe9d6004:558951","location":"23 Santa Rosa - Santa Rosa, CA 95401","reposts":5,"title":"Store Manager"}
 {"company":"Windsor","employment":"full_time","first_seen":"2026-11-25","id":"paycom:86a556299a52df9931cc3ed2fe9d6004:56509","location":"05 Vernon Hills - Vernon Hills, IL 60061","reposts":1,"title":"Assistant Manager"}
 {"company":"Windsor","employment":"full_time","first_seen":"2026-11-25","id":"paycom:86a556299a52df9931cc3ed2fe9d6004:59480","location":"05 Vernon Hills - Vernon Hills, IL 60061","reposts":1,"title":"Assistant Manager"}
 {"company":"Windsor","first_seen":"2026-11-25","id":"paycom:86a556299a52df9931cc3ed2fe9d6004:61205","location":"10 Douglasville - Douglasville, GA 30135","reposts":1,"title":"Assistant Manager"}

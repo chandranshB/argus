@@ -19,7 +19,7 @@
 {"company":"Coeur Mining","first_seen":"2026-12-14","id":"adp:81c0aabf-6f03-44c5-9c88-1eda433fbbd5:9201473669764_1","location":"Lead, SD","pay":[62192,68640,"USD"],"posted":"2026-07-09","title":"Haul Truck Driver"}
 {"company":"Coeur Mining","first_seen":"2026-12-10","id":"adp:81c0aabf-6f03-44c5-9c88-1eda433fbbd5:9201473674688_1","location":"Lead, SD","posted":"2026-07-09","title":"Crusher Technician"}
 {"company":"Coeur Mining","first_seen":"2026-12-10","id":"adp:81c0aabf-6f03-44c5-9c88-1eda433fbbd5:9201473676039_1","location":"Lead, SD","pay":[68640,76752,"USD"],"posted":"2026-07-09","title":"Mobile Mechanic"}
-{"company":"Coeur Mining","first_seen":"2026-12-10","id":"adp:81c0aabf-6f03-44c5-9c88-1eda433fbbd5:9201478992492_1","location":"Lead, SD","posted":"2026-07-30","title":"Lube Technician"}
+{"closed_at":"2026-12-15","company":"Coeur Mining","first_seen":"2026-12-10","id":"adp:81c0aabf-6f03-44c5-9c88-1eda433fbbd5:9201478992492_1","location":"Lead, SD","posted":"2026-07-30","title":"Lube Technician"}
 {"closed_at":"2026-12-02","company":"Coeur Mining","first_seen":"2026-10-30","id":"adp:81c0aabf-6f03-44c5-9c88-1eda433fbbd5:9201481590183_1","location":"Northern British Columbia, BC","pay":[87360,87360,"CAD"],"posted":"2026-10-13","title":"Water Treatment Operator"}
 {"company":"Coeur Mining","first_seen":"2026-12-10","id":"adp:81c0aabf-6f03-44c5-9c88-1eda433fbbd5:9201481643371_1","location":"Lovelock, NV","posted":"2026-07-31","title":"Long Range Maintenance Planner"}
 {"company":"Coeur Mining","first_seen":"2026-12-10","id":"adp:81c0aabf-6f03-44c5-9c88-1eda433fbbd5:9201483743095_1","location":"Northern British Columbia, BC","pay":[116480,116480,"CAD"],"posted":"2026-08-06","reposts":1,"title":"Electrician"}
@@ -68,6 +68,7 @@
 {"company":"Coeur Mining","first_seen":"2026-12-03","id":"adp:81c0aabf-6f03-44c5-9c88-1eda433fbbd5:9201533427404_82","location":"Lovelock, NV","posted":"2026-12-02","title":"Operational Safety Superintendent"}
 {"company":"Coeur Mining","first_seen":"2026-12-04","id":"adp:81c0aabf-6f03-44c5-9c88-1eda433fbbd5:9201533429356_33","location":"Juneau, AK","posted":"2026-12-01","reposts":2,"title":"Surface Mobile Mechanic"}
 {"company":"Coeur Mining","first_seen":"2026-12-08","id":"adp:81c0aabf-6f03-44c5-9c88-1eda433fbbd5:9201536505547_19","location":"Lovelock, NV","posted":"2026-12-07","title":"IT Technician"}
+{"company":"Coeur Mining","first_seen":"2026-12-15","id":"adp:81c0aabf-6f03-44c5-9c88-1eda433fbbd5:9201536670147_139","location":"Juneau, AK","posted":"2026-12-14","title":"Experienced Underground Miner"}
 {"company":"Coeur Mining","first_seen":"2026-12-14","id":"adp:81c0aabf-6f03-44c5-9c88-1eda433fbbd5:9201536670147_189","location":"Lead, SD","posted":"2026-12-14","title":"Maintenance Manager"}
 {"company":"Coeur Mining","first_seen":"2026-12-10","id":"adp:81c0aabf-6f03-44c5-9c88-1eda433fbbd5:9201536670147_66","location":"Lovelock, NV","posted":"2026-12-09","title":"Utility Technician"}
 {"closed_at":"2026-11-08","company":"Coeur Mining","first_seen":"2026-10-27","id":"adp:81c0aabf-6f03-44c5-9c88-1eda433fbbd5:wfn/9201421403451_1","location":"United States","posted":"2026-10-24","remote":true,"title":"Miner 3","url":"https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=81c0aabf-6f03-44c5-9c88-1eda433fbbd5&selectedMenuKey=CurrentOpenings&jobId=557492"}

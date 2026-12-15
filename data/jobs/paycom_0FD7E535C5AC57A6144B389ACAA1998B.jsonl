@@ -127,7 +127,7 @@
 {"company":"Oneida Health","employment":"full_time","first_seen":"2026-11-25","id":"paycom:0FD7E535C5AC57A6144B389ACAA1998B:253697","location":"Corporate - Oneida, NY 13421","pay":[450000,500000,"USD"],"title":"OB/GYN"}
 {"company":"Oneida Health","employment":"full_time","first_seen":"2026-11-25","id":"paycom:0FD7E535C5AC57A6144B389ACAA1998B:253851","location":"Corporate - Oneida, NY 13421","title":"RN NYSNA - ICU NIGHTS"}
 {"closed_at":"2026-12-11","company":"Oneida Health","first_seen":"2026-11-25","id":"paycom:0FD7E535C5AC57A6144B389ACAA1998B:253858","location":"Corporate - Oneida, NY 13421","skills":["patient_care"],"title":"PATIENT CARE TECHNICIAN - ICU"}
-{"company":"Oneida Health","employment":"full_time","first_seen":"2026-11-25","id":"paycom:0FD7E535C5AC57A6144B389ACAA1998B:254049","title":"HSKPG AIDE ACF"}
+{"closed_at":"2026-12-15","company":"Oneida Health","employment":"full_time","first_seen":"2026-11-25","id":"paycom:0FD7E535C5AC57A6144B389ACAA1998B:254049","title":"HSKPG AIDE ACF"}
 {"company":"Oneida Health","employment":"full_time","first_seen":"2026-11-25","id":"paycom:0FD7E535C5AC57A6144B389ACAA1998B:254056","location":"Corporate - Oneida, NY 13421","title":"Facilities Coordinator"}
 {"closed_at":"2026-12-02","company":"Oneida Health","employment":"full_time","first_seen":"2026-11-25","id":"paycom:0FD7E535C5AC57A6144B389ACAA1998B:254063","location":"Corporate - Oneida, NY 13421","title":"MAINTENANCE MECHANIC"}
 {"company":"Oneida Health","employment":"full_time","first_seen":"2026-11-25","id":"paycom:0FD7E535C5AC57A6144B389ACAA1998B:254071","location":"Corporate - Oneida, NY 13421","title":"PRACTICE MANAGER"}
@@ -163,7 +163,7 @@
 {"company":"Oneida Health","employment":"full_time","first_seen":"2026-12-11","id":"paycom:0FD7E535C5AC57A6144B389ACAA1998B:257349","location":"Oneida Health Cancer Care Medical Oncology - Oneida, NY 13421","title":"MEDICAL OFFICE CLERK OFF SITE-ONCOLOGY"}
 {"company":"Oneida Health","employment":"full_time","first_seen":"2026-12-11","id":"paycom:0FD7E535C5AC57A6144B389ACAA1998B:257368","location":"Oneida Health Cancer Care Medical Oncology - Oneida, NY 13421","title":"RN/PRACTICE LEAD"}
 {"company":"Oneida Health","first_seen":"2026-12-11","id":"paycom:0FD7E535C5AC57A6144B389ACAA1998B:257375","location":"Corporate - Oneida, NY 13421","title":"LPN-ER"}
-{"company":"Oneida Health","first_seen":"2026-12-11","id":"paycom:0FD7E535C5AC57A6144B389ACAA1998B:257406","location":"Corporate - Oneida, NY 13421","skills":["patient_care"],"title":"RN-MED SURG (PER DIEM)"}
+{"closed_at":"2026-12-15","company":"Oneida Health","first_seen":"2026-12-11","id":"paycom:0FD7E535C5AC57A6144B389ACAA1998B:257406","location":"Corporate - Oneida, NY 13421","skills":["patient_care"],"title":"RN-MED SURG (PER DIEM)"}
 {"company":"Oneida Health","employment":"full_time","first_seen":"2026-10-01","id":"paycom:0FD7E535C5AC57A6144B389ACAA1998B:88718","location":"Oneida Health Hospital - Oneida, NY 13421","title":"Ultrasound Technologist (Per-diem with Call)"}
 {"company":"Oneida Health","employment":"full_time","first_seen":"2026-10-01","id":"paycom:0FD7E535C5AC57A6144B389ACAA1998B:97452","location":"Corporate - Oneida, NY 13421","title":"Respiratory Therapist (Nights)"}
 {"closed_at":"2026-11-25","company":"Oneida Health","first_seen":"2026-10-01","id":"paycom:0FD7E535C5AC57A6144B389ACAA1998B:97774","location":"United States","posted":"2023-12-05","team":"Respiratory Therapy","title":"Respiratory Therapist (Per-diem)"}

@@ -7,11 +7,11 @@
 {"company":"Feyen Zylstra","employment":"full_time","first_seen":"2026-10-19","id":"bamboohr:fz:163","location":"Traverse City, Michigan","team":"Electrical Construction","title":"Journeyman"}
 {"company":"Feyen Zylstra","employment":"full_time","first_seen":"2026-11-08","id":"bamboohr:fz:196","location":"Charleston, South Carolina","team":"Electrical Construction","title":"Electrical Apprentice"}
 {"company":"Feyen Zylstra","employment":"full_time","first_seen":"2026-10-19","id":"bamboohr:fz:197","location":"Traverse City, Michigan","team":"Electrical Construction","title":"Electrical Apprentice"}
-{"company":"Feyen Zylstra","employment":"full_time","first_seen":"2026-11-08","id":"bamboohr:fz:198","location":"Charleston, South Carolina","team":"Electrical Service","title":"Service Manager (Electrical Contractor)"}
+{"closed_at":"2026-12-15","company":"Feyen Zylstra","employment":"full_time","first_seen":"2026-11-08","id":"bamboohr:fz:198","location":"Charleston, South Carolina","team":"Electrical Service","title":"Service Manager (Electrical Contractor)"}
 {"company":"Feyen Zylstra","employment":"full_time","first_seen":"2026-11-08","id":"bamboohr:fz:213","location":"Kalamazoo, Michigan","team":"Electrical Service","title":"Service Technician (Journeyman)"}
 {"company":"Feyen Zylstra","employment":"full_time","first_seen":"2026-11-08","id":"bamboohr:fz:214","location":"Charleston, South Carolina","team":"Electrical Construction","title":"Superintendent (Electrical)"}
 {"closed_at":"2026-12-01","company":"Feyen Zylstra","employment":"full_time","first_seen":"2026-10-19","id":"bamboohr:fz:219","location":"Charlotte, North Carolina","team":"Electrical Construction","title":"Assistant Project Manager (Electrical Contractor)"}
-{"company":"Feyen Zylstra","employment":"full_time","first_seen":"2026-10-19","id":"bamboohr:fz:220","location":"Charlotte, North Carolina","team":"Electrical Construction","title":"Project Manager (Electrical)"}
+{"closed_at":"2026-12-15","company":"Feyen Zylstra","employment":"full_time","first_seen":"2026-10-19","id":"bamboohr:fz:220","location":"Charlotte, North Carolina","team":"Electrical Construction","title":"Project Manager (Electrical)"}
 {"company":"Feyen Zylstra","employment":"full_time","first_seen":"2026-10-19","id":"bamboohr:fz:221","location":"Charlotte, North Carolina","team":"Electrical Construction","title":"Foreman (Electrical)"}
 {"company":"Feyen Zylstra","employment":"full_time","first_seen":"2026-10-19","id":"bamboohr:fz:222","location":"Charlotte, North Carolina","team":"Electrical Construction","title":"Electrician"}
 {"company":"Feyen Zylstra","employment":"full_time","first_seen":"2026-11-08","id":"bamboohr:fz:226","location":"Kalamazoo, Michigan","team":"Electrical Construction","title":"Journeyman"}
@@ -20,7 +20,7 @@
 {"company":"Feyen Zylstra","employment":"full_time","first_seen":"2026-11-08","id":"bamboohr:fz:232","location":"Nashville, Tennessee","team":"Electrical Construction","title":"Regional Travel Project Manager (Electrical)"}
 {"company":"Feyen Zylstra","employment":"full_time","first_seen":"2026-10-19","id":"bamboohr:fz:233","location":"Kalamazoo, Michigan","team":"Electrical Construction","title":"Foreman (Electrical)"}
 {"company":"Feyen Zylstra","employment":"full_time","first_seen":"2026-11-08","id":"bamboohr:fz:236","location":"Charleston, South Carolina","team":"Technology Infrastructure","title":"Lead Structured Cabling Technician"}
-{"company":"Feyen Zylstra","employment":"full_time","first_seen":"2026-11-08","id":"bamboohr:fz:238","location":"Charlotte, North Carolina","team":"Safety","title":"Safety Manager (Electrical Contractor)"}
+{"closed_at":"2026-12-15","company":"Feyen Zylstra","employment":"full_time","first_seen":"2026-11-08","id":"bamboohr:fz:238","location":"Charlotte, North Carolina","team":"Safety","title":"Safety Manager (Electrical Contractor)"}
 {"company":"Feyen Zylstra","employment":"full_time","first_seen":"2026-11-08","id":"bamboohr:fz:239","location":"Charleston, South Carolina","team":"Technology Infrastructure","title":"Structured Cabling Technician"}
 {"company":"Feyen Zylstra","employment":"full_time","first_seen":"2026-10-19","id":"bamboohr:fz:240","location":"Nashville, Tennessee","team":"Electrical Service","title":"Service Manager (Electrical Contractor)"}
 {"company":"Feyen Zylstra","employment":"full_time","first_seen":"2026-10-19","id":"bamboohr:fz:241","location":"Kalamazoo, Michigan","team":"Technology Infrastructure","title":"Lead Structured Cabling Technician"}
@@ -41,6 +41,7 @@
 {"company":"Feyen Zylstra","employment":"internship","first_seen":"2026-11-20","id":"bamboohr:fz:259","location":"Grand Rapids, Michigan","team":"Marketing","title":"Digital Media Intern (Videography Focus)"}
 {"company":"Feyen Zylstra","employment":"internship","first_seen":"2026-11-20","id":"bamboohr:fz:260","location":"Grand Rapids, Michigan","team":"People Services","title":"Human Resources Intern (Learning & Development Focus)"}
 {"company":"Feyen Zylstra","employment":"internship","first_seen":"2026-11-20","id":"bamboohr:fz:261","location":"Grand Rapids, Michigan","skills":["talent_acquisition"],"team":"People Services","title":"Talent Acquisition Intern"}
+{"company":"Feyen Zylstra","employment":"full_time","first_seen":"2026-12-15","id":"bamboohr:fz:262","location":"Grand Rapids, Michigan","team":"Electrical Service","title":"BMS Controls Technician"}
 {"company":"Feyen Zylstra","employment":"full_time","first_seen":"2026-11-24","id":"bamboohr:fz:264","location":"Charleston, South Carolina","team":"People Services","title":"Senior Human Resources Generalist"}
 {"company":"Feyen Zylstra","employment":"full_time","first_seen":"2026-11-24","id":"bamboohr:fz:265","location":"Grand Rapids, Michigan","skills":["talent_acquisition"],"team":"People Services","title":"Talent Acquisition Specialist"}
 {"company":"Feyen Zylstra","employment":"full_time","first_seen":"2026-12-08","id":"bamboohr:fz:266","location":"Grand Rapids, Michigan","team":"Estimating","title":"Senior Estimator (Electrical)"}

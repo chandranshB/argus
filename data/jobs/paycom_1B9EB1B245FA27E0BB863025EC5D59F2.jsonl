@@ -105,7 +105,7 @@
 {"company":"Duravant","employment":"full_time","first_seen":"2026-11-25","id":"paycom:1B9EB1B245FA27E0BB863025EC5D59F2:141927","location":"Holland, MI 49424","reposts":1,"title":"Field Service Technician"}
 {"company":"Duravant","employment":"full_time","first_seen":"2026-11-25","id":"paycom:1B9EB1B245FA27E0BB863025EC5D59F2:141971","location":"Riverside, MO 64150","reposts":1,"title":"Technical Support Specialist"}
 {"company":"Duravant","employment":"full_time","first_seen":"2026-10-27","id":"paycom:1B9EB1B245FA27E0BB863025EC5D59F2:142097","location":"Fort Worth, TX 76155","title":"Product Sales Mgr"}
-{"company":"Duravant","employment":"full_time","first_seen":"2026-10-27","id":"paycom:1B9EB1B245FA27E0BB863025EC5D59F2:142115","location":"Los Angeles, CA","title":"Field Service Tech - Greater LA Area"}
+{"closed_at":"2026-12-15","company":"Duravant","employment":"full_time","first_seen":"2026-10-27","id":"paycom:1B9EB1B245FA27E0BB863025EC5D59F2:142115","location":"Los Angeles, CA","title":"Field Service Tech - Greater LA Area"}
 {"company":"Duravant","employment":"full_time","first_seen":"2026-11-25","id":"paycom:1B9EB1B245FA27E0BB863025EC5D59F2:142172","location":"Riverside, MO 64150","reposts":1,"title":"Project Manager"}
 {"closed_at":"2026-12-01","company":"Duravant","employment":"full_time","first_seen":"2026-11-25","id":"paycom:1B9EB1B245FA27E0BB863025EC5D59F2:142207","location":"Riverside, MO 64150","reposts":1,"title":"Controls Engineer"}
 {"company":"Duravant","employment":"full_time","first_seen":"2026-11-25","id":"paycom:1B9EB1B245FA27E0BB863025EC5D59F2:142224","location":"Fort Worth, TX 76155","reposts":1,"title":"Inventory Coordinator"}
@@ -158,6 +158,7 @@
 {"company":"Duravant","employment":"full_time","first_seen":"2026-12-11","id":"paycom:1B9EB1B245FA27E0BB863025EC5D59F2:144912","location":"Jonesboro, AR 72401","title":"Regional Sales Manager - Southeastern U.S."}
 {"company":"Duravant","employment":"full_time","first_seen":"2026-12-11","id":"paycom:1B9EB1B245FA27E0BB863025EC5D59F2:144960","location":"Wood Dale, IL 60191","reposts":1,"title":"Regional Sales Mgr"}
 {"company":"Duravant","employment":"full_time","first_seen":"2026-12-11","id":"paycom:1B9EB1B245FA27E0BB863025EC5D59F2:144978","location":"Philadelphia, PA","title":"Field Service Technician - Philadelphia, PA"}
+{"company":"Duravant","employment":"full_time","first_seen":"2026-12-15","id":"paycom:1B9EB1B245FA27E0BB863025EC5D59F2:145058","location":"Downers Grove, IL 60515","skills":["hris"],"title":"HRIS Analyst"}
 {"company":"Duravant","employment":"full_time","first_seen":"2026-10-01","id":"paycom:1B9EB1B245FA27E0BB863025EC5D59F2:56570","location":"CORBY, NORTHAMPTONSHIRE NN17 4JW","remote":true,"title":"Field Service Engineer"}
 {"company":"Duravant","employment":"full_time","first_seen":"2026-11-25","id":"paycom:1B9EB1B245FA27E0BB863025EC5D59F2:56664","location":"CORBY, NORTHAMPTONSHIRE NN17 4JW","remote":true,"reposts":2,"title":"Field Service Engineer"}
 {"company":"Duravant","employment":"full_time","first_seen":"2026-10-01","id":"paycom:1B9EB1B245FA27E0BB863025EC5D59F2:57458","location":"CORBY, NORTHAMPTONSHIRE NN17 4JW","title":"Administrative Support - Production"}

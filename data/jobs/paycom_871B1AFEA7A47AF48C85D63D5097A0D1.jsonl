@@ -52,7 +52,7 @@
 {"company":"Total Vision","first_seen":"2026-11-25","id":"paycom:871B1AFEA7A47AF48C85D63D5097A0D1:226832","location":"TV El Cajon - El Cajon, CA 92021","reposts":2,"title":"Eyewear Specialist 1"}
 {"company":"Total Vision","first_seen":"2026-11-25","id":"paycom:871B1AFEA7A47AF48C85D63D5097A0D1:227052","location":"TV Culver City - Los Angeles, CA 90066","reposts":2,"title":"Eyewear Specialist 1"}
 {"company":"Total Vision","first_seen":"2026-10-14","id":"paycom:871B1AFEA7A47AF48C85D63D5097A0D1:227111","location":"TV Carlsbad - Carlsbad, CA 92008","title":"Vision Therapist"}
-{"company":"Total Vision","first_seen":"2026-11-25","id":"paycom:871B1AFEA7A47AF48C85D63D5097A0D1:227539","location":"TV San Clemente - San Clemente, CA 92672","reposts":3,"skills":["patient_care"],"title":"Patient Care Coordinator"}
+{"closed_at":"2026-12-15","company":"Total Vision","first_seen":"2026-11-25","id":"paycom:871B1AFEA7A47AF48C85D63D5097A0D1:227539","location":"TV San Clemente - San Clemente, CA 92672","reposts":3,"skills":["patient_care"],"title":"Patient Care Coordinator"}
 {"closed_at":"2026-12-10","company":"Total Vision","first_seen":"2026-11-25","id":"paycom:871B1AFEA7A47AF48C85D63D5097A0D1:229175","location":"GV Milpitas - Milpitas, CA 95035","reposts":3,"skills":["patient_care"],"title":"Patient Care Coordinator"}
 {"company":"Total Vision","first_seen":"2026-11-25","id":"paycom:871B1AFEA7A47AF48C85D63D5097A0D1:229190","location":"TV Chino Hills - Chino Hills, CA 91709","reposts":2,"title":"Eyewear Specialist 1"}
 {"company":"Total Vision","first_seen":"2026-11-25","id":"paycom:871B1AFEA7A47AF48C85D63D5097A0D1:229617","location":"TV Culver City - Los Angeles, CA 90066","reposts":3,"title":"Optometric Technician"}
@@ -61,7 +61,7 @@
 {"closed_at":"2026-12-04","company":"Total Vision","first_seen":"2026-11-25","id":"paycom:871B1AFEA7A47AF48C85D63D5097A0D1:230196","location":"TV Eastlake - Chula Vista, CA 91914","reposts":2,"title":"Eyewear Specialist 1"}
 {"closed_at":"2026-12-04","company":"Total Vision","first_seen":"2026-11-25","id":"paycom:871B1AFEA7A47AF48C85D63D5097A0D1:230717","location":"TV Lake Elsinore  - Lake Elsinore, CA 92530","reposts":2,"title":"Eyewear Specialist 1"}
 {"company":"Total Vision","first_seen":"2026-11-25","id":"paycom:871B1AFEA7A47AF48C85D63D5097A0D1:231332","location":"TV Fountain Valley - Fountain Valley, CA 92708","reposts":2,"title":"Eyewear Specialist 1"}
-{"company":"Total Vision","first_seen":"2026-11-25","id":"paycom:871B1AFEA7A47AF48C85D63D5097A0D1:231340","location":"GV Cupertino  - Cupertino, CA 95014","reposts":3,"skills":["patient_care"],"title":"Patient Care Coordinator"}
+{"closed_at":"2026-12-15","company":"Total Vision","first_seen":"2026-11-25","id":"paycom:871B1AFEA7A47AF48C85D63D5097A0D1:231340","location":"GV Cupertino  - Cupertino, CA 95014","reposts":3,"skills":["patient_care"],"title":"Patient Care Coordinator"}
 {"closed_at":"2026-12-03","company":"Total Vision","first_seen":"2026-11-25","id":"paycom:871B1AFEA7A47AF48C85D63D5097A0D1:231460","location":"TV San Clemente - San Clemente, CA 92672","reposts":3,"title":"Optometric Technician"}
 {"company":"Total Vision","first_seen":"2026-11-25","id":"paycom:871B1AFEA7A47AF48C85D63D5097A0D1:231550","location":"TV Tierrasanta - San Diego, CA 92124","reposts":3,"title":"Optometrist"}
 {"company":"Total Vision","first_seen":"2026-11-25","id":"paycom:871B1AFEA7A47AF48C85D63D5097A0D1:231558","location":"TV Fountain Valley - Fountain Valley, CA 92708; TV Seal Beach - Seal Beach, CA 90740","reposts":3,"title":"Optometrist"}
@@ -83,3 +83,6 @@
 {"company":"Total Vision","first_seen":"2026-12-10","id":"paycom:871B1AFEA7A47AF48C85D63D5097A0D1:232699","location":"GV San Gabriel - San Gabriel, CA 91776","reposts":8,"title":"Eyewear Specialist 1"}
 {"company":"Total Vision","first_seen":"2026-12-10","id":"paycom:871B1AFEA7A47AF48C85D63D5097A0D1:232703","location":"TV Diamond Bar - Diamond Bar, CA 91765","reposts":3,"title":"Optometric Technician"}
 {"closed_at":"2026-12-12","company":"Total Vision","first_seen":"2026-12-10","id":"paycom:871B1AFEA7A47AF48C85D63D5097A0D1:232709","location":"GV Milpitas - Milpitas, CA 95035","reposts":6,"skills":["patient_care"],"title":"Patient Care Coordinator"}
+{"company":"Total Vision","first_seen":"2026-12-15","id":"paycom:871B1AFEA7A47AF48C85D63D5097A0D1:233039","location":"TV Mission Valley - San Diego, CA 92108","reposts":1,"title":"Practice Manager"}
+{"company":"Total Vision","first_seen":"2026-12-15","id":"paycom:871B1AFEA7A47AF48C85D63D5097A0D1:233043","location":"TV Eastlake - Chula Vista, CA 91914","reposts":8,"title":"Eyewear Specialist 1"}
+{"company":"Total Vision","first_seen":"2026-12-15","id":"paycom:871B1AFEA7A47AF48C85D63D5097A0D1:233047","location":"TV Eastlake - Chula Vista, CA 91914","reposts":3,"title":"Optometric Technician"}
