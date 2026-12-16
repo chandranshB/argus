@@ -21,7 +21,7 @@
 {"company":"BBA","first_seen":"2026-11-25","id":"csod:bba:2582","location":"Mont-Saint-Hilaire, QC, CA; Montreal, QC, CA; Boisbriand, QC, CA","posted":"2025-12-19","title":"Technician/Designer, Industrial Electrical Engineering"}
 {"company":"BBA","first_seen":"2026-11-25","id":"csod:bba:2583","location":"Mont-Saint-Hilaire, QC, CA; Montreal, QC, CA; Boisbriand, QC, CA","posted":"2026-03-30","title":"Technician/Designer, Electrical Apparatus - Substation and Power Plant"}
 {"company":"BBA","first_seen":"2026-11-25","id":"csod:bba:2587","location":"Val d'Or, QC, CA; Rouyn-Noranda, QC, CA","posted":"2026-10-13","title":"Engineer - Industrial Structure"}
-{"company":"BBA","first_seen":"2026-11-25","id":"csod:bba:2599","location":"Montreal, QC, CA; CA","posted":"2025-10-24","title":"Construction Supervisor"}
+{"closed_at":"2026-12-16","company":"BBA","first_seen":"2026-11-25","id":"csod:bba:2599","location":"Montreal, QC, CA; CA","posted":"2025-10-24","title":"Construction Supervisor"}
 {"company":"BBA","first_seen":"2026-11-25","id":"csod:bba:2634","location":"Trail, BC, CA","posted":"2026-09-02","title":"Electrical Engineer Industrial Projects Trail, BC"}
 {"company":"BBA","first_seen":"2026-11-25","id":"csod:bba:2645","location":"Toronto, ON, CA; Concord, ON, CA","posted":"2025-12-08","title":"Senior Electrical Engineer – Electrification Lead"}
 {"company":"BBA","first_seen":"2026-11-25","id":"csod:bba:2668","location":"Val d'Or, QC, CA; Rouyn-Noranda, QC, CA","posted":"2026-03-12","title":"Junior Analyst, Telecommunications"}
@@ -128,8 +128,8 @@
 {"company":"BBA","first_seen":"2026-11-25","id":"csod:bba:3144","location":"Mont-Saint-Hilaire, QC, CA","posted":"2026-08-19","title":"Engineer, Project Leader, Energy Efficiency (3–8 years of experience)"}
 {"company":"BBA","first_seen":"2026-11-25","id":"csod:bba:3145","location":"Val d'Or, QC, CA; Rouyn-Noranda, QC, CA","posted":"2026-12-01","title":"Intermediate Designer/Technician, Mechanical and Industrial Piping"}
 {"company":"BBA","first_seen":"2026-11-25","id":"csod:bba:3147","location":"Calgary, AB, CA","posted":"2026-08-20","title":"Senior Civil Engineer Calgary, AB"}
-{"company":"BBA","first_seen":"2026-11-25","id":"csod:bba:3148","location":"Santiago, RM, CL","posted":"2026-08-25","title":"Especialista Senior en Planificación y Control de Proyectos"}
-{"company":"BBA","first_seen":"2026-11-25","id":"csod:bba:3149","location":"Santiago, RM, CL","posted":"2026-08-25","title":"Senior Project Manager"}
+{"closed_at":"2026-12-16","company":"BBA","first_seen":"2026-11-25","id":"csod:bba:3148","location":"Santiago, RM, CL","posted":"2026-08-25","title":"Especialista Senior en Planificación y Control de Proyectos"}
+{"closed_at":"2026-12-16","company":"BBA","first_seen":"2026-11-25","id":"csod:bba:3149","location":"Santiago, RM, CL","posted":"2026-08-25","title":"Senior Project Manager"}
 {"company":"BBA","first_seen":"2026-11-25","id":"csod:bba:3150","location":"Calgary, AB, CA","posted":"2026-08-20","title":"Senior Designer, Civil 3D Calgary, AB"}
 {"company":"BBA","first_seen":"2026-11-25","id":"csod:bba:3152","location":"Salt Lake City, UT, US; Lakewood, CO, US; Elko, NV, US; Tucson, AZ, US; Phoenix, AZ, US","posted":"2026-08-20","title":"Civil / Structural Engineer"}
 {"company":"BBA","first_seen":"2026-11-25","id":"csod:bba:3153","location":"Calgary, AB, CA","posted":"2026-11-12","title":"Senior Mechanical Engineer"}
@@ -243,7 +243,7 @@
 {"company":"BBA","first_seen":"2026-11-25","id":"csod:bba:3318","location":"Mont-Saint-Hilaire, QC, CA; Quebec City, QC, CA; Montreal, QC, CA","posted":"2026-11-10","skills":["project_management"],"title":"Director, Project Management Office – Eastern Canada and the Atlantic region"}
 {"company":"BBA","first_seen":"2026-11-25","id":"csod:bba:3320","location":"Toronto, ON, CA; Sudbury, ON, CA","posted":"2026-11-10","title":"Intermediate Ventilation Technologist or Engineer"}
 {"company":"BBA","first_seen":"2026-11-25","id":"csod:bba:3321","location":"Montreal, QC, CA","posted":"2026-11-17","title":"Engineer, Industrial Structural Engineering"}
-{"company":"BBA","first_seen":"2026-11-25","id":"csod:bba:3322","location":"Mont-Saint-Hilaire, QC, CA","posted":"2026-11-17","title":"Intermediate Mechanical Engineer, Hydropower"}
+{"closed_at":"2026-12-16","company":"BBA","first_seen":"2026-11-25","id":"csod:bba:3322","location":"Mont-Saint-Hilaire, QC, CA","posted":"2026-11-17","title":"Intermediate Mechanical Engineer, Hydropower"}
 {"company":"BBA","first_seen":"2026-11-25","id":"csod:bba:3323","location":"Mont-Saint-Hilaire, QC, CA","posted":"2026-11-17","title":"Intermediate Worksite Mechanical Engineer, Hydropower"}
 {"company":"BBA","first_seen":"2026-11-25","id":"csod:bba:3324","location":"Mont-Saint-Hilaire, QC, CA; Quebec City, QC, CA; Montreal, QC, CA; CA","posted":"2026-11-11","title":"Intermediate Engineer, Heavy Mechanical – Hydropower"}
 {"company":"BBA","first_seen":"2026-11-25","id":"csod:bba:3325","location":"Mont-Saint-Hilaire, QC, CA; Montreal, QC, CA","posted":"2026-11-16","title":"Marketing Digital Platforms Advisor"}
@@ -294,6 +294,7 @@
 {"company":"BBA","first_seen":"2026-12-10","id":"csod:bba:3392","location":"Calgary, AB, CA; Edmonton, AB, CA; Winnipeg, MB, CA","posted":"2026-12-10","title":"Regional Director, Environment – Canadian Prairies Operations"}
 {"company":"BBA","first_seen":"2026-12-15","id":"csod:bba:3394","location":"Vancouver, BC, CA","posted":"2026-12-14","title":"Intermediate Engineer, Structural Engineering"}
 {"company":"BBA","first_seen":"2026-12-15","id":"csod:bba:3396","location":"Vancouver, BC, CA","posted":"2026-12-14","title":"Regional Sales Manager - Pacific"}
+{"company":"BBA","employment":"internship","first_seen":"2026-12-16","id":"csod:bba:3397","location":"Montreal, QC, CA","posted":"2026-12-16","title":"Intern, Constructability - Winter 2027"}
 {"company":"BBA","first_seen":"2026-12-15","id":"csod:bba:3398","location":"Salem, NH, US","posted":"2026-12-14","title":"OT System Architect"}
 {"company":"BBA","first_seen":"2026-12-15","id":"csod:bba:3400","location":"Mont-Saint-Hilaire, QC, CA","posted":"2026-12-14","reposts":2,"title":"Junior Automation Engineer (EIT)"}
 {"company":"BBA","first_seen":"2026-12-16","id":"csod:bba:3402","location":"Calgary, AB, CA; Edmonton, AB, CA","posted":"2026-12-15","title":"Senior Mechanical Engineer, Mining and Mineral Processing"}

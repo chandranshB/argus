@@ -138,7 +138,7 @@
 {"company":"Astranis","employment":"full_time","first_seen":"2026-11-24","id":"yc:astranis:121166","location":"San Francisco, California, United States","title":"Hardware Test Engineer"}
 {"company":"Astranis","employment":"full_time","first_seen":"2026-11-24","id":"yc:astranis:121167","location":"San Francisco, California, United States","title":"Manufacturing Engineer, Machining & Additive Associate (Winter 2027)"}
 {"company":"Astranis","employment":"full_time","first_seen":"2026-11-24","id":"yc:astranis:121168","location":"San Francisco, California, United States","title":"Senior Antenna Engineer"}
-{"company":"Astranis","employment":"full_time","first_seen":"2026-11-24","id":"yc:astranis:121789","location":"San Francisco, California, United States","title":"Mission Management Program Manager"}
+{"closed_at":"2026-12-16","company":"Astranis","employment":"full_time","first_seen":"2026-11-24","id":"yc:astranis:121789","location":"San Francisco, California, United States","title":"Mission Management Program Manager"}
 {"company":"Astranis","employment":"full_time","first_seen":"2026-11-24","id":"yc:astranis:122064","location":"San Francisco, California, United States","title":"Embedded Software Developer, Network/Payload Intern (Summer 2027)"}
 {"company":"Astranis","employment":"full_time","first_seen":"2026-11-24","id":"yc:astranis:122066","location":"San Francisco, California, United States","title":"PCBA Electronics Rework Technician"}
 {"company":"Astranis","employment":"full_time","first_seen":"2026-11-24","id":"yc:astranis:122067","location":"San Francisco, California, United States","title":"Regulatory Policy Analyst"}
@@ -168,6 +168,9 @@
 {"company":"Astranis","employment":"full_time","first_seen":"2026-12-11","id":"yc:astranis:129482","location":"San Francisco, California, United States","title":"Senior IT Systems Engineer"}
 {"company":"Astranis","employment":"full_time","first_seen":"2026-12-11","id":"yc:astranis:129787","location":"San Francisco, California, United States","reposts":1,"title":"Project Manager, Configuration Management"}
 {"company":"Astranis","employment":"full_time","first_seen":"2026-12-16","id":"yc:astranis:130873","location":"San Francisco, California, United States","skills":["supply_chain"],"title":"PCB/PCBA Manufacturing Engineer, Supply Chain"}
+{"company":"Astranis","employment":"full_time","first_seen":"2026-12-16","id":"yc:astranis:131129","location":"San Francisco, California, United States","title":"Legal Operations Specialist"}
+{"company":"Astranis","employment":"full_time","first_seen":"2026-12-16","id":"yc:astranis:131130","location":"San Francisco, California, United States","title":"Supplier Quality Engineer (Electronics)"}
+{"company":"Astranis","employment":"full_time","first_seen":"2026-12-16","id":"yc:astranis:131131","location":"San Francisco, California, United States","title":"Supplier Quality Engineer,  PCB/PCBA"}
 {"company":"Astranis","employment":"full_time","first_seen":"2026-11-24","id":"yc:astranis:55894","location":"San Francisco, CA","pay":[200000,280000,"USD"],"title":"Senior Flight Software Engineer"}
 {"company":"Astranis","employment":"full_time","first_seen":"2026-11-24","id":"yc:astranis:55896","location":"San Francisco, CA","pay":[130000,175000,"USD"],"title":"Flight Software Engineer"}
 {"company":"Astranis","employment":"full_time","first_seen":"2026-11-24","id":"yc:astranis:56104","location":"San Francisco, CA","pay":[110000,140000,"USD"],"title":"Mechanical Engineer"}

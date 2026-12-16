@@ -16,13 +16,13 @@
 {"company":"Learn4Life","first_seen":"2026-11-25","id":"paycom:28EEAE70F323F96283236F3727E65FEC:578645","location":"Palmdale 5th Street (150) - Palmdale, CA 93550","reposts":2,"title":"Special Education Teacher"}
 {"company":"Learn4Life","first_seen":"2026-11-25","id":"paycom:28EEAE70F323F96283236F3727E65FEC:579108","location":"Lancaster [011] - Lancaster, CA 93534","reposts":2,"title":"Special Education Teacher"}
 {"company":"Learn4Life","first_seen":"2026-08-15","id":"paycom:28EEAE70F323F96283236F3727E65FEC:582247","location":"Lancaster - BCP (079) - Lancaster, CA 93535","title":"School Social Worker"}
-{"company":"Learn4Life","first_seen":"2026-08-15","id":"paycom:28EEAE70F323F96283236F3727E65FEC:583212","location":"North Charleston [709] - North Charleston, SC 29406","title":"High School Teacher (2026-2027 School Year)"}
-{"company":"Learn4Life","first_seen":"2026-08-15","id":"paycom:28EEAE70F323F96283236F3727E65FEC:583227","location":"Burton Center (152) - Burton, MI 48509","title":"Special Education Teacher"}
+{"closed_at":"2026-12-16","company":"Learn4Life","first_seen":"2026-08-15","id":"paycom:28EEAE70F323F96283236F3727E65FEC:583212","location":"North Charleston [709] - North Charleston, SC 29406","title":"High School Teacher (2026-2027 School Year)"}
+{"closed_at":"2026-12-16","company":"Learn4Life","first_seen":"2026-08-15","id":"paycom:28EEAE70F323F96283236F3727E65FEC:583227","location":"Burton Center (152) - Burton, MI 48509","title":"Special Education Teacher"}
 {"company":"Learn4Life","first_seen":"2026-08-18","id":"paycom:28EEAE70F323F96283236F3727E65FEC:584251","location":"Franklinton - Columbus, OH 43215; Ross Center - Columbus, OH 43201; Reynoldsburg (723) - Columbus, OH 43213","title":"Principal"}
 {"company":"Learn4Life","first_seen":"2026-11-25","id":"paycom:28EEAE70F323F96283236F3727E65FEC:585934","location":"Anaheim [028] - Anaheim, CA 92805","reposts":2,"title":"Special Education Teacher"}
-{"company":"Learn4Life","first_seen":"2026-08-22","id":"paycom:28EEAE70F323F96283236F3727E65FEC:586371","location":"Learn4Life Pontiac (721) - Pontiac, MI 48342","title":"Social Studies Teacher"}
+{"closed_at":"2026-12-16","company":"Learn4Life","first_seen":"2026-08-22","id":"paycom:28EEAE70F323F96283236F3727E65FEC:586371","location":"Learn4Life Pontiac (721) - Pontiac, MI 48342","title":"Social Studies Teacher"}
 {"closed_at":"2026-10-08","company":"Learn4Life","first_seen":"2026-10-01","id":"paycom:28EEAE70F323F96283236F3727E65FEC:586464","location":"United States","posted":"2024-05-01","team":"Certificated","title":"Learning Center Coordinator"}
-{"company":"Learn4Life","first_seen":"2026-08-22","id":"paycom:28EEAE70F323F96283236F3727E65FEC:586632","location":"Learn4Life Pontiac (721) - Pontiac, MI 48342","title":"Science Teacher"}
+{"closed_at":"2026-12-16","company":"Learn4Life","first_seen":"2026-08-22","id":"paycom:28EEAE70F323F96283236F3727E65FEC:586632","location":"Learn4Life Pontiac (721) - Pontiac, MI 48342","title":"Science Teacher"}
 {"closed_at":"2026-10-14","company":"Learn4Life","first_seen":"2026-10-13","id":"paycom:28EEAE70F323F96283236F3727E65FEC:586663","location":"United States","posted":"2024-05-01","team":"Classified","title":"Inventory Control Technician"}
 {"closed_at":"2026-10-13","company":"Learn4Life","first_seen":"2026-10-01","id":"paycom:28EEAE70F323F96283236F3727E65FEC:587877","location":"United States","posted":"2024-05-01","team":"Certificated","title":"Special Education Coordinator"}
 {"closed_at":"2026-12-16","company":"Learn4Life","first_seen":"2026-08-29","id":"paycom:28EEAE70F323F96283236F3727E65FEC:589300","location":"West Shaw (041) - Fresno, CA 93722","title":"STEM Teacher"}
@@ -98,7 +98,7 @@
 {"company":"Learn4Life","first_seen":"2026-11-25","id":"paycom:28EEAE70F323F96283236F3727E65FEC:619716","location":"Sacramento [107] - Sacramento, CA 95821","reposts":1,"title":"English Teacher"}
 {"closed_at":"2026-12-15","company":"Learn4Life","first_seen":"2026-11-25","id":"paycom:28EEAE70F323F96283236F3727E65FEC:619743","location":"Visalia [043] - Visalia, CA 93291","reposts":2,"title":"Special Education Teacher"}
 {"company":"Learn4Life","first_seen":"2026-11-25","id":"paycom:28EEAE70F323F96283236F3727E65FEC:620176","location":"Hesperia [023] - Hesperia, CA 92345","reposts":1,"title":"School Social Worker"}
-{"company":"Learn4Life","first_seen":"2026-11-25","id":"paycom:28EEAE70F323F96283236F3727E65FEC:620203","location":"Los Angeles (161) - Los Angeles, CA 90037","title":"Speech and Language Pathologist"}
+{"closed_at":"2026-12-16","company":"Learn4Life","first_seen":"2026-11-25","id":"paycom:28EEAE70F323F96283236F3727E65FEC:620203","location":"Los Angeles (161) - Los Angeles, CA 90037","title":"Speech and Language Pathologist"}
 {"company":"Learn4Life","first_seen":"2026-12-02","id":"paycom:28EEAE70F323F96283236F3727E65FEC:621841","location":"San Bernardino [032] - San Bernardino, CA 92410","reposts":1,"title":"Special Education Teacher"}
 {"company":"Learn4Life","first_seen":"2026-12-04","id":"paycom:28EEAE70F323F96283236F3727E65FEC:622448","location":"REMOTE - CA","remote":true,"title":"AEP Online Tutor"}
 {"company":"Learn4Life","first_seen":"2026-12-04","id":"paycom:28EEAE70F323F96283236F3727E65FEC:622483","location":"REMOTE - CA","remote":true,"title":"AEP Online Technician"}
@@ -124,3 +124,4 @@
 {"company":"Learn4Life","first_seen":"2026-12-12","id":"paycom:28EEAE70F323F96283236F3727E65FEC:625020","location":"Pacoima [117] - Pacoima, CA 91331","title":"Career Technical Education Teacher - Arts, Media & Entertainment"}
 {"company":"Learn4Life","first_seen":"2026-12-12","id":"paycom:28EEAE70F323F96283236F3727E65FEC:625254","location":"Oxnard [017] - Oxnard, CA 93030","reposts":1,"title":"College and Career Paraprofessional"}
 {"company":"Learn4Life","first_seen":"2026-12-16","id":"paycom:28EEAE70F323F96283236F3727E65FEC:625828","location":"Lake Elsinore [102] - Lake Elsinore, CA 92530","reposts":4,"title":"Special Education Teacher"}
+{"company":"Learn4Life","first_seen":"2026-12-16","id":"paycom:28EEAE70F323F96283236F3727E65FEC:625895","location":"North Charleston [709] - North Charleston, SC 29406","title":"High School Teacher (2026-2027 School Year)"}

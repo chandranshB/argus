@@ -77,7 +77,7 @@
 {"company":"Menzies","employment":"full_time","first_seen":"2026-12-11","id":"pinpoint:menzies:c352d978-6e5c-46e9-b156-2b802582b815","location":"Woking Office","skills":["agile","ifrs"],"title":"Audit Manager"}
 {"company":"Menzies","first_seen":"2026-11-08","id":"pinpoint:menzies:c357ed03-1a4b-49c4-a90b-62100f81b4c2","location":"London Office","title":"Graduate Programme 2027 -  ACA NFP Audit & Assurance"}
 {"company":"Menzies","employment":"full_time","first_seen":"2026-11-08","id":"pinpoint:menzies:c626fbe6-2d4a-453c-aa3c-6366666af368","location":"Woking Office","title":"IT Director"}
-{"company":"Menzies","first_seen":"2026-10-30","id":"pinpoint:menzies:c8bdfefb-84e6-434b-adb5-32b62a1a4ac3","location":"Birmingham Office","title":"Graduate Programme 2027 - ACA NFP Audit & Assurance"}
+{"closed_at":"2026-12-16","company":"Menzies","first_seen":"2026-10-30","id":"pinpoint:menzies:c8bdfefb-84e6-434b-adb5-32b62a1a4ac3","location":"Birmingham Office","title":"Graduate Programme 2027 - ACA NFP Audit & Assurance"}
 {"company":"Menzies","first_seen":"2026-12-02","id":"pinpoint:menzies:ca938af1-0968-404d-8397-7c2983b73103","location":"Cardiff Office","pay":[26230,26230,"GBP"],"title":"School Leaver Apprenticeship 2027 - ATT Business & Private Client Tax"}
 {"company":"Menzies","first_seen":"2026-11-08","id":"pinpoint:menzies:cc62cd61-c85a-4813-9bfb-e13e770f6588","location":"Cardiff Office","skills":["agile"],"title":"Accounts Manager"}
 {"company":"Menzies","employment":"full_time","first_seen":"2026-10-30","id":"pinpoint:menzies:ce2b3b8f-0f5c-4466-8081-825d79cfee2a","location":"Heathrow Office","skills":["gcp","agile","airflow","terraform","dbt","payroll","sql","python"],"title":"Senior Data Engineer","years":5}

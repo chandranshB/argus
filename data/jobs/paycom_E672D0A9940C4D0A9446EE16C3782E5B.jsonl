@@ -33,7 +33,7 @@
 {"company":"Artemis Wax","first_seen":"2026-11-25","id":"paycom:E672D0A9940C4D0A9446EE16C3782E5B:100786","location":"VA - Manassas - Manassas, VA 20109","reposts":2,"title":"WAX SPECIALIST"}
 {"company":"Artemis Wax","employment":"full_time","first_seen":"2026-11-25","id":"paycom:E672D0A9940C4D0A9446EE16C3782E5B:100825","location":"MD - Pikesville - Baltimore, MD 21208","reposts":3,"title":"ASSISTANT MANAGER"}
 {"company":"Artemis Wax","first_seen":"2026-11-25","id":"paycom:E672D0A9940C4D0A9446EE16C3782E5B:100830","location":"NJ - Succasunna - Succasunna, NJ 07876","reposts":2,"title":"WAX SPECIALIST"}
-{"company":"Artemis Wax","employment":"part_time","first_seen":"2026-11-25","id":"paycom:E672D0A9940C4D0A9446EE16C3782E5B:100854","location":"MA - Framingham - Framingham, MA 01701","reposts":2,"title":"WAX SPECIALIST"}
+{"closed_at":"2026-12-16","company":"Artemis Wax","employment":"part_time","first_seen":"2026-11-25","id":"paycom:E672D0A9940C4D0A9446EE16C3782E5B:100854","location":"MA - Framingham - Framingham, MA 01701","reposts":2,"title":"WAX SPECIALIST"}
 {"closed_at":"2026-12-04","company":"Artemis Wax","first_seen":"2026-11-25","id":"paycom:E672D0A9940C4D0A9446EE16C3782E5B:100859","location":"NJ - River Edge - River Edge, NJ 07661","reposts":3,"title":"GUEST SERVICE ASSOCIATE"}
 {"company":"Artemis Wax","first_seen":"2026-11-25","id":"paycom:E672D0A9940C4D0A9446EE16C3782E5B:100863","location":"NJ - River Edge - River Edge, NJ 07661","reposts":2,"title":"WAX SPECIALIST"}
 {"company":"Artemis Wax","first_seen":"2026-11-25","id":"paycom:E672D0A9940C4D0A9446EE16C3782E5B:100870","location":"NJ - Garwood - Garwood, NJ 07027","reposts":2,"title":"WAX SPECIALIST"}
@@ -53,10 +53,10 @@
 {"closed_at":"2026-12-01","company":"Artemis Wax","first_seen":"2026-11-25","id":"paycom:E672D0A9940C4D0A9446EE16C3782E5B:101124","location":"VA - Woodbridge - Woodbridge, VA 22191","reposts":3,"title":"GUEST SERVICE ASSOCIATE"}
 {"company":"Artemis Wax","employment":"full_time","first_seen":"2026-11-25","id":"paycom:E672D0A9940C4D0A9446EE16C3782E5B:101131","location":"VA - Woodbridge - Woodbridge, VA 22191","reposts":3,"title":"ASSISTANT MANAGER"}
 {"company":"Artemis Wax","first_seen":"2026-11-25","id":"paycom:E672D0A9940C4D0A9446EE16C3782E5B:101139","location":"NY - Oceanside - Oceanside, NY 11572","reposts":3,"title":"GUEST SERVICE ASSOCIATE"}
-{"company":"Artemis Wax","first_seen":"2026-11-25","id":"paycom:E672D0A9940C4D0A9446EE16C3782E5B:101153","location":"NY - Huntington Station Walt Whitman - Huntington Station, NY 11746","reposts":3,"title":"GUEST SERVICE ASSOCIATE"}
+{"closed_at":"2026-12-16","company":"Artemis Wax","first_seen":"2026-11-25","id":"paycom:E672D0A9940C4D0A9446EE16C3782E5B:101153","location":"NY - Huntington Station Walt Whitman - Huntington Station, NY 11746","reposts":3,"title":"GUEST SERVICE ASSOCIATE"}
 {"company":"Artemis Wax","first_seen":"2026-11-25","id":"paycom:E672D0A9940C4D0A9446EE16C3782E5B:101181","location":"NJ - Edgewater - Edgewater, NJ 07020","reposts":3,"title":"GUEST SERVICE ASSOCIATE"}
 {"company":"Artemis Wax","employment":"full_time","first_seen":"2026-11-25","id":"paycom:E672D0A9940C4D0A9446EE16C3782E5B:101206","location":"MA - Boston HSE - Boston, MA 02118","reposts":3,"title":"CENTER MANAGER"}
-{"company":"Artemis Wax","first_seen":"2026-11-25","id":"paycom:E672D0A9940C4D0A9446EE16C3782E5B:101214","location":"MD - Annapolis - Annapolis, MD 21401","reposts":2,"title":"WAX SPECIALIST"}
+{"closed_at":"2026-12-16","company":"Artemis Wax","first_seen":"2026-11-25","id":"paycom:E672D0A9940C4D0A9446EE16C3782E5B:101214","location":"MD - Annapolis - Annapolis, MD 21401","reposts":2,"title":"WAX SPECIALIST"}
 {"closed_at":"2026-12-04","company":"Artemis Wax","first_seen":"2026-11-25","id":"paycom:E672D0A9940C4D0A9446EE16C3782E5B:101248","location":"GA - Newnan - Newnan, GA 30265","reposts":4,"title":"WAX SPECIALIST"}
 {"company":"Artemis Wax","first_seen":"2026-11-25","id":"paycom:E672D0A9940C4D0A9446EE16C3782E5B:101259","location":"VA - Alexandria Hilltop - Alexandria, VA 22315","reposts":4,"title":"WAX SPECIALIST"}
 {"company":"Artemis Wax","first_seen":"2026-11-25","id":"paycom:E672D0A9940C4D0A9446EE16C3782E5B:101263","location":"MD - White Oak - Silver Springs, MD 20904","reposts":4,"title":"WAX SPECIALIST"}
@@ -122,6 +122,11 @@
 {"company":"Artemis Wax","first_seen":"2026-12-13","id":"paycom:E672D0A9940C4D0A9446EE16C3782E5B:102512","location":"NY - Greenvale - Greenvale, NY 11548","reposts":20,"title":"WAX SPECIALIST"}
 {"company":"Artemis Wax","employment":"full_time","first_seen":"2026-12-15","id":"paycom:E672D0A9940C4D0A9446EE16C3782E5B:102622","location":"PA - Lancaster - Lancaster, PA 17601","reposts":4,"title":"Guest Experience & Sales Manager"}
 {"company":"Artemis Wax","first_seen":"2026-12-16","id":"paycom:E672D0A9940C4D0A9446EE16C3782E5B:102778","location":"NJ - Mount Laurel - Mount Laurel, NJ 08054","reposts":23,"title":"WAX SPECIALIST"}
+{"company":"Artemis Wax","first_seen":"2026-12-16","id":"paycom:E672D0A9940C4D0A9446EE16C3782E5B:102854","location":"CT - West Hartford - West Hartford, CT 06117","reposts":23,"title":"WAX SPECIALIST"}
+{"company":"Artemis Wax","first_seen":"2026-12-16","id":"paycom:E672D0A9940C4D0A9446EE16C3782E5B:102870","location":"NY - Huntington Station Walt Whitman - Huntington Station, NY 11746","reposts":32,"title":"GUEST SERVICE ASSOCIATE"}
+{"company":"Artemis Wax","employment":"part_time","first_seen":"2026-12-16","id":"paycom:E672D0A9940C4D0A9446EE16C3782E5B:102895","location":"MA - Framingham - Framingham, MA 01701","reposts":23,"title":"WAX SPECIALIST"}
+{"company":"Artemis Wax","first_seen":"2026-12-16","id":"paycom:E672D0A9940C4D0A9446EE16C3782E5B:102961","location":"PA - North Wales - North Wales, PA 19454","posted":"15 hours a","reposts":23,"title":"WAX SPECIALIST"}
+{"company":"Artemis Wax","first_seen":"2026-12-16","id":"paycom:E672D0A9940C4D0A9446EE16C3782E5B:102969","location":"NJ - Totowa - Totowa, NJ 07512","reposts":32,"title":"GUEST SERVICE ASSOCIATE"}
 {"closed_at":"2026-12-04","company":"Artemis Wax","first_seen":"2026-11-25","id":"paycom:E672D0A9940C4D0A9446EE16C3782E5B:66218","location":"GA - Newnan - Newnan, GA 30265","reposts":2,"title":"WAX SPECIALIST"}
 {"closed_at":"2026-10-14","company":"Artemis Wax","employment":"full_time","first_seen":"2026-10-01","id":"paycom:E672D0A9940C4D0A9446EE16C3782E5B:74657","location":"United States","posted":"2024-11-22","team":"Management","title":"CENTER MANAGER IN TRAINING"}
 {"closed_at":"2026-11-25","company":"Artemis Wax","first_seen":"2026-11-25","id":"paycom:E672D0A9940C4D0A9446EE16C3782E5B:78724","location":"GA - Toco Hills - Atlanta, GA 30329","reposts":2,"title":"WAX SPECIALIST"}

@@ -297,7 +297,7 @@
 {"closed_at":"2026-12-15","company":"Allegiance Industries","first_seen":"2026-12-04","id":"paycom:8714ACAA11ACB55FABCF74B43350BEC8:603808","location":"012101 - Aiken, SC 29801","reposts":2,"title":"Day Porter"}
 {"closed_at":"2026-12-11","company":"Allegiance Industries","first_seen":"2026-12-05","id":"paycom:8714ACAA11ACB55FABCF74B43350BEC8:603840","location":"026015 - La Porte, IN 46350","title":"Day Shift Janitor"}
 {"closed_at":"2026-12-11","company":"Allegiance Industries","first_seen":"2026-12-05","id":"paycom:8714ACAA11ACB55FABCF74B43350BEC8:603844","location":"026015 - La Porte, IN 46350","title":"Night Shift Utility Worker"}
-{"company":"Allegiance Industries","first_seen":"2026-12-08","id":"paycom:8714ACAA11ACB55FABCF74B43350BEC8:604107","location":"070071 - Spartanburg, SC 29307","reposts":1,"title":"1st Shift Security Guard"}
+{"closed_at":"2026-12-16","company":"Allegiance Industries","first_seen":"2026-12-08","id":"paycom:8714ACAA11ACB55FABCF74B43350BEC8:604107","location":"070071 - Spartanburg, SC 29307","reposts":1,"title":"1st Shift Security Guard"}
 {"company":"Allegiance Industries","first_seen":"2026-12-08","id":"paycom:8714ACAA11ACB55FABCF74B43350BEC8:604115","location":"020026 - Cottonton, AL 36851","reposts":4,"title":"1st Shift General Cleaner"}
 {"company":"Allegiance Industries","first_seen":"2026-12-08","id":"paycom:8714ACAA11ACB55FABCF74B43350BEC8:604147","location":"071045 - Claremont, NC 28610","title":"Security Site Supervisor"}
 {"company":"Allegiance Industries","first_seen":"2026-12-08","id":"paycom:8714ACAA11ACB55FABCF74B43350BEC8:604156","location":"071045 - Claremont, NC 28610","reposts":1,"title":"1st Shift Security Guard"}
@@ -318,12 +318,12 @@
 {"company":"Allegiance Industries","first_seen":"2026-12-10","id":"paycom:8714ACAA11ACB55FABCF74B43350BEC8:605025","location":"022027 - Kingsport, TN 37660","reposts":3,"title":"2nd Shift Utility/Floor Tech"}
 {"company":"Allegiance Industries","first_seen":"2026-12-10","id":"paycom:8714ACAA11ACB55FABCF74B43350BEC8:605071","location":"019283 - Mt Holly, NC 28120","title":"2nd Shift Baler Operator"}
 {"closed_at":"2026-12-14","company":"Allegiance Industries","first_seen":"2026-12-10","id":"paycom:8714ACAA11ACB55FABCF74B43350BEC8:605171","location":"Ashland City, TN - Ashland City, TN 37015","title":"Security Site Supervisor"}
-{"closed_at":"2026-12-14","company":"Allegiance Industries","first_seen":"2026-12-10","id":"paycom:8714ACAA11ACB55FABCF74B43350BEC8:605175","location":"Ashland City, TN - Ashland City, TN 37015","title":"Security Guard"}
-{"closed_at":"2026-12-14","company":"Allegiance Industries","first_seen":"2026-12-10","id":"paycom:8714ACAA11ACB55FABCF74B43350BEC8:605181","location":"Ashland City, TN - Ashland City, TN 37015","title":"Security Guard - 2nd shift"}
-{"closed_at":"2026-12-14","company":"Allegiance Industries","first_seen":"2026-12-10","id":"paycom:8714ACAA11ACB55FABCF74B43350BEC8:605190","location":"Ashland City, TN - Ashland City, TN 37015","title":"Security Guard - 3rd shift"}
+{"company":"Allegiance Industries","first_seen":"2026-12-10","id":"paycom:8714ACAA11ACB55FABCF74B43350BEC8:605175","location":"Ashland City, TN - Ashland City, TN 37015","title":"Security Guard"}
+{"company":"Allegiance Industries","first_seen":"2026-12-10","id":"paycom:8714ACAA11ACB55FABCF74B43350BEC8:605181","location":"Ashland City, TN - Ashland City, TN 37015","title":"Security Guard - 2nd shift"}
+{"company":"Allegiance Industries","first_seen":"2026-12-10","id":"paycom:8714ACAA11ACB55FABCF74B43350BEC8:605190","location":"Ashland City, TN - Ashland City, TN 37015","title":"Security Guard - 3rd shift"}
 {"company":"Allegiance Industries","first_seen":"2026-12-10","id":"paycom:8714ACAA11ACB55FABCF74B43350BEC8:605200","location":"090001 - Columbia, SC 29201","title":"Security Guard (weekend shift)"}
 {"company":"Allegiance Industries","first_seen":"2026-12-11","id":"paycom:8714ACAA11ACB55FABCF74B43350BEC8:605279","location":"024106 - Fork Union, VA 23055","title":"Floor Tech 1st  shift"}
-{"company":"Allegiance Industries","first_seen":"2026-12-11","id":"paycom:8714ACAA11ACB55FABCF74B43350BEC8:605331","location":"012161 - Prosperity, SC 29127","reposts":3,"title":"General Cleaner - 1st Shift"}
+{"closed_at":"2026-12-16","company":"Allegiance Industries","first_seen":"2026-12-11","id":"paycom:8714ACAA11ACB55FABCF74B43350BEC8:605331","location":"012161 - Prosperity, SC 29127","reposts":3,"title":"General Cleaner - 1st Shift"}
 {"company":"Allegiance Industries","first_seen":"2026-12-11","id":"paycom:8714ACAA11ACB55FABCF74B43350BEC8:605360","location":"028008 - Jacksonville, FL 32209","reposts":9,"title":"2nd Shift General Cleaner"}
 {"company":"Allegiance Industries","first_seen":"2026-12-11","id":"paycom:8714ACAA11ACB55FABCF74B43350BEC8:605364","location":"028008 - Jacksonville, FL 32209","title":"Lead Floor Tech"}
 {"company":"Allegiance Industries","first_seen":"2026-12-11","id":"paycom:8714ACAA11ACB55FABCF74B43350BEC8:605389","location":"024110 - Newport News, VA 23607","reposts":9,"title":"2nd Shift General Cleaner"}
@@ -343,3 +343,6 @@
 {"company":"Allegiance Industries","first_seen":"2026-12-15","id":"paycom:8714ACAA11ACB55FABCF74B43350BEC8:606324","location":"022034 - Dickson, TN 37055","reposts":1,"title":"Part - Time Day Porter"}
 {"company":"Allegiance Industries","first_seen":"2026-12-15","id":"paycom:8714ACAA11ACB55FABCF74B43350BEC8:606346","location":"021038 - Hebron, OH 43025-9409","reposts":8,"title":"2nd Shift General Cleaner"}
 {"company":"Allegiance Industries","first_seen":"2026-12-15","id":"paycom:8714ACAA11ACB55FABCF74B43350BEC8:606550","location":"012158 - West Columbia, SC 29172","reposts":8,"title":"General Cleaner"}
+{"company":"Allegiance Industries","first_seen":"2026-12-16","id":"paycom:8714ACAA11ACB55FABCF74B43350BEC8:606981","location":"090001 - Columbia, SC 29201","title":"Division Manager - Janitorial Operations"}
+{"company":"Allegiance Industries","first_seen":"2026-12-16","id":"paycom:8714ACAA11ACB55FABCF74B43350BEC8:607108","location":"021018 - Mentor, OH 44060; 021019 - Painesville, OH 44077","reposts":1,"title":"Custodial Supervisor - Night Shift"}
+{"company":"Allegiance Industries","first_seen":"2026-12-16","id":"paycom:8714ACAA11ACB55FABCF74B43350BEC8:607130","location":"070087 - Bethune, SC 29009","title":"Security Guard (floater)"}

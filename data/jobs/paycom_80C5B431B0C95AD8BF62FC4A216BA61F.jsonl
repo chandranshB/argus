@@ -259,7 +259,7 @@
 {"company":"CFG Health Systems","employment":"part_time","first_seen":"2026-12-02","id":"paycom:80C5B431B0C95AD8BF62FC4A216BA61F:175868","location":"Bridgeton, NJ 08302","reposts":8,"title":"Registered Nurse"}
 {"company":"CFG Health Systems","employment":"part_time","first_seen":"2026-12-03","id":"paycom:80C5B431B0C95AD8BF62FC4A216BA61F:175885","location":"Bridgeton, NJ 08302","reposts":8,"title":"Registered Nurse"}
 {"company":"CFG Health Systems","employment":"part_time","first_seen":"2026-12-02","id":"paycom:80C5B431B0C95AD8BF62FC4A216BA61F:175928","location":"Portland, ME 04102","reposts":1,"title":"Nurse Practitioner"}
-{"company":"CFG Health Systems","employment":"full_time","first_seen":"2026-12-03","id":"paycom:80C5B431B0C95AD8BF62FC4A216BA61F:175990","location":"Mays Landing, NJ 08330","reposts":8,"title":"Registered Nurse"}
+{"closed_at":"2026-12-16","company":"CFG Health Systems","employment":"full_time","first_seen":"2026-12-03","id":"paycom:80C5B431B0C95AD8BF62FC4A216BA61F:175990","location":"Mays Landing, NJ 08330","reposts":8,"title":"Registered Nurse"}
 {"closed_at":"2026-12-16","company":"CFG Health Systems","employment":"full_time","first_seen":"2026-12-03","id":"paycom:80C5B431B0C95AD8BF62FC4A216BA61F:176025","location":"Albany, NY 12211","reposts":8,"title":"Registered Nurse"}
 {"closed_at":"2026-12-10","company":"CFG Health Systems","employment":"full_time","first_seen":"2026-12-03","id":"paycom:80C5B431B0C95AD8BF62FC4A216BA61F:176108","location":"Mount Laurel, NJ 08054","skills":["accounts_payable"],"title":"Accounts Payable Clerk"}
 {"company":"CFG Health Systems","employment":"part_time","first_seen":"2026-12-03","id":"paycom:80C5B431B0C95AD8BF62FC4A216BA61F:176116","location":"Bridgeton, NJ 08302","reposts":1,"title":"Dental Assistant"}
@@ -289,6 +289,10 @@
 {"company":"CFG Health Systems","employment":"part_time","first_seen":"2026-12-16","id":"paycom:80C5B431B0C95AD8BF62FC4A216BA61F:178544","location":"Mays Landing, NJ 08330","reposts":11,"title":"Licensed Practical Nurse"}
 {"company":"CFG Health Systems","employment":"full_time","first_seen":"2026-12-16","id":"paycom:80C5B431B0C95AD8BF62FC4A216BA61F:178608","location":"Mays Landing, NJ 08330","title":"Nurse Practitioner"}
 {"company":"CFG Health Systems","employment":"full_time","first_seen":"2026-12-16","id":"paycom:80C5B431B0C95AD8BF62FC4A216BA61F:178646","location":"Camden, NJ 08103","reposts":13,"title":"Licensed Practical Nurse LPN"}
+{"company":"CFG Health Systems","first_seen":"2026-12-16","id":"paycom:80C5B431B0C95AD8BF62FC4A216BA61F:178750","location":"Goshen, NY 10924","reposts":22,"title":"Registered Nurse"}
+{"company":"CFG Health Systems","employment":"full_time","first_seen":"2026-12-16","id":"paycom:80C5B431B0C95AD8BF62FC4A216BA61F:178757","location":"Tallahassee, FL 32304","reposts":1,"title":"Director of Nursing"}
+{"company":"CFG Health Systems","first_seen":"2026-12-16","id":"paycom:80C5B431B0C95AD8BF62FC4A216BA61F:178782","location":"Monroe Township, NJ 08831","reposts":22,"title":"Registered Nurse"}
+{"company":"CFG Health Systems","first_seen":"2026-12-16","id":"paycom:80C5B431B0C95AD8BF62FC4A216BA61F:178856","location":"Bridgeton, NJ 08302","reposts":11,"title":"Licensed Practical Nurse"}
 {"company":"CFG Health Systems","employment":"full_time","first_seen":"2026-10-01","id":"paycom:80C5B431B0C95AD8BF62FC4A216BA61F:30495","location":"Newark, NJ 07105","title":"Registered Nurse/CQI/Qual Assurance Coord"}
 {"closed_at":"2026-11-25","company":"CFG Health Systems","employment":"part_time","first_seen":"2026-11-25","id":"paycom:80C5B431B0C95AD8BF62FC4A216BA61F:36053","location":"Bridgeton, NJ 08302","reposts":2,"title":"Registered Nurse RN"}
 {"company":"CFG Health Systems","employment":"part_time","first_seen":"2026-10-01","id":"paycom:80C5B431B0C95AD8BF62FC4A216BA61F:47583","location":"Newark, NJ 07105","title":"Dental Hygienist"}

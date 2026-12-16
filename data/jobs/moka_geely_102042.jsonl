@@ -537,7 +537,7 @@
 {"company":"吉利","first_seen":"2026-11-09","id":"moka:geely/102042:519fcca0-739d-4f19-b52d-4bff3955f44f","location":"慈溪市","posted":"2026-10-19","team":"吉利汽车集团","title":"软件质量管理岗"}
 {"company":"吉利","first_seen":"2026-11-09","id":"moka:geely/102042:51a93b74-666a-4d61-bba4-fb1b32eb6198","location":"徐汇区, 慈溪市","posted":"2026-08-27","team":"吉利汽车集团","title":"智能化汽车生态管理专家"}
 {"company":"吉利","first_seen":"2026-11-25","id":"moka:geely/102042:51d4d306-63d5-47fb-9274-0060590e69ff","location":"慈溪市","posted":"2026-05-09","team":"吉利汽车集团","title":"车辆管理"}
-{"company":"吉利","first_seen":"2026-11-25","id":"moka:geely/102042:51dc4f84-ae7d-47b7-9f9b-24083e385e56","location":"萧山区","pay":[15,25,"CNY"],"posted":"2025-12-22","team":"极氪科技集团","title":"新媒体运营"}
+{"closed_at":"2026-12-16","company":"吉利","first_seen":"2026-11-25","id":"moka:geely/102042:51dc4f84-ae7d-47b7-9f9b-24083e385e56","location":"萧山区","pay":[15,25,"CNY"],"posted":"2025-12-22","team":"极氪科技集团","title":"新媒体运营"}
 {"company":"吉利","first_seen":"2026-11-09","id":"moka:geely/102042:527a925e-0547-44a5-861b-777b49dc5081","location":"慈溪市","posted":"2026-10-15","team":"吉利汽车集团","title":"诊断平台开发岗"}
 {"closed_at":"2026-11-19","company":"吉利","first_seen":"2026-11-09","id":"moka:geely/102042:52bedb13-5f1e-4575-8271-c96831199032","location":"宁波市, 上海市","posted":"2026-09-17","team":"吉利汽车集团","title":"语音标定工程师"}
 {"company":"吉利","first_seen":"2026-11-20","id":"moka:geely/102042:52e2fd0b-58b1-402f-be6b-fdf54663d09a","location":"钱塘区","posted":"2026-11-23","team":"远程商用车集团","title":"补能控制系统开发主任工程师"}
@@ -1352,7 +1352,7 @@
 {"company":"吉利","first_seen":"2026-11-09","id":"moka:geely/102042:d0ed210b-fe6c-4317-9b58-5fbc708598b0","location":"慈溪市","posted":"2026-09-16","skills":["python"],"team":"吉利汽车集团","title":"VD CAE 车辆动力学仿真-极氪院"}
 {"company":"吉利","first_seen":"2026-11-10","id":"moka:geely/102042:d0fce5c5-dcfe-4da2-a7ff-4e93352d11de","location":"萧山区","posted":"2026-11-10","team":"吉利汽车集团","title":"品牌管理经理（BTL 活动管理）"}
 {"company":"吉利","first_seen":"2026-11-09","id":"moka:geely/102042:d0fe3d58-a8da-4774-87ca-db466930bef3","location":"宁波市","pay":[50,70,"CNY"],"posted":"2026-10-15","team":"吉利汽车集团","title":"光模块专家"}
-{"company":"吉利","first_seen":"2026-11-11","id":"moka:geely/102042:d10c84f0-33af-4767-a1f5-1ed8a745c037","location":"宁波市","pay":[20,40,"CNY"],"posted":"2026-12-15","skills":["python"],"team":"吉利汽车集团","title":"数据分析师（数据建模方向）"}
+{"company":"吉利","first_seen":"2026-11-11","id":"moka:geely/102042:d10c84f0-33af-4767-a1f5-1ed8a745c037","location":"宁波市","pay":[20,40,"CNY"],"posted":"2026-12-16","skills":["python"],"team":"吉利汽车集团","title":"数据分析师（数据建模方向）"}
 {"company":"吉利","first_seen":"2026-11-09","id":"moka:geely/102042:d128fa56-736b-4292-be6a-144aa411c3a4","location":"慈溪市","posted":"2026-09-17","team":"吉利汽车集团","title":"热管理系统集成岗"}
 {"company":"吉利","first_seen":"2026-11-09","id":"moka:geely/102042:d14dd36a-a2e5-4383-b7bd-584ea423bd78","location":"慈溪市","posted":"2026-09-16","skills":["sap"],"team":"吉利汽车集团","title":"SAP 开发实施顾问"}
 {"company":"吉利","first_seen":"2026-11-17","id":"moka:geely/102042:d16c731b-4885-443b-bf74-1ce4a8c935e4","location":"萧山区","posted":"2026-11-24","skills":["mysql","postgres","kubernetes"],"team":"吉利汽车集团","title":"DBA 数据库工程师（运维+开发复合方向）"}

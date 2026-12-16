@@ -14,7 +14,7 @@
 {"company":"RK Industries","first_seen":"2026-10-30","id":"jobvite:rkmi:o3nVAfwF","title":"Journeyman Electrician"}
 {"closed_at":"2026-12-02","company":"RK Industries","first_seen":"2026-11-08","id":"jobvite:rkmi:o4bwAfw5","title":"Estimator (Steel & Mechanical)"}
 {"company":"RK Industries","first_seen":"2026-11-08","id":"jobvite:rkmi:o4xUAfwP","title":"Transportation Manager"}
-{"company":"RK Industries","first_seen":"2026-11-17","id":"jobvite:rkmi:o50PAfwe","title":"Sr. Project Manager"}
+{"closed_at":"2026-12-16","company":"RK Industries","first_seen":"2026-11-17","id":"jobvite:rkmi:o50PAfwe","title":"Sr. Project Manager"}
 {"closed_at":"2026-12-01","company":"RK Industries","first_seen":"2026-11-08","id":"jobvite:rkmi:o5QuAfwJ","title":"Ironworker"}
 {"company":"RK Industries","first_seen":"2026-12-01","id":"jobvite:rkmi:o5T9Bfws","title":"Construction - Project Manager"}
 {"company":"RK Industries","first_seen":"2026-11-08","id":"jobvite:rkmi:o5qZAfwO","title":"Production Planner"}
@@ -39,6 +39,7 @@
 {"closed_at":"2026-12-11","company":"RK Industries","first_seen":"2026-11-08","id":"jobvite:rkmi:oAKVAfwz","title":"Manufacturing Engineer"}
 {"closed_at":"2026-11-27","company":"RK Industries","first_seen":"2026-11-24","id":"jobvite:rkmi:oAU8AfwW","title":"Business Development Specialist"}
 {"closed_at":"2026-12-02","company":"RK Industries","first_seen":"2026-10-30","id":"jobvite:rkmi:oAhZAfwa","title":"Material Handler"}
+{"company":"RK Industries","first_seen":"2026-12-16","id":"jobvite:rkmi:oAmeBfwv","reposts":1,"title":"Project Engineer"}
 {"closed_at":"2026-11-14","company":"RK Industries","first_seen":"2026-11-08","id":"jobvite:rkmi:oB3dAfwb","title":"Structural Shop Foreman"}
 {"closed_at":"2026-12-15","company":"RK Industries","first_seen":"2026-11-08","id":"jobvite:rkmi:oBF3AfwD","title":"Human Resources Business Partner"}
 {"company":"RK Industries","first_seen":"2026-11-11","id":"jobvite:rkmi:oCH5AfwI","title":"Quality Inspector - CWI"}
@@ -50,10 +51,11 @@
 {"closed_at":"2026-12-01","company":"RK Industries","first_seen":"2026-11-08","id":"jobvite:rkmi:oE0uAfws","title":"Project Engineer"}
 {"company":"RK Industries","first_seen":"2026-12-15","id":"jobvite:rkmi:oEFdBfwR","reposts":1,"title":"Lead Commercial HVAC Installer"}
 {"closed_at":"2026-11-24","company":"RK Industries","first_seen":"2026-11-08","id":"jobvite:rkmi:oEQxAfwl","title":"Quality Inspector - Journeyman Electrician"}
+{"company":"RK Industries","first_seen":"2026-12-16","id":"jobvite:rkmi:oEreBfwE","reposts":1,"title":"Purchasing Agent"}
 {"company":"RK Industries","first_seen":"2026-12-08","id":"jobvite:rkmi:oFDbBfwO","title":"Lead Manufacturing Engineer"}
 {"closed_at":"2026-11-20","company":"RK Industries","first_seen":"2026-11-08","id":"jobvite:rkmi:oFWlAfwg","title":"Installer"}
 {"closed_at":"2026-11-11","company":"RK Industries","first_seen":"2026-11-08","id":"jobvite:rkmi:oFaPAfwY","title":"Project Manager - Mechanical"}
-{"company":"RK Industries","first_seen":"2026-10-30","id":"jobvite:rkmi:oG62Afw8","title":"Quality Inspector - Journeyman Electrician"}
+{"closed_at":"2026-12-16","company":"RK Industries","first_seen":"2026-10-30","id":"jobvite:rkmi:oG62Afw8","title":"Quality Inspector - Journeyman Electrician"}
 {"company":"RK Industries","first_seen":"2026-11-08","id":"jobvite:rkmi:oG7VAfw2","title":"Mechanical Superintendent - Pipefitting"}
 {"company":"RK Industries","first_seen":"2026-11-11","id":"jobvite:rkmi:oGA5AfwF","title":"Project Manager - Mechanical"}
 {"company":"RK Industries","first_seen":"2026-11-08","id":"jobvite:rkmi:oGHXAfwE","title":"Project Manager"}
@@ -69,7 +71,7 @@
 {"closed_at":"2026-11-11","company":"RK Industries","first_seen":"2026-11-08","id":"jobvite:rkmi:oIXJAfwI","title":"Shop Superintendent (Pipe)"}
 {"company":"RK Industries","first_seen":"2026-11-08","id":"jobvite:rkmi:oIZKAfwL","title":"Estimator - Water"}
 {"company":"RK Industries","first_seen":"2026-11-08","id":"jobvite:rkmi:oIf3Afwk","title":"Project Coordinator"}
-{"closed_at":"2026-12-15","company":"RK Industries","first_seen":"2026-11-08","id":"jobvite:rkmi:oJq1Afwu","title":"Field Engineer"}
+{"company":"RK Industries","first_seen":"2026-11-08","id":"jobvite:rkmi:oJq1Afwu","title":"Field Engineer"}
 {"company":"RK Industries","first_seen":"2026-11-08","id":"jobvite:rkmi:oJqcAfwF","title":"Mechanical/Plumbing - Technical Sales Engineer"}
 {"closed_at":"2026-11-20","company":"RK Industries","first_seen":"2026-11-08","id":"jobvite:rkmi:oK3YAfw5","title":"Installer"}
 {"company":"RK Industries","first_seen":"2026-11-24","id":"jobvite:rkmi:oKJ7AfwU","title":"Senior Project Manager - Mechanical"}
@@ -86,7 +88,7 @@
 {"closed_at":"2026-11-24","company":"RK Industries","first_seen":"2026-11-08","id":"jobvite:rkmi:oOXBAfwG","title":"HSE Superintendent - Electrical"}
 {"company":"RK Industries","first_seen":"2026-11-09","id":"jobvite:rkmi:oOY5Afwb","reposts":1,"title":"HVAC Service Technician"}
 {"closed_at":"2026-11-19","company":"RK Industries","first_seen":"2026-11-18","id":"jobvite:rkmi:oOb7Afwq","skills":["talent_acquisition"],"title":"Talent Acquisition Manager"}
-{"company":"RK Industries","first_seen":"2026-11-08","id":"jobvite:rkmi:oOcKAfw4","title":"Journeyman - Sheet Metal Installer"}
+{"closed_at":"2026-12-16","company":"RK Industries","first_seen":"2026-11-08","id":"jobvite:rkmi:oOcKAfw4","title":"Journeyman - Sheet Metal Installer"}
 {"company":"RK Industries","first_seen":"2026-11-11","id":"jobvite:rkmi:oPB5AfwP","title":"Safety Specialist - Field"}
 {"company":"RK Industries","first_seen":"2026-11-11","id":"jobvite:rkmi:oPG5AfwU","title":"Project Manager - Mechanical"}
 {"company":"RK Industries","first_seen":"2026-11-08","id":"jobvite:rkmi:oPLOAfwI","skills":["welding"],"title":"Robotics Welding Programmer"}
@@ -102,9 +104,10 @@
 {"closed_at":"2026-11-19","company":"RK Industries","first_seen":"2026-11-08","id":"jobvite:rkmi:oTV0Afw8","title":"General Foreman"}
 {"company":"RK Industries","first_seen":"2026-11-08","id":"jobvite:rkmi:oTt3AfwJ","title":"HVAC Service Technician"}
 {"closed_at":"2026-12-01","company":"RK Industries","first_seen":"2026-11-08","id":"jobvite:rkmi:oU1dAfws","title":"Ironworker Foreman"}
+{"company":"RK Industries","first_seen":"2026-12-16","id":"jobvite:rkmi:oUmeBfwP","reposts":1,"title":"Quality Inspector - Journeyman Electrician"}
 {"company":"RK Industries","first_seen":"2026-11-18","id":"jobvite:rkmi:oUq7AfwL","title":"Installer"}
 {"closed_at":"2026-11-24","company":"RK Industries","first_seen":"2026-11-08","id":"jobvite:rkmi:oVkZAfwy","skills":["accounts_payable"],"title":"Accounts Payable Specialist"}
-{"company":"RK Industries","first_seen":"2026-11-08","id":"jobvite:rkmi:oX2MAfw5","title":"Material Handler"}
+{"closed_at":"2026-12-16","company":"RK Industries","first_seen":"2026-11-08","id":"jobvite:rkmi:oX2MAfw5","title":"Material Handler"}
 {"company":"RK Industries","first_seen":"2026-11-11","id":"jobvite:rkmi:oXD5AfwZ","title":"Assistant Project Manager"}
 {"company":"RK Industries","first_seen":"2026-12-01","id":"jobvite:rkmi:oXH9Bfw8","title":"Project Engineer"}
 {"company":"RK Industries","first_seen":"2026-11-08","id":"jobvite:rkmi:oXJKAfwK","title":"Shop Superintendent (Plumbing)"}
@@ -177,10 +180,11 @@
 {"company":"RK Industries","first_seen":"2026-12-01","id":"jobvite:rkmi:ooU9BfwM","title":"Estimator (Steel & Mechanical)"}
 {"company":"RK Industries","first_seen":"2026-11-18","id":"jobvite:rkmi:oop7Afwe","title":"HVAC & Chiller Superintendent"}
 {"closed_at":"2026-12-03","company":"RK Industries","first_seen":"2026-11-18","id":"jobvite:rkmi:opd7Afw3","title":"Shipping & Receiving Coordinator"}
-{"company":"RK Industries","first_seen":"2026-11-08","id":"jobvite:rkmi:opgPAfwO","title":"Operations Manager"}
+{"closed_at":"2026-12-16","company":"RK Industries","first_seen":"2026-11-08","id":"jobvite:rkmi:opgPAfwO","title":"Operations Manager"}
 {"closed_at":"2026-11-17","company":"RK Industries","first_seen":"2026-11-08","id":"jobvite:rkmi:oqIXAfwp","title":"Material Handler Supervisor"}
 {"company":"RK Industries","first_seen":"2026-11-08","id":"jobvite:rkmi:oqJRAfwk","title":"Machine Operator Steel"}
 {"closed_at":"2026-12-16","company":"RK Industries","first_seen":"2026-11-24","id":"jobvite:rkmi:oqcOAfwK","title":"Refrigeration-Sheet Metal- Journeyman"}
+{"company":"RK Industries","first_seen":"2026-12-16","id":"jobvite:rkmi:oqoeBfwn","title":"Journeyman - Sheet Metal Installer"}
 {"company":"RK Industries","first_seen":"2026-11-19","id":"jobvite:rkmi:orO7AfwG","title":"Shop Welders- Stainless Steel TIG"}
 {"closed_at":"2026-11-11","company":"RK Industries","first_seen":"2026-11-08","id":"jobvite:rkmi:orlyAfwE","title":"Shop Superintendent (Sheet Metal)"}
 {"closed_at":"2026-11-09","company":"RK Industries","first_seen":"2026-11-08","id":"jobvite:rkmi:orrSAfw4","title":"HVAC Service Technician"}
@@ -203,6 +207,7 @@
 {"closed_at":"2026-11-24","company":"RK Industries","first_seen":"2026-11-08","id":"jobvite:rkmi:ovbSAfwS","title":"General Foreman - Plumbing"}
 {"company":"RK Industries","first_seen":"2026-12-09","id":"jobvite:rkmi:ovbcBfwd","title":"Production Manager"}
 {"closed_at":"2026-12-04","company":"RK Industries","first_seen":"2026-11-18","id":"jobvite:rkmi:ovm7Afwi","title":"HVAC Specialist - Data Center Operations"}
+{"company":"RK Industries","first_seen":"2026-12-16","id":"jobvite:rkmi:ovoeBfws","title":"HSE Manufacturing Engineer-Mission Critical"}
 {"company":"RK Industries","first_seen":"2026-11-08","id":"jobvite:rkmi:ow7VAfwS","title":"Mechanical Superintendent"}
 {"company":"RK Industries","first_seen":"2026-11-08","id":"jobvite:rkmi:owj3Afwc","title":"General Foreman Electrician"}
 {"closed_at":"2026-12-03","company":"RK Industries","first_seen":"2026-11-08","id":"jobvite:rkmi:owvVAfwg","title":"Project Manager - WATER"}
@@ -213,7 +218,7 @@
 {"closed_at":"2026-11-24","company":"RK Industries","first_seen":"2026-11-08","id":"jobvite:rkmi:oxRNAfwv","title":"Journeyman - Plumber"}
 {"company":"RK Industries","first_seen":"2026-11-25","id":"jobvite:rkmi:oxoSAfw7","title":"Trade Foreman - Pipe"}
 {"company":"RK Industries","first_seen":"2026-11-08","id":"jobvite:rkmi:oyUPAfwB","title":"Project/CAD Designer"}
-{"company":"RK Industries","first_seen":"2026-11-18","id":"jobvite:rkmi:oyc7Afwb","title":"High Volume Craft Recruiter"}
+{"closed_at":"2026-12-16","company":"RK Industries","first_seen":"2026-11-18","id":"jobvite:rkmi:oyc7Afwb","title":"High Volume Craft Recruiter"}
 {"company":"RK Industries","first_seen":"2026-11-08","id":"jobvite:rkmi:oyt3Afwo","title":"HVAC Service Technician"}
 {"company":"RK Industries","first_seen":"2026-12-03","id":"jobvite:rkmi:ozGaBfwK","title":"Project Manager - WATER"}
 {"company":"RK Industries","first_seen":"2026-11-19","id":"jobvite:rkmi:ozO7AfwO","title":"6G Certified Field Welder"}

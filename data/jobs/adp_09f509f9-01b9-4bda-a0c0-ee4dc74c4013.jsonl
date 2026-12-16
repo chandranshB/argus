@@ -110,7 +110,7 @@
 {"company":"Cenavera","first_seen":"2026-12-01","id":"adp:09f509f9-01b9-4bda-a0c0-ee4dc74c4013:9201889632398_44","location":"Sells, AZ","posted":"2026-12-01","reposts":26,"title":"Foodservice Worker"}
 {"company":"Cenavera","first_seen":"2026-12-02","id":"adp:09f509f9-01b9-4bda-a0c0-ee4dc74c4013:9201889632398_90","location":"Edna, TX","posted":"2026-12-01","reposts":10,"title":"Kitchen Manager"}
 {"company":"Cenavera","first_seen":"2026-12-03","id":"adp:09f509f9-01b9-4bda-a0c0-ee4dc74c4013:9201889632409_171","location":"Jackson, MI","posted":"2026-12-02","reposts":4,"title":"Utilities Delivery Driver"}
-{"company":"Cenavera","first_seen":"2026-12-01","id":"adp:09f509f9-01b9-4bda-a0c0-ee4dc74c4013:9201889632409_53","location":"Tuscon, AZ","pay":[50000,52000,"USD"],"posted":"2026-12-01","reposts":9,"title":"General Manager"}
+{"closed_at":"2026-12-16","company":"Cenavera","first_seen":"2026-12-01","id":"adp:09f509f9-01b9-4bda-a0c0-ee4dc74c4013:9201889632409_53","location":"Tuscon, AZ","pay":[50000,52000,"USD"],"posted":"2026-12-01","reposts":9,"title":"General Manager"}
 {"company":"Cenavera","first_seen":"2026-12-08","id":"adp:09f509f9-01b9-4bda-a0c0-ee4dc74c4013:9201892602103_250","location":"Rangely, CO","pay":[72000,78000,"USD"],"posted":"2026-12-08","title":"Chef Manager"}
 {"company":"Cenavera","first_seen":"2026-12-10","id":"adp:09f509f9-01b9-4bda-a0c0-ee4dc74c4013:9201892602103_363","location":"Jackson, MI","posted":"2026-12-09","reposts":34,"title":"Foodservice Worker"}
 {"company":"Cenavera","first_seen":"2026-12-10","id":"adp:09f509f9-01b9-4bda-a0c0-ee4dc74c4013:9201892602186_346","location":"Jackson, MI","pay":[37440,39520,"USD"],"posted":"2026-12-09","reposts":1,"title":"Assistant Kitchen Manager"}
@@ -127,7 +127,9 @@
 {"company":"Cenavera","first_seen":"2026-12-10","id":"adp:09f509f9-01b9-4bda-a0c0-ee4dc74c4013:9201892628106_423","location":"Germantown, TN","posted":"2026-12-10","reposts":34,"title":"Foodservice Worker"}
 {"company":"Cenavera","first_seen":"2026-12-10","id":"adp:09f509f9-01b9-4bda-a0c0-ee4dc74c4013:9201892628106_548","location":"Alma, MI","posted":"2026-12-11","reposts":3,"title":"Kitchen Manager"}
 {"company":"Cenavera","first_seen":"2026-12-04","id":"adp:09f509f9-01b9-4bda-a0c0-ee4dc74c4013:9201892628106_82","location":"Rochester, NH","pay":[60000,65000,"USD"],"posted":"2026-12-05","reposts":3,"title":"District Chef"}
+{"company":"Cenavera","first_seen":"2026-12-16","id":"adp:09f509f9-01b9-4bda-a0c0-ee4dc74c4013:9201896639431_405","location":"Memphis, TN","pay":[31200,31200,"USD"],"posted":"2026-12-16","reposts":11,"title":"Foodservice Worker"}
 {"company":"Cenavera","first_seen":"2026-12-15","id":"adp:09f509f9-01b9-4bda-a0c0-ee4dc74c4013:9201896639694_220","location":"Guymon, OK","posted":"2026-12-15","reposts":3,"title":"Kitchen Manager"}
+{"company":"Cenavera","first_seen":"2026-12-16","id":"adp:09f509f9-01b9-4bda-a0c0-ee4dc74c4013:9201896639694_432","location":"Osakis, MN","pay":[29120,33280,"USD"],"posted":"2026-12-17","reposts":11,"title":"Foodservice Worker"}
 {"company":"Cenavera","first_seen":"2026-12-14","id":"adp:09f509f9-01b9-4bda-a0c0-ee4dc74c4013:9201896639694_63","location":"Plymouth, MI","pay":[35360,37440,"USD"],"posted":"2026-12-14","reposts":3,"title":"Kitchen Manager"}
 {"company":"Cenavera","first_seen":"2026-12-16","id":"adp:09f509f9-01b9-4bda-a0c0-ee4dc74c4013:9201896639943_513","location":"Grand Rapids, MI","pay":[31200,32240,"USD"],"posted":"2026-12-16","reposts":10,"title":"Foodservice Worker"}
 {"company":"Cenavera","first_seen":"2026-12-16","id":"adp:09f509f9-01b9-4bda-a0c0-ee4dc74c4013:9201896639943_538","location":"Grand Rapids, MI","pay":[35360,37440,"USD"],"posted":"2026-12-16","reposts":3,"title":"Kitchen Manager"}

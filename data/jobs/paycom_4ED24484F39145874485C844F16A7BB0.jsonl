@@ -262,8 +262,8 @@
 {"closed_at":"2026-12-10","company":"Juniper","first_seen":"2026-11-25","id":"paycom:4ED24484F39145874485C844F16A7BB0:227766","location":"Hilton Head, SC 29926","title":"Crew Member - Maintenance (51068)"}
 {"company":"Juniper","first_seen":"2026-11-25","id":"paycom:4ED24484F39145874485C844F16A7BB0:227814","location":"Fort Pierce, FL 34946","title":"Crew Member - Maintenance (51071)"}
 {"company":"Juniper","first_seen":"2026-11-25","id":"paycom:4ED24484F39145874485C844F16A7BB0:227826","location":"Fort Pierce, FL 34946","title":"Driver Crew Member - Maintenance (51072)"}
-{"company":"Juniper","first_seen":"2026-11-25","id":"paycom:4ED24484F39145874485C844F16A7BB0:227856","location":"Fort Myers, FL 33905","title":"Crew Leader - Maintenance (51076)"}
-{"company":"Juniper","first_seen":"2026-11-25","id":"paycom:4ED24484F39145874485C844F16A7BB0:227890","location":"Fort Myers, FL 33905","title":"Driver Crew Member - Maintenance (51079)"}
+{"closed_at":"2026-12-16","company":"Juniper","first_seen":"2026-11-25","id":"paycom:4ED24484F39145874485C844F16A7BB0:227856","location":"Fort Myers, FL 33905","title":"Crew Leader - Maintenance (51076)"}
+{"closed_at":"2026-12-16","company":"Juniper","first_seen":"2026-11-25","id":"paycom:4ED24484F39145874485C844F16A7BB0:227890","location":"Fort Myers, FL 33905","title":"Driver Crew Member - Maintenance (51079)"}
 {"company":"Juniper","first_seen":"2026-11-25","id":"paycom:4ED24484F39145874485C844F16A7BB0:227967","location":"Fort Myers, FL 33905","title":"Crew Member - Maintenance (51081)"}
 {"closed_at":"2026-12-08","company":"Juniper","first_seen":"2026-11-25","id":"paycom:4ED24484F39145874485C844F16A7BB0:228028","location":"Davie, FL 33314","title":"Driver Crew Member - Arbor (51082)"}
 {"company":"Juniper","first_seen":"2026-11-25","id":"paycom:4ED24484F39145874485C844F16A7BB0:228058","location":"Palm Beach Gardens, FL 33410","title":"Driver Crew Leader - Enhancements (51084)"}
@@ -272,7 +272,7 @@
 {"company":"Juniper","first_seen":"2026-11-25","id":"paycom:4ED24484F39145874485C844F16A7BB0:228149","location":"Davie, FL 33314","title":"Crew Leader - Maintenance (51088)"}
 {"company":"Juniper","first_seen":"2026-11-25","id":"paycom:4ED24484F39145874485C844F16A7BB0:228174","location":"Riviera Beach, FL 33404","title":"Crew Leader - Maintenance (51089)"}
 {"company":"Juniper","first_seen":"2026-11-25","id":"paycom:4ED24484F39145874485C844F16A7BB0:228191","location":"Weston, FL 33327","title":"Driver Crew Member - Maintenance (51090)"}
-{"company":"Juniper","first_seen":"2026-11-25","id":"paycom:4ED24484F39145874485C844F16A7BB0:228220","location":"Weston, FL 33327","title":"Crew Member - Maintenance (51091)"}
+{"closed_at":"2026-12-16","company":"Juniper","first_seen":"2026-11-25","id":"paycom:4ED24484F39145874485C844F16A7BB0:228220","location":"Weston, FL 33327","title":"Crew Member - Maintenance (51091)"}
 {"company":"Juniper","first_seen":"2026-11-25","id":"paycom:4ED24484F39145874485C844F16A7BB0:228257","location":"Riviera Beach, FL 33404","title":"Driver Crew Leader - Maintenance (51092)"}
 {"company":"Juniper","first_seen":"2026-11-25","id":"paycom:4ED24484F39145874485C844F16A7BB0:228272","location":"Riviera Beach, FL 33404","title":"Driver Crew Member - Maintenance (51093)"}
 {"company":"Juniper","first_seen":"2026-11-25","id":"paycom:4ED24484F39145874485C844F16A7BB0:228302","location":"Riviera Beach, FL 33404","title":"Crew Member - Maintenance (51094)"}
@@ -281,7 +281,7 @@
 {"company":"Juniper","first_seen":"2026-11-25","id":"paycom:4ED24484F39145874485C844F16A7BB0:228374","location":"Riviera Beach, FL 33404","title":"Agronomy Tech (51099)"}
 {"company":"Juniper","first_seen":"2026-11-25","id":"paycom:4ED24484F39145874485C844F16A7BB0:228410","location":"Bonita Springs, FL 34135","title":"Crew Member - Enhancements (51096)"}
 {"company":"Juniper","first_seen":"2026-11-25","id":"paycom:4ED24484F39145874485C844F16A7BB0:228449","location":"Bonita Springs, FL 34135","title":"Agronomy Manager (51103)"}
-{"company":"Juniper","first_seen":"2026-11-25","id":"paycom:4ED24484F39145874485C844F16A7BB0:228514","location":"Fort Myers, FL 33905","title":"Driver Crew Leader - Maintenance (51107)"}
+{"closed_at":"2026-12-16","company":"Juniper","first_seen":"2026-11-25","id":"paycom:4ED24484F39145874485C844F16A7BB0:228514","location":"Fort Myers, FL 33905","title":"Driver Crew Leader - Maintenance (51107)"}
 {"company":"Juniper","first_seen":"2026-11-25","id":"paycom:4ED24484F39145874485C844F16A7BB0:228546","location":"Fort Myers, FL 33908","title":"Crew Member - Enhancements (51108)"}
 {"company":"Juniper","first_seen":"2026-11-25","id":"paycom:4ED24484F39145874485C844F16A7BB0:228623","location":"Davie, FL 33314","title":"Crew Member - Maintenance (51109)"}
 {"company":"Juniper","first_seen":"2026-11-25","id":"paycom:4ED24484F39145874485C844F16A7BB0:228662","location":"Miami Lakes, FL 33018","title":"Driver Crew Leader - Sports Turf (51110)"}
@@ -329,3 +329,7 @@
 {"company":"Juniper","first_seen":"2026-12-15","id":"paycom:4ED24484F39145874485C844F16A7BB0:230499","location":"Naples, FL 34113","title":"Driver Crew Member - Maintenance (51211)"}
 {"company":"Juniper","first_seen":"2026-12-16","id":"paycom:4ED24484F39145874485C844F16A7BB0:230531","location":"Hilton Head, SC 29926","title":"Client Relations Manager - Maintenance (51214)"}
 {"company":"Juniper","first_seen":"2026-12-16","id":"paycom:4ED24484F39145874485C844F16A7BB0:230544","location":"San Antonio, FL 33576","title":"Crew Leader - Enhancements (51215)"}
+{"company":"Juniper","first_seen":"2026-12-16","id":"paycom:4ED24484F39145874485C844F16A7BB0:230617","location":"Hilton Head, SC 29926","title":"Crew Member - Maintenance (51221)"}
+{"company":"Juniper","first_seen":"2026-12-16","id":"paycom:4ED24484F39145874485C844F16A7BB0:230643","location":"Fort Myers, FL 33905","title":"Driver Crew Leader - Maintenance (51222)"}
+{"company":"Juniper","first_seen":"2026-12-16","id":"paycom:4ED24484F39145874485C844F16A7BB0:230656","location":"Fort Myers, FL 33905","title":"Crew Leader - Maintenance (51223)"}
+{"company":"Juniper","first_seen":"2026-12-16","id":"paycom:4ED24484F39145874485C844F16A7BB0:230671","location":"Fort Myers, FL 33905","title":"Driver Crew Member - Maintenance (51225)"}

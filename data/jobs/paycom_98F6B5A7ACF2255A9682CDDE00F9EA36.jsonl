@@ -53,7 +53,7 @@
 {"closed_at":"2026-12-01","company":"TK Health","first_seen":"2026-11-25","id":"paycom:98F6B5A7ACF2255A9682CDDE00F9EA36:143215","location":"Pulaski County Jail - Little Rock, AR 72204","title":"DON"}
 {"closed_at":"2026-12-05","company":"TK Health","first_seen":"2026-12-04","id":"paycom:98F6B5A7ACF2255A9682CDDE00F9EA36:143266","location":"Tulsa County Jail - Tulsa, OK 74103","reposts":3,"title":"CMA"}
 {"closed_at":"2026-12-08","company":"TK Health","first_seen":"2026-12-02","id":"paycom:98F6B5A7ACF2255A9682CDDE00F9EA36:143357","location":"Rockwall County Jail - Rockwall, TX 75087","reposts":3,"title":"LVN"}
-{"closed_at":"2026-12-04","company":"TK Health","first_seen":"2026-11-25","id":"paycom:98F6B5A7ACF2255A9682CDDE00F9EA36:143367","location":"Sevier County TN - Sevierville, TN 37862","reposts":2,"skills":["patient_care"],"title":"RN"}
+{"company":"TK Health","first_seen":"2026-11-25","id":"paycom:98F6B5A7ACF2255A9682CDDE00F9EA36:143367","location":"Sevier County TN - Sevierville, TN 37862","reposts":2,"skills":["patient_care"],"title":"RN"}
 {"closed_at":"2026-12-01","company":"TK Health","first_seen":"2026-11-25","id":"paycom:98F6B5A7ACF2255A9682CDDE00F9EA36:143388","location":"LeFlore County Jail - Poteau, OK 74953","reposts":2,"title":"LPN"}
 {"closed_at":"2026-12-11","company":"TK Health","first_seen":"2026-11-25","id":"paycom:98F6B5A7ACF2255A9682CDDE00F9EA36:143434","location":"Craighead County Jail - Jonesboro, AR 72401","reposts":2,"skills":["patient_care"],"title":"LPN"}
 {"company":"TK Health","first_seen":"2026-11-25","id":"paycom:98F6B5A7ACF2255A9682CDDE00F9EA36:143457","location":"Brown WI - Green Bay, WI 54311","reposts":2,"title":"LPN"}
@@ -94,6 +94,12 @@
 {"company":"TK Health","first_seen":"2026-12-14","id":"paycom:98F6B5A7ACF2255A9682CDDE00F9EA36:145036","location":"Gibson IN - Princeton, IN 47670","reposts":3,"title":"Mental Health Counselor"}
 {"company":"TK Health","first_seen":"2026-12-15","id":"paycom:98F6B5A7ACF2255A9682CDDE00F9EA36:145088","location":"Saline County Jail - Benton, AR 72015","reposts":9,"skills":["patient_care"],"title":"LPN"}
 {"company":"TK Health","first_seen":"2026-12-16","id":"paycom:98F6B5A7ACF2255A9682CDDE00F9EA36:145100","location":"Jefferson County Jail TX - Beaumont, TX 77705","reposts":4,"title":"LVN"}
+{"company":"TK Health","first_seen":"2026-12-16","id":"paycom:98F6B5A7ACF2255A9682CDDE00F9EA36:145111","location":"Gibson IN - Princeton, IN 47670","reposts":6,"title":"RN"}
 {"company":"TK Health","first_seen":"2026-12-16","id":"paycom:98F6B5A7ACF2255A9682CDDE00F9EA36:145115","location":"Floyd County Jail IN - New Albany, IN 47150","reposts":9,"skills":["patient_care"],"title":"LPN"}
 {"company":"TK Health","first_seen":"2026-12-16","id":"paycom:98F6B5A7ACF2255A9682CDDE00F9EA36:145128","location":"Okfuskee County Jail - Okemah, OK 74859","reposts":9,"title":"LPN"}
 {"company":"TK Health","first_seen":"2026-12-16","id":"paycom:98F6B5A7ACF2255A9682CDDE00F9EA36:145134","location":"Seminole County Jail - Wewoka, OK 74884","reposts":9,"title":"LPN"}
+{"company":"TK Health","first_seen":"2026-12-16","id":"paycom:98F6B5A7ACF2255A9682CDDE00F9EA36:145213","location":"Brown WI - Green Bay, WI 54311","reposts":5,"title":"Mental Health Counselor"}
+{"company":"TK Health","first_seen":"2026-12-16","id":"paycom:98F6B5A7ACF2255A9682CDDE00F9EA36:145219","location":"Aurora County Jail - Aurora, CO 80012","reposts":12,"skills":["patient_care"],"title":"LPN"}
+{"company":"TK Health","first_seen":"2026-12-16","id":"paycom:98F6B5A7ACF2255A9682CDDE00F9EA36:145223","location":"Aurora County Jail - Aurora, CO 80012","reposts":6,"skills":["patient_care"],"title":"RN"}
+{"company":"TK Health","first_seen":"2026-12-16","id":"paycom:98F6B5A7ACF2255A9682CDDE00F9EA36:145227","location":"Logan County Colorado Jail - Sterling, CO 80751","reposts":6,"skills":["patient_care"],"title":"RN"}
+{"company":"TK Health","first_seen":"2026-12-16","id":"paycom:98F6B5A7ACF2255A9682CDDE00F9EA36:145231","location":"Montrose County Jail - Montrose, CO 81401","reposts":12,"skills":["patient_care"],"title":"LPN"}

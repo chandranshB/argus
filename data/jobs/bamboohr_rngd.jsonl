@@ -5,6 +5,7 @@
 {"company":"RNGD","employment":"full_time","first_seen":"2026-11-08","id":"bamboohr:rngd:415","location":"Rayville, Louisiana","title":"Traveling Survey Manager (Southeast, US)"}
 {"company":"RNGD","employment":"full_time","first_seen":"2026-11-08","id":"bamboohr:rngd:444","location":"Rayville, Louisiana","team":"Field","title":"Traveling Laborer (Southeast, US)"}
 {"closed_at":"2026-11-16","company":"RNGD","employment":"full_time","first_seen":"2026-11-08","id":"bamboohr:rngd:447","location":"Metairie, Louisiana","team":"Project Management","title":"Quality Control Technician (Southeast, US)"}
+{"company":"RNGD","employment":"full_time","first_seen":"2026-12-16","id":"bamboohr:rngd:448","location":"Metairie, Louisiana","team":"VDC","title":"BIM Coordinator"}
 {"company":"RNGD","employment":"full_time","first_seen":"2026-11-08","id":"bamboohr:rngd:449","location":"Metairie, Louisiana","team":"Design","title":"Design Manager"}
 {"company":"RNGD","employment":"full_time","first_seen":"2026-11-08","id":"bamboohr:rngd:450","location":"Rayville, Louisiana","team":"Field","title":"Traveling Operator (Southeast, US)"}
 {"company":"RNGD","employment":"full_time","first_seen":"2026-11-08","id":"bamboohr:rngd:451","location":"Rayville, Louisiana","team":"Field","title":"Traveling Pipelayer (Rayville, LA)"}
@@ -55,7 +56,7 @@
 {"company":"RNGD","employment":"full_time","first_seen":"2026-11-08","id":"bamboohr:rngd:535","location":"Metairie, Louisiana","team":"Field Operations","title":"Field Engineer"}
 {"company":"RNGD","employment":"full_time","first_seen":"2026-11-08","id":"bamboohr:rngd:537","location":"Metairie, Louisiana","team":"Risk and Safety","title":"Director of Quality Control"}
 {"company":"RNGD","employment":"full_time","first_seen":"2026-11-08","id":"bamboohr:rngd:539","location":"Metairie, Louisiana","team":"Risk and Safety","title":"Field Safety Manager"}
-{"company":"RNGD","employment":"full_time","first_seen":"2026-11-08","id":"bamboohr:rngd:540","location":"Metairie, Louisiana","team":"Preconstruction","title":"Preconstruction Executive - Civil"}
+{"closed_at":"2026-12-16","company":"RNGD","employment":"full_time","first_seen":"2026-11-08","id":"bamboohr:rngd:540","location":"Metairie, Louisiana","team":"Preconstruction","title":"Preconstruction Executive - Civil"}
 {"company":"RNGD","employment":"full_time","first_seen":"2026-11-08","id":"bamboohr:rngd:541","location":"Belvidere, Tennessee","team":"WJP Management","title":"Ranch Superintendent"}
 {"closed_at":"2026-12-04","company":"RNGD","employment":"full_time","first_seen":"2026-11-08","id":"bamboohr:rngd:545","location":"Metairie, Louisiana","team":"Preconstruction Management","title":"Preconstruction Manager"}
 {"company":"RNGD","employment":"full_time","first_seen":"2026-11-08","id":"bamboohr:rngd:546","location":"Metairie, Louisiana","team":"Preconstruction Management","title":"Preconstruction Project Engineer"}
@@ -89,3 +90,6 @@
 {"company":"RNGD","employment":"full_time","first_seen":"2026-12-10","id":"bamboohr:rngd:580","location":"Metairie, Louisiana","team":"Preconstruction Management","title":"Electrical Preconstruction Manager"}
 {"company":"RNGD","employment":"full_time","first_seen":"2026-12-10","id":"bamboohr:rngd:581","location":"Metairie, Louisiana","team":"Project Management","title":"Electrical Trade Project Manager"}
 {"company":"RNGD","employment":"part_time","first_seen":"2026-12-15","id":"bamboohr:rngd:582","location":"Metairie, Louisiana","team":"Marketing","title":"Marketing Internship (Paid) - Summer 2027"}
+{"company":"RNGD","employment":"full_time","first_seen":"2026-12-16","id":"bamboohr:rngd:583","remote":true,"team":"Field Operations","title":"Traveling Mechanical Journeyman"}
+{"company":"RNGD","employment":"full_time","first_seen":"2026-12-16","id":"bamboohr:rngd:584","location":"Metairie, Louisiana","team":"Field Operations","title":"Mechanical Foreman"}
+{"company":"RNGD","employment":"full_time","first_seen":"2026-12-16","id":"bamboohr:rngd:585","remote":true,"team":"Field Operations","title":"Traveling Mechanical Foreman"}

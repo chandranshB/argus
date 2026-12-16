@@ -75,7 +75,7 @@
 {"company":"Zip","employment":"full_time","first_seen":"2026-11-24","id":"yc:zip:120275","location":"Remote (US)","remote":true,"skills":["procurement","salesforce"],"title":"Strategic Account Executive - France"}
 {"company":"Zip","employment":"full_time","first_seen":"2026-11-24","id":"yc:zip:120471","location":"Remote (US)","remote":true,"skills":["procurement","salesforce"],"title":"Senior Sales Programs Manager"}
 {"company":"Zip","employment":"full_time","first_seen":"2026-11-24","id":"yc:zip:120472","location":"San Francisco","skills":["procurement","salesforce"],"title":"Senior Manager, IT Ops & Corporate Security"}
-{"company":"Zip","employment":"full_time","first_seen":"2026-11-24","id":"yc:zip:120737","location":"Remote (US)","remote":true,"skills":["procurement","salesforce"],"title":"Strategic Account Executive - Manufacturing"}
+{"closed_at":"2026-12-16","company":"Zip","employment":"full_time","first_seen":"2026-11-24","id":"yc:zip:120737","location":"Remote (US)","remote":true,"skills":["procurement","salesforce"],"title":"Strategic Account Executive - Manufacturing"}
 {"company":"Zip","employment":"full_time","first_seen":"2026-11-24","id":"yc:zip:121028","location":"Australia / Sydney","skills":["procurement","salesforce"],"title":"Strategic Account Executive - AUS"}
 {"company":"Zip","employment":"full_time","first_seen":"2026-11-24","id":"yc:zip:121029","location":"Remote (US)","remote":true,"skills":["procurement","salesforce"],"title":"Commercial Account Executive"}
 {"company":"Zip","employment":"full_time","first_seen":"2026-11-24","id":"yc:zip:121030","location":"San Francisco","skills":["procurement","salesforce"],"title":"Head of Pricing & Packaging"}
@@ -119,10 +119,12 @@
 {"company":"Zip","employment":"full_time","first_seen":"2026-12-04","id":"yc:zip:127907","location":"London","skills":["procurement","salesforce"],"title":"Manager, Commercial Sales - UK"}
 {"company":"Zip","employment":"full_time","first_seen":"2026-12-08","id":"yc:zip:128727","location":"San Francisco","skills":["procurement","salesforce"],"title":"Global Benefits Manager"}
 {"company":"Zip","employment":"full_time","first_seen":"2026-12-10","id":"yc:zip:129063","location":"Remote (US)","remote":true,"reposts":1,"skills":["procurement","salesforce"],"title":"Enterprise Account Executive"}
-{"company":"Zip","employment":"full_time","first_seen":"2026-12-10","id":"yc:zip:129480","location":"Remote (US)","remote":true,"skills":["procurement","salesforce"],"title":"Enterprise Account Manager"}
+{"company":"Zip","employment":"full_time","first_seen":"2026-12-10","id":"yc:zip:129480","location":"San Francisco","skills":["procurement","salesforce"],"title":"Enterprise Account Manager"}
 {"company":"Zip","employment":"full_time","first_seen":"2026-12-13","id":"yc:zip:130039","location":"New York City / San Francisco","skills":["procurement","salesforce"],"title":"Senior Manager, GTM Strategy & Operations"}
-{"company":"Zip","employment":"full_time","first_seen":"2026-12-13","id":"yc:zip:130040","location":"Remote (US)","remote":true,"skills":["procurement","salesforce"],"title":"Senior Solution Engineer (Pre-Sales)"}
+{"closed_at":"2026-12-16","company":"Zip","employment":"full_time","first_seen":"2026-12-13","id":"yc:zip:130040","location":"Remote (US)","remote":true,"skills":["procurement","salesforce"],"title":"Senior Solution Engineer (Pre-Sales)"}
 {"company":"Zip","employment":"full_time","first_seen":"2026-12-13","id":"yc:zip:130041","location":"Remote (US)","remote":true,"skills":["procurement","salesforce"],"title":"Global Benefits Manager"}
+{"company":"Zip","employment":"full_time","first_seen":"2026-12-16","id":"yc:zip:131132","location":"San Francisco","skills":["procurement","salesforce"],"title":"Business Development Representative"}
+{"company":"Zip","employment":"full_time","first_seen":"2026-12-16","id":"yc:zip:131133","location":"Toronto","skills":["procurement","salesforce"],"title":"Business Development Representative"}
 {"company":"Zip","employment":"full_time","first_seen":"2026-11-24","id":"yc:zip:49179","location":"San Francisco, CA","skills":["procurement","salesforce"],"title":"Software Engineer"}
 {"company":"Zip","employment":"full_time","first_seen":"2026-11-24","id":"yc:zip:65589","location":"San Francisco, CA, US","skills":["procurement","salesforce"],"title":"Senior Frontend Engineer"}
 {"company":"Zip","employment":"full_time","first_seen":"2026-11-24","id":"yc:zip:74111","location":"San Francisco, CA, US","skills":["procurement","salesforce"],"title":"Engineering Manager, Products"}

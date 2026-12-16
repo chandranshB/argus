@@ -16,7 +16,7 @@
 {"company":"Armstrong Fluid Technology","first_seen":"2026-11-08","id":"bamboohr:armstrongfluidtechnology:1027","remote":true,"team":"Field Service","title":"Field Service Specialist- West (Denver, CO)"}
 {"company":"Armstrong Fluid Technology","first_seen":"2026-11-08","id":"bamboohr:armstrongfluidtechnology:1028","location":"Droitwich Spa., Worcestershire","team":"Quality","title":"Quality Manager"}
 {"company":"Armstrong Fluid Technology","first_seen":"2026-11-08","id":"bamboohr:armstrongfluidtechnology:1030","location":"Droitwich Spa., Worcestershire","team":"Quality","title":"Quality Inspector"}
-{"closed_at":"2026-11-24","company":"Armstrong Fluid Technology","first_seen":"2026-11-08","id":"bamboohr:armstrongfluidtechnology:1031","location":"Droitwich Spa., Worcestershire","team":"Industrial","title":"Sales Director"}
+{"company":"Armstrong Fluid Technology","first_seen":"2026-11-08","id":"bamboohr:armstrongfluidtechnology:1031","location":"Manchester, Greater Manchester","team":"Industrial","title":"Regional Sales Manager - West"}
 {"closed_at":"2026-11-24","company":"Armstrong Fluid Technology","first_seen":"2026-11-08","id":"bamboohr:armstrongfluidtechnology:1032","location":"Manchester, Greater Manchester","team":"Industrial","title":"Applications Engineer"}
 {"company":"Armstrong Fluid Technology","first_seen":"2026-10-19","id":"bamboohr:armstrongfluidtechnology:1034","remote":true,"team":"Sales Support","title":"Armstrong Graduate Development Program –Technical Sales & Application Engineering Stream"}
 {"company":"Armstrong Fluid Technology","first_seen":"2026-11-08","id":"bamboohr:armstrongfluidtechnology:1035","location":"Droitwich Spa., Worcestershire","team":"Manufacturing","title":"Manufacturing Engineer"}
@@ -76,7 +76,7 @@
 {"closed_at":"2026-12-15","company":"Armstrong Fluid Technology","first_seen":"2026-11-10","id":"bamboohr:armstrongfluidtechnology:1106","location":"Toronto, Ontario","team":"Human Resources","title":"HR Generalist"}
 {"closed_at":"2026-11-17","company":"Armstrong Fluid Technology","first_seen":"2026-11-10","id":"bamboohr:armstrongfluidtechnology:1107","remote":true,"team":"Regional Sales Enablement Centre","title":"Applications Engineer, Saudi Arabia"}
 {"company":"Armstrong Fluid Technology","first_seen":"2026-11-10","id":"bamboohr:armstrongfluidtechnology:1108","location":"Niagara Falls, New York","team":"Quality","title":"Supplier Quality Engineer"}
-{"company":"Armstrong Fluid Technology","first_seen":"2026-11-11","id":"bamboohr:armstrongfluidtechnology:1110","remote":true,"team":"Industrial","title":"Field Service Engineer - Gas"}
+{"closed_at":"2026-12-16","company":"Armstrong Fluid Technology","first_seen":"2026-11-11","id":"bamboohr:armstrongfluidtechnology:1110","remote":true,"team":"Industrial","title":"Field Service Engineer - Gas"}
 {"company":"Armstrong Fluid Technology","first_seen":"2026-11-11","id":"bamboohr:armstrongfluidtechnology:1111","location":"Manchester, Greater Manchester","team":"Industrial Gas","title":"Sales Manager - Industrial Gas"}
 {"company":"Armstrong Fluid Technology","first_seen":"2026-11-11","id":"bamboohr:armstrongfluidtechnology:1112","location":"Droitwich Spa., Worcestershire","team":"Operations Management","title":"Inventory Controller"}
 {"company":"Armstrong Fluid Technology","first_seen":"2026-11-11","id":"bamboohr:armstrongfluidtechnology:1113","location":"Toronto, Ontario","team":"Supply Chain","title":"Sourcing Commodity Manager"}
@@ -116,6 +116,8 @@
 {"company":"Armstrong Fluid Technology","first_seen":"2026-12-14","id":"bamboohr:armstrongfluidtechnology:1161","location":"Bengaluru, Karnataka","team":"Manufacturing","title":"Engineer - Mechanical"}
 {"company":"Armstrong Fluid Technology","first_seen":"2026-12-15","id":"bamboohr:armstrongfluidtechnology:1162","location":"Toronto, Ontario","team":"Human Resources","title":"HR Generalist"}
 {"company":"Armstrong Fluid Technology","first_seen":"2026-12-16","id":"bamboohr:armstrongfluidtechnology:1163","location":"Toronto, Ontario","title":"Senior Controls Engineer"}
+{"company":"Armstrong Fluid Technology","first_seen":"2026-12-16","id":"bamboohr:armstrongfluidtechnology:1164","remote":true,"team":"Sales Management","title":"Service Sales Manager - South"}
+{"company":"Armstrong Fluid Technology","first_seen":"2026-12-16","id":"bamboohr:armstrongfluidtechnology:1166","remote":true,"team":"Industrial Gas","title":"Field Service Engineer - Trainee"}
 {"closed_at":"2026-12-15","company":"Armstrong Fluid Technology","first_seen":"2026-11-08","id":"bamboohr:armstrongfluidtechnology:117","location":"Toronto, Ontario","team":"Configured Building Equipment Offering","title":"Offering Manager, Modular Performance Systems"}
 {"company":"Armstrong Fluid Technology","first_seen":"2026-11-17","id":"bamboohr:armstrongfluidtechnology:406","location":"Bengaluru, Karnataka","team":"Sales Support","title":"Graduate Engineer Trainee, Sales Support"}
 {"closed_at":"2026-11-28","company":"Armstrong Fluid Technology","first_seen":"2026-11-08","id":"bamboohr:armstrongfluidtechnology:411","location":"Toronto, Ontario","team":"Marketing & Communications","title":"Program Manager - Strategic Marketing"}
@@ -165,7 +167,7 @@
 {"company":"Armstrong Fluid Technology","first_seen":"2026-11-08","id":"bamboohr:armstrongfluidtechnology:859","location":"Toronto, Ontario","team":"Direct-Operation","title":"Quality Control Inspector - Night Shift"}
 {"company":"Armstrong Fluid Technology","employment":"contract","first_seen":"2026-11-08","id":"bamboohr:armstrongfluidtechnology:865","location":"Bengaluru, Karnataka","team":"Engineering","title":"Electrical Design Drafter(Contract Role)"}
 {"company":"Armstrong Fluid Technology","first_seen":"2026-11-08","id":"bamboohr:armstrongfluidtechnology:870","location":"Toronto, Ontario","team":"Human Resources","title":"Project Manager – HR Technology"}
-{"company":"Armstrong Fluid Technology","first_seen":"2026-11-08","id":"bamboohr:armstrongfluidtechnology:874","location":"Gurugram, Haryana","team":"Inside Sales","title":"Inside Sales Executive – Channel Support (North & East Region)"}
+{"company":"Armstrong Fluid Technology","first_seen":"2026-11-08","id":"bamboohr:armstrongfluidtechnology:874","location":"Bengaluru, Karnataka","team":"Inside Sales","title":"Inside Sales Executive – Channel Support (North & East Region)"}
 {"closed_at":"2026-12-04","company":"Armstrong Fluid Technology","first_seen":"2026-11-08","id":"bamboohr:armstrongfluidtechnology:875","location":"Mumbai, Maharashtra","team":"Inside Sales","title":"Inside Sales Executive – Channel Support (West Region)"}
 {"closed_at":"2026-12-07","company":"Armstrong Fluid Technology","first_seen":"2026-11-08","id":"bamboohr:armstrongfluidtechnology:876","location":"Bengaluru, Karnataka","team":"Inside Sales","title":"Inside Sales Executive – Channel Support (South Region)"}
 {"company":"Armstrong Fluid Technology","first_seen":"2026-11-08","id":"bamboohr:armstrongfluidtechnology:879","location":"Gurugram, Haryana","team":"Field Service","title":"Field Service Engineer – Optimization (North & East Region)"}

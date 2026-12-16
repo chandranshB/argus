@@ -18,7 +18,7 @@
 {"closed_at":"2026-12-04","company":"Mr. Greens","first_seen":"2026-10-08","id":"paycom:328E96438ACC67E2AF344FC2C2E07CD0:356271","location":"Jax - Jacksonville, FL 32257","title":"Night Crew Selector"}
 {"closed_at":"2026-11-25","company":"Mr. Greens","first_seen":"2026-10-10","id":"paycom:328E96438ACC67E2AF344FC2C2E07CD0:357092","location":"United States","posted":"2025-07-11","team":"Sales","title":"Sales Representative"}
 {"closed_at":"2026-12-04","company":"Mr. Greens","first_seen":"2026-10-10","id":"paycom:328E96438ACC67E2AF344FC2C2E07CD0:357277","location":"Central Florida - Plant City, FL 33566","skills":["forklift"],"title":"Forklift Operator"}
-{"company":"Mr. Greens","employment":"full_time","first_seen":"2026-10-13","id":"paycom:328E96438ACC67E2AF344FC2C2E07CD0:357453","location":"Greens Cut Fresh - Miami, FL 33167","title":"Cut Fresh Processor"}
+{"closed_at":"2026-12-16","company":"Mr. Greens","employment":"full_time","first_seen":"2026-10-13","id":"paycom:328E96438ACC67E2AF344FC2C2E07CD0:357453","location":"Greens Cut Fresh - Miami, FL 33167","title":"Cut Fresh Processor"}
 {"closed_at":"2026-11-25","company":"Mr. Greens","first_seen":"2026-10-13","id":"paycom:328E96438ACC67E2AF344FC2C2E07CD0:357577","location":"United States","posted":"2025-07-11","title":"Night Loader"}
 {"closed_at":"2026-11-25","company":"Mr. Greens","first_seen":"2026-10-13","id":"paycom:328E96438ACC67E2AF344FC2C2E07CD0:357586","location":"United States","posted":"2025-07-11","title":"Router"}
 {"closed_at":"2026-11-25","company":"Mr. Greens","first_seen":"2026-10-14","id":"paycom:328E96438ACC67E2AF344FC2C2E07CD0:357697","location":"United States","posted":"2025-07-11","skills":["customer_service"],"title":"Night Customer Service Representative"}
@@ -70,7 +70,7 @@
 {"company":"Mr. Greens","employment":"full_time","first_seen":"2026-12-02","id":"paycom:328E96438ACC67E2AF344FC2C2E07CD0:366276","location":"MRG Georgia - AUSTELL, GA 30168","reposts":3,"title":"Driver"}
 {"closed_at":"2026-12-10","company":"Mr. Greens","first_seen":"2026-12-03","id":"paycom:328E96438ACC67E2AF344FC2C2E07CD0:366581","location":"MRG Georgia - AUSTELL, GA 30168","title":"Outside Sales Representative"}
 {"company":"Mr. Greens","employment":"full_time","first_seen":"2026-12-04","id":"paycom:328E96438ACC67E2AF344FC2C2E07CD0:366685","location":"SNA - San Antonio, TX 78223","reposts":1,"title":"Night Warehouse Manager"}
-{"company":"Mr. Greens","first_seen":"2026-12-04","id":"paycom:328E96438ACC67E2AF344FC2C2E07CD0:367004","location":"Houston - Houston, TX 77007","title":"Transportation Supervisor"}
+{"closed_at":"2026-12-16","company":"Mr. Greens","first_seen":"2026-12-04","id":"paycom:328E96438ACC67E2AF344FC2C2E07CD0:367004","location":"Houston - Houston, TX 77007","title":"Transportation Supervisor"}
 {"company":"Mr. Greens","first_seen":"2026-12-05","id":"paycom:328E96438ACC67E2AF344FC2C2E07CD0:367025","location":"Central Florida - Plant City, FL 33566","reposts":1,"title":"Quality Control"}
 {"company":"Mr. Greens","first_seen":"2026-12-05","id":"paycom:328E96438ACC67E2AF344FC2C2E07CD0:367030","location":"Central Florida - Plant City, FL 33566","reposts":2,"title":"Custodian"}
 {"company":"Mr. Greens","first_seen":"2026-12-08","id":"paycom:328E96438ACC67E2AF344FC2C2E07CD0:367126","location":"ATX - Austin, TX 78758","reposts":1,"title":"Night Warehouse Manager"}
@@ -79,8 +79,11 @@
 {"company":"Mr. Greens","first_seen":"2026-12-08","id":"paycom:328E96438ACC67E2AF344FC2C2E07CD0:367517","location":"ATX - Austin, TX 78758","skills":["bilingual"],"title":"Bilingual Human Resources Generalist"}
 {"closed_at":"2026-12-15","company":"Mr. Greens","first_seen":"2026-12-10","id":"paycom:328E96438ACC67E2AF344FC2C2E07CD0:367757","location":"Central Florida - Plant City, FL 33566","reposts":2,"title":"Router"}
 {"closed_at":"2026-12-16","company":"Mr. Greens","employment":"full_time","first_seen":"2026-12-11","id":"paycom:328E96438ACC67E2AF344FC2C2E07CD0:367865","location":"Fine Foods - Hallandale Beach, FL 33009-2175","title":"Protein Production Manager"}
-{"company":"Mr. Greens","first_seen":"2026-12-11","id":"paycom:328E96438ACC67E2AF344FC2C2E07CD0:367953","location":"SEF - Miami, FL 33167","title":"Night Router"}
-{"company":"Mr. Greens","employment":"full_time","first_seen":"2026-12-12","id":"paycom:328E96438ACC67E2AF344FC2C2E07CD0:368236","location":"Houston - Houston, TX 77007","title":"Warehouse Clerk"}
+{"closed_at":"2026-12-16","company":"Mr. Greens","first_seen":"2026-12-11","id":"paycom:328E96438ACC67E2AF344FC2C2E07CD0:367953","location":"SEF - Miami, FL 33167","title":"Night Router"}
+{"closed_at":"2026-12-16","company":"Mr. Greens","employment":"full_time","first_seen":"2026-12-12","id":"paycom:328E96438ACC67E2AF344FC2C2E07CD0:368236","location":"Houston - Houston, TX 77007","title":"Warehouse Clerk"}
 {"company":"Mr. Greens","first_seen":"2026-12-15","id":"paycom:328E96438ACC67E2AF344FC2C2E07CD0:368597","location":"Houston - Houston, TX 77007","title":"Night Warehouse Associates"}
 {"company":"Mr. Greens","first_seen":"2026-12-15","id":"paycom:328E96438ACC67E2AF344FC2C2E07CD0:368622","location":"MRG Georgia - AUSTELL, GA 30168","reposts":5,"title":"Day Crew Selector"}
 {"company":"Mr. Greens","first_seen":"2026-12-16","id":"paycom:328E96438ACC67E2AF344FC2C2E07CD0:368791","location":"Dallas - Arlington, TX 76011","title":"Warehouse -Selector (Day shift)"}
+{"company":"Mr. Greens","first_seen":"2026-12-16","id":"paycom:328E96438ACC67E2AF344FC2C2E07CD0:368997","location":"Dallas - Arlington, TX 76011","title":"Warehouse Selector (Night Shift)"}
+{"company":"Mr. Greens","employment":"full_time","first_seen":"2026-12-16","id":"paycom:328E96438ACC67E2AF344FC2C2E07CD0:369020","location":"Greens Cut Fresh - Miami, FL 33167","title":"Cut Fresh Processor"}
+{"company":"Mr. Greens","first_seen":"2026-12-16","id":"paycom:328E96438ACC67E2AF344FC2C2E07CD0:369039","location":"Jax - Jacksonville, FL 32257","reposts":1,"title":"Custodian"}
