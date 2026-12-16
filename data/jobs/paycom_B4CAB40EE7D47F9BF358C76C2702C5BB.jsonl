@@ -118,7 +118,7 @@
 {"closed_at":"2026-11-09","company":"BearCom","first_seen":"2026-10-27","id":"paycom:B4CAB40EE7D47F9BF358C76C2702C5BB:473964","location":"United States","posted":"2022-03-29","title":"Enterprise Installation Technician"}
 {"closed_at":"2026-11-09","company":"BearCom","first_seen":"2026-10-29","id":"paycom:B4CAB40EE7D47F9BF358C76C2702C5BB:474551","location":"United States","posted":"2022-03-29","remote":true,"title":"Stone - Support Engineer US (East Coast), Remote"}
 {"closed_at":"2026-11-09","company":"BearCom","first_seen":"2026-10-28","id":"paycom:B4CAB40EE7D47F9BF358C76C2702C5BB:474571","location":"United States","posted":"2022-03-29","title":"Field Service Technician Broken Arrow (Tulsa, OK)"}
-{"closed_at":"2026-11-09","company":"BearCom","first_seen":"2026-10-28","id":"paycom:B4CAB40EE7D47F9BF358C76C2702C5BB:474586","location":"United States","posted":"2022-03-29","title":"Installation Technician Broken Arrow (Tulsa), OK"}
+{"company":"BearCom","first_seen":"2026-10-28","id":"paycom:B4CAB40EE7D47F9BF358C76C2702C5BB:474586","location":"Broken Arrow OK - Broken Arrow, OK 74012","title":"Installation Technician Broken Arrow (Tulsa), OK"}
 {"closed_at":"2026-11-09","company":"BearCom","first_seen":"2026-10-28","id":"paycom:B4CAB40EE7D47F9BF358C76C2702C5BB:474670","location":"United States","posted":"2022-03-29","title":"Field Service Technician Houston (Deer Park), TX"}
 {"closed_at":"2026-12-01","company":"BearCom","first_seen":"2026-10-28","id":"paycom:B4CAB40EE7D47F9BF358C76C2702C5BB:474685","location":"Houston - Deer Park, TX 77536","title":"Senior Field Service Technician Houston (Deer Park), TX"}
 {"closed_at":"2026-11-09","company":"BearCom","first_seen":"2026-10-28","id":"paycom:B4CAB40EE7D47F9BF358C76C2702C5BB:474712","location":"United States","posted":"2025-06-02","title":"Field Service Technician II Corpus Christi, TX"}
@@ -194,7 +194,11 @@
 {"company":"BearCom","first_seen":"2026-12-12","id":"paycom:B4CAB40EE7D47F9BF358C76C2702C5BB:489270","location":"Chicago IL - Elmhurst, IL 60126","reposts":2,"title":"Installation Technician Chicago (Elmhurst), IL"}
 {"company":"BearCom","first_seen":"2026-12-15","id":"paycom:B4CAB40EE7D47F9BF358C76C2702C5BB:489973","location":"Baton Rouge LA - Baton Rouge, LA 79815","remote":true,"reposts":1,"title":"Project Manager - Remote"}
 {"company":"BearCom","first_seen":"2026-12-15","id":"paycom:B4CAB40EE7D47F9BF358C76C2702C5BB:490215","location":"Work From Home - Home, TX 75041-7504","title":"Project Technician, Vancouver"}
-{"company":"BearCom","first_seen":"2026-12-15","id":"paycom:B4CAB40EE7D47F9BF358C76C2702C5BB:490236","location":"Toronto ON - Toronto, ON M3B 1S1","title":"Project Technician Toronto, Canada"}
+{"company":"BearCom","first_seen":"2026-12-15","id":"paycom:B4CAB40EE7D47F9BF358C76C2702C5BB:490236","location":"Toronto ON - Toronto, ON M3B 1S1","title":"Project Technician, Ajax, ON"}
 {"company":"BearCom","first_seen":"2026-12-15","id":"paycom:B4CAB40EE7D47F9BF358C76C2702C5BB:490372","location":"Orlando FL - Lake Mary, FL 32746","title":"Project Technician Orlando, FL"}
 {"company":"BearCom","first_seen":"2026-12-15","id":"paycom:B4CAB40EE7D47F9BF358C76C2702C5BB:490461","location":"Orlando FL - Lake Mary, FL 32746","title":"Project Technician Orlando, FL"}
 {"company":"BearCom","first_seen":"2026-12-15","id":"paycom:B4CAB40EE7D47F9BF358C76C2702C5BB:490564","location":"Dallas - SEC - Grand Pairie, TX 75050","title":"Project Foreman, Dallas, TX"}
+{"company":"BearCom","first_seen":"2026-12-16","id":"paycom:B4CAB40EE7D47F9BF358C76C2702C5BB:491170","location":"Bearcom  Garland - Garland, TX 75041","title":"Business Development Representative"}
+{"company":"BearCom","first_seen":"2026-12-16","id":"paycom:B4CAB40EE7D47F9BF358C76C2702C5BB:491217","location":"Toronto ON - Toronto, ON M3B 1S1","title":"Project Technician, Calgary, AB"}
+{"company":"BearCom","first_seen":"2026-12-16","id":"paycom:B4CAB40EE7D47F9BF358C76C2702C5BB:491242","location":"Toronto ON - Toronto, ON M3B 1S1","title":"Project Technician, Mississauga, ON"}
+{"company":"BearCom","first_seen":"2026-12-16","id":"paycom:B4CAB40EE7D47F9BF358C76C2702C5BB:491291","location":"Work From Home - Home, TX 75041-7504; Atlanta GA - Atlanta, GA 30318; Dallas - SEC - Grand Pairie, TX 75050; Orlando FL - Lake Mary, FL 32746","title":"Program Foreman - Global Projects Salt Lake City, UT"}

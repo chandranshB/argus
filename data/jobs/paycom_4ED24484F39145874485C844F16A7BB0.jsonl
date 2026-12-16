@@ -244,7 +244,7 @@
 {"closed_at":"2026-12-04","company":"Juniper","first_seen":"2026-10-28","id":"paycom:4ED24484F39145874485C844F16A7BB0:226539","location":"Hershey, PA 17033","title":"Crew Member - Maintenance (51001)"}
 {"company":"Juniper","first_seen":"2026-11-25","id":"paycom:4ED24484F39145874485C844F16A7BB0:226628","location":"Kissimmee, FL 34758-1801","title":"Driver Irrigation Technician - Maintenance (51009)"}
 {"closed_at":"2026-11-25","company":"Juniper","first_seen":"2026-11-25","id":"paycom:4ED24484F39145874485C844F16A7BB0:226746","location":"Wimauma, FL 33598","title":"Branch Admin (51015)"}
-{"company":"Juniper","first_seen":"2026-11-25","id":"paycom:4ED24484F39145874485C844F16A7BB0:226761","location":"Bradenton, FL 34208","title":"Lead Mechanic (51016)"}
+{"closed_at":"2026-12-16","company":"Juniper","first_seen":"2026-11-25","id":"paycom:4ED24484F39145874485C844F16A7BB0:226761","location":"Bradenton, FL 34208","title":"Lead Mechanic (51016)"}
 {"company":"Juniper","first_seen":"2026-11-25","id":"paycom:4ED24484F39145874485C844F16A7BB0:226797","location":"Davie, FL 33314","title":"Driver Crew Member - Maintenance (51018)"}
 {"company":"Juniper","first_seen":"2026-11-25","id":"paycom:4ED24484F39145874485C844F16A7BB0:226869","location":"Stuart, FL 34997","title":"Crew Member - Maintenance (51022)"}
 {"closed_at":"2026-12-11","company":"Juniper","first_seen":"2026-11-25","id":"paycom:4ED24484F39145874485C844F16A7BB0:227007","location":"Kissimmee, FL 34758-1801","title":"Enhancement Manager (51031)"}
@@ -255,7 +255,7 @@
 {"company":"Juniper","first_seen":"2026-11-25","id":"paycom:4ED24484F39145874485C844F16A7BB0:227493","location":"Harrisburg, PA 17110","title":"Snow Removal Crew Member (51049)"}
 {"company":"Juniper","first_seen":"2026-11-25","id":"paycom:4ED24484F39145874485C844F16A7BB0:227524","location":"Carlisle, PA 17015","title":"Snow Removal Crew Member  (51050)"}
 {"company":"Juniper","first_seen":"2026-11-25","id":"paycom:4ED24484F39145874485C844F16A7BB0:227538","location":"West Palm Beach, FL 33405","title":"Driver Crew Leader - Enhancements (51051)"}
-{"company":"Juniper","first_seen":"2026-11-25","id":"paycom:4ED24484F39145874485C844F16A7BB0:227655","location":"Hilton Head, SC 29926","title":"Client Relations Manager - Maintenance (51054)"}
+{"closed_at":"2026-12-16","company":"Juniper","first_seen":"2026-11-25","id":"paycom:4ED24484F39145874485C844F16A7BB0:227655","location":"Hilton Head, SC 29926","title":"Client Relations Manager - Maintenance (51054)"}
 {"company":"Juniper","first_seen":"2026-11-25","id":"paycom:4ED24484F39145874485C844F16A7BB0:227660","location":"Panama City Beach, FL 32413","title":"Client Relations Manager - Maintenance (51056)"}
 {"closed_at":"2026-12-14","company":"Juniper","first_seen":"2026-11-25","id":"paycom:4ED24484F39145874485C844F16A7BB0:227733","location":"Fort Myers, FL 33905","title":"Account Manager (51065)"}
 {"company":"Juniper","first_seen":"2026-11-25","id":"paycom:4ED24484F39145874485C844F16A7BB0:227738","location":"Fort Myers, FL 33905","title":"Production Manager - Maintenance (51066)"}
@@ -317,7 +317,7 @@
 {"company":"Juniper","first_seen":"2026-12-04","id":"paycom:4ED24484F39145874485C844F16A7BB0:230000","location":"San Antonio, FL 33576","title":"Driver Crew Member - Install (51182)"}
 {"company":"Juniper","first_seen":"2026-12-04","id":"paycom:4ED24484F39145874485C844F16A7BB0:230039","location":"Saint Cloud, FL 34772","title":"Driver Boat Operator - Aquatics (51185)"}
 {"company":"Juniper","first_seen":"2026-12-04","id":"paycom:4ED24484F39145874485C844F16A7BB0:230044","location":"Winter Garden, FL 34787","title":"Client Relations Manager - Install (51187)"}
-{"company":"Juniper","first_seen":"2026-12-08","id":"paycom:4ED24484F39145874485C844F16A7BB0:230129","location":"Panama City, FL 32404","title":"Driver Foreman - Install (51189)"}
+{"closed_at":"2026-12-16","company":"Juniper","first_seen":"2026-12-08","id":"paycom:4ED24484F39145874485C844F16A7BB0:230129","location":"Panama City, FL 32404","title":"Driver Foreman - Install (51189)"}
 {"closed_at":"2026-12-11","company":"Juniper","first_seen":"2026-12-09","id":"paycom:4ED24484F39145874485C844F16A7BB0:230206","location":"San Antonio, FL 33576","title":"Crew Member - Irrigation Install (51195)"}
 {"company":"Juniper","first_seen":"2026-12-10","id":"paycom:4ED24484F39145874485C844F16A7BB0:230227","location":"Palm Beach Gardens, FL 33410","title":"Crew Member - Enhancements (51197)"}
 {"closed_at":"2026-12-14","company":"Juniper","first_seen":"2026-12-10","id":"paycom:4ED24484F39145874485C844F16A7BB0:230232","location":"Palm Beach Gardens, FL 33410","title":"Driver Crew Member - Enhancements (51198)"}
@@ -327,3 +327,5 @@
 {"company":"Juniper","first_seen":"2026-12-11","id":"paycom:4ED24484F39145874485C844F16A7BB0:230355","location":"Greer, SC 29651","title":"Operations Manager - Install (51206)"}
 {"company":"Juniper","first_seen":"2026-12-14","id":"paycom:4ED24484F39145874485C844F16A7BB0:230459","location":"Englewood, FL 34223","skills":["cdl"],"title":"CDL Driver - Install (51209)"}
 {"company":"Juniper","first_seen":"2026-12-15","id":"paycom:4ED24484F39145874485C844F16A7BB0:230499","location":"Naples, FL 34113","title":"Driver Crew Member - Maintenance (51211)"}
+{"company":"Juniper","first_seen":"2026-12-16","id":"paycom:4ED24484F39145874485C844F16A7BB0:230531","location":"Hilton Head, SC 29926","title":"Client Relations Manager - Maintenance (51214)"}
+{"company":"Juniper","first_seen":"2026-12-16","id":"paycom:4ED24484F39145874485C844F16A7BB0:230544","location":"San Antonio, FL 33576","title":"Crew Leader - Enhancements (51215)"}

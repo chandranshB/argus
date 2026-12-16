@@ -231,7 +231,7 @@
 {"company":"Texas Pipe and Supply","employment":"full_time","first_seen":"2026-12-12","id":"paycom:40E4812FA03164604374D8F7F88C143A:232834","location":"Houston, TX 77051","title":"CNC Lathe Operator - 2nd Shift"}
 {"company":"Texas Pipe and Supply","employment":"full_time","first_seen":"2026-12-15","id":"paycom:40E4812FA03164604374D8F7F88C143A:232925","location":"Charlotte, NC 28273","reposts":1,"title":"After Sales Service Specialist"}
 {"company":"Texas Pipe and Supply","employment":"full_time","first_seen":"2026-12-15","id":"paycom:40E4812FA03164604374D8F7F88C143A:232934","location":"Charlotte, NC 28273","title":"Inside Sales"}
-{"company":"Texas Pipe and Supply","first_seen":"2026-12-15","id":"paycom:40E4812FA03164604374D8F7F88C143A:232957","location":"Charlotte, NC 28217","reposts":3,"skills":["forklift"],"title":"Forklift Operator"}
+{"closed_at":"2026-12-16","company":"Texas Pipe and Supply","first_seen":"2026-12-15","id":"paycom:40E4812FA03164604374D8F7F88C143A:232957","location":"Charlotte, NC 28217","reposts":3,"skills":["forklift"],"title":"Forklift Operator"}
 {"company":"Texas Pipe and Supply","first_seen":"2026-12-15","id":"paycom:40E4812FA03164604374D8F7F88C143A:232962","location":"Walker, LA 70785","reposts":1,"title":"Warehouse - MFG"}
 {"company":"Texas Pipe and Supply","first_seen":"2026-12-15","id":"paycom:40E4812FA03164604374D8F7F88C143A:232966","location":"Decatur, GA 30035","reposts":3,"skills":["forklift"],"title":"Forklift Operator"}
 {"company":"Texas Pipe and Supply","first_seen":"2026-12-15","id":"paycom:40E4812FA03164604374D8F7F88C143A:232970","location":"Charlotte, NC 28273","reposts":6,"title":"Order Puller"}
@@ -240,3 +240,6 @@
 {"company":"Texas Pipe and Supply","employment":"full_time","first_seen":"2026-12-15","id":"paycom:40E4812FA03164604374D8F7F88C143A:232983","location":"Shreveport, LA 71107","skills":["welding"],"title":"Welding Technical Specialist - MFG"}
 {"company":"Texas Pipe and Supply","first_seen":"2026-12-15","id":"paycom:40E4812FA03164604374D8F7F88C143A:232988","location":"Bakersfield, CA 93308","reposts":2,"title":"Warehouse"}
 {"company":"Texas Pipe and Supply","first_seen":"2026-12-15","id":"paycom:40E4812FA03164604374D8F7F88C143A:233001","location":"Hammond, IN 46320","reposts":3,"skills":["forklift"],"title":"Forklift Operator"}
+{"company":"Texas Pipe and Supply","employment":"full_time","first_seen":"2026-12-16","id":"paycom:40E4812FA03164604374D8F7F88C143A:233115","location":"Houston, TX 77051","reposts":6,"title":"Order Puller"}
+{"company":"Texas Pipe and Supply","employment":"full_time","first_seen":"2026-12-16","id":"paycom:40E4812FA03164604374D8F7F88C143A:233128","location":"Houston, TX 77051","reposts":6,"title":"Order Puller"}
+{"company":"Texas Pipe and Supply","employment":"full_time","first_seen":"2026-12-16","id":"paycom:40E4812FA03164604374D8F7F88C143A:233142","location":"Houston, TX 77051","reposts":3,"title":"Warehouse Packer"}

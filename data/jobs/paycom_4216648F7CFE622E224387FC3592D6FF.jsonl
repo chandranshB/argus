@@ -153,7 +153,7 @@
 {"closed_at":"2026-12-10","company":"A-MAX Insurance","first_seen":"2026-11-25","id":"paycom:4216648F7CFE622E224387FC3592D6FF:237629","title":"Licensed Insurance Producer - Ontario CA 91762 (59433)"}
 {"company":"A-MAX Insurance","first_seen":"2026-11-25","id":"paycom:4216648F7CFE622E224387FC3592D6FF:237633","title":"Licensed Insurance Producer - Victorville CA 92395 (59434)"}
 {"company":"A-MAX Insurance","first_seen":"2026-11-25","id":"paycom:4216648F7CFE622E224387FC3592D6FF:237637","title":"Licensed Insurance Producer - Citrus Heights CA 95621 (59435)"}
-{"company":"A-MAX Insurance","first_seen":"2026-11-25","id":"paycom:4216648F7CFE622E224387FC3592D6FF:237642","title":"Licensed Insurance Producer - San Fernando CA 91340 (59436)"}
+{"closed_at":"2026-12-16","company":"A-MAX Insurance","first_seen":"2026-11-25","id":"paycom:4216648F7CFE622E224387FC3592D6FF:237642","title":"Licensed Insurance Producer - San Fernando CA 91340 (59436)"}
 {"company":"A-MAX Insurance","first_seen":"2026-11-25","id":"paycom:4216648F7CFE622E224387FC3592D6FF:237649","title":"Licensed Insurance Producer - Indio CA 92201 (59437)"}
 {"closed_at":"2026-12-08","company":"A-MAX Insurance","first_seen":"2026-11-25","id":"paycom:4216648F7CFE622E224387FC3592D6FF:237653","title":"Licensed Insurance Producer - Escondido CA 92027 (59438)"}
 {"closed_at":"2026-12-08","company":"A-MAX Insurance","first_seen":"2026-11-25","id":"paycom:4216648F7CFE622E224387FC3592D6FF:237657","title":"Licensed Insurance Producer - Vista CA 92084 (59439)"}
@@ -173,3 +173,5 @@
 {"company":"A-MAX Insurance","employment":"full_time","first_seen":"2026-12-15","id":"paycom:4216648F7CFE622E224387FC3592D6FF:240766","location":"ENNIS - Ennis, TX 75119","skills":["bilingual"],"title":"Insurance Sales Agent - Bilingual (59584)"}
 {"company":"A-MAX Insurance","employment":"full_time","first_seen":"2026-12-15","id":"paycom:4216648F7CFE622E224387FC3592D6FF:240771","location":"LITTLE YORK - Houston, TX 77076","title":"Insurance Sales Manager (59585)"}
 {"company":"A-MAX Insurance","employment":"full_time","first_seen":"2026-12-15","id":"paycom:4216648F7CFE622E224387FC3592D6FF:240775","location":"LITTLE YORK - Houston, TX 77076","skills":["bilingual"],"title":"Insurance Sales Agent - Bilingual (59586)"}
+{"company":"A-MAX Insurance","first_seen":"2026-12-16","id":"paycom:4216648F7CFE622E224387FC3592D6FF:240840","title":"Licensed Insurance Producer - Bakersfield CA 93309 (59591)"}
+{"company":"A-MAX Insurance","employment":"full_time","first_seen":"2026-12-16","id":"paycom:4216648F7CFE622E224387FC3592D6FF:240876","location":"LONG POINT - Houston, TX 77055","skills":["bilingual"],"title":"Insurance Sales Agent - Bilingual (59595)"}

@@ -40,7 +40,7 @@
 {"company":"FirstCall Mechanical","first_seen":"2026-10-14","id":"paycom:BD2EFC24BA2CF50724C3B3300274CC48:172728","location":"LC Anderson Inc - Brighton, MA 02135","title":"Operations Manager"}
 {"company":"FirstCall Mechanical","first_seen":"2026-10-15","id":"paycom:BD2EFC24BA2CF50724C3B3300274CC48:172884","location":"KATS - Wellsville, NY 14895","title":"Field Service Mechanic"}
 {"company":"FirstCall Mechanical","first_seen":"2026-11-25","id":"paycom:BD2EFC24BA2CF50724C3B3300274CC48:173228","location":"Optimum - Belle Chasse, LA 70037","reposts":1,"title":"Service Manager"}
-{"company":"FirstCall Mechanical","employment":"full_time","first_seen":"2026-10-21","id":"paycom:BD2EFC24BA2CF50724C3B3300274CC48:173319","location":"Central Support  - Austin, TX 78746","title":"Human Resources Business Partner"}
+{"closed_at":"2026-12-16","company":"FirstCall Mechanical","employment":"full_time","first_seen":"2026-10-21","id":"paycom:BD2EFC24BA2CF50724C3B3300274CC48:173319","location":"Central Support  - Austin, TX 78746","title":"Human Resources Business Partner"}
 {"company":"FirstCall Mechanical","first_seen":"2026-10-22","id":"paycom:BD2EFC24BA2CF50724C3B3300274CC48:173401","location":"R and W Asheville - Asheville, NC 28803","title":"Commercial HVAC Service Coordinator"}
 {"closed_at":"2026-12-04","company":"FirstCall Mechanical","first_seen":"2026-10-24","id":"paycom:BD2EFC24BA2CF50724C3B3300274CC48:173579","location":"Lowder Brothers - Pocola, OK 74902","title":"Administrative Assistant"}
 {"company":"FirstCall Mechanical","first_seen":"2026-11-25","id":"paycom:BD2EFC24BA2CF50724C3B3300274CC48:173762","location":"STR - Spartanburg - Spartanburg, SC","reposts":2,"title":"Seasoned Commercial HVAC Technician"}
@@ -114,7 +114,7 @@
 {"company":"FirstCall Mechanical","first_seen":"2026-12-02","id":"paycom:BD2EFC24BA2CF50724C3B3300274CC48:176983","location":"LC Anderson Inc - Brighton, MA 02135","title":"Controls Technician"}
 {"company":"FirstCall Mechanical","first_seen":"2026-12-03","id":"paycom:BD2EFC24BA2CF50724C3B3300274CC48:177113","location":"Lowder Brothers - Pocola, OK 74902","title":"Journeyman Install Technician"}
 {"closed_at":"2026-12-04","company":"FirstCall Mechanical","first_seen":"2026-12-03","id":"paycom:BD2EFC24BA2CF50724C3B3300274CC48:177128","location":"Electrical (SCI) - South Amboy, NJ 08879","title":"Electrician Foreman"}
-{"company":"FirstCall Mechanical","first_seen":"2026-12-08","id":"paycom:BD2EFC24BA2CF50724C3B3300274CC48:177476","location":"ICACS - Freeport, NY 11520","title":"Quoting Manager"}
+{"closed_at":"2026-12-16","company":"FirstCall Mechanical","first_seen":"2026-12-08","id":"paycom:BD2EFC24BA2CF50724C3B3300274CC48:177476","location":"ICACS - Freeport, NY 11520","title":"Quoting Manager"}
 {"company":"FirstCall Mechanical","first_seen":"2026-12-11","id":"paycom:BD2EFC24BA2CF50724C3B3300274CC48:177644","location":"Central Support  - Austin, TX 78746; C2H - Lawrenceville, GA 30043","title":"Safety Administrator"}
 {"company":"FirstCall Mechanical","first_seen":"2026-12-11","id":"paycom:BD2EFC24BA2CF50724C3B3300274CC48:177652","location":"Comfort Indoor Solutions - Bensenville, IL 60106","skills":["accounts_payable"],"title":"Accounts Payable Specialist"}
 {"company":"FirstCall Mechanical","first_seen":"2026-12-11","id":"paycom:BD2EFC24BA2CF50724C3B3300274CC48:177689","location":"Comfort Indoor Solutions - Bensenville, IL 60106","title":"HVAC Service Techinican"}

@@ -1,7 +1,7 @@
 {"company":"AGAT Laboratories","first_seen":"2026-11-08","id":"jazzhr:agatlaboratories:0JGZFvYIQk","title":"Maintenance Technician"}
 {"closed_at":"2026-12-03","company":"AGAT Laboratories","first_seen":"2026-10-30","id":"jazzhr:agatlaboratories:0MnNR8QEOi","title":"Laboratory Technician A - Air Quality GCMS"}
 {"company":"AGAT Laboratories","first_seen":"2026-10-30","id":"jazzhr:agatlaboratories:0TFnCI1bZ9","title":"Sample Receipt Technician"}
-{"company":"AGAT Laboratories","first_seen":"2026-10-30","id":"jazzhr:agatlaboratories:111lhGnrt1","title":"Fire Assay Technician"}
+{"closed_at":"2026-12-16","company":"AGAT Laboratories","first_seen":"2026-10-30","id":"jazzhr:agatlaboratories:111lhGnrt1","title":"Fire Assay Technician"}
 {"closed_at":"2026-11-25","company":"AGAT Laboratories","first_seen":"2026-10-30","id":"jazzhr:agatlaboratories:1FlQew72B4","title":"Laboratory Technician C - Hydrocarbon"}
 {"company":"AGAT Laboratories","first_seen":"2026-11-26","id":"jazzhr:agatlaboratories:1vByRc8A50","title":"General Labourer - Sample Preparation - Seasonal"}
 {"closed_at":"2026-12-15","company":"AGAT Laboratories","first_seen":"2026-12-02","id":"jazzhr:agatlaboratories:25dIclbmEG","title":"Sample Receipt Technician"}
@@ -11,7 +11,7 @@
 {"closed_at":"2026-12-15","company":"AGAT Laboratories","first_seen":"2026-10-30","id":"jazzhr:agatlaboratories:51AXNQbrZ6","skills":["payroll"],"title":"Senior Payroll Administrator"}
 {"closed_at":"2026-12-15","company":"AGAT Laboratories","first_seen":"2026-10-30","id":"jazzhr:agatlaboratories:5plEYR344z","title":"Laboratory Quality Assurance Specialist - Calgary"}
 {"closed_at":"2026-11-17","company":"AGAT Laboratories","first_seen":"2026-10-30","id":"jazzhr:agatlaboratories:5qIFdrSQL8","title":"Seasonal Logistics Courier"}
-{"company":"AGAT Laboratories","first_seen":"2026-11-19","id":"jazzhr:agatlaboratories:6oKwIgHcIZ","title":"Field Technician"}
+{"closed_at":"2026-12-16","company":"AGAT Laboratories","first_seen":"2026-11-19","id":"jazzhr:agatlaboratories:6oKwIgHcIZ","title":"Field Technician"}
 {"closed_at":"2026-11-18","company":"AGAT Laboratories","first_seen":"2026-10-30","id":"jazzhr:agatlaboratories:7VvQIIE4lT","title":"Field Technician - Edmonton"}
 {"closed_at":"2026-11-24","company":"AGAT Laboratories","first_seen":"2026-10-30","id":"jazzhr:agatlaboratories:7fZWRR76Lh","title":"Geotechnical Laboratory Technician - Seasonal"}
 {"company":"AGAT Laboratories","first_seen":"2026-11-10","id":"jazzhr:agatlaboratories:8rHwhYACTJ","title":"Laboratory Technician B - Inorganics"}
@@ -21,6 +21,7 @@
 {"company":"AGAT Laboratories","first_seen":"2026-10-30","id":"jazzhr:agatlaboratories:BclfCf4lOS","title":"Paralegal"}
 {"closed_at":"2026-11-26","company":"AGAT Laboratories","first_seen":"2026-11-08","id":"jazzhr:agatlaboratories:DWO8srCXfP","title":"General Labourer (Seasonal) - Oilsands"}
 {"company":"AGAT Laboratories","first_seen":"2026-12-02","id":"jazzhr:agatlaboratories:DdYnU3MAff","title":"Capturing Technician"}
+{"company":"AGAT Laboratories","first_seen":"2026-12-16","id":"jazzhr:agatlaboratories:Dgubga1Lje","reposts":1,"title":"Chef d'équipe de laboratoire – Chimie organique"}
 {"closed_at":"2026-11-11","company":"AGAT Laboratories","first_seen":"2026-10-30","id":"jazzhr:agatlaboratories:EqR2icvF4R","title":"Spécialiste de l'assurance qualité"}
 {"company":"AGAT Laboratories","first_seen":"2026-10-30","id":"jazzhr:agatlaboratories:FxMkWeBlDx","title":"Laboratory Technician B - St John's"}
 {"closed_at":"2026-11-12","company":"AGAT Laboratories","first_seen":"2026-10-30","id":"jazzhr:agatlaboratories:Fz4oC2wU41","title":"Laboratory Technician C - Geochemistry"}
@@ -50,6 +51,7 @@
 {"closed_at":"2026-11-08","company":"AGAT Laboratories","first_seen":"2026-10-30","id":"jazzhr:agatlaboratories:SLKQJKDYvv","title":"Technicien de laboratoire (Chromatographie)"}
 {"company":"AGAT Laboratories","first_seen":"2026-10-30","id":"jazzhr:agatlaboratories:THSHldYwNI","title":"Laboratory Quality Assurance Specialist - St. John's"}
 {"closed_at":"2026-11-19","company":"AGAT Laboratories","first_seen":"2026-10-30","id":"jazzhr:agatlaboratories:UOZTlhdiMC","title":"Technicien de laboratoire - Chimie inorganique"}
+{"company":"AGAT Laboratories","first_seen":"2026-12-16","id":"jazzhr:agatlaboratories:VKFpNOpZ2K","title":"Logistics Coordinator"}
 {"closed_at":"2026-11-19","company":"AGAT Laboratories","first_seen":"2026-11-08","id":"jazzhr:agatlaboratories:WJhDeVPowj","title":"Human Resources Generalist"}
 {"closed_at":"2026-12-03","company":"AGAT Laboratories","first_seen":"2026-10-30","id":"jazzhr:agatlaboratories:WZZ4dX8IB1","title":"Partenaire d'affaires en ressources humaines (Bilingue)"}
 {"company":"AGAT Laboratories","first_seen":"2026-12-04","id":"jazzhr:agatlaboratories:XjK0FmMdcv","reposts":1,"title":"Field Services Technician"}
@@ -94,10 +96,11 @@
 {"closed_at":"2026-12-12","company":"AGAT Laboratories","first_seen":"2026-11-16","id":"jazzhr:agatlaboratories:o29TQ4gw33","title":"Programmer"}
 {"company":"AGAT Laboratories","first_seen":"2026-10-30","id":"jazzhr:agatlaboratories:pPP2VLNyAe","title":"Safety Administrator"}
 {"company":"AGAT Laboratories","first_seen":"2026-10-30","id":"jazzhr:agatlaboratories:pmNtgv0mrY","title":"Laboratory Technician C Mining - Seasonal"}
+{"company":"AGAT Laboratories","first_seen":"2026-12-16","id":"jazzhr:agatlaboratories:q4nAYvwmi0","title":"Field Technician"}
 {"closed_at":"2026-11-17","company":"AGAT Laboratories","first_seen":"2026-10-30","id":"jazzhr:agatlaboratories:qu0L8INSN2","title":"Laboratory Technician B - Seasonal"}
 {"closed_at":"2026-11-08","company":"AGAT Laboratories","first_seen":"2026-10-30","id":"jazzhr:agatlaboratories:rNCPUULiKz","title":"Field Technician - Grand Prairie"}
 {"company":"AGAT Laboratories","first_seen":"2026-10-30","id":"jazzhr:agatlaboratories:rpJuJHmBVP","title":"Business Development Representative - Edson"}
-{"company":"AGAT Laboratories","first_seen":"2026-11-12","id":"jazzhr:agatlaboratories:srvxrtjrZn","title":"Chef d'équipe de laboratoire – Chimie"}
+{"closed_at":"2026-12-16","company":"AGAT Laboratories","first_seen":"2026-11-12","id":"jazzhr:agatlaboratories:srvxrtjrZn","title":"Chef d'équipe de laboratoire – Chimie"}
 {"company":"AGAT Laboratories","first_seen":"2026-12-12","id":"jazzhr:agatlaboratories:tOUUdRLVcg","title":"Business Development Representative"}
 {"closed_at":"2026-11-19","company":"AGAT Laboratories","first_seen":"2026-10-30","id":"jazzhr:agatlaboratories:ttlOd4AmN3","title":"Client Services Administrator"}
 {"closed_at":"2026-12-10","company":"AGAT Laboratories","first_seen":"2026-11-27","id":"jazzhr:agatlaboratories:uFJEiD601k","title":"Technicien de support informatique bilingue"}
@@ -106,6 +109,7 @@
 {"company":"AGAT Laboratories","first_seen":"2026-12-02","id":"jazzhr:agatlaboratories:vNU2QDZIPu","title":"IT Support Technician - Calgary"}
 {"company":"AGAT Laboratories","first_seen":"2026-11-25","id":"jazzhr:agatlaboratories:vk5oiGSchc","title":"Reservoir Engineer"}
 {"closed_at":"2026-11-08","company":"AGAT Laboratories","first_seen":"2026-10-30","id":"jazzhr:agatlaboratories:wDjMp42dpU","title":"Field Services Technician"}
+{"company":"AGAT Laboratories","first_seen":"2026-12-16","id":"jazzhr:agatlaboratories:wJ55KymoCf","title":"Fire Assay Technician"}
 {"closed_at":"2026-12-04","company":"AGAT Laboratories","first_seen":"2026-10-30","id":"jazzhr:agatlaboratories:wJqxLuZSFu","title":"Business Development Representative - Fort St John"}
 {"company":"AGAT Laboratories","first_seen":"2026-12-10","id":"jazzhr:agatlaboratories:wm0cDzavFG","title":"Client Services - Branch Coordinator"}
 {"closed_at":"2026-12-10","company":"AGAT Laboratories","first_seen":"2026-10-30","id":"jazzhr:agatlaboratories:xTXMwFOpx9","title":"Technicien de laboratoire C - Chimie (Saisonnier)"}

@@ -42,7 +42,7 @@
 {"closed_at":"2026-10-14","company":"SupplyOne","first_seen":"2026-06-10","id":"paycom:035AFA719B5CF23124E6D8BD4BDC6D95:261136","location":"United States","posted":"2023-05-12","title":"Truck Driver - Long Beach, CA"}
 {"company":"SupplyOne","first_seen":"2026-10-01","id":"paycom:035AFA719B5CF23124E6D8BD4BDC6D95:262560","location":"Bay Minette, AL 36507","skills":["customer_service"],"title":"Customer Service Representative - Bay Minette, AL"}
 {"company":"SupplyOne","employment":"full_time","first_seen":"2026-07-30","id":"paycom:035AFA719B5CF23124E6D8BD4BDC6D95:263004","location":"Pennsauken, NJ 08110","title":"Stacker - Pennsauken, NJ"}
-{"company":"SupplyOne","first_seen":"2026-06-18","id":"paycom:035AFA719B5CF23124E6D8BD4BDC6D95:263370","location":"Pennsauken, NJ 08110","skills":["customer_service"],"title":"Customer Service Representative - Pennsauken, NJ"}
+{"company":"SupplyOne","first_seen":"2026-06-18","id":"paycom:035AFA719B5CF23124E6D8BD4BDC6D95:263370","location":"North Arlington, NJ 07031; Pennsauken, NJ 08110","skills":["customer_service"],"title":"Customer Service Representative - North Arlington, NJ"}
 {"closed_at":"2026-11-25","company":"SupplyOne","first_seen":"2026-06-18","id":"paycom:035AFA719B5CF23124E6D8BD4BDC6D95:263441","location":"Rockwell, NC 28138","title":"Billing Manager - Rockwell, NC"}
 {"closed_at":"2026-10-14","company":"SupplyOne","employment":"full_time","first_seen":"2026-10-01","id":"paycom:035AFA719B5CF23124E6D8BD4BDC6D95:264235","location":"United States","posted":"2025-05-30","title":"AP Clerk - Newark, NJ"}
 {"closed_at":"2026-11-08","company":"SupplyOne","first_seen":"2026-07-02","id":"paycom:035AFA719B5CF23124E6D8BD4BDC6D95:265765","location":"United States","posted":"2023-05-12","skills":["customer_service"],"title":"Customer Service Representative - Tucson, AZ"}
@@ -95,4 +95,6 @@
 {"company":"SupplyOne","employment":"full_time","first_seen":"2026-12-03","id":"paycom:035AFA719B5CF23124E6D8BD4BDC6D95:308486","location":"Miami, FL 33167","title":"Replenishment Buyer - Miami, FL"}
 {"company":"SupplyOne","employment":"full_time","first_seen":"2026-12-04","id":"paycom:035AFA719B5CF23124E6D8BD4BDC6D95:308649","location":"Newtown Square, PA 19073","title":"Manager of Corporate Collections - Newtown Square, PA"}
 {"company":"SupplyOne","first_seen":"2026-12-08","id":"paycom:035AFA719B5CF23124E6D8BD4BDC6D95:308970","location":"Dallas, TX 75212","skills":["accounts_payable"],"title":"Accounts Payable Clerk - Dallas, TX"}
+{"company":"SupplyOne","employment":"full_time","first_seen":"2026-12-16","id":"paycom:035AFA719B5CF23124E6D8BD4BDC6D95:309223","location":"Austell, GA 30168","skills":["customer_service"],"title":"Customer Service Representative - Austell, GA"}
+{"company":"SupplyOne","first_seen":"2026-12-16","id":"paycom:035AFA719B5CF23124E6D8BD4BDC6D95:309812","location":"Austell, GA 30168","title":"Estimator - Atlanta, GA"}
 {"closed_at":"2026-11-08","company":"SupplyOne","first_seen":"2026-10-01","id":"paycom:035AFA719B5CF23124E6D8BD4BDC6D95:93733","location":"United States","posted":"2023-05-12","title":"Outside Sales Representative - Phoenix, AZ"}

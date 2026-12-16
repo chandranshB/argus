@@ -17,7 +17,7 @@
 {"closed_at":"2026-11-25","company":"MMT Ambulance","first_seen":"2026-10-04","id":"paycom:C9BD38E12DCEDF11C25DA49AB5B3204B:455832","location":"United States","posted":"2025-05-12","title":"Paramedic - Charleston, SC"}
 {"company":"MMT Ambulance","first_seen":"2026-10-01","id":"paycom:C9BD38E12DCEDF11C25DA49AB5B3204B:460656","location":"Ohio North New Philadelphia - New Philadelphia, OH 44663","title":"Operations Manager - New Philadelphia"}
 {"company":"MMT Ambulance","first_seen":"2026-10-01","id":"paycom:C9BD38E12DCEDF11C25DA49AB5B3204B:461331","location":"Ohio Oxford - Oxford, OH 45056","title":"EMT - Oxford"}
-{"company":"MMT Ambulance","first_seen":"2026-10-01","id":"paycom:C9BD38E12DCEDF11C25DA49AB5B3204B:465736","location":"Missouri Saint Louis - Saint Louis , MO 63134","title":"Operations Supervisor - Saint Louis"}
+{"closed_at":"2026-12-16","company":"MMT Ambulance","first_seen":"2026-10-01","id":"paycom:C9BD38E12DCEDF11C25DA49AB5B3204B:465736","location":"Missouri Saint Louis - Saint Louis , MO 63134","title":"Operations Supervisor - Saint Louis"}
 {"company":"MMT Ambulance","first_seen":"2026-10-01","id":"paycom:C9BD38E12DCEDF11C25DA49AB5B3204B:467228","location":"Ohio Cincinnati - Blue Ash, OH 45242","title":"Paramedic - Cincinnati OH"}
 {"company":"MMT Ambulance","first_seen":"2026-06-10","id":"paycom:C9BD38E12DCEDF11C25DA49AB5B3204B:467249","location":"Ohio Oxford - Oxford, OH 45056","title":"Paramedic - McCullough Hyde Memorial Hospital"}
 {"closed_at":"2026-12-11","company":"MMT Ambulance","first_seen":"2026-10-01","id":"paycom:C9BD38E12DCEDF11C25DA49AB5B3204B:468760","location":"Nebraska Lincoln - Lincoln, NE 68510","title":"Operations Supervisor-Lincoln NE"}
@@ -169,7 +169,7 @@
 {"company":"MMT Ambulance","first_seen":"2026-11-25","id":"paycom:C9BD38E12DCEDF11C25DA49AB5B3204B:548936","location":"Ohio North Cedar - Cleveland, OH 44106","title":"Regional Manager - Cleveland"}
 {"closed_at":"2026-12-09","company":"MMT Ambulance","first_seen":"2026-11-25","id":"paycom:C9BD38E12DCEDF11C25DA49AB5B3204B:549089","location":"South Carolina Greenville - Greenville, SC 29615","reposts":1,"title":"Full-Time Paramedic (Nights) - Greenville"}
 {"closed_at":"2026-12-09","company":"MMT Ambulance","first_seen":"2026-11-25","id":"paycom:C9BD38E12DCEDF11C25DA49AB5B3204B:549096","location":"South Carolina Greenville - Greenville, SC 29615","title":"Full-Time EMT - Greenville"}
-{"company":"MMT Ambulance","first_seen":"2026-11-25","id":"paycom:C9BD38E12DCEDF11C25DA49AB5B3204B:549105","location":"North Carolina Henderson - Henderson, NC 27536","title":"Full-Time EMT (24/72s) - Henderson"}
+{"closed_at":"2026-12-16","company":"MMT Ambulance","first_seen":"2026-11-25","id":"paycom:C9BD38E12DCEDF11C25DA49AB5B3204B:549105","location":"North Carolina Henderson - Henderson, NC 27536","title":"Full-Time EMT (24/72s) - Henderson"}
 {"closed_at":"2026-12-04","company":"MMT Ambulance","first_seen":"2026-11-25","id":"paycom:C9BD38E12DCEDF11C25DA49AB5B3204B:549143","location":"Nebraska Billing - Columbus, NE 68601","skills":["customer_service"],"title":"Billing Specialist - Columbus, NE"}
 {"company":"MMT Ambulance","first_seen":"2026-11-25","id":"paycom:C9BD38E12DCEDF11C25DA49AB5B3204B:549302","location":"Wisconsin Menomonee Falls - Menomonee Falls, WI 53051","title":"Fleet Mechanic - Menomonee Falls"}
 {"company":"MMT Ambulance","first_seen":"2026-11-25","id":"paycom:C9BD38E12DCEDF11C25DA49AB5B3204B:549306","location":"Wisconsin Menomonee Falls - Menomonee Falls, WI 53051","title":"Fleet Shop Foreman - Menomonee Falls"}
@@ -219,3 +219,4 @@
 {"company":"MMT Ambulance","employment":"part_time","first_seen":"2026-12-12","id":"paycom:C9BD38E12DCEDF11C25DA49AB5B3204B:557426","location":"Wisconsin Menomonee Falls - Menomonee Falls, WI 53051","title":"EMT (Part-time Weekends) - Menomonee Falls"}
 {"company":"MMT Ambulance","first_seen":"2026-12-12","id":"paycom:C9BD38E12DCEDF11C25DA49AB5B3204B:557431","location":"Nebraska Omaha - Omaha, NE 68137","title":"Paramedic- Omaha"}
 {"company":"MMT Ambulance","first_seen":"2026-12-12","id":"paycom:C9BD38E12DCEDF11C25DA49AB5B3204B:557435","location":"Nebraska Omaha - Omaha, NE 68137","reposts":1,"title":"EMT- Omaha"}
+{"company":"MMT Ambulance","first_seen":"2026-12-16","id":"paycom:C9BD38E12DCEDF11C25DA49AB5B3204B:558165","location":"Missouri Saint Charles County  - Saint Louis , MO 63134","title":"Paramedic- St. Louis"}

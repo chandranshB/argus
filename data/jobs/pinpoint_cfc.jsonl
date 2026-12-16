@@ -16,6 +16,7 @@
 {"company":"CFC","first_seen":"2026-11-08","id":"pinpoint:cfc:1f4933b2-3cc8-445f-b855-fa95b8f71822","location":"UK - London","title":"Account Executive - Cyber"}
 {"closed_at":"2026-11-16","company":"CFC","first_seen":"2026-11-08","id":"pinpoint:cfc:21172dcb-aa55-4e82-8310-5e26846cfad9","location":"AU - Melbourne","skills":["customer_service","time_management","ms_office"],"title":"Platform Support Specialist"}
 {"company":"CFC","first_seen":"2026-11-25","id":"pinpoint:cfc:265ab83b-8ff3-44e1-aa19-b10b14e33c25","location":"UK - London","title":"Assistant Claims Adjuster, Claims"}
+{"company":"CFC","first_seen":"2026-12-16","id":"pinpoint:cfc:27b6f16e-583f-4df1-972e-118690491c96","location":"AU - Melbourne","skills":["ci/cd"],"title":"Senior Security Engineer"}
 {"company":"CFC","first_seen":"2026-11-08","id":"pinpoint:cfc:2c94b1ea-5906-4ef5-9bfb-2dddd1f04a34","location":"UK - London","skills":["customer_service"],"title":"Senior Claims Adjuster – (Transaction Liability)"}
 {"company":"CFC","first_seen":"2026-11-18","id":"pinpoint:cfc:308df352-8798-49fd-af0f-a50ae668ad86","location":"UK - London","skills":["ci/cd","c#","azure","docker","kubernetes","nosql","angular"],"title":"Senior Software Engineer"}
 {"company":"CFC","first_seen":"2026-11-08","id":"pinpoint:cfc:32432ed2-c19e-46ae-8f95-46545cb2c783","location":"US - New York","pay":[130000,160000,"USD"],"skills":["budgeting","project_management","hubspot","google_analytics"],"title":"Events Manager"}
@@ -65,6 +66,7 @@
 {"company":"CFC","first_seen":"2026-11-08","id":"pinpoint:cfc:a6dde5cf-99ee-43a3-b1ea-05f8df072cfb","location":"UK - London","title":"Business Resumption Engineer","years":3}
 {"company":"CFC","first_seen":"2026-11-08","id":"pinpoint:cfc:a725875c-2262-4197-b18b-4f121a36b161","location":"US - Texas","skills":["azure"],"title":"Infrastructure Operations Engineer"}
 {"company":"CFC","first_seen":"2026-12-11","id":"pinpoint:cfc:a85026bd-8ece-447d-b1c4-79c69975e37d","location":"UK - London","title":"Technology Industrial Placement - 2027"}
+{"company":"CFC","employment":"contract","first_seen":"2026-12-16","id":"pinpoint:cfc:af7f0aa1-23e3-4585-943f-ce8026320b33","location":"UK - London","title":"Security Engineer - 6-month fixed term contract","years":2}
 {"closed_at":"2026-11-18","company":"CFC","first_seen":"2026-11-08","id":"pinpoint:cfc:b420c1a4-4109-4980-8e5e-21ec82d41af1","location":"UK - London","skills":["sql","tableau","snowflake","databricks"],"title":"Business Analyst"}
 {"company":"CFC","first_seen":"2026-11-08","id":"pinpoint:cfc:b43cc73e-243f-4d25-8e74-59d3a06e018d","location":"UK - London","skills":["customer_service"],"title":"Claims Adjuster, Professions"}
 {"company":"CFC","first_seen":"2026-10-30","id":"pinpoint:cfc:b47e0b98-a67c-4248-a52c-c23c764acc40","location":"AU - Gold Coast","skills":["customer_service"],"title":"EUT Engineer"}

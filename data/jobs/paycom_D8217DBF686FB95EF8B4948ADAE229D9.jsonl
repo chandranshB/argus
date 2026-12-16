@@ -16,7 +16,7 @@
 {"company":"Coast Dental","first_seen":"2026-09-19","id":"paycom:D8217DBF686FB95EF8B4948ADAE229D9:346182","location":"FL North Fort Myers - N Fort Myers, FL 33903","title":"General Dentist - North Fort Myers"}
 {"company":"Coast Dental","first_seen":"2026-09-19","id":"paycom:D8217DBF686FB95EF8B4948ADAE229D9:346186","location":"FL Inverness - Inverness, FL 34453","title":"General Dentist - Inverness"}
 {"company":"Coast Dental","first_seen":"2026-09-19","id":"paycom:D8217DBF686FB95EF8B4948ADAE229D9:346190","location":"FL Melbourne - Melbourne, FL 32940","title":"General Dentist - Melbourne"}
-{"company":"Coast Dental","first_seen":"2026-09-19","id":"paycom:D8217DBF686FB95EF8B4948ADAE229D9:346194","location":"FL Gainesville - Gainesville, FL 32605","title":"General Dentist - Gainesville"}
+{"closed_at":"2026-12-16","company":"Coast Dental","first_seen":"2026-09-19","id":"paycom:D8217DBF686FB95EF8B4948ADAE229D9:346194","location":"FL Gainesville - Gainesville, FL 32605","title":"General Dentist - Gainesville"}
 {"company":"Coast Dental","first_seen":"2026-09-19","id":"paycom:D8217DBF686FB95EF8B4948ADAE229D9:346199","location":"GA Marietta Trade Center - Marietta, GA 30060","title":"General Dentist - Marietta Trade Center"}
 {"company":"Coast Dental","first_seen":"2026-09-19","id":"paycom:D8217DBF686FB95EF8B4948ADAE229D9:346206","location":"GA Fayetteville - Fayetteville, GA 30214","title":"General Dentist - Fayetteville"}
 {"closed_at":"2026-12-02","company":"Coast Dental","first_seen":"2026-10-01","id":"paycom:D8217DBF686FB95EF8B4948ADAE229D9:348471","location":"FL Estero - Fort Myers, FL 33908","title":"General Dentist - Estero"}
@@ -58,7 +58,7 @@
 {"closed_at":"2026-11-25","company":"Coast Dental","first_seen":"2026-11-25","id":"paycom:D8217DBF686FB95EF8B4948ADAE229D9:356108","location":"FL South Fort Myers - Fort Myers, FL 33919","title":"General Dentist - South Fort Myers"}
 {"closed_at":"2026-12-02","company":"Coast Dental","first_seen":"2026-11-25","id":"paycom:D8217DBF686FB95EF8B4948ADAE229D9:356615","location":"GA East Cobb - Marietta, GA 30066","title":"Dental Assistant-Sprayberry"}
 {"company":"Coast Dental","first_seen":"2026-11-25","id":"paycom:D8217DBF686FB95EF8B4948ADAE229D9:356812","location":"FL Hyde Park - Tampa, FL 33609","title":"General Dentist - Hyde Park"}
-{"company":"Coast Dental","first_seen":"2026-11-25","id":"paycom:D8217DBF686FB95EF8B4948ADAE229D9:357602","location":"FL Corporate Support - Tampa, FL 33634","remote":true,"title":"Staff Recruiter - Hourly NOT REMOTE"}
+{"closed_at":"2026-12-16","company":"Coast Dental","first_seen":"2026-11-25","id":"paycom:D8217DBF686FB95EF8B4948ADAE229D9:357602","location":"FL Corporate Support - Tampa, FL 33634","remote":true,"title":"Staff Recruiter - Hourly NOT REMOTE"}
 {"closed_at":"2026-12-02","company":"Coast Dental","first_seen":"2026-11-25","id":"paycom:D8217DBF686FB95EF8B4948ADAE229D9:358164","location":"FL North Lakeland - Lakeland, FL 33809","title":"Office Manager - North Lakeland"}
 {"company":"Coast Dental","employment":"contract","first_seen":"2026-11-25","id":"paycom:D8217DBF686FB95EF8B4948ADAE229D9:358242","location":"FL Corporate Support - Tampa, FL 33634","reposts":1,"title":"Temporary Records Clerk"}
 {"company":"Coast Dental","first_seen":"2026-11-25","id":"paycom:D8217DBF686FB95EF8B4948ADAE229D9:358250","location":"GA Conyers - Conyers, GA 30013","reposts":1,"title":"Hygienist Monday to Friday"}
@@ -86,5 +86,7 @@
 {"company":"Coast Dental","first_seen":"2026-12-11","id":"paycom:D8217DBF686FB95EF8B4948ADAE229D9:361460","location":"FL Corporate Support - Tampa, FL 33634","title":"Director of Human Resources"}
 {"company":"Coast Dental","first_seen":"2026-12-12","id":"paycom:D8217DBF686FB95EF8B4948ADAE229D9:361499","location":"FL Casselberry - Casselberry, FL 32707","title":"General Dentist - Casselberry"}
 {"closed_at":"2026-12-15","company":"Coast Dental","first_seen":"2026-12-12","id":"paycom:D8217DBF686FB95EF8B4948ADAE229D9:361524","location":"FL  Hudson - Hudson, FL 34669","title":"Dental Assistant-Hudson"}
-{"company":"Coast Dental","first_seen":"2026-12-15","id":"paycom:D8217DBF686FB95EF8B4948ADAE229D9:361894","location":"FL South Tampa - Tampa, FL 33629","title":"Receptionist- South Tampa"}
+{"closed_at":"2026-12-16","company":"Coast Dental","first_seen":"2026-12-15","id":"paycom:D8217DBF686FB95EF8B4948ADAE229D9:361894","location":"FL South Tampa - Tampa, FL 33629","title":"Receptionist- South Tampa"}
+{"company":"Coast Dental","first_seen":"2026-12-16","id":"paycom:D8217DBF686FB95EF8B4948ADAE229D9:362049","location":"FL New Tampa - Tampa, FL 33647","title":"General Dentist - New Tampa"}
+{"company":"Coast Dental","first_seen":"2026-12-16","id":"paycom:D8217DBF686FB95EF8B4948ADAE229D9:362053","location":"FL Brandon Town Center - Brandon, FL 33511","title":"General Dentist - Brandon"}
 {"company":"Coast Dental","first_seen":"2026-10-01","id":"paycom:D8217DBF686FB95EF8B4948ADAE229D9:48879","location":"FL Gainesville - Gainesville, FL 32605","title":"Dental Assistant - Gainesville"}

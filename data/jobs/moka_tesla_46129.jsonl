@@ -22,7 +22,7 @@
 {"company":"特斯拉中国","first_seen":"2026-11-09","id":"moka:tesla/46129:044f6244-d144-4f1f-a3ad-8f6cb1af71ec","posted":"2026-01-04","team":"苏皖区服务 Suwan Service","title":"服务经理-安徽"}
 {"company":"特斯拉中国","first_seen":"2026-11-09","id":"moka:tesla/46129:047b0335-89a5-4583-95d5-a013886d05ef","posted":"2023-08-03","team":"华中区服务 Central Service","title":"服务顾问-湖南衡阳"}
 {"company":"特斯拉中国","first_seen":"2026-11-09","id":"moka:tesla/46129:0496f8d9-1c08-4b6b-be02-271e4425b94d","posted":"2021-03-23","team":"生产控制与物流 Production Control & Logistics","title":"包装工程师"}
-{"closed_at":"2026-12-14","company":"特斯拉中国","first_seen":"2026-11-09","id":"moka:tesla/46129:04c87b12-5419-478b-a414-73dffa0bcb0d","posted":"2026-07-21","team":"浙江区服务 Zhejing Service","title":"服务顾问-浙江杭州"}
+{"company":"特斯拉中国","first_seen":"2026-11-09","id":"moka:tesla/46129:04c87b12-5419-478b-a414-73dffa0bcb0d","posted":"2026-07-21","team":"浙江区服务 Zhejing Service","title":"服务顾问-浙江杭州"}
 {"company":"特斯拉中国","first_seen":"2026-11-09","id":"moka:tesla/46129:04fdec9a-3bd1-42b7-a9f4-8d59f48372c5","posted":"2022-05-02","team":"西一区销售 West 1 Sales","title":"城市经理（销售方向）-重庆"}
 {"company":"特斯拉中国","first_seen":"2026-11-16","id":"moka:tesla/46129:051f55bc-f379-46b4-af64-b48c7811dfee","posted":"2026-04-01","team":"基础建设 & 充电 Infra & Charging","title":"高级技术支持工程师（BA方向）"}
 {"company":"特斯拉中国","first_seen":"2026-11-20","id":"moka:tesla/46129:05261bf5-1fe3-4299-965d-ccf1ae0a1e1d","posted":"2026-09-24","team":"环境健康安全安保 EHS&S","title":"出入控制文员"}
@@ -248,7 +248,7 @@
 {"company":"特斯拉中国","first_seen":"2026-11-09","id":"moka:tesla/46129:37c92590-1f39-4247-95e0-58df22ba477d","posted":"2023-03-13","team":"西一区销售 West 1 Sales","title":"特斯拉顾问（销售方向）-南充"}
 {"closed_at":"2026-11-17","company":"特斯拉中国","first_seen":"2026-11-09","id":"moka:tesla/46129:3917cbd4-f889-46f1-9a9b-432823363e83","posted":"2025-12-01","team":"华中区服务 Central Service","title":"维修技师-湖南永州"}
 {"company":"特斯拉中国","first_seen":"2026-11-09","id":"moka:tesla/46129:39612634-4c9f-4123-bf8d-59ebe66db221","posted":"2026-09-29","team":"西北区服务 Service","title":"服务经理-兰州"}
-{"closed_at":"2026-11-24","company":"特斯拉中国","first_seen":"2026-11-09","id":"moka:tesla/46129:3976ffb3-b8de-4244-845b-e66643694b0a","posted":"2026-01-04","team":"固定资产采购 Global Supply Management-CAPEX","title":"固定资产采购经理，工艺设备"}
+{"company":"特斯拉中国","first_seen":"2026-11-09","id":"moka:tesla/46129:3976ffb3-b8de-4244-845b-e66643694b0a","posted":"2026-01-04","skills":["supply_chain"],"team":"固定资产采购 Global Supply Management-CAPEX","title":"Supply Chain Manager, Capex"}
 {"company":"特斯拉中国","first_seen":"2026-11-09","id":"moka:tesla/46129:39cd45ee-6335-4167-a681-6731810e868f","posted":"2022-02-22","team":"生产控制与物流 Production Control & Logistics","title":"现场物流运营助理经理"}
 {"company":"特斯拉中国","first_seen":"2026-11-09","id":"moka:tesla/46129:3a7a9624-a603-4b1e-aecb-541456d7ff9c","posted":"2025-02-25","team":"华北区销售 North Sales","title":"助理特斯拉顾问（销售方向）-秦皇岛"}
 {"company":"特斯拉中国","first_seen":"2026-11-09","id":"moka:tesla/46129:3aa1709a-42fc-49cc-94d9-85976c0c4723","posted":"2023-09-14","team":"山东区服务 Shandong Service","title":"服务经理-淄博/济南/青岛"}
@@ -499,6 +499,7 @@
 {"company":"特斯拉中国","first_seen":"2026-11-09","id":"moka:tesla/46129:71e0db06-0bbe-435d-bc77-4024832ca167","posted":"2026-11-06","team":"消防 Fire Safety","title":"EHS技术员，消防"}
 {"company":"特斯拉中国","first_seen":"2026-11-09","id":"moka:tesla/46129:72022354-a57b-4b7c-9b9f-1708b8797012","posted":"2023-08-25","team":"服务业务运营Service Business Operation","title":"客户支持专员-成都"}
 {"company":"特斯拉中国","first_seen":"2026-11-09","id":"moka:tesla/46129:722de766-4ccc-408f-a31d-09554c5d845f","posted":"2026-09-07","team":"服务业务运营Service Business Operation","title":"充电产品运营专家-北京"}
+{"company":"特斯拉中国","first_seen":"2026-12-16","id":"moka:tesla/46129:72ab4242-a84b-4f42-98ac-17db41f69d98","posted":"2024-08-01","team":"生产控制与物流 Production Control & Logistics","title":"跨运车驾驶员"}
 {"company":"特斯拉中国","first_seen":"2026-11-09","id":"moka:tesla/46129:72e1c98a-92d7-45bc-b0af-207771436862","posted":"2026-03-26","team":"服务业务运营Service Business Operation","title":"产品经理，汽车附件规划和生产-上海"}
 {"company":"特斯拉中国","first_seen":"2026-11-09","id":"moka:tesla/46129:72e1f595-38c2-47b2-ad06-a12245a4245a","posted":"2021-01-18","team":"服务业务运营Service Business Operation","title":"远程诊断服务顾问-北京"}
 {"closed_at":"2026-12-08","company":"特斯拉中国","first_seen":"2026-11-09","id":"moka:tesla/46129:7326ebf8-93a7-4221-9281-2da666103dcf","posted":"2024-10-30","team":"上海服务 Shanghai Service","title":"服务顾问-上海康桥钣喷"}
@@ -578,6 +579,7 @@
 {"company":"特斯拉中国","first_seen":"2026-11-09","id":"moka:tesla/46129:7f24b1cc-6436-4a8f-bd63-b2c7fb44893c","posted":"2026-10-16","team":"北区服务 Service","title":"配件顾问-天津"}
 {"company":"特斯拉中国","first_seen":"2026-11-09","id":"moka:tesla/46129:7f5672dd-639b-478e-837d-2a556ebad667","posted":"2026-10-23","team":"浙江区销售 Zhejiang Sales","title":"资深特斯拉顾问（销售方向）-宁波"}
 {"company":"特斯拉中国","first_seen":"2026-11-09","id":"moka:tesla/46129:7f776670-20b0-46db-8f1c-37e439af7ee7","posted":"2026-10-23","team":"法规及安全测试 Homologation and Safety Testing","title":"车辆安全/结构/耐久法规工程师 Regulation Engineer-Vehicle Safety/Structural/Durability"}
+{"company":"特斯拉中国","first_seen":"2026-12-16","id":"moka:tesla/46129:7f8f1fdf-444f-4d5b-8a86-ab3c5fd3e964","posted":"2026-12-16","team":"人力资源 Human Resources","title":"(Sr.) Recruiter-临港"}
 {"closed_at":"2026-12-02","company":"特斯拉中国","first_seen":"2026-11-09","id":"moka:tesla/46129:7f9ba306-afdb-444d-aecd-ec76e736497f","posted":"2020-12-08","team":"车身车间 Body In White","title":"车身匹配技师"}
 {"company":"特斯拉中国","first_seen":"2026-11-09","id":"moka:tesla/46129:7fa1f211-96b3-4b00-a5d3-52c07efbd93c","posted":"2026-11-05","team":"东北区销售 Northeast Sales","title":"资深特斯拉顾问（销售方向）-大连"}
 {"company":"特斯拉中国","first_seen":"2026-11-09","id":"moka:tesla/46129:7fd88cd2-95ec-4b0d-a963-66bc0ba03549","posted":"2023-05-08","team":"南区服务 South Service","title":"服务顾问-广州"}
@@ -844,6 +846,7 @@
 {"company":"特斯拉中国","first_seen":"2026-11-09","id":"moka:tesla/46129:bcc2b837-4972-4e2f-9274-e4e4a2bf2318","posted":"2021-03-01","team":"广东区销售 Guangdong Sales","title":"体验店店长（销售方向）-广东"}
 {"closed_at":"2026-12-03","company":"特斯拉中国","first_seen":"2026-11-09","id":"moka:tesla/46129:bcfb1b3e-ce14-4e44-8671-1cdf74b0ea75","posted":"2026-09-07","team":"上海车辆工程 Shanghai Vehicle Engineering","title":"整车重量工程师 Vehicle Mass Engineer"}
 {"company":"特斯拉中国","first_seen":"2026-11-09","id":"moka:tesla/46129:bd0097c4-bf33-43cc-9eca-814c01adbce3","posted":"2023-08-31","team":"西二区销售 West 2 Sales","title":"特斯拉顾问（销售方向）-三亚"}
+{"company":"特斯拉中国","first_seen":"2026-12-16","id":"moka:tesla/46129:bd178ae2-cf84-4ad9-9bea-ce280910e108","posted":"2022-03-15","team":"服务业务运营Service Business Operation","title":"在线客户支持专员-北京"}
 {"company":"特斯拉中国","first_seen":"2026-11-09","id":"moka:tesla/46129:bd461f10-d03f-4642-a4a9-77588a63aaaa","posted":"2022-09-01","team":"北区服务 Service","title":"钣金技师-天津"}
 {"company":"特斯拉中国","first_seen":"2026-11-09","id":"moka:tesla/46129:bd917874-319e-4ae5-9d27-214df221e33a","posted":"2024-01-10","team":"华北区销售 North Sales","title":"助理特斯拉顾问（销售方向）-沧州"}
 {"company":"特斯拉中国","first_seen":"2026-11-09","id":"moka:tesla/46129:be29164b-f7aa-4317-bbf0-e50ee77a5a13","posted":"2023-01-10","team":"南区服务 South Service","title":"钣金技师-广州"}

@@ -84,7 +84,7 @@
 {"company":"Waystone","employment":"full_time","first_seen":"2026-11-17","id":"bamboohr:waystone:1761","location":"Mumbai, Maharashtra","title":"Senior Network Engineer"}
 {"company":"Waystone","employment":"full_time","first_seen":"2026-11-17","id":"bamboohr:waystone:1763","location":"Exeter, Devon","team":"Fund Accounting - PERE - CD0117","title":"Creative Design Studio Coordinator"}
 {"company":"Waystone","first_seen":"2026-11-17","id":"bamboohr:waystone:1764","location":"Exeter, Devon","team":"Fund Accounting - PERE - CD0117","title":"Creative Design Studio Typesetter (FTC)"}
-{"company":"Waystone","employment":"full_time","first_seen":"2026-11-18","id":"bamboohr:waystone:1765","location":"Dublin, Dublin","team":"Fund Accounting - CD0105","title":"Vice President - Fund Accounting"}
+{"closed_at":"2026-12-16","company":"Waystone","employment":"full_time","first_seen":"2026-11-18","id":"bamboohr:waystone:1765","location":"Dublin, Dublin","team":"Fund Accounting - CD0105","title":"Vice President - Fund Accounting"}
 {"company":"Waystone","employment":"full_time","first_seen":"2026-11-19","id":"bamboohr:waystone:1766","location":"Dublin, Dublin","reposts":1,"team":"IT Operations - G - UI1306","title":"IT Helpdesk Engineer"}
 {"closed_at":"2026-11-27","company":"Waystone","employment":"full_time","first_seen":"2026-11-19","id":"bamboohr:waystone:1767","location":"Cashel, Tipperary","team":"Fund Operations - CD0314","title":"Manager - Fund Operations"}
 {"closed_at":"2026-12-04","company":"Waystone","employment":"full_time","first_seen":"2026-11-20","id":"bamboohr:waystone:1768","location":"Dublin, Dublin","team":"Financial Reporting - AS-CD0104","title":"Assistant Vice President - Financial Reporting"}
@@ -114,3 +114,5 @@
 {"company":"Waystone","employment":"full_time","first_seen":"2026-12-10","id":"bamboohr:waystone:1797","location":"Cashel, Tipperary","team":"Real Estate & Facilities - Local - CI1002","title":"Workplace Coordinator"}
 {"company":"Waystone","first_seen":"2026-12-10","id":"bamboohr:waystone:1798","location":"Dublin, Dublin","team":"People & Development - Group - UI1101","title":"People Data & Operations Specialist (FTC)"}
 {"company":"Waystone","employment":"full_time","first_seen":"2026-12-15","id":"bamboohr:waystone:1799","location":"Dublin, Dublin","team":"Fund Accounting - CD0105","title":"Vice President - Fund Accounting"}
+{"company":"Waystone","employment":"full_time","first_seen":"2026-12-16","id":"bamboohr:waystone:1800","location":"Dublin, Dublin","reposts":1,"team":"Investor Services - CD0106","title":"Assistant Vice President – Investor Services"}
+{"company":"Waystone","employment":"full_time","first_seen":"2026-12-16","id":"bamboohr:waystone:1802","location":"Dublin, Dublin","team":"AML Officer Services - CD0118","title":"AML Manager"}

@@ -25,7 +25,7 @@
 {"company":"EMED Group","employment":"full_time","first_seen":"2026-11-08","id":"bamboohr:emedgroup:2749","location":"Guildford, Surrey","team":"Operations","title":"Ambulance Care Assistant (Renal)"}
 {"closed_at":"2026-11-18","company":"EMED Group","employment":"full_time","first_seen":"2026-10-19","id":"bamboohr:emedgroup:2750","location":"Redhill, Surrey","team":"Operations","title":"Ambulance Care Assistant"}
 {"closed_at":"2026-12-11","company":"EMED Group","employment":"full_time","first_seen":"2026-11-08","id":"bamboohr:emedgroup:2766","location":"Rotherham, South Yorkshire","reposts":1,"team":"Central Ops","title":"Controller/Planner"}
-{"company":"EMED Group","employment":"full_time","first_seen":"2026-12-07","id":"bamboohr:emedgroup:2769","location":"London, Greater London","team":"Operations","title":"Team Leader"}
+{"closed_at":"2026-12-16","company":"EMED Group","employment":"full_time","first_seen":"2026-12-07","id":"bamboohr:emedgroup:2769","location":"London, Greater London","team":"Operations","title":"Team Leader"}
 {"company":"EMED Group","first_seen":"2026-11-08","id":"bamboohr:emedgroup:2771","location":"Wellington, Somerset","team":"Operations","title":"Ambulance Care Assistant (Bank)"}
 {"closed_at":"2026-12-02","company":"EMED Group","employment":"full_time","first_seen":"2026-11-08","id":"bamboohr:emedgroup:2775","location":"Huntingdon, Cambridgeshire","team":"Operations","title":"Ambulance Care Assistant (Mental Health)"}
 {"closed_at":"2026-12-14","company":"EMED Group","employment":"full_time","first_seen":"2026-10-19","id":"bamboohr:emedgroup:2776","location":"Guildford, Surrey","team":"Operations","title":"Ambulance Care Assistant - Mental Health"}
@@ -34,7 +34,7 @@
 {"company":"EMED Group","employment":"full_time","first_seen":"2026-11-08","id":"bamboohr:emedgroup:2781","location":"Bristol, Bristol, City of","team":"Operations","title":"Ambulance Care Assistant - BA"}
 {"company":"EMED Group","employment":"full_time","first_seen":"2026-10-19","id":"bamboohr:emedgroup:2790","location":"Wellington, Somerset","team":"Operations","title":"Ambulance Care Assistant"}
 {"company":"EMED Group","first_seen":"2026-11-08","id":"bamboohr:emedgroup:2793","location":"Bristol, Bristol, City of","team":"Operations","title":"Retrieval Care Assistant (Bank)"}
-{"company":"EMED Group","employment":"full_time","first_seen":"2026-11-17","id":"bamboohr:emedgroup:2796","location":"Shrewsbury, Shropshire","reposts":2,"team":"Central Ops","title":"Call Handler"}
+{"closed_at":"2026-12-16","company":"EMED Group","employment":"full_time","first_seen":"2026-11-17","id":"bamboohr:emedgroup:2796","location":"Shrewsbury, Shropshire","reposts":2,"team":"Central Ops","title":"Call Handler"}
 {"company":"EMED Group","employment":"full_time","first_seen":"2026-11-08","id":"bamboohr:emedgroup:2797","location":"Bristol, Bristol, City of","team":"Operations","title":"Emergency Care Assistant"}
 {"closed_at":"2026-11-27","company":"EMED Group","employment":"full_time","first_seen":"2026-10-19","id":"bamboohr:emedgroup:2803","location":"Salisbury, Wiltshire","team":"Operations","title":"Ambulance Care Assistant"}
 {"company":"EMED Group","employment":"full_time","first_seen":"2026-11-08","id":"bamboohr:emedgroup:2805","location":"Bristol, Bristol, City of","team":"Operations","title":"Emergency Care Assistant (Bank)"}
@@ -141,3 +141,5 @@
 {"company":"EMED Group","employment":"full_time","first_seen":"2026-12-14","id":"bamboohr:emedgroup:2926","location":"Stafford, Staffordshire","reposts":27,"team":"Operations","title":"Ambulance Care Assistant"}
 {"company":"EMED Group","employment":"full_time","first_seen":"2026-12-15","id":"bamboohr:emedgroup:2927","location":"Stoke-on-Trent, Staffordshire","reposts":28,"team":"Operations","title":"Ambulance Care Assistant"}
 {"company":"EMED Group","employment":"full_time","first_seen":"2026-12-15","id":"bamboohr:emedgroup:2928","location":"Coventry, West Midlands","team":"Operations","title":"Ambulance Care Assistant (HDU)"}
+{"company":"EMED Group","employment":"full_time","first_seen":"2026-12-16","id":"bamboohr:emedgroup:2929","location":"Coventry, West Midlands","reposts":4,"team":"Operations","title":"Patient Transport Liaison Officer"}
+{"company":"EMED Group","employment":"full_time","first_seen":"2026-12-16","id":"bamboohr:emedgroup:2930","location":"Shrewsbury, Shropshire","reposts":3,"team":"Central Ops","title":"Call Handler"}

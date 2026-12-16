@@ -6,8 +6,8 @@
 {"closed_at":"2026-11-16","company":"Whitaker Construction","employment":"full_time","first_seen":"2026-11-08","id":"bamboohr:whitcon:275","location":"Magna, Utah","title":"Receptionist"}
 {"closed_at":"2026-11-13","company":"Whitaker Construction","employment":"full_time","first_seen":"2026-11-08","id":"bamboohr:whitcon:277","location":"Brigham City, Utah","team":"Equipment","title":"Shop Mechanic"}
 {"company":"Whitaker Construction","employment":"full_time","first_seen":"2026-11-08","id":"bamboohr:whitcon:293","location":"Brigham City, Utah","team":"Water Wastewater","title":"Heavy Equipment Operator"}
-{"company":"Whitaker Construction","employment":"full_time","first_seen":"2026-11-08","id":"bamboohr:whitcon:310","location":"Heyburn, Idaho","team":"Heavy Civil","title":"Construction Laborer - Teton Pass, WY"}
-{"company":"Whitaker Construction","employment":"full_time","first_seen":"2026-11-08","id":"bamboohr:whitcon:311","location":"Heyburn, Idaho","team":"Heavy Civil","title":"Heavy Equipment Operator - Teton Pass, WY"}
+{"closed_at":"2026-12-16","company":"Whitaker Construction","employment":"full_time","first_seen":"2026-11-08","id":"bamboohr:whitcon:310","location":"Heyburn, Idaho","team":"Heavy Civil","title":"Construction Laborer - Teton Pass, WY"}
+{"closed_at":"2026-12-16","company":"Whitaker Construction","employment":"full_time","first_seen":"2026-11-08","id":"bamboohr:whitcon:311","location":"Heyburn, Idaho","team":"Heavy Civil","title":"Heavy Equipment Operator - Teton Pass, WY"}
 {"company":"Whitaker Construction","employment":"full_time","first_seen":"2026-11-08","id":"bamboohr:whitcon:312","location":"Magna, Utah","team":"Heavy Civil","title":"Concrete Foreman"}
 {"closed_at":"2026-11-10","company":"Whitaker Construction","employment":"full_time","first_seen":"2026-11-08","id":"bamboohr:whitcon:313","location":"Brigham City, Utah","skills":["cdl"],"team":"Equipment","title":"Fuel & Lube Tech CDL Driver"}
 {"closed_at":"2026-11-10","company":"Whitaker Construction","employment":"full_time","first_seen":"2026-11-08","id":"bamboohr:whitcon:314","location":"Brigham City, Utah","team":"Equipment","title":"Fuel & Lube Tech Helper"}
@@ -41,7 +41,7 @@
 {"closed_at":"2026-11-11","company":"Whitaker Construction","employment":"full_time","first_seen":"2026-11-10","id":"bamboohr:whitcon:384","location":"Brigham City, Utah","team":"Water Wastewater","title":"Shoring Manager"}
 {"closed_at":"2026-11-11","company":"Whitaker Construction","employment":"full_time","first_seen":"2026-11-10","id":"bamboohr:whitcon:385","location":"Brigham City, Utah","team":"Water Wastewater","title":"Resource Scheduler"}
 {"closed_at":"2026-12-01","company":"Whitaker Construction","employment":"full_time","first_seen":"2026-11-11","id":"bamboohr:whitcon:386","location":"Nampa, Idaho","team":"Equipment","title":"Yard Helper"}
-{"company":"Whitaker Construction","employment":"full_time","first_seen":"2026-11-19","id":"bamboohr:whitcon:387","location":"Nampa, Idaho","team":"Natural Gas-Idaho","title":"Natural Gas Foreman"}
+{"company":"Whitaker Construction","employment":"full_time","first_seen":"2026-11-19","id":"bamboohr:whitcon:387","location":"Nampa, Idaho","team":"Natural Gas-Idaho","title":"Heavy Equipment Operator/Foreman - Natural Gas"}
 {"company":"Whitaker Construction","employment":"full_time","first_seen":"2026-11-21","id":"bamboohr:whitcon:388","location":"Nampa, Idaho","reposts":1,"team":"Water Wastewater","title":"Pipe Layer"}
 {"company":"Whitaker Construction","employment":"full_time","first_seen":"2026-11-24","id":"bamboohr:whitcon:389","location":"Nampa, Idaho","team":"Bighorn Traffic Control","title":"General Application"}
 {"company":"Whitaker Construction","employment":"full_time","first_seen":"2026-12-01","id":"bamboohr:whitcon:390","location":"Nampa, Idaho","team":"Natural Gas-Idaho","title":"Welder - Natural Gas"}
@@ -49,5 +49,6 @@
 {"company":"Whitaker Construction","employment":"full_time","first_seen":"2026-12-01","id":"bamboohr:whitcon:392","location":"Brigham City, Utah","title":"Entry-level Construction Laborer - Northern Utah"}
 {"company":"Whitaker Construction","employment":"full_time","first_seen":"2026-12-04","id":"bamboohr:whitcon:393","location":"Nampa, Idaho","team":"Water Wastewater","title":"Heavy Equipment Operator"}
 {"company":"Whitaker Construction","employment":"full_time","first_seen":"2026-12-08","id":"bamboohr:whitcon:394","location":"Lehi, Utah","title":"Concrete Foreman"}
+{"company":"Whitaker Construction","employment":"full_time","first_seen":"2026-12-16","id":"bamboohr:whitcon:395","location":"Nampa, Idaho","team":"Horizontal Directional Drilling","title":"Directional Drill Locator"}
 {"company":"Whitaker Construction","employment":"full_time","first_seen":"2026-10-30","id":"bamboohr:whitcon:40","location":"Brigham City, Utah","title":"General Application"}
 {"company":"Whitaker Construction","employment":"full_time","first_seen":"2026-10-30","id":"bamboohr:whitcon:71","location":"Ogden, Utah","team":"Natural Gas","title":"Natural Gas Foreman"}

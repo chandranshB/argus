@@ -181,7 +181,7 @@
 {"company":"Ouihelp","first_seen":"2026-12-04","id":"greenhouse:ouihelp:8208066003","location":"Fuveau","posted":"2026-11-18","team":"Auxiliaires de vie","title":"Auxiliaire de vie H/F"}
 {"company":"Ouihelp","first_seen":"2026-12-04","id":"greenhouse:ouihelp:8208067003","location":"Gardanne","posted":"2026-11-18","team":"Auxiliaires de vie","title":"Auxiliaire de vie H/F"}
 {"company":"Ouihelp","first_seen":"2026-12-04","id":"greenhouse:ouihelp:8208068003","location":"Ventabren","posted":"2026-11-18","team":"Auxiliaires de vie","title":"Auxiliaire de vie H/F"}
-{"company":"Ouihelp","first_seen":"2026-12-04","id":"greenhouse:ouihelp:8208097003","location":"Velaux","posted":"2026-11-18","team":"Auxiliaires de vie","title":"Aide à domicile (H/F)"}
+{"closed_at":"2026-12-16","company":"Ouihelp","first_seen":"2026-12-04","id":"greenhouse:ouihelp:8208097003","location":"Velaux","posted":"2026-11-18","team":"Auxiliaires de vie","title":"Aide à domicile (H/F)"}
 {"company":"Ouihelp","first_seen":"2026-12-04","id":"greenhouse:ouihelp:8208098003","location":"Salon-de-Provence","posted":"2026-11-18","team":"Auxiliaires de vie","title":"Aide à domicile (H/F)"}
 {"closed_at":"2026-12-14","company":"Ouihelp","first_seen":"2026-12-04","id":"greenhouse:ouihelp:8208099003","location":"Lançon-de-Provence","posted":"2026-11-18","team":"Auxiliaires de vie","title":"Aide à domicile (H/F)"}
 {"company":"Ouihelp","first_seen":"2026-12-04","id":"greenhouse:ouihelp:8208100003","location":"Salon-de-Provence","posted":"2026-11-18","team":"Auxiliaires de vie","title":"Assistante de vie"}
@@ -255,7 +255,7 @@
 {"company":"Ouihelp","first_seen":"2026-12-04","id":"greenhouse:ouihelp:8216995003","location":"Montélimar","posted":"2026-11-25","team":"Auxiliaires de vie","title":"Auxiliaire de vie H/F"}
 {"closed_at":"2026-12-14","company":"Ouihelp","first_seen":"2026-12-04","id":"greenhouse:ouihelp:8217084003","location":"Hautefage-la-Tour","posted":"2026-11-25","team":"Auxiliaires de vie","title":"Auxiliaire de vie H/F"}
 {"company":"Ouihelp","first_seen":"2026-12-04","id":"greenhouse:ouihelp:8217107003","location":"Morsang sur Orge","posted":"2026-11-25","team":"Auxiliaires de vie","title":"Aide à domicile  H/F"}
-{"company":"Ouihelp","first_seen":"2026-12-04","id":"greenhouse:ouihelp:8217118003","location":"Sete","posted":"2026-11-25","team":"Opérations (RS, Coordo et Stagiaires / Alternants RH)","title":"Responsable de secteur service à la personne  (H/F)"}
+{"closed_at":"2026-12-16","company":"Ouihelp","first_seen":"2026-12-04","id":"greenhouse:ouihelp:8217118003","location":"Sete","posted":"2026-11-25","team":"Opérations (RS, Coordo et Stagiaires / Alternants RH)","title":"Responsable de secteur service à la personne  (H/F)"}
 {"company":"Ouihelp","first_seen":"2026-12-04","id":"greenhouse:ouihelp:8217980003","location":"Vergeze","posted":"2026-11-26","team":"Auxiliaires de vie","title":"Auxiliaire de vie H/F Job étudiant"}
 {"company":"Ouihelp","first_seen":"2026-12-04","id":"greenhouse:ouihelp:8217983003","location":"NIMES","posted":"2026-11-26","team":"Auxiliaires de vie","title":"Auxiliaire de vie H/F"}
 {"company":"Ouihelp","first_seen":"2026-12-04","id":"greenhouse:ouihelp:8217984003","location":"Vergeze","posted":"2026-11-26","team":"Auxiliaires de vie","title":"Auxiliaire de vie H/F"}
@@ -1121,3 +1121,8 @@
 {"company":"Ouihelp","first_seen":"2026-12-15","id":"greenhouse:ouihelp:8235594003","location":"Louviers","posted":"2026-12-15","reposts":100,"team":"Auxiliaires de vie","title":"Auxiliaire de vie  (H/F)"}
 {"company":"Ouihelp","first_seen":"2026-12-15","id":"greenhouse:ouihelp:8235599003","location":"Vernon","posted":"2026-12-15","reposts":100,"team":"Auxiliaires de vie","title":"Auxiliaire de vie  (H/F)"}
 {"company":"Ouihelp","first_seen":"2026-12-15","id":"greenhouse:ouihelp:8235600003","location":"Evreux","posted":"2026-12-15","reposts":100,"team":"Auxiliaires de vie","title":"Auxiliaire de vie (H/F)"}
+{"company":"Ouihelp","first_seen":"2026-12-16","id":"greenhouse:ouihelp:8235733003","location":"Angers","posted":"2026-12-15","team":"Opérations (RS, Coordo et Stagiaires / Alternants RH)","title":"Coordinateur(trice) de secteur / assistant(e) d'agence (H/F)"}
+{"company":"Ouihelp","first_seen":"2026-12-16","id":"greenhouse:ouihelp:8235738003","location":"Le Mans","posted":"2026-12-15","reposts":4,"team":"Opérations (RS, Coordo et Stagiaires / Alternants RH)","title":"Responsable de Secteur d'aide à domicile (H/F)"}
+{"company":"Ouihelp","first_seen":"2026-12-16","id":"greenhouse:ouihelp:8235782003","location":"Chartres","posted":"2026-12-15","reposts":3,"team":"Opérations (RS, Coordo et Stagiaires / Alternants RH)","title":"Coordinateur de secteur / assistant d'agence (H/F)"}
+{"company":"Ouihelp","first_seen":"2026-12-16","id":"greenhouse:ouihelp:8235783003","location":"DREUX","posted":"2026-12-15","reposts":3,"team":"Opérations (RS, Coordo et Stagiaires / Alternants RH)","title":"Coordinateur de secteur / assistant d'agence (H/F)"}
+{"company":"Ouihelp","first_seen":"2026-12-16","id":"greenhouse:ouihelp:8235788003","location":"Saint-Martin-de-Crau","posted":"2026-12-15","reposts":77,"team":"Auxiliaires de vie","title":"Aide à domicile (H/F)"}

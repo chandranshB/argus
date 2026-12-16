@@ -7,7 +7,7 @@
 {"company":"ACES","first_seen":"2026-11-25","id":"paycom:49CF96B7DF318C1AC83A90DC0F12594C:411653","location":"Owasso, OK 74055","pay":[90000,105000,"USD"],"reposts":2,"title":"BCBA"}
 {"company":"ACES","first_seen":"2026-11-25","id":"paycom:49CF96B7DF318C1AC83A90DC0F12594C:413636","location":"Phoenix, AZ 85014","pay":[90000,110000,"USD"],"reposts":2,"title":"BCBA"}
 {"company":"ACES","first_seen":"2026-11-25","id":"paycom:49CF96B7DF318C1AC83A90DC0F12594C:416364","location":"Glendale, AZ 85306","pay":[90000,110000,"USD"],"reposts":2,"title":"BCBA"}
-{"company":"ACES","first_seen":"2026-11-25","id":"paycom:49CF96B7DF318C1AC83A90DC0F12594C:418342","location":"Phoenix, AZ 85027","pay":[90000,110000,"USD"],"reposts":2,"title":"BCBA"}
+{"closed_at":"2026-12-16","company":"ACES","first_seen":"2026-11-25","id":"paycom:49CF96B7DF318C1AC83A90DC0F12594C:418342","location":"Phoenix, AZ 85027","pay":[90000,110000,"USD"],"reposts":2,"title":"BCBA"}
 {"company":"ACES","first_seen":"2026-11-25","id":"paycom:49CF96B7DF318C1AC83A90DC0F12594C:431088","location":"Lakewood, WA 98499-2731","pay":[85000,105000,"USD"],"reposts":2,"title":"BCBA"}
 {"company":"ACES","first_seen":"2026-11-25","id":"paycom:49CF96B7DF318C1AC83A90DC0F12594C:445866","location":"El Paso, TX 79912","pay":[85000,105000,"USD"],"reposts":2,"title":"BCBA"}
 {"company":"ACES","first_seen":"2026-11-25","id":"paycom:49CF96B7DF318C1AC83A90DC0F12594C:447257","location":"El Paso, TX 79912","pay":[90000,110000,"USD"],"reposts":3,"title":"Clinical Manager, Quality Assurance"}
@@ -40,7 +40,7 @@
 {"company":"ACES","first_seen":"2026-11-25","id":"paycom:49CF96B7DF318C1AC83A90DC0F12594C:497950","location":"Tracy, CA 95376","reposts":3,"title":"Entry Level Behavior Technician"}
 {"company":"ACES","first_seen":"2026-11-25","id":"paycom:49CF96B7DF318C1AC83A90DC0F12594C:498012","location":"Oceanside, CA 92003","reposts":3,"title":"Entry Level Behavior Technician"}
 {"company":"ACES","first_seen":"2026-05-29","id":"paycom:49CF96B7DF318C1AC83A90DC0F12594C:498028","location":"Chula Vista, CA 91910","title":"Entry Level Behavior Technician"}
-{"company":"ACES","first_seen":"2026-11-25","id":"paycom:49CF96B7DF318C1AC83A90DC0F12594C:498044","location":"El Cajon, CA 92020","reposts":3,"title":"Entry Level Behavior Technician"}
+{"closed_at":"2026-12-16","company":"ACES","first_seen":"2026-11-25","id":"paycom:49CF96B7DF318C1AC83A90DC0F12594C:498044","location":"El Cajon, CA 92020","reposts":3,"title":"Entry Level Behavior Technician"}
 {"company":"ACES","first_seen":"2026-11-25","id":"paycom:49CF96B7DF318C1AC83A90DC0F12594C:498059","location":"Otay Ranch, CA 91913","reposts":3,"title":"Entry Level Behavior Technician"}
 {"company":"ACES","first_seen":"2026-11-25","id":"paycom:49CF96B7DF318C1AC83A90DC0F12594C:498072","location":"CA 92064","reposts":3,"title":"Entry Level Behavior Technician"}
 {"company":"ACES","first_seen":"2026-11-25","id":"paycom:49CF96B7DF318C1AC83A90DC0F12594C:498080","location":"San Diego, CA 92108","reposts":3,"title":"Entry Level Behavior Technician"}
@@ -105,7 +105,7 @@
 {"closed_at":"2026-11-27","company":"ACES","first_seen":"2026-11-25","id":"paycom:49CF96B7DF318C1AC83A90DC0F12594C:546235","location":"Hayward, CA 94545","pay":[90000,105000,"USD"],"reposts":2,"title":"BCBA"}
 {"company":"ACES","first_seen":"2026-11-25","id":"paycom:49CF96B7DF318C1AC83A90DC0F12594C:546239","location":"Norman, OK 73069","pay":[90000,105000,"USD"],"reposts":2,"title":"BCBA"}
 {"company":"ACES","first_seen":"2026-11-25","id":"paycom:49CF96B7DF318C1AC83A90DC0F12594C:546638","location":"Tracy, CA 95376","reposts":3,"title":"Clinical Supervisor (MS Required)"}
-{"company":"ACES","first_seen":"2026-10-27","id":"paycom:49CF96B7DF318C1AC83A90DC0F12594C:547039","location":"Centennial, CO 80112","title":"Clinic Operations Manager - Centennial"}
+{"closed_at":"2026-12-16","company":"ACES","first_seen":"2026-10-27","id":"paycom:49CF96B7DF318C1AC83A90DC0F12594C:547039","location":"Centennial, CO 80112","title":"Clinic Operations Manager - Centennial"}
 {"company":"ACES","first_seen":"2026-10-27","id":"paycom:49CF96B7DF318C1AC83A90DC0F12594C:547189","location":"San Diego, CA 92163","title":"Senior Director, Real Estate & Development"}
 {"company":"ACES","first_seen":"2026-10-27","id":"paycom:49CF96B7DF318C1AC83A90DC0F12594C:548327","location":"Austin, TX 78756","title":"Behavior Technician (AUS)"}
 {"company":"ACES","first_seen":"2026-11-25","id":"paycom:49CF96B7DF318C1AC83A90DC0F12594C:548353","location":"San Antonio, TX 78254","title":"Entry Level Behavior Technician"}
@@ -158,11 +158,11 @@
 {"company":"ACES","first_seen":"2026-11-25","id":"paycom:49CF96B7DF318C1AC83A90DC0F12594C:555937","location":"Stockton, CA 95207","pay":[85000,100000,"USD"],"reposts":2,"title":"BCBA"}
 {"closed_at":"2026-12-10","company":"ACES","first_seen":"2026-11-25","id":"paycom:49CF96B7DF318C1AC83A90DC0F12594C:556378","location":"Arcadia, CA 91006-2335","reposts":2,"title":"BCBA"}
 {"closed_at":"2026-12-09","company":"ACES","first_seen":"2026-11-25","id":"paycom:49CF96B7DF318C1AC83A90DC0F12594C:556382","location":"San Jose, CA 95112","reposts":2,"title":"Clinical Supervisor"}
-{"company":"ACES","first_seen":"2026-11-25","id":"paycom:49CF96B7DF318C1AC83A90DC0F12594C:557094","location":"San Diego, CA 92163","remote":true,"title":"BCBA Fully Remote"}
+{"closed_at":"2026-12-16","company":"ACES","first_seen":"2026-11-25","id":"paycom:49CF96B7DF318C1AC83A90DC0F12594C:557094","location":"San Diego, CA 92163","remote":true,"title":"BCBA Fully Remote"}
 {"closed_at":"2026-12-08","company":"ACES","first_seen":"2026-11-25","id":"paycom:49CF96B7DF318C1AC83A90DC0F12594C:557696","location":"Pomona, CA 91766","reposts":1,"title":"Clinical Supervisor (Masters Required)"}
 {"closed_at":"2026-12-01","company":"ACES","first_seen":"2026-11-25","id":"paycom:49CF96B7DF318C1AC83A90DC0F12594C:557865","location":"Arcadia, CA 91006-2335","reposts":2,"title":"Clinical Supervisor"}
-{"company":"ACES","first_seen":"2026-11-25","id":"paycom:49CF96B7DF318C1AC83A90DC0F12594C:558118","location":"Buckeye, AZ 85326","title":"Clinic Operations Manager - Buckeye"}
-{"company":"ACES","first_seen":"2026-11-25","id":"paycom:49CF96B7DF318C1AC83A90DC0F12594C:558122","location":"Katy, TX 77494","title":"Clinic Operations Manager - Kingsland"}
+{"closed_at":"2026-12-16","company":"ACES","first_seen":"2026-11-25","id":"paycom:49CF96B7DF318C1AC83A90DC0F12594C:558118","location":"Buckeye, AZ 85326","title":"Clinic Operations Manager - Buckeye"}
+{"closed_at":"2026-12-16","company":"ACES","first_seen":"2026-11-25","id":"paycom:49CF96B7DF318C1AC83A90DC0F12594C:558122","location":"Katy, TX 77494","title":"Clinic Operations Manager - Kingsland"}
 {"closed_at":"2026-11-27","company":"ACES","first_seen":"2026-11-25","id":"paycom:49CF96B7DF318C1AC83A90DC0F12594C:558294","location":"Hayward, CA 94545","pay":[95000,110000,"USD"],"reposts":2,"title":"Clinical Manager, Treatment Initiation"}
 {"company":"ACES","first_seen":"2026-11-25","id":"paycom:49CF96B7DF318C1AC83A90DC0F12594C:558299","location":"Rancho Bernardo, CA 92128","pay":[90000,102000,"USD"],"reposts":2,"title":"BCBA"}
 {"company":"ACES","first_seen":"2026-11-25","id":"paycom:49CF96B7DF318C1AC83A90DC0F12594C:558329","location":"Surprise, AZ 85335","pay":[95000,115000,"USD"],"reposts":3,"title":"Clinical Manager, Quality Assurance"}
@@ -214,4 +214,9 @@
 {"company":"ACES","first_seen":"2026-12-10","id":"paycom:49CF96B7DF318C1AC83A90DC0F12594C:563924","location":"San Diego, CA 92163","title":"Client Intake Specialist"}
 {"company":"ACES","first_seen":"2026-12-13","id":"paycom:49CF96B7DF318C1AC83A90DC0F12594C:564210","location":"Buckeye, AZ 85326","reposts":26,"title":"Entry Level Behavior Technician"}
 {"company":"ACES","first_seen":"2026-12-15","id":"paycom:49CF96B7DF318C1AC83A90DC0F12594C:564441","remote":true,"title":"Client Access Advisor"}
-{"company":"ACES","first_seen":"2026-12-15","id":"paycom:49CF96B7DF318C1AC83A90DC0F12594C:564445","location":"San Diego, CA 92163","title":"Clinical Scheduler"}
+{"closed_at":"2026-12-16","company":"ACES","first_seen":"2026-12-15","id":"paycom:49CF96B7DF318C1AC83A90DC0F12594C:564445","location":"San Diego, CA 92163","title":"Clinical Scheduler"}
+{"company":"ACES","first_seen":"2026-12-16","id":"paycom:49CF96B7DF318C1AC83A90DC0F12594C:564589","location":"Fresno, CA 93720","pay":[85000,100000,"USD"],"reposts":10,"title":"BCBA"}
+{"company":"ACES","first_seen":"2026-12-16","id":"paycom:49CF96B7DF318C1AC83A90DC0F12594C:564634","location":"Stockton, CA 95207","pay":[103000,110000,"USD"],"reposts":1,"title":"Clinical Director"}
+{"company":"ACES","first_seen":"2026-12-16","id":"paycom:49CF96B7DF318C1AC83A90DC0F12594C:564701","location":"San Diego, CA 92163","title":"Business Solutions Analyst"}
+{"company":"ACES","first_seen":"2026-12-16","id":"paycom:49CF96B7DF318C1AC83A90DC0F12594C:564725","location":"Sacramento, CA 95864","title":"Sr. Clinical Manager"}
+{"company":"ACES","first_seen":"2026-12-16","id":"paycom:49CF96B7DF318C1AC83A90DC0F12594C:564755","location":"Arcadia, CA 91006-2335","reposts":10,"title":"BCBA"}

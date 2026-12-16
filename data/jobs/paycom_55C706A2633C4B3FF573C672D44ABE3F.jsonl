@@ -28,7 +28,7 @@
 {"closed_at":"2026-12-15","company":"TeraFlex","employment":"part_time","first_seen":"2026-12-02","id":"paycom:55C706A2633C4B3FF573C672D44ABE3F:528283","location":"Dannon Building - West Jordan, UT 84081","title":"Safety Associate-Part Time"}
 {"company":"TeraFlex","employment":"full_time","first_seen":"2026-12-03","id":"paycom:55C706A2633C4B3FF573C672D44ABE3F:528531","location":"Readylift - Ogden, UT 84404-1421","title":"CNC Machinist"}
 {"company":"TeraFlex","employment":"full_time","first_seen":"2026-12-04","id":"paycom:55C706A2633C4B3FF573C672D44ABE3F:528615","location":"Readylift - Ogden, UT 84404-1421","skills":["supply_chain"],"title":"Purchasing Agent"}
-{"company":"TeraFlex","employment":"full_time","first_seen":"2026-12-08","id":"paycom:55C706A2633C4B3FF573C672D44ABE3F:529511","location":"Readylift - Ogden, UT 84404-1421","title":"CNC Programmer"}
+{"closed_at":"2026-12-16","company":"TeraFlex","employment":"full_time","first_seen":"2026-12-08","id":"paycom:55C706A2633C4B3FF573C672D44ABE3F:529511","location":"Readylift - Ogden, UT 84404-1421","title":"CNC Programmer"}
 {"closed_at":"2026-12-09","company":"TeraFlex","first_seen":"2026-12-08","id":"paycom:55C706A2633C4B3FF573C672D44ABE3F:529517","location":"Tera North Building - West Jordan, UT 84088","title":"Production Worker Seasonal"}
 {"closed_at":"2026-12-09","company":"TeraFlex","first_seen":"2026-12-08","id":"paycom:55C706A2633C4B3FF573C672D44ABE3F:529524","location":"Tera North Building - West Jordan, UT 84088","title":"Seasonal Shipping Clerk"}
 {"closed_at":"2026-12-11","company":"TeraFlex","first_seen":"2026-12-09","id":"paycom:55C706A2633C4B3FF573C672D44ABE3F:529548","location":"Tera North Building - West Jordan, UT 84088","reposts":1,"title":"Seasonal Shipping Clerk"}
@@ -36,3 +36,5 @@
 {"company":"TeraFlex","first_seen":"2026-12-11","id":"paycom:55C706A2633C4B3FF573C672D44ABE3F:530063","location":"Tera North Building - West Jordan, UT 84088","reposts":2,"title":"Seasonal Shipping Clerk"}
 {"company":"TeraFlex","employment":"full_time","first_seen":"2026-12-11","id":"paycom:55C706A2633C4B3FF573C672D44ABE3F:530067","location":"Tera North Building - West Jordan, UT 84088","reposts":2,"title":"Seasonal Production Worker"}
 {"company":"TeraFlex","employment":"full_time","first_seen":"2026-12-14","id":"paycom:55C706A2633C4B3FF573C672D44ABE3F:530440","location":"Readylift - Ogden, UT 84404-1421","reposts":1,"title":"Engineer Quality Control II"}
+{"company":"TeraFlex","employment":"full_time","first_seen":"2026-12-16","id":"paycom:55C706A2633C4B3FF573C672D44ABE3F:530850","location":"Dannon Building - West Jordan, UT 84081","title":"IT Support Specialist TeraFlex"}
+{"company":"TeraFlex","employment":"full_time","first_seen":"2026-12-16","id":"paycom:55C706A2633C4B3FF573C672D44ABE3F:530854","location":"Readylift - Ogden, UT 84404-1421","title":"IT Support Specialist ReadyLIFT"}

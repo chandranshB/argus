@@ -1,5 +1,5 @@
 {"closed_at":"2026-12-01","company":"One Health","employment":"full_time","first_seen":"2026-11-08","id":"bamboohr:bvhc:1424","location":"Chinook, Montana","team":"Medical Provider","title":"Physician Assistant or Nurse Practitioner"}
-{"company":"One Health","first_seen":"2026-11-08","id":"bamboohr:bvhc:1439","location":"Lewistown, Montana","team":"Public Health","title":"Public Health Nurse (LPN or RN) - CMHD Lewistown"}
+{"closed_at":"2026-12-16","company":"One Health","first_seen":"2026-11-08","id":"bamboohr:bvhc:1439","location":"Lewistown, Montana","team":"Public Health","title":"Public Health Nurse (LPN or RN) - CMHD Lewistown"}
 {"company":"One Health","first_seen":"2026-11-08","id":"bamboohr:bvhc:1440","location":"Lewistown, Montana","team":"Pharmacy","title":"PRN - Pharmacist - Lewistown"}
 {"closed_at":"2026-12-10","company":"One Health","first_seen":"2026-11-08","id":"bamboohr:bvhc:1445","location":"Livingston, Montana","team":"Nursing","title":"Medical Assistant I- Livingston"}
 {"company":"One Health","first_seen":"2026-11-08","id":"bamboohr:bvhc:1446","location":"Livingston, Montana","team":"Dental","title":"Dental Hygienist- Livingston"}
@@ -20,7 +20,7 @@
 {"closed_at":"2026-11-14","company":"One Health","employment":"full_time","first_seen":"2026-11-08","id":"bamboohr:bvhc:1505","location":"Hardin, Montana","team":"Informatics","title":"Health Data Analyst"}
 {"company":"One Health","first_seen":"2026-11-08","id":"bamboohr:bvhc:1509","location":"Livingston, Montana","team":"Parent Support and Adult Education Programs","title":"Parent Educator - Livingston"}
 {"closed_at":"2026-12-04","company":"One Health","employment":"full_time","first_seen":"2026-11-18","id":"bamboohr:bvhc:1510","location":"Belgrade, Montana","team":"Medical Provider","title":"Physician Assistant (PA) or Family Nurse Practitioner (FNP)-Belgrade"}
-{"company":"One Health","employment":"full_time","first_seen":"2026-11-10","id":"bamboohr:bvhc:1511","location":"Sheridan, Wyoming","team":"Behavioral Health","title":"Behavioral Health Provider (LCSW/LPC)"}
+{"closed_at":"2026-12-16","company":"One Health","employment":"full_time","first_seen":"2026-11-10","id":"bamboohr:bvhc:1511","location":"Sheridan, Wyoming","team":"Behavioral Health","title":"Behavioral Health Provider (LCSW/LPC)"}
 {"closed_at":"2026-11-12","company":"One Health","employment":"full_time","first_seen":"2026-11-10","id":"bamboohr:bvhc:1512","location":"Livingston, Montana","team":"Dental","title":"Livingston Dental Assistant I"}
 {"company":"One Health","employment":"full_time","first_seen":"2026-11-13","id":"bamboohr:bvhc:1513","location":"Bozeman, Montana","team":"Nursing","title":"Clinic Nurse - Bozeman"}
 {"company":"One Health","first_seen":"2026-11-16","id":"bamboohr:bvhc:1514","location":"Livingston, Montana","skills":["patient_care"],"team":"Dental","title":"Patient Care Dental Assistant - Livingston"}
@@ -33,3 +33,4 @@
 {"company":"One Health","employment":"full_time","first_seen":"2026-12-12","id":"bamboohr:bvhc:1529","location":"Hardin, Montana","reposts":1,"team":"Pharmacy","title":"Pharmacist"}
 {"company":"One Health","employment":"full_time","first_seen":"2026-12-15","id":"bamboohr:bvhc:1530","location":"Bozeman, Montana","team":"IT","title":"Bozeman- IT Support Tech"}
 {"company":"One Health","employment":"full_time","first_seen":"2026-12-15","id":"bamboohr:bvhc:1531","location":"Powell, Wyoming","team":"Nursing","title":"Clinic Nurse (RN)"}
+{"company":"One Health","employment":"part_time","first_seen":"2026-12-16","id":"bamboohr:bvhc:1533","location":"Livingston, Montana","team":"Nursing","title":"Medical Assistant (MA)- Livingston, MT"}
