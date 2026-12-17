@@ -57,7 +57,7 @@
 {"closed_at":"2026-11-19","company":"Waystone","employment":"full_time","first_seen":"2026-11-08","id":"bamboohr:waystone:1732","location":"Singapore, Singapore","team":"Compliance Solutions  - CD0201","title":"Senior Associate - AML"}
 {"company":"Waystone","employment":"full_time","first_seen":"2026-11-08","id":"bamboohr:waystone:1733","location":"Singapore, Singapore","team":"Compliance Solutions  - CD0201","title":"Assistant Manager - AML"}
 {"closed_at":"2026-12-03","company":"Waystone","employment":"full_time","first_seen":"2026-11-08","id":"bamboohr:waystone:1734","location":"Singapore, Singapore","team":"Compliance Solutions  - CD0201","title":"Associate Director - Corporate Services"}
-{"company":"Waystone","employment":"full_time","first_seen":"2026-11-08","id":"bamboohr:waystone:1735","location":"London, Greater London","team":"Marketing - Group - UI0501","title":"Marketing Manager"}
+{"closed_at":"2026-12-17","company":"Waystone","employment":"full_time","first_seen":"2026-11-08","id":"bamboohr:waystone:1735","location":"London, Greater London","team":"Marketing - Group - UI0501","title":"Marketing Manager"}
 {"closed_at":"2026-11-11","company":"Waystone","employment":"full_time","first_seen":"2026-11-08","id":"bamboohr:waystone:1737","location":"Manila, Makati City","team":"Digital Services - G - UI1314","title":"IT Helpdesk Engineer"}
 {"company":"Waystone","employment":"full_time","first_seen":"2026-10-30","id":"bamboohr:waystone:1738","location":"Cashel, Tipperary","team":"Enterprise Risk - Local - CI1204","title":"Associate Director - Enterprise Risk Management"}
 {"closed_at":"2026-11-18","company":"Waystone","employment":"full_time","first_seen":"2026-11-08","id":"bamboohr:waystone:1739","remote":true,"title":"Head of Product Lifecycle - UK"}
@@ -80,7 +80,7 @@
 {"closed_at":"2026-12-03","company":"Waystone","employment":"full_time","first_seen":"2026-11-16","id":"bamboohr:waystone:1757","location":"Dublin, Dublin","team":"Fund Operations - CD0314","title":"Manager - Fund Operations"}
 {"closed_at":"2026-12-16","company":"Waystone","employment":"full_time","first_seen":"2026-11-16","id":"bamboohr:waystone:1758","location":"George Town, George Town","team":"Director Services - RFS - CD0303","title":"Associate Director - Fund Governance"}
 {"company":"Waystone","employment":"full_time","first_seen":"2026-11-16","id":"bamboohr:waystone:1759","location":"Dublin, Dublin","team":"Investment Management Oversight - CD0310","title":"Manager - Investment Management Oversight"}
-{"company":"Waystone","employment":"full_time","first_seen":"2026-11-17","id":"bamboohr:waystone:1760","location":"Dublin, Dublin","team":"Business Controls Oversight - Group - UI1003","title":"Manager – Group Third Party Management"}
+{"closed_at":"2026-12-17","company":"Waystone","employment":"full_time","first_seen":"2026-11-17","id":"bamboohr:waystone:1760","location":"Dublin, Dublin","team":"Business Controls Oversight - Group - UI1003","title":"Manager – Group Third Party Management"}
 {"company":"Waystone","employment":"full_time","first_seen":"2026-11-17","id":"bamboohr:waystone:1761","location":"Mumbai, Maharashtra","title":"Senior Network Engineer"}
 {"company":"Waystone","employment":"full_time","first_seen":"2026-11-17","id":"bamboohr:waystone:1763","location":"Exeter, Devon","team":"Fund Accounting - PERE - CD0117","title":"Creative Design Studio Coordinator"}
 {"company":"Waystone","first_seen":"2026-11-17","id":"bamboohr:waystone:1764","location":"Exeter, Devon","team":"Fund Accounting - PERE - CD0117","title":"Creative Design Studio Typesetter (FTC)"}
@@ -115,4 +115,5 @@
 {"company":"Waystone","first_seen":"2026-12-10","id":"bamboohr:waystone:1798","location":"Dublin, Dublin","team":"People & Development - Group - UI1101","title":"People Data & Operations Specialist (FTC)"}
 {"company":"Waystone","employment":"full_time","first_seen":"2026-12-15","id":"bamboohr:waystone:1799","location":"Dublin, Dublin","team":"Fund Accounting - CD0105","title":"Vice President - Fund Accounting"}
 {"company":"Waystone","employment":"full_time","first_seen":"2026-12-16","id":"bamboohr:waystone:1800","location":"Dublin, Dublin","reposts":1,"team":"Investor Services - CD0106","title":"Assistant Vice President – Investor Services"}
-{"company":"Waystone","employment":"full_time","first_seen":"2026-12-16","id":"bamboohr:waystone:1802","location":"Dublin, Dublin","team":"AML Officer Services - CD0118","title":"AML Manager"}
+{"company":"Waystone","employment":"full_time","first_seen":"2026-12-16","id":"bamboohr:waystone:1802","location":"Dublin, Dublin","team":"Client AML - CD0403","title":"AML Manager"}
+{"company":"Waystone","employment":"full_time","first_seen":"2026-12-17","id":"bamboohr:waystone:1803","location":"Cashel, Tipperary","team":"Client AML - CD0403","title":"AML Manager"}

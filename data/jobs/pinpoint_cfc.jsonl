@@ -10,7 +10,7 @@
 {"company":"CFC","employment":"contract","first_seen":"2026-12-02","id":"pinpoint:cfc:11eab3e2-88bd-4f58-810d-f2962d4d50c7","location":"UK - London","title":"Underwriting Change Lead - 12 Month Contract"}
 {"closed_at":"2026-11-24","company":"CFC","first_seen":"2026-11-08","id":"pinpoint:cfc:1429f9e0-1083-4cf0-acab-2dfe920e5f7e","location":"UK - London","skills":["procurement","databricks"],"title":"Finance Systems Business Analyst"}
 {"company":"CFC","first_seen":"2026-11-08","id":"pinpoint:cfc:16380efb-1c4e-4fc3-a87c-065b3b165ddc","location":"Remote","remote":true,"skills":["negotiation"],"title":"Underwriter, Technology"}
-{"company":"CFC","first_seen":"2026-11-08","id":"pinpoint:cfc:165b0eb3-8444-4e76-b1e8-484b8e68dac1","location":"UK - London","skills":["project_management","budgeting","forecasting"],"title":"Project Manager"}
+{"closed_at":"2026-12-17","company":"CFC","first_seen":"2026-11-08","id":"pinpoint:cfc:165b0eb3-8444-4e76-b1e8-484b8e68dac1","location":"UK - London","skills":["project_management","budgeting","forecasting"],"title":"Project Manager"}
 {"company":"CFC","first_seen":"2026-12-07","id":"pinpoint:cfc:196c7bad-ec40-4279-8a86-37fe1e321c36","location":"UK - London","title":"Quality Assurance Analyst"}
 {"company":"CFC","employment":"internship","first_seen":"2026-12-08","id":"pinpoint:cfc:1cd8ea58-92cd-44f9-9b0b-52777b5a4210","location":"UK - London","title":"CFC Summer Internship 2027"}
 {"company":"CFC","first_seen":"2026-11-08","id":"pinpoint:cfc:1f4933b2-3cc8-445f-b855-fa95b8f71822","location":"UK - London","title":"Account Executive - Cyber"}
@@ -63,7 +63,7 @@
 {"company":"CFC","first_seen":"2026-11-08","id":"pinpoint:cfc:9a85c34c-c93d-4308-a3a3-5363249dfa1e","location":"UK - London","title":"Threat Intelligence Analyst"}
 {"company":"CFC","first_seen":"2026-11-17","id":"pinpoint:cfc:9f61dc94-a623-4885-b055-e768a886792a","location":"UK - London","skills":["azure","agile","jira"],"title":"Infrastructure Business Analyst"}
 {"closed_at":"2026-12-08","company":"CFC","first_seen":"2026-11-08","id":"pinpoint:cfc:a3b8ef3d-a9a9-4a9f-8b7f-1812c6e0b289","location":"CA - Ontario","skills":["customer_service"],"title":"Claims Specialist, P&C"}
-{"company":"CFC","first_seen":"2026-11-08","id":"pinpoint:cfc:a6dde5cf-99ee-43a3-b1ea-05f8df072cfb","location":"UK - London","title":"Business Resumption Engineer","years":3}
+{"closed_at":"2026-12-17","company":"CFC","first_seen":"2026-11-08","id":"pinpoint:cfc:a6dde5cf-99ee-43a3-b1ea-05f8df072cfb","location":"UK - London","title":"Business Resumption Engineer","years":3}
 {"company":"CFC","first_seen":"2026-11-08","id":"pinpoint:cfc:a725875c-2262-4197-b18b-4f121a36b161","location":"US - Texas","skills":["azure"],"title":"Infrastructure Operations Engineer"}
 {"company":"CFC","first_seen":"2026-12-11","id":"pinpoint:cfc:a85026bd-8ece-447d-b1c4-79c69975e37d","location":"UK - London","title":"Technology Industrial Placement - 2027"}
 {"company":"CFC","employment":"contract","first_seen":"2026-12-16","id":"pinpoint:cfc:af7f0aa1-23e3-4585-943f-ce8026320b33","location":"UK - London","title":"Security Engineer - 6-month fixed term contract","years":2}

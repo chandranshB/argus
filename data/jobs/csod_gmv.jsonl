@@ -319,7 +319,7 @@
 {"company":"GMV","first_seen":"2026-11-25","id":"csod:gmv:4755","location":"Tres Cantos, Madrid, ES","posted":"2026-10-19","title":"HW/SW Integration Engineer for Navigation Systems"}
 {"company":"GMV","first_seen":"2026-11-25","id":"csod:gmv:4762","location":"Gilching, Baviera, DE","posted":"2026-05-28","title":"Senior Cyber Security Consultant - Technical Project Lead"}
 {"company":"GMV","first_seen":"2026-11-25","id":"csod:gmv:4799","location":"Tres Cantos, Madrid, ES","posted":"2026-06-11","title":"Information Security Analyst, GRC & ISMS"}
-{"company":"GMV","first_seen":"2026-11-25","id":"csod:gmv:4813","location":"Tres Cantos, Madrid, ES","posted":"2026-06-16","title":"Flight on-board SW Senior Engineer"}
+{"company":"GMV","first_seen":"2026-11-25","id":"csod:gmv:4813","location":"Tres Cantos, Madrid, ES","posted":"2026-12-17","title":"Flight on-board SW Senior Engineer"}
 {"closed_at":"2026-12-03","company":"GMV","first_seen":"2026-11-25","id":"csod:gmv:4817","location":"Nigrán, Pontevedra, ES","posted":"2026-06-16","title":"FPGA Engineer"}
 {"closed_at":"2026-12-04","company":"GMV","first_seen":"2026-11-25","id":"csod:gmv:4818","location":"Nigrán, Pontevedra, ES","posted":"2026-06-16","title":"DSP Engineer (Digital Signal Processing)"}
 {"company":"GMV","first_seen":"2026-11-25","id":"csod:gmv:4826","location":"Tres Cantos, Madrid, ES","posted":"2026-06-17","title":"Electronic Engineer / Hardware Design Engineer"}
@@ -409,7 +409,7 @@
 {"company":"GMV","first_seen":"2026-11-25","id":"csod:gmv:5120","location":"Tres Cantos, Madrid, ES","posted":"2026-10-05","title":"Junior Embedded Systems Engineer"}
 {"company":"GMV","first_seen":"2026-11-25","id":"csod:gmv:5121","location":"Tres Cantos, Madrid, ES","posted":"2026-10-05","title":"Cybersecurity system engineer"}
 {"company":"GMV","first_seen":"2026-11-25","id":"csod:gmv:5124","location":"Tres Cantos, Madrid, ES","posted":"2026-10-06","title":"Service Desk Operator"}
-{"company":"GMV","first_seen":"2026-11-25","id":"csod:gmv:5125","location":"Tres Cantos, Madrid, ES","posted":"2026-10-06","title":"Flight on-board SW engineer"}
+{"company":"GMV","first_seen":"2026-11-25","id":"csod:gmv:5125","location":"Tres Cantos, Madrid, ES","posted":"2026-12-17","title":"Flight on-board SW engineer"}
 {"closed_at":"2026-12-09","company":"GMV","first_seen":"2026-11-25","id":"csod:gmv:5127","location":"Warsaw, Warsaw, PL","posted":"2026-10-07","title":"Flight Dynamics Software Engineer"}
 {"company":"GMV","employment":"internship","first_seen":"2026-11-25","id":"csod:gmv:5128","location":"Tres Cantos, Madrid, ES","posted":"2026-10-09","title":"Global internship program 2027"}
 {"company":"GMV","first_seen":"2026-11-25","id":"csod:gmv:5129","location":"Tres Cantos, Madrid, ES","posted":"2026-10-09","title":"FPGA Hardware Engineer"}
@@ -507,4 +507,6 @@
 {"company":"GMV","first_seen":"2026-12-10","id":"csod:gmv:5252","location":"Tres Cantos, Madrid, ES","posted":"2026-12-10","title":"Documentalist"}
 {"company":"GMV","first_seen":"2026-12-15","id":"csod:gmv:5253","location":"Tres Cantos, Madrid, ES","posted":"2026-12-15","title":"Lead Software Deployment Architect"}
 {"company":"GMV","first_seen":"2026-12-15","id":"csod:gmv:5254","location":"Tres Cantos, Madrid, ES","posted":"2026-12-15","title":"Senior Space Systems Integration Engineer"}
+{"company":"GMV","first_seen":"2026-12-17","id":"csod:gmv:5256","location":"Tres Cantos, Madrid, ES","posted":"2026-12-17","reposts":1,"title":"System administrator"}
+{"company":"GMV","first_seen":"2026-12-17","id":"csod:gmv:5257","location":"Tres Cantos, Madrid, ES","posted":"2026-12-17","skills":["kubernetes"],"title":"Senior Software Architect — Distributed Systems, Virtualisation and Kubernetes"}
 {"company":"GMV","first_seen":"2026-12-15","id":"csod:gmv:5260","location":"Tres Cantos, Madrid, ES","posted":"2026-12-14","reposts":3,"title":"Embedded Software Engineer"}
