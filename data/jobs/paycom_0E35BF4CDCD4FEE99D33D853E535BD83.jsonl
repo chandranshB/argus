@@ -125,12 +125,12 @@
 {"company":"RailPros","employment":"full_time","first_seen":"2026-11-25","id":"paycom:0E35BF4CDCD4FEE99D33D853E535BD83:539227","location":"IL","title":"Railroad Safety Flagger Academy Associate UP North"}
 {"company":"RailPros","employment":"full_time","first_seen":"2026-11-25","id":"paycom:0E35BF4CDCD4FEE99D33D853E535BD83:539269","location":"MO","title":"Railroad Safety Flagger Academy Associate UP North"}
 {"company":"RailPros","employment":"full_time","first_seen":"2026-11-25","id":"paycom:0E35BF4CDCD4FEE99D33D853E535BD83:539306","location":"IA","title":"Railroad Safety Flagger Academy Associate UP North"}
-{"company":"RailPros","employment":"full_time","first_seen":"2026-11-25","id":"paycom:0E35BF4CDCD4FEE99D33D853E535BD83:539345","location":"TX","title":"Railroad Safety Flagger Academy Associate UP South"}
-{"company":"RailPros","employment":"full_time","first_seen":"2026-11-25","id":"paycom:0E35BF4CDCD4FEE99D33D853E535BD83:539355","location":"OK","title":"Railroad Safety Flagger Academy Associate UP South"}
-{"company":"RailPros","employment":"full_time","first_seen":"2026-11-25","id":"paycom:0E35BF4CDCD4FEE99D33D853E535BD83:539408","location":"NM","title":"Railroad Safety Flagger Academy Associate UP South"}
-{"company":"RailPros","employment":"full_time","first_seen":"2026-11-25","id":"paycom:0E35BF4CDCD4FEE99D33D853E535BD83:539422","location":"AR","title":"Railroad Safety Flagger Academy Associate UP South"}
-{"company":"RailPros","employment":"full_time","first_seen":"2026-11-25","id":"paycom:0E35BF4CDCD4FEE99D33D853E535BD83:539439","location":"LA","title":"Railroad Safety Flagger Academy Associate UP South"}
-{"company":"RailPros","employment":"full_time","first_seen":"2026-11-25","id":"paycom:0E35BF4CDCD4FEE99D33D853E535BD83:539460","location":"TN","title":"Railroad Safety Flagger Academy Associate UP South"}
+{"closed_at":"2026-12-17","company":"RailPros","employment":"full_time","first_seen":"2026-11-25","id":"paycom:0E35BF4CDCD4FEE99D33D853E535BD83:539345","location":"TX","title":"Railroad Safety Flagger Academy Associate UP South"}
+{"closed_at":"2026-12-17","company":"RailPros","employment":"full_time","first_seen":"2026-11-25","id":"paycom:0E35BF4CDCD4FEE99D33D853E535BD83:539355","location":"OK","title":"Railroad Safety Flagger Academy Associate UP South"}
+{"closed_at":"2026-12-17","company":"RailPros","employment":"full_time","first_seen":"2026-11-25","id":"paycom:0E35BF4CDCD4FEE99D33D853E535BD83:539408","location":"NM","title":"Railroad Safety Flagger Academy Associate UP South"}
+{"closed_at":"2026-12-17","company":"RailPros","employment":"full_time","first_seen":"2026-11-25","id":"paycom:0E35BF4CDCD4FEE99D33D853E535BD83:539422","location":"AR","title":"Railroad Safety Flagger Academy Associate UP South"}
+{"closed_at":"2026-12-17","company":"RailPros","employment":"full_time","first_seen":"2026-11-25","id":"paycom:0E35BF4CDCD4FEE99D33D853E535BD83:539439","location":"LA","title":"Railroad Safety Flagger Academy Associate UP South"}
+{"closed_at":"2026-12-17","company":"RailPros","employment":"full_time","first_seen":"2026-11-25","id":"paycom:0E35BF4CDCD4FEE99D33D853E535BD83:539460","location":"TN","title":"Railroad Safety Flagger Academy Associate UP South"}
 {"company":"RailPros","employment":"full_time","first_seen":"2026-11-25","id":"paycom:0E35BF4CDCD4FEE99D33D853E535BD83:539479","location":"WA","title":"Railroad Safety Flagger Academy Associate UP West"}
 {"company":"RailPros","employment":"full_time","first_seen":"2026-11-25","id":"paycom:0E35BF4CDCD4FEE99D33D853E535BD83:539484","location":"OR","title":"Railroad Safety Flagger Academy Associate UP West"}
 {"company":"RailPros","employment":"full_time","first_seen":"2026-11-25","id":"paycom:0E35BF4CDCD4FEE99D33D853E535BD83:539493","location":"ID","title":"Railroad Safety Flagger Academy Associate UP West"}
@@ -156,3 +156,4 @@
 {"closed_at":"2026-12-10","company":"RailPros","employment":"full_time","first_seen":"2026-12-08","id":"paycom:0E35BF4CDCD4FEE99D33D853E535BD83:543053","location":"IN","title":"Railroad Safety Flagger LIRC"}
 {"company":"RailPros","employment":"contract","first_seen":"2026-12-10","id":"paycom:0E35BF4CDCD4FEE99D33D853E535BD83:543657","location":"Pomona, CA 91767","title":"Senior Project Manager"}
 {"company":"RailPros","employment":"full_time","first_seen":"2026-12-16","id":"paycom:0E35BF4CDCD4FEE99D33D853E535BD83:544592","location":"Irving, TX 75038","reposts":1,"title":"Project Accountant"}
+{"company":"RailPros","employment":"full_time","first_seen":"2026-12-17","id":"paycom:0E35BF4CDCD4FEE99D33D853E535BD83:544659","location":"Omaha, NE 68154","remote":true,"title":"Structural Group Lead"}

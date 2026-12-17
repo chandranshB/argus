@@ -120,7 +120,7 @@
 {"company":"Campbell Oil","employment":"full_time","first_seen":"2026-11-25","id":"paycom:4EEE5B65F95BD5F55D0D931A42C99170:164117","location":"Lumberton, NC 28358","reposts":1,"title":"General Manager II"}
 {"company":"Campbell Oil","employment":"full_time","first_seen":"2026-11-25","id":"paycom:4EEE5B65F95BD5F55D0D931A42C99170:164487","location":"Calabash, NC 28467; Ocean Isle Beach, NC 28469","reposts":2,"title":"Assistant Manager"}
 {"company":"Campbell Oil","employment":"full_time","first_seen":"2026-11-25","id":"paycom:4EEE5B65F95BD5F55D0D931A42C99170:164491","location":"Supply, NC 28462","reposts":3,"title":"Assistant Manager - MFM"}
-{"company":"Campbell Oil","employment":"part_time","first_seen":"2026-11-25","id":"paycom:4EEE5B65F95BD5F55D0D931A42C99170:164560","location":"Lumberton, NC 28358","reposts":2,"title":"Sales Associate - PT"}
+{"closed_at":"2026-12-17","company":"Campbell Oil","employment":"part_time","first_seen":"2026-11-25","id":"paycom:4EEE5B65F95BD5F55D0D931A42C99170:164560","location":"Lumberton, NC 28358","reposts":2,"title":"Sales Associate - PT"}
 {"company":"Campbell Oil","employment":"full_time","first_seen":"2026-11-25","id":"paycom:4EEE5B65F95BD5F55D0D931A42C99170:164584","location":"Elizabethtown, NC 28337; Calabash, NC 28467; Leland, NC 28451; Myrtle Beach, SC 29579; Conway, SC 29527","title":"Maintenance Technician"}
 {"closed_at":"2026-12-11","company":"Campbell Oil","employment":"full_time","first_seen":"2026-11-25","id":"paycom:4EEE5B65F95BD5F55D0D931A42C99170:164618","location":"Elizabethtown, NC 28337","skills":["cdl"],"title":"Driver, CDL Lubricants Bulk"}
 {"company":"Campbell Oil","employment":"full_time","first_seen":"2026-11-25","id":"paycom:4EEE5B65F95BD5F55D0D931A42C99170:164622","location":"Leland, NC 28451","reposts":1,"title":"Sales Associates"}
@@ -212,6 +212,11 @@
 {"company":"Campbell Oil","employment":"full_time","first_seen":"2026-12-16","id":"paycom:4EEE5B65F95BD5F55D0D931A42C99170:168723","location":"Havelock, NC 28532","title":"Crew Member"}
 {"closed_at":"2026-12-16","company":"Campbell Oil","employment":"full_time","first_seen":"2026-12-16","id":"paycom:4EEE5B65F95BD5F55D0D931A42C99170:168865","location":"Tabor City, NC 28463","title":"General Manager II Trainee"}
 {"company":"Campbell Oil","employment":"part_time","first_seen":"2026-12-16","id":"paycom:4EEE5B65F95BD5F55D0D931A42C99170:169408","location":"Longs, SC 29568","reposts":13,"title":"Sales Associate - PT"}
+{"company":"Campbell Oil","employment":"full_time","first_seen":"2026-12-17","id":"paycom:4EEE5B65F95BD5F55D0D931A42C99170:169449","location":"Elizabethtown, NC 28337","title":"Specialist, Cash Application"}
+{"company":"Campbell Oil","employment":"full_time","first_seen":"2026-12-17","id":"paycom:4EEE5B65F95BD5F55D0D931A42C99170:169457","location":"New Bern, NC 28560","reposts":1,"title":"Assistant Manager - LC"}
+{"company":"Campbell Oil","employment":"part_time","first_seen":"2026-12-17","id":"paycom:4EEE5B65F95BD5F55D0D931A42C99170:169461","location":"New Bern, NC 28560","title":"Shift Manager - LC PT"}
+{"company":"Campbell Oil","first_seen":"2026-12-17","id":"paycom:4EEE5B65F95BD5F55D0D931A42C99170:169465","location":"New Bern, NC 28560","reposts":2,"title":"Shift Manager - LC"}
+{"company":"Campbell Oil","employment":"part_time","first_seen":"2026-12-17","id":"paycom:4EEE5B65F95BD5F55D0D931A42C99170:169469","location":"Chinquapin, NC 28521","reposts":14,"title":"Sales Associate - PT"}
 {"company":"Campbell Oil","employment":"full_time","first_seen":"2026-11-25","id":"paycom:4EEE5B65F95BD5F55D0D931A42C99170:17917","location":"Dunn, NC 28504","reposts":2,"title":"Sales Associate"}
 {"closed_at":"2026-12-01","company":"Campbell Oil","employment":"full_time","first_seen":"2026-11-25","id":"paycom:4EEE5B65F95BD5F55D0D931A42C99170:18620","location":"Dunn, NC 28504","reposts":2,"title":"Sales Associate"}
 {"company":"Campbell Oil","employment":"full_time","first_seen":"2026-11-25","id":"paycom:4EEE5B65F95BD5F55D0D931A42C99170:18984","location":"Lumberton, NC 28358; Whiteville, NC 28472","reposts":1,"title":"General Manager II"}

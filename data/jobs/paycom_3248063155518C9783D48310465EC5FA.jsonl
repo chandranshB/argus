@@ -157,7 +157,7 @@
 {"company":"MEDIKO","first_seen":"2026-12-08","id":"paycom:3248063155518C9783D48310465EC5FA:563036","location":"Norfolk City Jail - Norfolk, VA 23510","title":"Licensed Practical Nurse AM SHIFT"}
 {"company":"MEDIKO","first_seen":"2026-12-08","id":"paycom:3248063155518C9783D48310465EC5FA:563053","location":"Norfolk City Jail - Norfolk, VA 23510","title":"Licensed Practical Nurse PM Shift"}
 {"company":"MEDIKO","first_seen":"2026-12-08","id":"paycom:3248063155518C9783D48310465EC5FA:563066","location":"Piedmont Regional Jail - Farmville, VA 23901","title":"Registered Nurse AM SHIFT"}
-{"company":"MEDIKO","first_seen":"2026-12-08","id":"paycom:3248063155518C9783D48310465EC5FA:563071","location":"Piedmont Regional Jail - Farmville, VA 23901","title":"Nurse Practitioner AM SHIFT - PT"}
+{"closed_at":"2026-12-17","company":"MEDIKO","first_seen":"2026-12-08","id":"paycom:3248063155518C9783D48310465EC5FA:563071","location":"Piedmont Regional Jail - Farmville, VA 23901","title":"Nurse Practitioner AM SHIFT - PT"}
 {"company":"MEDIKO","first_seen":"2026-12-08","id":"paycom:3248063155518C9783D48310465EC5FA:563080","location":"Portsmouth City Jail - Portsmouth, VA 23701","title":"Licensed Practical Nurse AM SHIFT"}
 {"company":"MEDIKO","first_seen":"2026-12-08","id":"paycom:3248063155518C9783D48310465EC5FA:563093","location":"Portsmouth City Jail - Portsmouth, VA 23701","skills":["patient_care"],"title":"Licensed Practical Nurse PM SHIFT"}
 {"company":"MEDIKO","employment":"part_time","first_seen":"2026-12-08","id":"paycom:3248063155518C9783D48310465EC5FA:563106","location":"Portsmouth City Jail - Portsmouth, VA 23701","skills":["patient_care"],"title":"Registered Nurse AM SHIFT Part-Time"}
@@ -170,13 +170,13 @@
 {"company":"MEDIKO","first_seen":"2026-12-08","id":"paycom:3248063155518C9783D48310465EC5FA:563231","location":"Roanoke City Jail - Roanoke, VA 24016","title":"Registered Nurse AM SHIFT"}
 {"company":"MEDIKO","first_seen":"2026-12-08","id":"paycom:3248063155518C9783D48310465EC5FA:563247","location":"Roanoke City Jail - Roanoke, VA 24016","title":"Registered Nurse PM SHIFT"}
 {"company":"MEDIKO","first_seen":"2026-12-08","id":"paycom:3248063155518C9783D48310465EC5FA:563270","location":"Rockbridge Regional Jail - Lexington, VA 24450","title":"Licensed Practical Nurse PM SHIFT"}
-{"company":"MEDIKO","first_seen":"2026-12-08","id":"paycom:3248063155518C9783D48310465EC5FA:563295","location":"York County Prison - York, PA 17402","title":"Licensed Mental Health Professional AM SHIFT"}
+{"closed_at":"2026-12-17","company":"MEDIKO","first_seen":"2026-12-08","id":"paycom:3248063155518C9783D48310465EC5FA:563295","location":"York County Prison - York, PA 17402","title":"Licensed Mental Health Professional AM SHIFT"}
 {"company":"MEDIKO","first_seen":"2026-12-08","id":"paycom:3248063155518C9783D48310465EC5FA:563302","location":"York County Prison - York, PA 17402","reposts":1,"skills":["patient_care"],"title":"Licensed Practical Nurse MID SHIFT"}
 {"company":"MEDIKO","first_seen":"2026-12-08","id":"paycom:3248063155518C9783D48310465EC5FA:563306","location":"York County Prison - York, PA 17402","title":"Medical Assistant PA MID SHIFT - PT"}
 {"company":"MEDIKO","first_seen":"2026-12-08","id":"paycom:3248063155518C9783D48310465EC5FA:563311","location":"York County Prison - York, PA 17402","title":"Medical Assistant PA MID SHIFT"}
-{"company":"MEDIKO","first_seen":"2026-12-08","id":"paycom:3248063155518C9783D48310465EC5FA:563341","location":"York County Prison - York, PA 17402","title":"Psychiatric Nurse Practitioner AM SHIFT - PT"}
+{"closed_at":"2026-12-17","company":"MEDIKO","first_seen":"2026-12-08","id":"paycom:3248063155518C9783D48310465EC5FA:563341","location":"York County Prison - York, PA 17402","title":"Psychiatric Nurse Practitioner AM SHIFT - PT"}
 {"company":"MEDIKO","first_seen":"2026-12-08","id":"paycom:3248063155518C9783D48310465EC5FA:563345","location":"York County Prison - York, PA 17402","skills":["patient_care"],"title":"Registered Nurse AM SHIFT - PT"}
-{"company":"MEDIKO","first_seen":"2026-12-08","id":"paycom:3248063155518C9783D48310465EC5FA:563371","location":"York County Prison - York, PA 17402","title":"Registered Nurse CQI"}
+{"closed_at":"2026-12-17","company":"MEDIKO","first_seen":"2026-12-08","id":"paycom:3248063155518C9783D48310465EC5FA:563371","location":"York County Prison - York, PA 17402","title":"Registered Nurse CQI"}
 {"company":"MEDIKO","first_seen":"2026-12-08","id":"paycom:3248063155518C9783D48310465EC5FA:563401","location":"Cowlitz County Correctional Facilities - Longview, WA 98632","title":"Psychiatric Nurse Practitioner - PT"}
 {"closed_at":"2026-12-15","company":"MEDIKO","first_seen":"2026-12-08","id":"paycom:3248063155518C9783D48310465EC5FA:563415","location":"Cowlitz County Correctional Facilities - Longview, WA 98632","title":"Reentry Targeted Case Manager"}
 {"closed_at":"2026-12-15","company":"MEDIKO","first_seen":"2026-12-08","id":"paycom:3248063155518C9783D48310465EC5FA:563421","location":"Cowlitz County Correctional Facilities - Longview, WA 98632","skills":["patient_care"],"title":"Registered Nurse AM SHIFT"}

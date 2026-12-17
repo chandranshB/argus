@@ -153,7 +153,7 @@
 {"company":"ByteDance","first_seen":"2026-11-25","id":"bytedance:bytedance:6882681605611637006","location":"深圳","posted":"2020-10-12","skills":["c++"],"team":"研发","title":"CDN调度研发工程师"}
 {"closed_at":"2026-11-26","company":"ByteDance","first_seen":"2026-11-09","id":"bytedance:bytedance:6883824520602487053","location":"北京","posted":"2020-10-15","team":"产品","title":"零售行业解决方案架构师 - 火山引擎"}
 {"company":"ByteDance","first_seen":"2026-11-25","id":"bytedance:bytedance:6884889356537284872","location":"杭州","posted":"2020-10-18","team":"后端","title":"资深后端研发工程师-中国交易与广告治理体验"}
-{"company":"ByteDance","first_seen":"2026-11-25","id":"bytedance:bytedance:6885587026939496712","location":"上海","posted":"2020-10-20","skills":["java","llm"],"team":"测试","title":"测试开发工程师 （大模型/AI Agent方向）-抖音"}
+{"closed_at":"2026-12-17","company":"ByteDance","first_seen":"2026-11-25","id":"bytedance:bytedance:6885587026939496712","location":"上海","posted":"2020-10-20","skills":["java","llm"],"team":"测试","title":"测试开发工程师 （大模型/AI Agent方向）-抖音"}
 {"company":"ByteDance","first_seen":"2026-11-25","id":"bytedance:bytedance:6885615767963715848","location":"北京","posted":"2020-10-20","team":"产品经理","title":"数据产品经理 - BI方向"}
 {"closed_at":"2026-12-01","company":"ByteDance","first_seen":"2026-11-25","id":"bytedance:bytedance:6887395534233012494","location":"杭州","posted":"2020-10-25","team":"用户运营","title":"直播机构运营经理-杭州"}
 {"company":"ByteDance","first_seen":"2026-11-25","id":"bytedance:bytedance:6887436330097232135","location":"北京","posted":"2020-10-25","skills":["java","python"],"team":"算法","title":"电商风控算法工程师"}
@@ -305,7 +305,7 @@
 {"company":"ByteDance","first_seen":"2026-11-25","id":"bytedance:bytedance:6955398971293354247","location":"北京","posted":"2021-04-28","skills":["llm"],"team":"算法","title":"算法策略工程师（大模型方向） - 抖音平台产品"}
 {"company":"ByteDance","first_seen":"2026-11-11","id":"bytedance:bytedance:6955834200470046984","location":"北京","posted":"2021-04-28","skills":["python","go","pytorch"],"team":"运维","title":"云计算技术支持专家-火山引擎"}
 {"company":"ByteDance","first_seen":"2026-11-25","id":"bytedance:bytedance:6955841338860636447","location":"北京","posted":"2021-04-27","skills":["c++","python","spark"],"team":"后端","title":"语音机器学习平台开发工程师-Seed"}
-{"company":"ByteDance","first_seen":"2026-11-25","id":"bytedance:bytedance:6956524922751519012","location":"上海","posted":"2021-04-29","team":"产品经理","title":"国际支付 - 外汇产品经理"}
+{"company":"ByteDance","first_seen":"2026-11-25","id":"bytedance:bytedance:6956524922751519012","location":"上海","posted":"2021-04-29","team":"产品经理","title":"外汇交易平台产品经理-国际支付"}
 {"company":"ByteDance","first_seen":"2026-11-25","id":"bytedance:bytedance:6956783638835448077","location":"深圳","posted":"2021-04-30","skills":["c++","python","redis"],"team":"后端","title":"SASE客户端系统架构师-飞连"}
 {"company":"ByteDance","first_seen":"2026-11-25","id":"bytedance:bytedance:6959075132834105636","location":"上海","posted":"2021-05-06","team":"算法","title":"推荐算法工程师-番茄"}
 {"company":"ByteDance","first_seen":"2026-11-25","id":"bytedance:bytedance:6959767278213875999","location":"北京","posted":"2021-05-08","team":"运营","title":"FDE工程师（广告投放直播电商方向）-中国广告产品"}
@@ -2947,7 +2947,7 @@
 {"company":"ByteDance","first_seen":"2026-11-25","id":"bytedance:bytedance:7475932031060298002","location":"西安","posted":"2025-02-27","skills":["c++"],"team":"研发","title":"计算AI研发工程师/架构师（混合云） - 计算"}
 {"company":"ByteDance","first_seen":"2026-11-25","id":"bytedance:bytedance:7475942202864584978","location":"深圳","posted":"2025-02-27","skills":["java"],"team":"大数据","title":"大数据开发工程师（短剧&小说） - 创新&中台"}
 {"company":"ByteDance","first_seen":"2026-11-09","id":"bytedance:bytedance:7475979279868791047","location":"北京","posted":"2025-02-27","team":"客服","title":"电商BPO交付运营-体验与服务"}
-{"company":"ByteDance","first_seen":"2026-11-25","id":"bytedance:bytedance:7476056761234688263","location":"上海","posted":"2025-02-27","team":"运营","title":"作者运营（影视垂类）-TikTok"}
+{"closed_at":"2026-12-17","company":"ByteDance","first_seen":"2026-11-25","id":"bytedance:bytedance:7476056761234688263","location":"上海","posted":"2025-02-27","team":"运营","title":"作者运营（影视垂类）-TikTok"}
 {"company":"ByteDance","first_seen":"2026-11-25","id":"bytedance:bytedance:7476069429651900680","location":"深圳","posted":"2025-02-27","team":"后端","title":"网络经营/成本管理工程师-基础设施"}
 {"company":"ByteDance","first_seen":"2026-11-25","id":"bytedance:bytedance:7476069867465214216","location":"北京","posted":"2025-02-27","team":"后端","title":"网络经营/成本管理工程师-基础设施"}
 {"company":"ByteDance","first_seen":"2026-11-25","id":"bytedance:bytedance:7476073890235582738","location":"杭州","posted":"2025-02-27","team":"后端","title":"网络经营/成本管理工程师-基础设施"}
@@ -3307,7 +3307,7 @@
 {"company":"ByteDance","first_seen":"2026-11-09","id":"bytedance:bytedance:7496438376373422343","location":"北京","posted":"2025-04-23","team":"安全","title":"安全运营专家 - 安全与风控"}
 {"closed_at":"2026-12-08","company":"ByteDance","first_seen":"2026-11-25","id":"bytedance:bytedance:7496471262752098578","location":"北京","posted":"2025-04-23","team":"运营","title":"生态策略 - 抖音电商"}
 {"company":"ByteDance","first_seen":"2026-11-25","id":"bytedance:bytedance:7496479625640888583","location":"北京","posted":"2025-04-23","team":"运营","title":"内容标准运营（AI化建设方向） - 抖音社区治理"}
-{"company":"ByteDance","first_seen":"2026-11-25","id":"bytedance:bytedance:7496532206342146312","location":"北京","posted":"2025-04-23","team":"运营","title":"作者运营（影视垂类）-TikTok"}
+{"closed_at":"2026-12-17","company":"ByteDance","first_seen":"2026-11-25","id":"bytedance:bytedance:7496532206342146312","location":"北京","posted":"2025-04-23","team":"运营","title":"作者运营（影视垂类）-TikTok"}
 {"company":"ByteDance","first_seen":"2026-11-12","id":"bytedance:bytedance:7496709870755907848","location":"北京","posted":"2025-04-24","team":"运营","title":"经营分析专家-抖音生活服务"}
 {"company":"ByteDance","first_seen":"2026-11-09","id":"bytedance:bytedance:7496744785244997896","location":"北京","posted":"2025-04-24","team":"内审","title":"内控专家-剪映"}
 {"company":"ByteDance","first_seen":"2026-11-25","id":"bytedance:bytedance:7496755574119745800","location":"上海","posted":"2025-04-24","skills":["sql"],"team":"数据分析","title":"数据科学家（PGC-推荐策略） - TikTok"}
@@ -3707,7 +3707,7 @@
 {"company":"ByteDance","first_seen":"2026-11-25","id":"bytedance:bytedance:7520238668171544839","location":"上海","posted":"2025-06-26","team":"运营","title":"亚太区域广告策略运营（游戏/短剧方向）-Global Business Solutions（上海/广州）"}
 {"company":"ByteDance","first_seen":"2026-11-25","id":"bytedance:bytedance:7520438562426292488","location":"北京","posted":"2025-06-27","team":"算法","title":"推荐算法工程师-抖音短剧"}
 {"company":"ByteDance","first_seen":"2026-11-25","id":"bytedance:bytedance:7520479817239447815","location":"北京","posted":"2025-06-27","team":"算法","title":"推荐大模型算法工程师/研究科学家-国际化短视频"}
-{"company":"ByteDance","first_seen":"2026-11-25","id":"bytedance:bytedance:7520551009475922183","location":"北京","posted":"2025-06-27","team":"运营","title":"AI短剧运营专家-TikTok"}
+{"closed_at":"2026-12-17","company":"ByteDance","first_seen":"2026-11-25","id":"bytedance:bytedance:7520551009475922183","location":"北京","posted":"2025-06-27","team":"运营","title":"AI短剧运营专家-TikTok"}
 {"company":"ByteDance","first_seen":"2026-11-25","id":"bytedance:bytedance:7520558767232026898","location":"北京","posted":"2025-06-27","skills":["java","redis","spark"],"team":"后端","title":"策略平台后端开发工程师-抖音直播"}
 {"closed_at":"2026-11-26","company":"ByteDance","first_seen":"2026-11-25","id":"bytedance:bytedance:7521585256329595154","location":"上海","posted":"2025-06-30","team":"产品经理","title":"CRM产品经理（权限和站点管理方向）-抖音电商"}
 {"company":"ByteDance","first_seen":"2026-11-25","id":"bytedance:bytedance:7521617305068833031","location":"深圳","posted":"2025-06-30","team":"运营","title":"游戏策略运营 - 抖音游戏"}
@@ -3818,7 +3818,7 @@
 {"company":"ByteDance","first_seen":"2026-11-25","id":"bytedance:bytedance:7527932848427780360","location":"北京","posted":"2025-07-17","skills":["go","llm"],"team":"后端","title":"AI服务端架构师-剪映CapCut（北京/上海/深圳）"}
 {"company":"ByteDance","first_seen":"2026-11-25","id":"bytedance:bytedance:7527946365906159890","location":"西安","posted":"2025-07-17","skills":["c++","kubernetes"],"team":"后端","title":"混合云平台研发工程师 - 计算"}
 {"company":"ByteDance","first_seen":"2026-11-09","id":"bytedance:bytedance:7527949018539690247","location":"北京","posted":"2025-07-17","team":"数据分析","title":"数据科学家-国际化广告产品"}
-{"company":"ByteDance","first_seen":"2026-11-25","id":"bytedance:bytedance:7527951328393545991","location":"北京","posted":"2025-07-17","team":"运营","title":"内容商务合作（短剧）-TikTok"}
+{"closed_at":"2026-12-17","company":"ByteDance","first_seen":"2026-11-25","id":"bytedance:bytedance:7527951328393545991","location":"北京","posted":"2025-07-17","team":"运营","title":"内容商务合作（短剧）-TikTok"}
 {"company":"ByteDance","first_seen":"2026-11-25","id":"bytedance:bytedance:7527951892601981202","location":"北京","posted":"2025-07-17","skills":["python","kubernetes"],"team":"后端","title":"混合云高级运维交付专家 - 计算"}
 {"closed_at":"2026-12-16","company":"ByteDance","first_seen":"2026-11-25","id":"bytedance:bytedance:7527954824739178759","location":"北京","posted":"2025-07-17","team":"运营","title":"剧本策划评估（短剧）-TikTok"}
 {"closed_at":"2026-12-03","company":"ByteDance","first_seen":"2026-11-25","id":"bytedance:bytedance:7528036141305891079","location":"上海","posted":"2025-07-17","team":"运营","title":"东南亚跨境联盟达人策略运营-TikTok Shop"}
@@ -4159,7 +4159,7 @@
 {"company":"ByteDance","first_seen":"2026-11-25","id":"bytedance:bytedance:7545386776128358664","location":"北京","posted":"2025-09-02","team":"研发","title":"3D视觉算法工程师（手势交互方向）-PICO（北京/上海）"}
 {"company":"ByteDance","first_seen":"2026-11-25","id":"bytedance:bytedance:7545405350657509650","location":"上海","posted":"2025-09-02","team":"研发","title":"客户端负责人-TikTok搜索"}
 {"company":"ByteDance","first_seen":"2026-11-25","id":"bytedance:bytedance:7545441869788350728","location":"上海","posted":"2025-09-02","team":"运营","title":"平台策略运营经理（资源管理方向）-TikTok直播"}
-{"company":"ByteDance","first_seen":"2026-11-19","id":"bytedance:bytedance:7545714890066462984","location":"深圳","posted":"2025-09-03","team":"运营","title":"商家运营经理（3C家电）-TikTok Shop"}
+{"closed_at":"2026-12-17","company":"ByteDance","first_seen":"2026-11-19","id":"bytedance:bytedance:7545714890066462984","location":"深圳","posted":"2025-09-03","team":"运营","title":"商家运营经理（3C家电）-TikTok Shop"}
 {"company":"ByteDance","first_seen":"2026-11-25","id":"bytedance:bytedance:7545733034223831314","location":"上海","posted":"2025-09-03","team":"运营","title":"商品库产品运营（大模型/基建方向）-国际化广告审核风控业务"}
 {"company":"ByteDance","first_seen":"2026-11-12","id":"bytedance:bytedance:7545777219101722887","location":"广州","posted":"2025-09-03","team":"运营","title":"广告行业运营-中国广告销售平台"}
 {"company":"ByteDance","first_seen":"2026-11-09","id":"bytedance:bytedance:7545790052451731730","location":"杭州","posted":"2025-09-03","skills":["java","python","go","mysql"],"team":"后端","title":"后端开发工程师（智能客服）-TikTok"}
@@ -4967,7 +4967,7 @@
 {"company":"ByteDance","first_seen":"2026-11-25","id":"bytedance:bytedance:7582555618568849669","location":"济南","posted":"2025-12-11","team":"运营","title":"教育测评数据标注员（语文）-豆包爱学"}
 {"company":"ByteDance","first_seen":"2026-11-25","id":"bytedance:bytedance:7582627473198876933","location":"上海","posted":"2025-12-11","team":"产品运营","title":"产品运营专家-集团信息系统"}
 {"company":"ByteDance","first_seen":"2026-11-25","id":"bytedance:bytedance:7582793156292839685","location":"北京","posted":"2025-12-12","skills":["python","azure"],"team":"安全","title":"AI安全治理专家 - 安全与风控"}
-{"company":"ByteDance","first_seen":"2026-11-12","id":"bytedance:bytedance:7582796697096325381","location":"北京","posted":"2025-12-12","team":"运营","title":"行业解决方案产品运营-TikTok"}
+{"closed_at":"2026-12-17","company":"ByteDance","first_seen":"2026-11-12","id":"bytedance:bytedance:7582796697096325381","location":"北京","posted":"2025-12-12","team":"运营","title":"行业解决方案产品运营-TikTok"}
 {"company":"ByteDance","first_seen":"2026-11-25","id":"bytedance:bytedance:7582812070758287669","location":"深圳","posted":"2025-12-12","skills":["llm","c++"],"team":"算法","title":"内容安全算法工程师-TikTok业务风控"}
 {"closed_at":"2026-12-01","company":"ByteDance","first_seen":"2026-11-25","id":"bytedance:bytedance:7582852421374773557","location":"上海","posted":"2025-12-12","team":"设计","title":"产品设计师（商家工具方向）-TikTok Shop"}
 {"company":"ByteDance","first_seen":"2026-11-25","id":"bytedance:bytedance:7582855785333213493","location":"上海","posted":"2025-12-12","team":"销售","title":"大客户广告销售（集团客户）-金融行业"}
@@ -5061,7 +5061,7 @@
 {"closed_at":"2026-11-27","company":"ByteDance","first_seen":"2026-11-25","id":"bytedance:bytedance:7586544203577264437","location":"深圳","posted":"2025-12-22","team":"商务拓展BD","title":"区域业务发展代表（大湾区）-飞书"}
 {"company":"ByteDance","first_seen":"2026-11-09","id":"bytedance:bytedance:7586552689682712837","location":"北京","posted":"2025-12-22","team":"产品经理","title":"AI策略产品Leader（Tako） - TikTok搜索"}
 {"closed_at":"2026-12-14","company":"ByteDance","first_seen":"2026-11-09","id":"bytedance:bytedance:7586554445008898309","location":"海口","posted":"2025-12-22","team":"客服","title":"客服（番茄小说方向）-体验与服务"}
-{"company":"ByteDance","first_seen":"2026-11-25","id":"bytedance:bytedance:7586559641376000309","location":"上海","posted":"2025-12-22","team":"运营","title":"行业解决方案产品运营-TikTok"}
+{"closed_at":"2026-12-17","company":"ByteDance","first_seen":"2026-11-25","id":"bytedance:bytedance:7586559641376000309","location":"上海","posted":"2025-12-22","team":"运营","title":"行业解决方案产品运营-TikTok"}
 {"company":"ByteDance","first_seen":"2026-11-25","id":"bytedance:bytedance:7586571112333494533","location":"深圳","posted":"2025-12-22","team":"产品运营","title":"AIGC影视产品运营（北京/上海/深圳） - 创造力服务平台"}
 {"company":"ByteDance","first_seen":"2026-11-25","id":"bytedance:bytedance:7586588704963234053","location":"上海","posted":"2025-12-22","reposts":1,"skills":["llm"],"team":"算法","title":"算法工程师-大模型数据"}
 {"company":"ByteDance","first_seen":"2026-11-25","id":"bytedance:bytedance:7586589384192739589","location":"上海","posted":"2025-12-22","skills":["python","kafka"],"team":"后端","title":"多模态大模型数据工程师-产品研发"}
@@ -5087,8 +5087,8 @@
 {"company":"ByteDance","first_seen":"2026-11-25","id":"bytedance:bytedance:7587375645736798469","location":"北京","posted":"2025-12-24","skills":["c++","python"],"team":"研发","title":"高级广告算法工程师-国际化广告"}
 {"company":"ByteDance","first_seen":"2026-11-25","id":"bytedance:bytedance:7587377283440347445","location":"北京","posted":"2025-12-24","team":"研发","title":"AI性能优化工程师/专家-PICO"}
 {"company":"ByteDance","first_seen":"2026-11-14","id":"bytedance:bytedance:7587378529990887733","location":"上海","posted":"2025-12-24","team":"算法","title":"三维重建算法工程师/专家-PICO"}
-{"company":"ByteDance","first_seen":"2026-11-25","id":"bytedance:bytedance:7587425945667537205","location":"北京","posted":"2025-12-24","team":"运营","title":"内容运营（短剧评估策略）-TikTok"}
-{"company":"ByteDance","first_seen":"2026-11-25","id":"bytedance:bytedance:7587426832972532021","location":"上海","posted":"2025-12-24","team":"运营","title":"内容运营（短剧评估策略）-TikTok"}
+{"closed_at":"2026-12-17","company":"ByteDance","first_seen":"2026-11-25","id":"bytedance:bytedance:7587425945667537205","location":"北京","posted":"2025-12-24","team":"运营","title":"内容运营（短剧评估策略）-TikTok"}
+{"closed_at":"2026-12-17","company":"ByteDance","first_seen":"2026-11-25","id":"bytedance:bytedance:7587426832972532021","location":"上海","posted":"2025-12-24","team":"运营","title":"内容运营（短剧评估策略）-TikTok"}
 {"company":"ByteDance","first_seen":"2026-11-09","id":"bytedance:bytedance:7587621236240681221","location":"北京","posted":"2025-12-25","team":"运营","title":"资深智能客服产品运营专家 - TikTok产品"}
 {"company":"ByteDance","first_seen":"2026-11-09","id":"bytedance:bytedance:7587645081848564021","location":"北京","posted":"2025-12-25","skills":["sql","python"],"team":"用户运营","title":"商业分析师（公会策略方向）-国际化直播"}
 {"company":"ByteDance","first_seen":"2026-11-25","id":"bytedance:bytedance:7587671315390810421","location":"北京","posted":"2025-12-25","skills":["python"],"team":"研发","title":"资深后端研发工程师/架构师 - IT"}
@@ -5118,15 +5118,16 @@
 {"company":"ByteDance","first_seen":"2026-11-09","id":"bytedance:bytedance:7588382695639730485","location":"上海","posted":"2025-12-27","skills":["java"],"team":"后端","title":"后端开发工程师（短剧方向）-TikTok"}
 {"company":"ByteDance","first_seen":"2026-11-25","id":"bytedance:bytedance:7588382695659669813","location":"深圳","posted":"2025-12-27","reposts":1,"skills":["java"],"team":"后端","title":"后端开发工程师（短剧方向）-TikTok"}
 {"company":"ByteDance","first_seen":"2026-11-17","id":"bytedance:bytedance:7588385667111061813","location":"上海","posted":"2025-12-27","team":"客户端","title":"Android研发工程师（短剧方向）-TikTok"}
+{"company":"ByteDance","first_seen":"2026-12-17","id":"bytedance:bytedance:7589098061184370949","location":"北京","posted":"2025-12-29","skills":["powerpoint"],"team":"财务","title":"财务BP-番茄"}
 {"company":"ByteDance","first_seen":"2026-11-27","id":"bytedance:bytedance:7589106737875011893","location":"上海","posted":"2025-12-29","team":"战略","title":"金融经营分析"}
-{"company":"ByteDance","first_seen":"2026-11-25","id":"bytedance:bytedance:7589149360895166773","location":"北京","posted":"2025-12-29","team":"运营","title":"体育行业策略运营-TikTok"}
-{"company":"ByteDance","first_seen":"2026-11-25","id":"bytedance:bytedance:7589157673092090165","location":"上海","posted":"2025-12-29","team":"运营","title":"体育行业策略运营-TikTok"}
+{"closed_at":"2026-12-17","company":"ByteDance","first_seen":"2026-11-25","id":"bytedance:bytedance:7589149360895166773","location":"北京","posted":"2025-12-29","team":"运营","title":"体育行业策略运营-TikTok"}
+{"closed_at":"2026-12-17","company":"ByteDance","first_seen":"2026-11-25","id":"bytedance:bytedance:7589157673092090165","location":"上海","posted":"2025-12-29","team":"运营","title":"体育行业策略运营-TikTok"}
 {"company":"ByteDance","first_seen":"2026-11-25","id":"bytedance:bytedance:7589159618356021509","location":"北京","posted":"2025-12-29","skills":["docker","javascript","mysql","mongodb","redis"],"team":"硬件","title":"IT运维自动化开发工程师（芯片平台） - 芯片研发"}
-{"company":"ByteDance","first_seen":"2026-11-25","id":"bytedance:bytedance:7589162731305371909","location":"北京","posted":"2025-12-29","team":"运营","title":"体育元数据媒体资产运营-TikTok"}
-{"company":"ByteDance","first_seen":"2026-11-25","id":"bytedance:bytedance:7589163364598204725","location":"上海","posted":"2025-12-29","team":"运营","title":"体育元数据媒体资产运营-TikTok"}
-{"company":"ByteDance","first_seen":"2026-11-25","id":"bytedance:bytedance:7589174333076703541","location":"北京","posted":"2025-12-29","team":"运营","title":"作者运营（体育垂类）-TikTok"}
-{"company":"ByteDance","first_seen":"2026-11-25","id":"bytedance:bytedance:7589174374529780021","location":"上海","posted":"2025-12-29","team":"运营","title":"作者策略运营（体育垂类） - TikTok"}
-{"company":"ByteDance","first_seen":"2026-11-25","id":"bytedance:bytedance:7589181080830970165","location":"上海","posted":"2025-12-29","team":"运营","title":"推荐策略运营（体育垂类） - TikTok"}
+{"closed_at":"2026-12-17","company":"ByteDance","first_seen":"2026-11-25","id":"bytedance:bytedance:7589162731305371909","location":"北京","posted":"2025-12-29","team":"运营","title":"体育元数据媒体资产运营-TikTok"}
+{"closed_at":"2026-12-17","company":"ByteDance","first_seen":"2026-11-25","id":"bytedance:bytedance:7589163364598204725","location":"上海","posted":"2025-12-29","team":"运营","title":"体育元数据媒体资产运营-TikTok"}
+{"closed_at":"2026-12-17","company":"ByteDance","first_seen":"2026-11-25","id":"bytedance:bytedance:7589174333076703541","location":"北京","posted":"2025-12-29","team":"运营","title":"作者运营（体育垂类）-TikTok"}
+{"closed_at":"2026-12-17","company":"ByteDance","first_seen":"2026-11-25","id":"bytedance:bytedance:7589174374529780021","location":"上海","posted":"2025-12-29","team":"运营","title":"作者策略运营（体育垂类） - TikTok"}
+{"closed_at":"2026-12-17","company":"ByteDance","first_seen":"2026-11-25","id":"bytedance:bytedance:7589181080830970165","location":"上海","posted":"2025-12-29","team":"运营","title":"推荐策略运营（体育垂类） - TikTok"}
 {"company":"ByteDance","first_seen":"2026-11-25","id":"bytedance:bytedance:7589478582620604725","location":"深圳","posted":"2025-12-30","team":"人力","title":"招聘运营专家-Data（深圳/上海/北京）"}
 {"company":"ByteDance","first_seen":"2026-11-09","id":"bytedance:bytedance:7589488541165209861","location":"杭州","posted":"2025-12-30","team":"产品","title":"风控情报专家-Data"}
 {"company":"ByteDance","first_seen":"2026-11-16","id":"bytedance:bytedance:7589488762531875125","location":"北京","posted":"2025-12-30","team":"产品","title":"风控策略产品经理-火山引擎"}
@@ -5164,10 +5165,10 @@
 {"closed_at":"2026-11-27","company":"ByteDance","first_seen":"2026-11-25","id":"bytedance:bytedance:7591396465814702389","location":"北京","posted":"2026-01-04","team":"数据分析","title":"数据科学家 - 抖音电商"}
 {"company":"ByteDance","first_seen":"2026-11-25","id":"bytedance:bytedance:7591397678131464453","location":"北京","posted":"2026-01-04","team":"战略","title":"资深XR战略专家-PICO"}
 {"closed_at":"2026-11-26","company":"ByteDance","first_seen":"2026-11-25","id":"bytedance:bytedance:7591410491722254597","location":"北京","posted":"2026-01-04","skills":["spark"],"team":"大数据","title":"数据挖掘工程师（东南亚业务）-TikTok Shop"}
-{"company":"ByteDance","first_seen":"2026-11-25","id":"bytedance:bytedance:7591444017620306229","location":"北京","posted":"2026-01-04","team":"运营","title":"内容策略运营-TikTok"}
-{"company":"ByteDance","first_seen":"2026-11-25","id":"bytedance:bytedance:7591444338191730997","location":"上海","posted":"2026-01-04","team":"运营","title":"内容策略运营-TikTok"}
-{"company":"ByteDance","first_seen":"2026-11-25","id":"bytedance:bytedance:7591444338267326725","location":"上海","posted":"2026-01-04","team":"运营","title":"热点推荐策略运营-TikTok"}
-{"company":"ByteDance","first_seen":"2026-11-25","id":"bytedance:bytedance:7591444346724747525","location":"北京","posted":"2026-01-04","team":"运营","title":"热点推荐策略运营-TikTok"}
+{"closed_at":"2026-12-17","company":"ByteDance","first_seen":"2026-11-25","id":"bytedance:bytedance:7591444017620306229","location":"北京","posted":"2026-01-04","team":"运营","title":"内容策略运营-TikTok"}
+{"closed_at":"2026-12-17","company":"ByteDance","first_seen":"2026-11-25","id":"bytedance:bytedance:7591444338191730997","location":"上海","posted":"2026-01-04","team":"运营","title":"内容策略运营-TikTok"}
+{"closed_at":"2026-12-17","company":"ByteDance","first_seen":"2026-11-25","id":"bytedance:bytedance:7591444338267326725","location":"上海","posted":"2026-01-04","team":"运营","title":"热点推荐策略运营-TikTok"}
+{"closed_at":"2026-12-17","company":"ByteDance","first_seen":"2026-11-25","id":"bytedance:bytedance:7591444346724747525","location":"北京","posted":"2026-01-04","team":"运营","title":"热点推荐策略运营-TikTok"}
 {"company":"ByteDance","first_seen":"2026-11-25","id":"bytedance:bytedance:7591467406382336261","location":"北京","posted":"2026-01-04","skills":["c++","kotlin","typescript"],"team":"客户端","title":"多媒体Video软件开发工程师 - 移动OS"}
 {"company":"ByteDance","first_seen":"2026-11-25","id":"bytedance:bytedance:7591469042994694453","location":"北京","posted":"2026-01-04","team":"客户端","title":"Android系统专家-移动OS"}
 {"company":"ByteDance","first_seen":"2026-11-25","id":"bytedance:bytedance:7591482371830155525","location":"杭州","posted":"2026-01-04","team":"安全","title":"安全技术解决方案专家-中国交易与广告"}
@@ -5476,7 +5477,7 @@
 {"company":"ByteDance","first_seen":"2026-11-25","id":"bytedance:bytedance:7599969183153031429","location":"北京","posted":"2026-01-27","team":"运营","title":"系统化运营专家-生活服务"}
 {"company":"ByteDance","first_seen":"2026-11-25","id":"bytedance:bytedance:7599970551013591349","location":"杭州","posted":"2026-01-27","skills":["redis"],"team":"后端","title":"后端研发工程师-抖音生态与运营"}
 {"company":"ByteDance","first_seen":"2026-11-25","id":"bytedance:bytedance:7599971573307099445","location":"北京","posted":"2026-01-27","skills":["c++","python"],"team":"研发","title":"业务安全负责人 - 安全与风控"}
-{"company":"ByteDance","first_seen":"2026-11-09","id":"bytedance:bytedance:7599975781246863669","location":"上海","posted":"2026-01-27","team":"运营","title":"木作钱币行业运营 - 抖音电商"}
+{"closed_at":"2026-12-17","company":"ByteDance","first_seen":"2026-11-09","id":"bytedance:bytedance:7599975781246863669","location":"上海","posted":"2026-01-27","team":"运营","title":"木作钱币行业运营 - 抖音电商"}
 {"company":"ByteDance","first_seen":"2026-11-25","id":"bytedance:bytedance:7599978655448238389","location":"北京","posted":"2026-01-27","reposts":2,"skills":["java","python"],"team":"后端","title":"高级后端研发工程师-抖音服务架构"}
 {"company":"ByteDance","first_seen":"2026-11-25","id":"bytedance:bytedance:7599978985838774533","location":"广州","posted":"2026-01-27","reposts":2,"skills":["java","python"],"team":"研发","title":"高级后端研发工程师-抖音服务架构"}
 {"company":"ByteDance","first_seen":"2026-11-09","id":"bytedance:bytedance:7599979327018715445","location":"深圳","posted":"2026-01-27","skills":["java","python"],"team":"后端","title":"高级后端研发工程师-抖音服务架构"}
@@ -5687,8 +5688,8 @@
 {"closed_at":"2026-12-08","company":"ByteDance","first_seen":"2026-11-25","id":"bytedance:bytedance:7605154030807533829","location":"北京","posted":"2026-02-10","team":"运营","title":"商家达人智能服务运营专家-抖音电商"}
 {"company":"ByteDance","first_seen":"2026-11-25","id":"bytedance:bytedance:7605154111776409861","location":"上海","posted":"2026-02-10","skills":["python","java","php","c++","redis"],"team":"后端","title":"服务端开发工程师-TikTok用户增长"}
 {"company":"ByteDance","first_seen":"2026-11-25","id":"bytedance:bytedance:7605224548607641909","location":"北京","posted":"2026-02-10","team":"产品经理","title":"产品经理（People招聘方向）-集团信息系统"}
-{"company":"ByteDance","first_seen":"2026-11-25","id":"bytedance:bytedance:7605519668624836869","location":"上海","posted":"2026-02-11","team":"运营","title":"策略运营（影视生态）-TikTok"}
-{"company":"ByteDance","first_seen":"2026-11-25","id":"bytedance:bytedance:7605520187961837829","location":"北京","posted":"2026-02-11","team":"运营","title":"策略运营（影视生态）-TikTok"}
+{"closed_at":"2026-12-17","company":"ByteDance","first_seen":"2026-11-25","id":"bytedance:bytedance:7605519668624836869","location":"上海","posted":"2026-02-11","team":"运营","title":"策略运营（影视生态）-TikTok"}
+{"closed_at":"2026-12-17","company":"ByteDance","first_seen":"2026-11-25","id":"bytedance:bytedance:7605520187961837829","location":"北京","posted":"2026-02-11","team":"运营","title":"策略运营（影视生态）-TikTok"}
 {"company":"ByteDance","first_seen":"2026-12-07","id":"bytedance:bytedance:7605522397940353333","location":"上海","posted":"2026-02-11","skills":["java"],"team":"后端","title":"AI应用研发工程师（治理与生态方向）-中国交易与广告"}
 {"company":"ByteDance","first_seen":"2026-11-09","id":"bytedance:bytedance:7605530773236975925","location":"上海","posted":"2026-02-11","team":"运营","title":"AI产品运营-抖音生活服务"}
 {"company":"ByteDance","first_seen":"2026-11-25","id":"bytedance:bytedance:7605531121644652805","location":"上海","posted":"2026-02-11","team":"产品经理","title":"AI产品经理（应用方向）-抖音生活服务"}
@@ -5873,7 +5874,7 @@
 {"company":"ByteDance","first_seen":"2026-11-25","id":"bytedance:bytedance:7613674351830026549","location":"上海","posted":"2026-03-05","skills":["python","kubernetes"],"team":"测试","title":"质量架构师-Data"}
 {"company":"ByteDance","first_seen":"2026-11-25","id":"bytedance:bytedance:7613674620189133061","location":"北京","posted":"2026-03-05","skills":["python","kubernetes"],"team":"测试","title":"质量架构师-Data"}
 {"company":"ByteDance","first_seen":"2026-11-25","id":"bytedance:bytedance:7613675466167683381","location":"北京","posted":"2026-03-05","team":"后端","title":"平台研发工程师/研发专家-Data"}
-{"company":"ByteDance","first_seen":"2026-11-25","id":"bytedance:bytedance:7613678628010658101","location":"上海","posted":"2026-03-05","team":"运营","title":"产品运营（新闻垂类）-TikTok"}
+{"closed_at":"2026-12-17","company":"ByteDance","first_seen":"2026-11-25","id":"bytedance:bytedance:7613678628010658101","location":"上海","posted":"2026-03-05","team":"运营","title":"产品运营（新闻垂类）-TikTok"}
 {"company":"ByteDance","first_seen":"2026-11-25","id":"bytedance:bytedance:7613696902300092725","location":"杭州","posted":"2026-03-05","skills":["php","c++"],"team":"后端","title":"后端研发工程师（税务方向）-集团信息系统"}
 {"company":"ByteDance","first_seen":"2026-11-25","id":"bytedance:bytedance:7613706142275062069","location":"深圳","posted":"2026-03-05","team":"游戏运营","title":"游戏发行运营（区域）-ONE Studio"}
 {"company":"ByteDance","first_seen":"2026-11-25","id":"bytedance:bytedance:7613707108872063237","location":"广州","posted":"2026-03-05","team":"人力","title":"HRBP-游戏（广州/深圳）"}
@@ -5886,7 +5887,7 @@
 {"company":"ByteDance","first_seen":"2026-11-25","id":"bytedance:bytedance:7614031366980536629","location":"深圳","posted":"2026-03-06","team":"运营","title":"商家运营经理（日用家纺）-TikTok Shop"}
 {"company":"ByteDance","first_seen":"2026-11-25","id":"bytedance:bytedance:7614032464814410037","location":"北京","posted":"2026-03-06","team":"产品","title":"风控策略产品经理-火山方舟"}
 {"company":"ByteDance","first_seen":"2026-11-25","id":"bytedance:bytedance:7614057381789616437","location":"深圳","posted":"2026-03-06","team":"研发","title":"物质发现算法研究员-AI for Science"}
-{"company":"ByteDance","first_seen":"2026-11-20","id":"bytedance:bytedance:7614077724424292661","location":"杭州","posted":"2026-03-06","team":"研发","title":"高级体验挖掘分析师（抖音Agent方向）-抖音研发"}
+{"closed_at":"2026-12-17","company":"ByteDance","first_seen":"2026-11-20","id":"bytedance:bytedance:7614077724424292661","location":"杭州","posted":"2026-03-06","team":"研发","title":"高级体验挖掘分析师（抖音Agent方向）-抖音研发"}
 {"company":"ByteDance","first_seen":"2026-11-25","id":"bytedance:bytedance:7614097770320005381","location":"广州","posted":"2026-03-06","reposts":1,"skills":["c++","python"],"team":"后端","title":"AI Agent研发工程师-开发者服务"}
 {"company":"ByteDance","first_seen":"2026-11-25","id":"bytedance:bytedance:7614101412688857349","location":"北京","posted":"2026-03-06","team":"运营","title":"商业化战略与运营（创意产品方向）-国际化"}
 {"company":"ByteDance","first_seen":"2026-11-25","id":"bytedance:bytedance:7614129000056457477","location":"北京","posted":"2026-03-06","team":"后端","title":"AI Agent开发工程师-扣子"}
@@ -6088,7 +6089,7 @@
 {"company":"ByteDance","first_seen":"2026-11-09","id":"bytedance:bytedance:7618906460747483397","location":"北京","posted":"2026-03-19","team":"销售","title":"大客户销售（丽人）-抖音生活服务"}
 {"company":"ByteDance","first_seen":"2026-11-25","id":"bytedance:bytedance:7618973543171098885","location":"上海","posted":"2026-03-19","skills":["llm","c++"],"team":"研发","title":"LLM/VLM大模型推理算子/框架优化专家 - Data AML"}
 {"closed_at":"2026-12-10","company":"ByteDance","first_seen":"2026-11-25","id":"bytedance:bytedance:7619157218445838645","location":"上海","posted":"2026-03-20","team":"运营","title":"泰国货盘策略运营-TikTok Shop"}
-{"company":"ByteDance","first_seen":"2026-11-25","id":"bytedance:bytedance:7619164971323328821","location":"北京","posted":"2026-03-20","team":"运营","title":"运营平台产品运营-TikTok"}
+{"closed_at":"2026-12-17","company":"ByteDance","first_seen":"2026-11-25","id":"bytedance:bytedance:7619164971323328821","location":"北京","posted":"2026-03-20","team":"运营","title":"运营平台产品运营-TikTok"}
 {"company":"ByteDance","first_seen":"2026-11-25","id":"bytedance:bytedance:7619167995441826053","location":"上海","posted":"2026-03-20","team":"产品经理","title":"用户增长会员策略产品经理-TikTok Shop"}
 {"company":"ByteDance","first_seen":"2026-11-16","id":"bytedance:bytedance:7619170049937049861","location":"北京","posted":"2026-03-20","team":"产品","title":"推荐策略产品经理-悟空浏览器"}
 {"company":"ByteDance","first_seen":"2026-11-14","id":"bytedance:bytedance:7619171534290454789","location":"上海","posted":"2026-03-20","team":"运营","title":"直播场景增长策略运营-TikTok Shop"}
@@ -6458,7 +6459,7 @@
 {"company":"ByteDance","first_seen":"2026-11-25","id":"bytedance:bytedance:7626728782661781765","location":"北京","posted":"2026-04-09","team":"产品经理","title":"推荐策略产品经理（视频方向）-抖音生活服务"}
 {"company":"ByteDance","first_seen":"2026-11-25","id":"bytedance:bytedance:7626734249181432117","location":"上海","posted":"2026-04-09","team":"产品","title":"产品经理（广告信号方向） - 广告度量信号与隐私保护"}
 {"company":"ByteDance","first_seen":"2026-11-25","id":"bytedance:bytedance:7626762114249591093","location":"北京","posted":"2026-04-09","team":"运营","title":"策略运营经理-抖音音乐"}
-{"company":"ByteDance","first_seen":"2026-11-25","id":"bytedance:bytedance:7626782476556814597","location":"上海","posted":"2026-04-09","team":"运营","title":"休食调味商家运营 - 抖音电商"}
+{"closed_at":"2026-12-17","company":"ByteDance","first_seen":"2026-11-25","id":"bytedance:bytedance:7626782476556814597","location":"上海","posted":"2026-04-09","team":"运营","title":"休食调味商家运营 - 抖音电商"}
 {"company":"ByteDance","first_seen":"2026-11-12","id":"bytedance:bytedance:7626803145875769653","location":"北京","posted":"2026-04-09","team":"商业运营","title":"商家策略运营（行业经营方向）-抖音生活服务"}
 {"closed_at":"2026-12-02","company":"ByteDance","first_seen":"2026-11-09","id":"bytedance:bytedance:7626949952555452725","location":"郑州","posted":"2026-04-10","team":"运营","title":"标准运营（体验方向）-商业生态与安全"}
 {"company":"ByteDance","first_seen":"2026-11-25","id":"bytedance:bytedance:7626956876301175045","location":"北京","posted":"2026-04-10","team":"采购","title":"采购品类专家（数据标注方向）"}
@@ -6677,7 +6678,7 @@
 {"company":"ByteDance","first_seen":"2026-11-25","id":"bytedance:bytedance:7630668460459002117","location":"杭州","posted":"2026-04-20","team":"后端","title":"Agent开发架构师（AI Testing）-开发者服务"}
 {"company":"ByteDance","first_seen":"2026-11-25","id":"bytedance:bytedance:7630686200382572805","location":"北京","posted":"2026-04-20","skills":["java","python"],"team":"后端","title":"电商MaaS平台研发工程师-TikTok Shop"}
 {"closed_at":"2026-12-03","company":"ByteDance","first_seen":"2026-11-25","id":"bytedance:bytedance:7630727806896818485","location":"北京","posted":"2026-04-20","team":"产品经理","title":"资深平台产品经理（AIGC方向）-中国广告产品"}
-{"company":"ByteDance","first_seen":"2026-11-25","id":"bytedance:bytedance:7630733064733935925","location":"上海","posted":"2026-04-20","team":"运营","title":"金银饰行业运营 - 抖音电商"}
+{"closed_at":"2026-12-17","company":"ByteDance","first_seen":"2026-11-25","id":"bytedance:bytedance:7630733064733935925","location":"上海","posted":"2026-04-20","team":"运营","title":"金银饰行业运营 - 抖音电商"}
 {"company":"ByteDance","first_seen":"2026-11-09","id":"bytedance:bytedance:7630735954756094261","location":"北京","posted":"2026-04-20","team":"市场","title":"市场营销专家（活动营销方向）-抖音"}
 {"company":"ByteDance","first_seen":"2026-11-25","id":"bytedance:bytedance:7630737066057632005","location":"北京","posted":"2026-04-20","team":"人力","title":"人才渠道数据分析及系统运营专家（北京）"}
 {"company":"ByteDance","first_seen":"2026-11-25","id":"bytedance:bytedance:7630746708893092149","location":"上海","posted":"2026-04-20","team":"运营","title":"用户增长策略运营（渠道导流方向）-TikTok Shop"}
@@ -6858,7 +6859,7 @@
 {"company":"ByteDance","first_seen":"2026-11-25","id":"bytedance:bytedance:7633629017041406213","location":"上海","posted":"2026-04-28","team":"运营","title":"内容与创作者治理能力建设与策略（美洲）-TikTok Shop"}
 {"company":"ByteDance","first_seen":"2026-11-25","id":"bytedance:bytedance:7633639096338008373","location":"北京","posted":"2026-04-28","team":"产品","title":"多体裁分发策略产品经理-悟空浏览器"}
 {"company":"ByteDance","first_seen":"2026-11-25","id":"bytedance:bytedance:7633641218924415285","location":"北京","posted":"2026-04-28","skills":["php","c++"],"team":"研发","title":"AI应用开发工程师-抖音支付"}
-{"company":"ByteDance","first_seen":"2026-11-25","id":"bytedance:bytedance:7633646890102049029","location":"上海","posted":"2026-04-28","team":"运营","title":"珠宝玉石行业运营-抖音电商"}
+{"closed_at":"2026-12-17","company":"ByteDance","first_seen":"2026-11-25","id":"bytedance:bytedance:7633646890102049029","location":"上海","posted":"2026-04-28","team":"运营","title":"珠宝玉石行业运营-抖音电商"}
 {"company":"ByteDance","first_seen":"2026-11-11","id":"bytedance:bytedance:7633649135163492613","location":"上海","posted":"2026-04-28","team":"运营","title":"商业策略运营经理-抖音生活服务"}
 {"company":"ByteDance","first_seen":"2026-11-25","id":"bytedance:bytedance:7633691121588488453","location":"上海","posted":"2026-04-28","skills":["python"],"team":"运营","title":"国际化广告行业运营（GTM）（北美市场方向）-Global Business Solutions"}
 {"company":"ByteDance","first_seen":"2026-11-25","id":"bytedance:bytedance:7633705823793924357","location":"北京","posted":"2026-04-28","team":"产品","title":"优质创作产品经理-抖音生活服务"}
@@ -7605,7 +7606,7 @@
 {"company":"ByteDance","first_seen":"2026-11-25","id":"bytedance:bytedance:7649699702783002885","location":"北京","posted":"2026-06-10","team":"产品经理","title":"合同系统AI产品经理-集团信息系统"}
 {"company":"ByteDance","first_seen":"2026-11-25","id":"bytedance:bytedance:7649701115357120821","location":"北京","posted":"2026-06-10","team":"产品经理","title":"法务系统产品运营-集团信息系统"}
 {"company":"ByteDance","first_seen":"2026-11-09","id":"bytedance:bytedance:7649709659847018805","location":"上海","posted":"2026-06-10","team":"运营","title":"POI解决方案-TikTok生活服务"}
-{"company":"ByteDance","first_seen":"2026-11-25","id":"bytedance:bytedance:7649720460066638085","location":"上海","posted":"2026-06-10","team":"运营","title":"粮油速食行业运营 - 抖音电商"}
+{"closed_at":"2026-12-17","company":"ByteDance","first_seen":"2026-11-25","id":"bytedance:bytedance:7649720460066638085","location":"上海","posted":"2026-06-10","team":"运营","title":"粮油速食行业运营 - 抖音电商"}
 {"company":"ByteDance","first_seen":"2026-11-25","id":"bytedance:bytedance:7649725990222645557","location":"上海","posted":"2026-06-10","team":"产品经理","title":"外汇产品经理-国际支付"}
 {"company":"ByteDance","first_seen":"2026-11-12","id":"bytedance:bytedance:7649737043493194037","location":"上海","posted":"2026-06-10","team":"产品经理","title":"用户产品经理（首页导购方向）-抖音生活服务"}
 {"company":"ByteDance","first_seen":"2026-11-25","id":"bytedance:bytedance:7649758824796768517","location":"北京","posted":"2026-06-10","team":"后端","title":"Agent技术专家（即梦Web）-剪映CapCut"}
@@ -9024,7 +9025,7 @@
 {"company":"ByteDance","first_seen":"2026-11-25","id":"bytedance:bytedance:7681244327108069685","location":"上海","posted":"2026-09-03","team":"人力","title":"人力运营专家（上海）"}
 {"company":"ByteDance","first_seen":"2026-11-25","id":"bytedance:bytedance:7681247643292436789","location":"杭州","posted":"2026-09-03","skills":["python","java","javascript"],"team":"后端","title":"AI Agent工程师-巨量广告与自助"}
 {"company":"ByteDance","first_seen":"2026-11-25","id":"bytedance:bytedance:7681248135279134981","location":"杭州","posted":"2026-09-03","skills":["python","java","javascript"],"team":"后端","title":"AI Agent高级工程师-巨量广告与自助"}
-{"company":"ByteDance","first_seen":"2026-11-25","id":"bytedance:bytedance:7681270208762202421","location":"上海","posted":"2026-09-03","team":"运营","title":"二手3C数码行业运营 - 抖音电商"}
+{"closed_at":"2026-12-17","company":"ByteDance","first_seen":"2026-11-25","id":"bytedance:bytedance:7681270208762202421","location":"上海","posted":"2026-09-03","team":"运营","title":"二手3C数码行业运营 - 抖音电商"}
 {"company":"ByteDance","first_seen":"2026-11-14","id":"bytedance:bytedance:7681271603582634245","location":"北京","posted":"2026-09-03","team":"运营","title":"体育产品运营-中国内容与合作"}
 {"company":"ByteDance","first_seen":"2026-11-09","id":"bytedance:bytedance:7681347266269628677","location":"北京","posted":"2026-09-03","team":"产品经理","title":"用户体验AI产品经理（售后场景） - 抖音电商"}
 {"company":"ByteDance","first_seen":"2026-11-25","id":"bytedance:bytedance:7681484843781359877","location":"北京","posted":"2026-09-04","team":"运营","title":"主播增长运营经理（直播国际化） - TikTok直播"}
@@ -9048,8 +9049,8 @@
 {"company":"ByteDance","first_seen":"2026-11-25","id":"bytedance:bytedance:7681643766994880821","location":"北京","posted":"2026-09-04","team":"运营","title":"服务质量运营-体验与服务"}
 {"company":"ByteDance","first_seen":"2026-11-19","id":"bytedance:bytedance:7681731189329889589","location":"上海","posted":"2026-09-04","team":"运营","title":"售前服务方案运营专家（AI智能化方向） - 抖音电商"}
 {"company":"ByteDance","first_seen":"2026-11-25","id":"bytedance:bytedance:7682006461254027573","location":"北京","posted":"2026-09-05","team":"职能 / 支持","title":"公共事务-数据安全"}
-{"company":"ByteDance","first_seen":"2026-11-25","id":"bytedance:bytedance:7682324735666096437","location":"上海","posted":"2026-09-06","team":"产品经理","title":"产品经理（创作者激励） - TikTok"}
-{"company":"ByteDance","first_seen":"2026-11-09","id":"bytedance:bytedance:7682332655075133701","location":"上海","posted":"2026-09-06","team":"产品运营","title":"策略运营（创作者激励） - TikTok"}
+{"closed_at":"2026-12-17","company":"ByteDance","first_seen":"2026-11-25","id":"bytedance:bytedance:7682324735666096437","location":"上海","posted":"2026-09-06","team":"产品经理","title":"产品经理（创作者激励） - TikTok"}
+{"closed_at":"2026-12-17","company":"ByteDance","first_seen":"2026-11-09","id":"bytedance:bytedance:7682332655075133701","location":"上海","posted":"2026-09-06","team":"产品运营","title":"策略运营（创作者激励） - TikTok"}
 {"company":"ByteDance","first_seen":"2026-11-25","id":"bytedance:bytedance:7682617562236176693","location":"北京","posted":"2026-09-07","team":"基础架构","title":"IDC结算专员 - AI算力基础设施"}
 {"closed_at":"2026-12-14","company":"ByteDance","first_seen":"2026-11-12","id":"bytedance:bytedance:7682624821586889013","location":"北京","posted":"2026-09-07","team":"产品","title":"AI平台产品经理（内容安全方向） - AI创新业务"}
 {"company":"ByteDance","first_seen":"2026-11-25","id":"bytedance:bytedance:7682627635390941445","location":"北京","posted":"2026-09-07","team":"财务","title":"财务BP-PICO"}
@@ -9123,7 +9124,7 @@
 {"company":"ByteDance","first_seen":"2026-11-25","id":"bytedance:bytedance:7683406082467449093","location":"上海","posted":"2026-09-09","team":"运营","title":"商家规模孵化策略运营经理-TikTok Shop"}
 {"company":"ByteDance","first_seen":"2026-11-12","id":"bytedance:bytedance:7683406857789294853","location":"上海","posted":"2026-09-09","team":"产品","title":"电商运营AI产品经理（数字员工方向）-TikTok Shop"}
 {"company":"ByteDance","first_seen":"2026-11-25","id":"bytedance:bytedance:7683410001104275765","location":"杭州","posted":"2026-09-09","team":"产品","title":"支付商户平台产品经理（资金交易方向）-财经"}
-{"company":"ByteDance","first_seen":"2026-11-09","id":"bytedance:bytedance:7683420412701804853","location":"北京","posted":"2026-09-09","team":"运营","title":"和田玉行业运营 - 抖音电商"}
+{"closed_at":"2026-12-17","company":"ByteDance","first_seen":"2026-11-09","id":"bytedance:bytedance:7683420412701804853","location":"北京","posted":"2026-09-09","team":"运营","title":"和田玉行业运营 - 抖音电商"}
 {"company":"ByteDance","first_seen":"2026-11-25","id":"bytedance:bytedance:7683426808058104117","location":"上海","posted":"2026-09-09","team":"运营","title":"经营分析（商品策略方向）-TikTok Shop"}
 {"company":"ByteDance","first_seen":"2026-11-09","id":"bytedance:bytedance:7683429313790855477","location":"北京","posted":"2026-09-09","team":"财务","title":"中国税务BP Leader"}
 {"company":"ByteDance","first_seen":"2026-11-25","id":"bytedance:bytedance:7683434355050563893","location":"北京","posted":"2026-09-09","team":"运维","title":"大模型技术服务专家 - 火山引擎"}
@@ -9209,7 +9210,7 @@
 {"company":"ByteDance","first_seen":"2026-11-25","id":"bytedance:bytedance:7685242602703079733","location":"北京","posted":"2026-09-14","skills":["python"],"team":"职能 / 支持","title":"供应链数字化专家 - AI算力基础设施"}
 {"company":"ByteDance","first_seen":"2026-11-25","id":"bytedance:bytedance:7685273318417041717","location":"北京","posted":"2026-09-14","team":"职能 / 支持","title":"企业服务BP"}
 {"company":"ByteDance","first_seen":"2026-11-12","id":"bytedance:bytedance:7685278934675867909","location":"上海","posted":"2026-09-14","team":"运营","title":"中东商家策略运营-TikTok Shop"}
-{"company":"ByteDance","first_seen":"2026-11-25","id":"bytedance:bytedance:7685280463297464581","location":"上海","posted":"2026-09-14","team":"产品运营","title":"产品运营（热点资讯） - TikTok"}
+{"closed_at":"2026-12-17","company":"ByteDance","first_seen":"2026-11-25","id":"bytedance:bytedance:7685280463297464581","location":"上海","posted":"2026-09-14","team":"产品运营","title":"产品运营（热点资讯） - TikTok"}
 {"company":"ByteDance","first_seen":"2026-11-25","id":"bytedance:bytedance:7685293093320329525","location":"南昌","posted":"2026-09-14","team":"人力","title":"HRBP（抖音群组）-安全与服务（南昌/济南/昆明/泉州）"}
 {"company":"ByteDance","first_seen":"2026-11-09","id":"bytedance:bytedance:7685324387777890565","location":"上海","posted":"2026-09-14","team":"运营","title":"TikTok品牌广告产品策略与运营（日本/澳洲市场）-Global Business Solutions"}
 {"closed_at":"2026-11-11","company":"ByteDance","first_seen":"2026-11-09","id":"bytedance:bytedance:7685328288833243397","location":"深圳","posted":"2026-09-14","team":"运营","title":"AI创作者运营 - 剪映CapCut"}
@@ -9786,11 +9787,11 @@
 {"closed_at":"2026-12-07","company":"ByteDance","first_seen":"2026-11-20","id":"bytedance:bytedance:7699365237662943493","location":"杭州","posted":"2026-10-22","team":"销售","title":"渠道销售经理（电商广告）-巨量千川（杭州）"}
 {"company":"ByteDance","first_seen":"2026-11-25","id":"bytedance:bytedance:7699367311464171829","location":"上海","posted":"2026-10-22","team":"运营","title":"商家风险策略专家-TikTok Shop"}
 {"company":"ByteDance","first_seen":"2026-11-25","id":"bytedance:bytedance:7699371954272323845","location":"杭州","posted":"2026-10-22","skills":["java","python","sql","spark"],"team":"算法","title":"AI安全算法工程师 - 安全与风控"}
-{"company":"ByteDance","first_seen":"2026-11-25","id":"bytedance:bytedance:7699376663477733685","location":"上海","posted":"2026-10-22","team":"运营","title":"绿松南红玛瑙行业运营 - 抖音电商"}
+{"closed_at":"2026-12-17","company":"ByteDance","first_seen":"2026-11-25","id":"bytedance:bytedance:7699376663477733685","location":"上海","posted":"2026-10-22","team":"运营","title":"绿松南红玛瑙行业运营 - 抖音电商"}
 {"company":"ByteDance","first_seen":"2026-11-18","id":"bytedance:bytedance:7699377020099496197","location":"杭州","posted":"2026-10-22","skills":["llm"],"team":"研发","title":"后端研发工程师（审核平台方向）-TikTok Shop"}
 {"company":"ByteDance","first_seen":"2026-11-25","id":"bytedance:bytedance:7699377049513183541","location":"上海","posted":"2026-10-22","team":"产品经理","title":"独立端产品经理（交易导购方向）-TikTok Shop"}
 {"company":"ByteDance","first_seen":"2026-11-09","id":"bytedance:bytedance:7699377444989684021","location":"上海","posted":"2026-10-22","team":"产品经理","title":"独立端产品经理（基础体验方向）-TikTok Shop"}
-{"company":"ByteDance","first_seen":"2026-11-19","id":"bytedance:bytedance:7699377832187627829","location":"上海","posted":"2026-10-22","team":"运营","title":"新中式服饰类目行业运营 - 抖音电商"}
+{"closed_at":"2026-12-17","company":"ByteDance","first_seen":"2026-11-19","id":"bytedance:bytedance:7699377832187627829","location":"上海","posted":"2026-10-22","team":"运营","title":"新中式服饰类目行业运营 - 抖音电商"}
 {"company":"ByteDance","first_seen":"2026-11-09","id":"bytedance:bytedance:7699388409769740597","location":"杭州","posted":"2026-10-22","team":"游戏策划","title":"AI游戏策划 - A1"}
 {"company":"ByteDance","first_seen":"2026-11-25","id":"bytedance:bytedance:7699395985966221621","location":"上海","posted":"2026-10-22","skills":["llm"],"team":"算法","title":"大模型应用高级算法工程师 - TikTok研发"}
 {"company":"ByteDance","first_seen":"2026-11-09","id":"bytedance:bytedance:7699411071317199109","location":"北京","posted":"2026-10-22","team":"运营","title":"闭环广告策略运营（国际化） - 规模化增长"}
@@ -9834,7 +9835,7 @@
 {"company":"ByteDance","first_seen":"2026-11-25","id":"bytedance:bytedance:7700885641990670645","location":"深圳","posted":"2026-10-26","team":"产品","title":"用户产品经理（AI内容创作&消费方向） - 抖音社交与互动"}
 {"company":"ByteDance","first_seen":"2026-11-25","id":"bytedance:bytedance:7700917883823999285","location":"北京","posted":"2026-10-26","skills":["c++","python","llm"],"team":"测试","title":"通信测试开发工程师（Wifi/蓝牙） - 移动OS"}
 {"company":"ByteDance","first_seen":"2026-11-25","id":"bytedance:bytedance:7700928254979344645","location":"北京","posted":"2026-10-26","skills":["llm"],"team":"后端","title":"AI计算基础设施工程师 - 基础技术"}
-{"company":"ByteDance","first_seen":"2026-11-25","id":"bytedance:bytedance:7700933408300189957","location":"上海","posted":"2026-10-26","team":"运营","title":"内容营销（珠宝文玩二手） - 抖音电商"}
+{"closed_at":"2026-12-17","company":"ByteDance","first_seen":"2026-11-25","id":"bytedance:bytedance:7700933408300189957","location":"上海","posted":"2026-10-26","team":"运营","title":"内容营销（珠宝文玩二手） - 抖音电商"}
 {"company":"ByteDance","first_seen":"2026-11-25","id":"bytedance:bytedance:7700961656893180165","location":"上海","posted":"2026-10-26","team":"运营","title":"商城频道运营-TikTok Shop"}
 {"company":"ByteDance","first_seen":"2026-11-25","id":"bytedance:bytedance:7700966190580648197","location":"上海","posted":"2026-10-26","team":"运营","title":"商城用户策略-TikTok Shop"}
 {"company":"ByteDance","first_seen":"2026-11-25","id":"bytedance:bytedance:7700988175390034181","location":"北京","posted":"2026-10-26","team":"职能 / 支持","title":"招聘专家-集团职能"}
@@ -9901,7 +9902,7 @@
 {"company":"ByteDance","first_seen":"2026-11-09","id":"bytedance:bytedance:7701998843562559797","location":"北京","posted":"2026-10-29","team":"人力","title":"招聘专家-生活服务前台"}
 {"company":"ByteDance","first_seen":"2026-11-25","id":"bytedance:bytedance:7702025721016420613","location":"上海","posted":"2026-10-29","team":"运营","title":"彩妆行业运营 - 抖音电商"}
 {"company":"ByteDance","first_seen":"2026-11-25","id":"bytedance:bytedance:7702026794514417925","location":"北京","posted":"2026-10-29","team":"运营","title":"资深付费增长策略运营（国际化） - 规模化增长"}
-{"company":"ByteDance","first_seen":"2026-11-24","id":"bytedance:bytedance:7702026965680097589","location":"上海","posted":"2026-10-29","team":"运营","title":"珠宝玉石行业运营 - 抖音电商"}
+{"closed_at":"2026-12-17","company":"ByteDance","first_seen":"2026-11-24","id":"bytedance:bytedance:7702026965680097589","location":"上海","posted":"2026-10-29","team":"运营","title":"珠宝玉石行业运营 - 抖音电商"}
 {"company":"ByteDance","first_seen":"2026-11-25","id":"bytedance:bytedance:7702028943490550069","location":"北京","posted":"2026-10-29","team":"人力","title":"文化策略与机制"}
 {"company":"ByteDance","first_seen":"2026-11-25","id":"bytedance:bytedance:7702044370540087605","location":"杭州","posted":"2026-10-29","team":"游戏策划","title":"游戏主策划 - 心光工作室"}
 {"company":"ByteDance","first_seen":"2026-11-09","id":"bytedance:bytedance:7702051590618614069","location":"北京","posted":"2026-10-29","team":"用户运营","title":"音乐人运营经理 - 抖音音乐"}
@@ -10175,7 +10176,7 @@
 {"company":"ByteDance","first_seen":"2026-11-26","id":"bytedance:bytedance:7708981924106537269","location":"上海","posted":"2026-11-17","team":"运营","title":"用户增长策略（全球独立端）-TikTok Shop"}
 {"company":"ByteDance","first_seen":"2026-11-25","id":"bytedance:bytedance:7709010268084586805","location":"杭州","posted":"2026-11-17","skills":["pytorch"],"team":"算法","title":"图片生成算法专家 - 抖音"}
 {"company":"ByteDance","first_seen":"2026-11-24","id":"bytedance:bytedance:7709011236084812085","location":"杭州","posted":"2026-11-17","skills":["pytorch"],"team":"算法","title":"Agent算法专家 - 抖音"}
-{"company":"ByteDance","first_seen":"2026-11-25","id":"bytedance:bytedance:7709017756526528773","location":"上海","posted":"2026-11-17","team":"运营","title":"时尚饰品行业运营 - 抖音电商"}
+{"closed_at":"2026-12-17","company":"ByteDance","first_seen":"2026-11-25","id":"bytedance:bytedance:7709017756526528773","location":"上海","posted":"2026-11-17","team":"运营","title":"时尚饰品行业运营 - 抖音电商"}
 {"company":"ByteDance","first_seen":"2026-11-24","id":"bytedance:bytedance:7709029713679485237","location":"上海","posted":"2026-11-17","team":"数据分析","title":"数据产品（AI能力建设） - TikTok"}
 {"company":"ByteDance","first_seen":"2026-11-19","id":"bytedance:bytedance:7709033244726544645","location":"上海","posted":"2026-11-17","team":"运营","title":"快消行业治理策略专家 - 抖音电商"}
 {"company":"ByteDance","first_seen":"2026-11-25","id":"bytedance:bytedance:7709033323425564933","location":"广州","posted":"2026-11-17","team":"游戏美术","title":"游戏动效设计师 - Glow Studio"}
@@ -10666,6 +10667,7 @@
 {"company":"ByteDance","first_seen":"2026-12-11","id":"bytedance:bytedance:7718012841795209477","location":"北京","posted":"2026-12-11","team":"产品","title":"豆包大模型产品解决方案架构师（多模态） - Seed MaaS"}
 {"company":"ByteDance","first_seen":"2026-12-14","id":"bytedance:bytedance:7718984457785592069","location":"杭州","posted":"2026-12-14","team":"研发","title":"Agent安全研发工程师 - 安全与风控"}
 {"company":"ByteDance","first_seen":"2026-12-15","id":"bytedance:bytedance:7719001746832181557","location":"上海","posted":"2026-12-14","team":"游戏音频策划","title":"游戏音频策划 - 研发支持中心"}
+{"company":"ByteDance","first_seen":"2026-12-17","id":"bytedance:bytedance:7719004812977735989","location":"北京","posted":"2026-12-14","team":"产品经理","title":"广告样式产品经理（创意分发方向）-中国广告产品"}
 {"company":"ByteDance","first_seen":"2026-12-14","id":"bytedance:bytedance:7719028094330964229","location":"北京","posted":"2026-12-14","skills":["spark"],"team":"研发","title":"资深安全数据平台专家 - 安全与风控"}
 {"company":"ByteDance","first_seen":"2026-12-14","id":"bytedance:bytedance:7719029619653724421","location":"北京","posted":"2026-12-14","skills":["llm"],"team":"研发","title":"资深AI数据开发专家 - 安全与风控"}
 {"company":"ByteDance","first_seen":"2026-12-16","id":"bytedance:bytedance:7719037559478733061","location":"上海","posted":"2026-12-14","team":"职能 / 支持","title":"制裁筛查与管控专员-国际支付"}
@@ -10677,6 +10679,7 @@
 {"company":"ByteDance","first_seen":"2026-12-14","id":"bytedance:bytedance:7719058043501332741","location":"杭州","posted":"2026-12-14","team":"硬件","title":"AI自动化测试专家（存算与AI） - 芯片研发"}
 {"company":"ByteDance","first_seen":"2026-12-15","id":"bytedance:bytedance:7719088422477023493","location":"北京","posted":"2026-12-14","team":"产品运营","title":"大模型数据项目负责人 - AI数据与安全"}
 {"company":"ByteDance","first_seen":"2026-12-16","id":"bytedance:bytedance:7719090249930524981","location":"北京","posted":"2026-12-14","team":"运营","title":"产品运营（IP内容经营方向） - 抖音运营"}
+{"company":"ByteDance","first_seen":"2026-12-17","id":"bytedance:bytedance:7719098199377905925","location":"北京","posted":"2026-12-14","team":"IT支持","title":"IT服务体验运营专家（满意度与用户洞察） - IT"}
 {"company":"ByteDance","first_seen":"2026-12-15","id":"bytedance:bytedance:7719130049217235205","location":"北京","posted":"2026-12-14","team":"运营","title":"智能服务运营（火山引擎）-体验与服务"}
 {"company":"ByteDance","first_seen":"2026-12-15","id":"bytedance:bytedance:7719145292894357813","location":"上海","posted":"2026-12-14","team":"运营","title":"版权策略产品运营（音乐） - TikTok"}
 {"company":"ByteDance","first_seen":"2026-12-16","id":"bytedance:bytedance:7719150589038463237","location":"北京","posted":"2026-12-14","team":"市场","title":"达人增长营销（小荷）-市场"}
@@ -10692,6 +10695,7 @@
 {"company":"ByteDance","first_seen":"2026-12-15","id":"bytedance:bytedance:7719350424083663109","location":"成都","posted":"2026-12-15","team":"运营","title":"红果短剧IP周边合作支持-CQC"}
 {"company":"ByteDance","first_seen":"2026-12-15","id":"bytedance:bytedance:7719350631836158213","location":"成都","posted":"2026-12-15","team":"运营","title":"红果短剧果条剧推运营-CQC"}
 {"company":"ByteDance","first_seen":"2026-12-15","id":"bytedance:bytedance:7719356245698889989","location":"北京","posted":"2026-12-15","team":"运营","title":"品牌口碑项目策略运营（红果短剧）-CQC"}
+{"company":"ByteDance","first_seen":"2026-12-17","id":"bytedance:bytedance:7719365833059600645","location":"上海","posted":"2026-12-15","team":"产品","title":"策略产品经理（双列兴趣社区） - TikTok产品"}
 {"company":"ByteDance","first_seen":"2026-12-15","id":"bytedance:bytedance:7719368097996933381","location":"成都","posted":"2026-12-15","team":"运营","title":"红果短剧小游戏项目策略-CQC"}
 {"company":"ByteDance","first_seen":"2026-12-15","id":"bytedance:bytedance:7719368497676126517","location":"成都","posted":"2026-12-15","team":"运营","title":"红果短剧果条项目策略-CQC"}
 {"company":"ByteDance","first_seen":"2026-12-15","id":"bytedance:bytedance:7719370284155619637","location":"成都","posted":"2026-12-15","team":"运营","title":"红果短剧电商周边项目策略-CQC"}
@@ -10700,6 +10704,7 @@
 {"company":"ByteDance","first_seen":"2026-12-15","id":"bytedance:bytedance:7719378790432098565","location":"上海","posted":"2026-12-15","team":"数据分析","title":"数据科学家（主架构） - TikTok"}
 {"company":"ByteDance","first_seen":"2026-12-16","id":"bytedance:bytedance:7719381967833631029","location":"北京","posted":"2026-12-15","team":"产品经理","title":"抖音商城产品Leader（发现页/2Tab） - 抖音电商"}
 {"company":"ByteDance","first_seen":"2026-12-15","id":"bytedance:bytedance:7719392073737734405","location":"北京","posted":"2026-12-15","team":"财务","title":"中国税务BP Leader-游戏"}
+{"company":"ByteDance","first_seen":"2026-12-17","id":"bytedance:bytedance:7719395448776804613","location":"北京","posted":"2026-12-15","team":"财务","title":"税务合规专家-游戏"}
 {"company":"ByteDance","first_seen":"2026-12-15","id":"bytedance:bytedance:7719404290070153477","location":"上海","posted":"2026-12-15","team":"数据分析","title":"经营分析师 - Global Business Solutions"}
 {"company":"ByteDance","first_seen":"2026-12-16","id":"bytedance:bytedance:7719446966909962501","location":"北京","posted":"2026-12-15","skills":["python"],"team":"产品","title":"豆包AI大模型FDE（Forward Deployed Engineer） - Seed MaaS"}
 {"company":"ByteDance","first_seen":"2026-12-16","id":"bytedance:bytedance:7719448335677622581","location":"上海","posted":"2026-12-15","team":"后端","title":"Test Agent开发工程师 - TikTok 搜索"}
@@ -10712,6 +10717,8 @@
 {"company":"ByteDance","first_seen":"2026-12-15","id":"bytedance:bytedance:7719504013445433605","location":"北京","posted":"2026-12-15","team":"运营","title":"治理策略运营 - TikTok"}
 {"company":"ByteDance","first_seen":"2026-12-16","id":"bytedance:bytedance:7719516038870337797","location":"北京","posted":"2026-12-15","team":"产品经理","title":"大模型数据策略产品经理 - 数据平台"}
 {"company":"ByteDance","first_seen":"2026-12-16","id":"bytedance:bytedance:7719723986410129717","location":"北京","posted":"2026-12-16","team":"运营","title":"开发者运营 - AI数据与安全"}
+{"company":"ByteDance","first_seen":"2026-12-17","id":"bytedance:bytedance:7719729944607181061","location":"北京","posted":"2026-12-16","team":"运营","title":"开发者运营（社区与创作者方向） - PICO"}
+{"company":"ByteDance","first_seen":"2026-12-17","id":"bytedance:bytedance:7719737311772657973","location":"北京","posted":"2026-12-16","team":"运营","title":"经营分析师 - AI数据与安全"}
 {"company":"ByteDance","first_seen":"2026-12-16","id":"bytedance:bytedance:7719763276367743285","location":"北京","posted":"2026-12-16","team":"项目管理","title":"研发PMO/TPM专家 - TikTok研发"}
 {"company":"ByteDance","first_seen":"2026-12-16","id":"bytedance:bytedance:7719777021219572021","location":"珠海","posted":"2026-12-16","team":"后端","title":"AI应用研发工程师（Agent工程方向）-TikTok Shop"}
 {"company":"ByteDance","first_seen":"2026-12-16","id":"bytedance:bytedance:7719782960195406133","location":"北京","posted":"2026-12-16","team":"采购","title":"大模型战略采购 - AI算力基础设施"}
@@ -10722,3 +10729,8 @@
 {"company":"ByteDance","first_seen":"2026-12-16","id":"bytedance:bytedance:7719815412724336949","location":"上海","posted":"2026-12-16","team":"产品经理","title":"营销平台产品经理-TikTok Shop"}
 {"company":"ByteDance","first_seen":"2026-12-16","id":"bytedance:bytedance:7719825429037926661","location":"上海","posted":"2026-12-16","team":"硬件","title":"嵌入式系统工程师（存算与AI） - 芯片研发"}
 {"company":"ByteDance","first_seen":"2026-12-16","id":"bytedance:bytedance:7719839159686416645","location":"北京","posted":"2026-12-16","skills":["solidworks"],"team":"运营","title":"工业物理大模型数据运营（仿真&CAD/CAM方向） - AI数据与安全"}
+{"company":"ByteDance","first_seen":"2026-12-17","id":"bytedance:bytedance:7719842182660966709","location":"北京","posted":"2026-12-16","team":"产品经理","title":"增长策略专家（产品驱动增长）-财经"}
+{"company":"ByteDance","first_seen":"2026-12-17","id":"bytedance:bytedance:7720099071315380533","location":"北京","posted":"2026-12-17","team":"游戏美术","title":"游戏角色3D设计师（赛博朋克） - Bluesea Studio"}
+{"company":"ByteDance","first_seen":"2026-12-17","id":"bytedance:bytedance:7720115336770783541","location":"上海","posted":"2026-12-17","team":"产品经理","title":"高级产品经理（社交关系） - TikTok"}
+{"company":"ByteDance","first_seen":"2026-12-17","id":"bytedance:bytedance:7720116925281159429","location":"上海","posted":"2026-12-17","team":"游戏美术","title":"Unity游戏资深特效设计师（CCG卡牌） - ZERO36工作室"}
+{"company":"ByteDance","first_seen":"2026-12-17","id":"bytedance:bytedance:7720119156472924421","location":"上海","posted":"2026-12-17","team":"运营","title":"商家内容运营（直播方向）-TikTok Shop"}
