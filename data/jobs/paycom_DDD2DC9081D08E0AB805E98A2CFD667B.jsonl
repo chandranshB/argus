@@ -20,7 +20,7 @@
 {"company":"Horizon Health and Wellness","employment":"full_time","first_seen":"2026-08-11","id":"paycom:DDD2DC9081D08E0AB805E98A2CFD667B:400271","location":"Casa Grande, AZ 85122","title":"High Needs Case Manager"}
 {"company":"Horizon Health and Wellness","first_seen":"2026-08-11","id":"paycom:DDD2DC9081D08E0AB805E98A2CFD667B:400699","location":"Casa Grande, AZ 85122","title":"Clinical Program Director"}
 {"company":"Horizon Health and Wellness","first_seen":"2026-11-25","id":"paycom:DDD2DC9081D08E0AB805E98A2CFD667B:401194","location":"Tempe, AZ 85281","title":"Direct Support Professional"}
-{"company":"Horizon Health and Wellness","employment":"full_time","first_seen":"2026-08-14","id":"paycom:DDD2DC9081D08E0AB805E98A2CFD667B:401801","location":"Queen Creek, AZ 85142","title":"Case Manager"}
+{"closed_at":"2026-12-17","company":"Horizon Health and Wellness","employment":"full_time","first_seen":"2026-08-14","id":"paycom:DDD2DC9081D08E0AB805E98A2CFD667B:401801","location":"Queen Creek, AZ 85142","title":"Case Manager"}
 {"company":"Horizon Health and Wellness","employment":"full_time","first_seen":"2026-11-25","id":"paycom:DDD2DC9081D08E0AB805E98A2CFD667B:403394","location":"Casa Grande, AZ 85122","title":"Crisis Outreach Care Manager"}
 {"company":"Horizon Health and Wellness","first_seen":"2026-08-20","id":"paycom:DDD2DC9081D08E0AB805E98A2CFD667B:403405","location":"Tempe, AZ 85281","title":"Direct Support Professional"}
 {"company":"Horizon Health and Wellness","first_seen":"2026-11-25","id":"paycom:DDD2DC9081D08E0AB805E98A2CFD667B:403425","location":"Phoenix, AZ 85022","title":"Direct Support Professional"}
@@ -69,3 +69,6 @@
 {"company":"Horizon Health and Wellness","employment":"full_time","first_seen":"2026-12-10","id":"paycom:DDD2DC9081D08E0AB805E98A2CFD667B:421698","location":"Apache Junction, AZ 85120","skills":["talent_acquisition"],"title":"Senior Talent Acquisition Specialist"}
 {"company":"Horizon Health and Wellness","first_seen":"2026-12-16","id":"paycom:DDD2DC9081D08E0AB805E98A2CFD667B:422550","location":"Chandler, AZ 85224","title":"Nurse Practitioner"}
 {"company":"Horizon Health and Wellness","employment":"full_time","first_seen":"2026-12-16","id":"paycom:DDD2DC9081D08E0AB805E98A2CFD667B:422671","location":"Chandler, AZ 85224","title":"Behavior Coach"}
+{"company":"Horizon Health and Wellness","employment":"full_time","first_seen":"2026-12-17","id":"paycom:DDD2DC9081D08E0AB805E98A2CFD667B:422827","location":"Phoenix, AZ 85032","title":"Program Supervisor"}
+{"company":"Horizon Health and Wellness","employment":"full_time","first_seen":"2026-12-17","id":"paycom:DDD2DC9081D08E0AB805E98A2CFD667B:422868","location":"Casa Grande, AZ 85122","title":"Behavior Coach"}
+{"company":"Horizon Health and Wellness","first_seen":"2026-12-17","id":"paycom:DDD2DC9081D08E0AB805E98A2CFD667B:422876","location":"Casa Grande, AZ 85122","reposts":1,"title":"Peer Support Specialist"}

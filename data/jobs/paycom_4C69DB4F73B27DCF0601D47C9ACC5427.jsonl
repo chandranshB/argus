@@ -45,7 +45,7 @@
 {"closed_at":"2026-11-25","company":"One GI","first_seen":"2026-10-21","id":"paycom:4C69DB4F73B27DCF0601D47C9ACC5427:366913","location":"United States","posted":"2025-05-05","team":"Admin - Clerical","title":"Patient Scheduling Representative"}
 {"company":"One GI","first_seen":"2026-11-25","id":"paycom:4C69DB4F73B27DCF0601D47C9ACC5427:367444","location":"OH 75 Sylvania Dr, Beavercreek 0VQ49 - Beavercreek, OH 45440","reposts":2,"title":"Medical Assistant"}
 {"closed_at":"2026-12-01","company":"One GI","first_seen":"2026-11-25","id":"paycom:4C69DB4F73B27DCF0601D47C9ACC5427:367937","location":"OH 4200 Indian Ripple, Beavercreek 0VQ53 - Beavercreek, OH 45440","reposts":1,"title":"Medical Office Assistant"}
-{"company":"One GI","first_seen":"2026-11-25","id":"paycom:4C69DB4F73B27DCF0601D47C9ACC5427:368100","location":"TN 1115 Dow Street, Suite B 0VQ48 - Murfreesboro, TN 37130","reposts":2,"title":"Medical Assistant"}
+{"company":"One GI","first_seen":"2026-11-25","id":"paycom:4C69DB4F73B27DCF0601D47C9ACC5427:368100","location":"TN 1115 Dow Street, Suite B 0VQ48 - Murfreesboro, TN 37130","reposts":2,"title":"Medical Assistant - Float"}
 {"closed_at":"2026-11-26","company":"One GI","first_seen":"2026-11-25","id":"paycom:4C69DB4F73B27DCF0601D47C9ACC5427:368149","location":"IN 2630 Grant Line Road 0VQ50 - New Albany, IN 47150","reposts":2,"title":"Medical Assistant"}
 {"closed_at":"2026-12-08","company":"One GI","first_seen":"2026-11-25","id":"paycom:4C69DB4F73B27DCF0601D47C9ACC5427:368182","location":"IN 2630 Grant Line Road 0VQ53 - New Albany, IN 47150","reposts":2,"title":"Patient Scheduling Representative"}
 {"closed_at":"2026-12-11","company":"One GI","first_seen":"2026-11-25","id":"paycom:4C69DB4F73B27DCF0601D47C9ACC5427:368244","location":"TN 1324 Wolf Park Dr 0VQ48 - Germantown, TN 38138","skills":["patient_care"],"title":"Medical Assistant - Float"}
@@ -68,3 +68,4 @@
 {"company":"One GI","first_seen":"2026-12-15","id":"paycom:4C69DB4F73B27DCF0601D47C9ACC5427:370038","location":"IN 2630 Grant Line Road 0VQ53 - New Albany, IN 47150","reposts":3,"title":"Patient Scheduling Representative"}
 {"company":"One GI","first_seen":"2026-12-16","id":"paycom:4C69DB4F73B27DCF0601D47C9ACC5427:370185","location":"MS 589 Garfield Street, #201 0VQ48 - Tupelo, MS 38801","reposts":3,"title":"LPN"}
 {"company":"One GI","first_seen":"2026-12-17","id":"paycom:4C69DB4F73B27DCF0601D47C9ACC5427:370250","location":"VA 19455 Deerfield Avenue, #201 0VX15 - Lansdowne, VA 20176","reposts":1,"title":"Triage Nurse"}
+{"company":"One GI","first_seen":"2026-12-17","id":"paycom:4C69DB4F73B27DCF0601D47C9ACC5427:370308","location":"MS 1208 Office Park Drive 0VQ48 - Oxford, MS 38655","title":"Medical Records Scanner"}

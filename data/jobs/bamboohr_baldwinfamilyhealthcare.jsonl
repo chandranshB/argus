@@ -2,7 +2,7 @@
 {"company":"Family Health Care","first_seen":"2026-10-19","id":"bamboohr:baldwinfamilyhealthcare:1008","location":"Cadillac, Michigan","team":"Dental","title":"Dentist"}
 {"company":"Family Health Care","first_seen":"2026-11-08","id":"bamboohr:baldwinfamilyhealthcare:1012","location":"Cadillac, Michigan","team":"Housekeeping","title":"Housekeeper On-Call"}
 {"company":"Family Health Care","first_seen":"2026-11-08","id":"bamboohr:baldwinfamilyhealthcare:1013","location":"Cadillac, Michigan","team":"Medical","title":"Medicare Annual Wellness Visit LPN"}
-{"company":"Family Health Care","first_seen":"2026-10-19","id":"bamboohr:baldwinfamilyhealthcare:1014","location":"Grant, Michigan","team":"Medical","title":"Medicare Annual Wellness Visit LPN"}
+{"closed_at":"2026-12-17","company":"Family Health Care","first_seen":"2026-10-19","id":"bamboohr:baldwinfamilyhealthcare:1014","location":"Grant, Michigan","team":"Medical","title":"Medicare Annual Wellness Visit LPN"}
 {"closed_at":"2026-11-13","company":"Family Health Care","first_seen":"2026-10-19","id":"bamboohr:baldwinfamilyhealthcare:1018","location":"White Cloud, Michigan","skills":["patient_care"],"team":"Medical","title":"Medical Assistant (MA), LPN, EMT for Patient Care Specialist Opening"}
 {"company":"Family Health Care","first_seen":"2026-11-08","id":"bamboohr:baldwinfamilyhealthcare:1019","location":"Cadillac, Michigan","team":"Housekeeping","title":"Housekeeper"}
 {"company":"Family Health Care","first_seen":"2026-11-08","id":"bamboohr:baldwinfamilyhealthcare:1020","location":"Baldwin, Michigan","skills":["patient_care"],"team":"Medical","title":"Medical Assistant (MA), LPN, EMT for Patient Care Specialist Opening"}
@@ -35,6 +35,7 @@
 {"closed_at":"2026-11-25","company":"Family Health Care","first_seen":"2026-11-24","id":"bamboohr:baldwinfamilyhealthcare:1054","location":"Grant, Michigan","team":"Dental","title":"Dental Assistant I"}
 {"company":"Family Health Care","first_seen":"2026-11-25","id":"bamboohr:baldwinfamilyhealthcare:1055","location":"White Cloud, Michigan","team":"Dental","title":"Dental Assistant I"}
 {"company":"Family Health Care","first_seen":"2026-12-16","id":"bamboohr:baldwinfamilyhealthcare:1056","location":"White Cloud, Michigan","team":"Pharmacy","title":"Pharmacy Business Operations Manager"}
+{"company":"Family Health Care","first_seen":"2026-12-17","id":"bamboohr:baldwinfamilyhealthcare:1057","location":"Reed City, Michigan","skills":["patient_care"],"team":"Medical","title":"Medical Assistant (MA), LPN, EMT for Patient Care Specialist (School Setting)"}
 {"company":"Family Health Care","first_seen":"2026-11-08","id":"bamboohr:baldwinfamilyhealthcare:597","location":"Cadillac, Michigan","team":"Medical","title":"Family Medicine Physician"}
 {"company":"Family Health Care","first_seen":"2026-10-19","id":"bamboohr:baldwinfamilyhealthcare:726","location":"Baldwin, Michigan","team":"Medical","title":"Family Medicine Physician"}
 {"company":"Family Health Care","first_seen":"2026-10-19","id":"bamboohr:baldwinfamilyhealthcare:885","location":"Evart, Michigan","team":"Behavioral Health","title":"School-Based Behavioral Health Therapist - School Based Health Center"}

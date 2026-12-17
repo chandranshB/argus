@@ -63,7 +63,7 @@
 {"company":"Haas Automation","first_seen":"2026-09-19","id":"paycom:D30AA53E68D47C00010BA94FEF731F65:289586","location":"Henderson, NV 89044","title":"Inspector 2 (52307)"}
 {"closed_at":"2026-10-12","company":"Haas Automation","first_seen":"2026-10-01","id":"paycom:D30AA53E68D47C00010BA94FEF731F65:292387","location":"United States","posted":"2025-05-12","title":"HR Mgr (52476)"}
 {"company":"Haas Automation","first_seen":"2026-10-04","id":"paycom:D30AA53E68D47C00010BA94FEF731F65:292792","location":"Oxnard, CA 93030","title":"Software Eng 2 (52010)"}
-{"company":"Haas Automation","first_seen":"2026-10-08","id":"paycom:D30AA53E68D47C00010BA94FEF731F65:294635","location":"Oxnard, CA 93030","skills":["illustrator"],"title":"3D CAD & Dig Illustrator 1 (52528)"}
+{"closed_at":"2026-12-17","company":"Haas Automation","first_seen":"2026-10-08","id":"paycom:D30AA53E68D47C00010BA94FEF731F65:294635","location":"Oxnard, CA 93030","skills":["illustrator"],"title":"3D CAD & Dig Illustrator 1 (52528)"}
 {"closed_at":"2026-11-08","company":"Haas Automation","first_seen":"2026-10-09","id":"paycom:D30AA53E68D47C00010BA94FEF731F65:294745","location":"United States","posted":"2025-05-12","skills":["employee_relations"],"title":"HR Generalist - Employee Relations (52557)"}
 {"company":"Haas Automation","first_seen":"2026-10-14","id":"paycom:D30AA53E68D47C00010BA94FEF731F65:295291","location":"Oxnard, CA 93030","title":"Mech Eng In Training (52202)"}
 {"company":"Haas Automation","first_seen":"2026-10-14","id":"paycom:D30AA53E68D47C00010BA94FEF731F65:295335","location":"Oxnard, CA 93030","title":"Assembler 3 (52394)"}
@@ -84,4 +84,6 @@
 {"company":"Haas Automation","first_seen":"2026-12-08","id":"paycom:D30AA53E68D47C00010BA94FEF731F65:306483","location":"Oxnard, CA 93030","pay":[71000,110000,"USD"],"title":"Buyer 3 (52893)"}
 {"company":"Haas Automation","first_seen":"2026-12-10","id":"paycom:D30AA53E68D47C00010BA94FEF731F65:307242","location":"Oxnard, CA 93030; Henderson, NV 89044","title":"Elt Eng 1 (52664)"}
 {"company":"Haas Automation","first_seen":"2026-12-10","id":"paycom:D30AA53E68D47C00010BA94FEF731F65:307257","location":"Oxnard, CA 93030","title":"Product Integration Eng 3 (52881)"}
+{"company":"Haas Automation","first_seen":"2026-12-17","id":"paycom:D30AA53E68D47C00010BA94FEF731F65:308424","location":"Oxnard, CA 93030","title":"Buyer 4 (52984)"}
+{"company":"Haas Automation","first_seen":"2026-12-17","id":"paycom:D30AA53E68D47C00010BA94FEF731F65:308448","location":"Oxnard, CA 93030","title":"Operator 1 (52460)"}
 {"company":"Haas Automation","first_seen":"2026-10-01","id":"paycom:D30AA53E68D47C00010BA94FEF731F65:99464","location":"Oxnard, CA 93030","title":"Mach Shop Tech Specialist (46164)"}

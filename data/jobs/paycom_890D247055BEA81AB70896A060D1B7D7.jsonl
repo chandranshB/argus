@@ -31,5 +31,6 @@
 {"company":"Goodin Company","first_seen":"2026-12-04","id":"paycom:890D247055BEA81AB70896A060D1B7D7:273721","location":"Milwaukee Branch - Cudahy, WI 53110","title":"City Desk and Counter Sales Specialist"}
 {"company":"Goodin Company","first_seen":"2026-12-08","id":"paycom:890D247055BEA81AB70896A060D1B7D7:273958","location":"Eau Claire Branch - Eau Claire, WI 54703","title":"Warehouse Associate/Driver"}
 {"company":"Goodin Company","first_seen":"2026-12-16","id":"paycom:890D247055BEA81AB70896A060D1B7D7:274544","location":"Milwaukee Branch - Cudahy, WI 53110","title":"Sales Trainee"}
-{"company":"Goodin Company","employment":"full_time","first_seen":"2026-12-16","id":"paycom:890D247055BEA81AB70896A060D1B7D7:274593","location":"St Cloud Branch - St Joseph, MN 56374","title":"WH-RETURNS"}
-{"company":"Goodin Company","first_seen":"2026-12-16","id":"paycom:890D247055BEA81AB70896A060D1B7D7:274619","location":"Fargo Branch - Fargo, ND 58102","title":"WH-GENERAL"}
+{"company":"Goodin Company","employment":"full_time","first_seen":"2026-12-16","id":"paycom:890D247055BEA81AB70896A060D1B7D7:274593","location":"St Cloud Branch - St Joseph, MN 56374","title":"Warehouse Returns Associate"}
+{"company":"Goodin Company","first_seen":"2026-12-16","id":"paycom:890D247055BEA81AB70896A060D1B7D7:274619","location":"Fargo Branch - Fargo, ND 58102","skills":["cdl"],"title":"CDL Truck Driver"}
+{"company":"Goodin Company","employment":"full_time","first_seen":"2026-12-17","id":"paycom:890D247055BEA81AB70896A060D1B7D7:274887","location":"Green Bay Branch - Green Bay, WI 54304","skills":["customer_service"],"title":"Inside Sales Specialist"}

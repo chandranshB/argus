@@ -163,7 +163,7 @@
 {"company":"MEDIKO","employment":"part_time","first_seen":"2026-12-08","id":"paycom:3248063155518C9783D48310465EC5FA:563106","location":"Portsmouth City Jail - Portsmouth, VA 23701","skills":["patient_care"],"title":"Registered Nurse AM SHIFT Part-Time"}
 {"company":"MEDIKO","first_seen":"2026-12-08","id":"paycom:3248063155518C9783D48310465EC5FA:563177","location":"Richmond City Justice Center - Richmond, VA 23223","title":"Site Director of Behavioral Health"}
 {"company":"MEDIKO","first_seen":"2026-12-08","id":"paycom:3248063155518C9783D48310465EC5FA:563181","location":"Richmond City Justice Center - Richmond, VA 23223","title":"Program Manager MAT MOUD"}
-{"company":"MEDIKO","first_seen":"2026-12-08","id":"paycom:3248063155518C9783D48310465EC5FA:563185","location":"Richmond City Justice Center - Richmond, VA 23223","title":"Physician Addictionologist"}
+{"company":"MEDIKO","employment":"part_time","first_seen":"2026-12-08","id":"paycom:3248063155518C9783D48310465EC5FA:563185","location":"Richmond City Justice Center - Richmond, VA 23223","title":"Physician Addictionologist Part Time"}
 {"company":"MEDIKO","first_seen":"2026-12-08","id":"paycom:3248063155518C9783D48310465EC5FA:563189","location":"Richmond City Justice Center - Richmond, VA 23223","title":"Substance Use Disorder Counselor"}
 {"company":"MEDIKO","first_seen":"2026-12-08","id":"paycom:3248063155518C9783D48310465EC5FA:563193","location":"Richmond City Justice Center - Richmond, VA 23223","title":"Peer Recovery Specialist"}
 {"company":"MEDIKO","first_seen":"2026-12-08","id":"paycom:3248063155518C9783D48310465EC5FA:563200","location":"Roanoke City Jail - Roanoke, VA 24016","title":"Licensed Practical Nurse PM SHIFT"}
@@ -194,10 +194,10 @@
 {"company":"MEDIKO","first_seen":"2026-12-08","id":"paycom:3248063155518C9783D48310465EC5FA:563745","location":"San Benito County Jail - Hollister, CA 95023","title":"Licensed Practical Nurse AM SHIFT"}
 {"company":"MEDIKO","first_seen":"2026-12-08","id":"paycom:3248063155518C9783D48310465EC5FA:563754","location":"San Benito County Jail - Hollister, CA 95023","title":"Licensed Practical Nurse AM SHIFT - PT"}
 {"company":"MEDIKO","first_seen":"2026-12-08","id":"paycom:3248063155518C9783D48310465EC5FA:563767","location":"San Benito County Jail - Hollister, CA 95023","title":"Licensed Practical Nurse PM SHIFT"}
-{"company":"MEDIKO","first_seen":"2026-12-08","id":"paycom:3248063155518C9783D48310465EC5FA:563784","location":"San Benito County Jail - Hollister, CA 95023","title":"Licensed Practical Nurse PM SHIFT - PT"}
+{"company":"MEDIKO","first_seen":"2026-12-08","id":"paycom:3248063155518C9783D48310465EC5FA:563784","location":"San Benito County Jail - Hollister, CA 95023","skills":["patient_care"],"title":"Licensed Practical Nurse PM SHIFT - PT"}
 {"company":"MEDIKO","first_seen":"2026-12-09","id":"paycom:3248063155518C9783D48310465EC5FA:563824","location":"Shasta County Jail - Redding, CA 96001","title":"Licensed Mental Health Professional"}
 {"company":"MEDIKO","employment":"part_time","first_seen":"2026-12-09","id":"paycom:3248063155518C9783D48310465EC5FA:563835","location":"Shasta County Jail - Redding, CA 96001","title":"Psychiatrist Part Time Signing Bonus"}
-{"company":"MEDIKO","first_seen":"2026-12-09","id":"paycom:3248063155518C9783D48310465EC5FA:563843","location":"Shasta County Jail - Redding, CA 96001","title":"Psychologist - FT"}
+{"company":"MEDIKO","first_seen":"2026-12-09","id":"paycom:3248063155518C9783D48310465EC5FA:563843","location":"Shasta County Jail - Redding, CA 96001","pay":[285000,290000,"USD"],"title":"Psychologist - FT"}
 {"company":"MEDIKO","first_seen":"2026-12-09","id":"paycom:3248063155518C9783D48310465EC5FA:563857","location":"Shasta County Jail - Redding, CA 96001","title":"Registered Nurse MAT MOUD Coordinator AM SHIFT"}
 {"company":"MEDIKO","first_seen":"2026-12-09","id":"paycom:3248063155518C9783D48310465EC5FA:563866","location":"Shasta County Jail - Redding, CA 96001","title":"Registered Nurse MAT MOUD Coordinator PM SHIFT"}
 {"company":"MEDIKO","first_seen":"2026-12-09","id":"paycom:3248063155518C9783D48310465EC5FA:563887","location":"Shasta County Jail - Redding, CA 96001","title":"Licensed Practical Nurse AM SHIFT - PT"}
@@ -219,7 +219,7 @@
 {"company":"MEDIKO","first_seen":"2026-12-10","id":"paycom:3248063155518C9783D48310465EC5FA:564115","location":"Spokane County Detention Services Jail - Spokane, WA 99260","title":"Registered Nurse AM SHIFT"}
 {"company":"MEDIKO","first_seen":"2026-12-10","id":"paycom:3248063155518C9783D48310465EC5FA:564139","location":"Spokane County Detention Services Jail - Spokane, WA 99260","reposts":1,"title":"Registered Nurse PM SHIFT"}
 {"company":"MEDIKO","first_seen":"2026-12-10","id":"paycom:3248063155518C9783D48310465EC5FA:564159","location":"Spokane County Detention Services Jail - Spokane, WA 99260","title":"Weekend Registered Nurse - PT"}
-{"company":"MEDIKO","first_seen":"2026-12-10","id":"paycom:3248063155518C9783D48310465EC5FA:564177","location":"Lynnwood City Jail - Lynwood, WA 98036","reposts":1,"title":"Physician"}
+{"closed_at":"2026-12-17","company":"MEDIKO","first_seen":"2026-12-10","id":"paycom:3248063155518C9783D48310465EC5FA:564177","location":"Lynnwood City Jail - Lynwood, WA 98036","reposts":1,"title":"Physician"}
 {"company":"MEDIKO","first_seen":"2026-12-10","id":"paycom:3248063155518C9783D48310465EC5FA:564187","location":"Lynnwood City Jail - Lynwood, WA 98036","skills":["patient_care"],"title":"Registered Nurse AM SHIFT"}
 {"company":"MEDIKO","first_seen":"2026-12-10","id":"paycom:3248063155518C9783D48310465EC5FA:564199","location":"Lynnwood City Jail - Lynwood, WA 98036","reposts":1,"skills":["patient_care"],"title":"Registered Nurse PM SHIFT"}
 {"company":"MEDIKO","first_seen":"2026-12-10","id":"paycom:3248063155518C9783D48310465EC5FA:564210","location":"Lynnwood City Jail - Lynwood, WA 98036","reposts":2,"title":"Health Services Administrator RN"}

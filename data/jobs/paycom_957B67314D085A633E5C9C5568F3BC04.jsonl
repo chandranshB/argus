@@ -148,13 +148,13 @@
 {"closed_at":"2026-12-01","company":"MIRACORP","employment":"full_time","first_seen":"2026-11-25","id":"paycom:957B67314D085A633E5C9C5568F3BC04:438045","location":"Shaw AFB, SC 29152","title":"DOD 28 OWS Weather Forecaster (53608)"}
 {"closed_at":"2026-12-15","company":"MIRACORP","employment":"full_time","first_seen":"2026-11-25","id":"paycom:957B67314D085A633E5C9C5568F3BC04:438267","location":"Midland, TX 79701","title":"GSA Facility Manager (53632)"}
 {"closed_at":"2026-12-08","company":"MIRACORP","employment":"full_time","first_seen":"2026-11-25","id":"paycom:957B67314D085A633E5C9C5568F3BC04:438279","location":"Albans, VT 05478","title":"GSA Facility Manager (53634)"}
-{"company":"MIRACORP","employment":"full_time","first_seen":"2026-11-25","id":"paycom:957B67314D085A633E5C9C5568F3BC04:438878","location":"Austin, TX 78701","title":"Lead Construction Project Manager (53675)"}
+{"closed_at":"2026-12-17","company":"MIRACORP","employment":"full_time","first_seen":"2026-11-25","id":"paycom:957B67314D085A633E5C9C5568F3BC04:438878","location":"Austin, TX 78701","title":"Lead Construction Project Manager (53675)"}
 {"company":"MIRACORP","employment":"full_time","first_seen":"2026-11-25","id":"paycom:957B67314D085A633E5C9C5568F3BC04:439670","location":"Topeka, KS 66603; Kansas City, KS 66101; Topeka, KS 66603","title":"GSA Project Manager III (53711)"}
 {"company":"MIRACORP","employment":"full_time","first_seen":"2026-11-25","id":"paycom:957B67314D085A633E5C9C5568F3BC04:439677","location":"Topeka, KS 66603; Kansas City, KS 66101; Topeka, KS 66603","title":"GSA Project Manager III (53712)"}
 {"company":"MIRACORP","employment":"full_time","first_seen":"2026-11-25","id":"paycom:957B67314D085A633E5C9C5568F3BC04:440042","location":"New York, NY 10007","title":"Facility Operations Specialist (53741)"}
 {"company":"MIRACORP","employment":"full_time","first_seen":"2026-11-25","id":"paycom:957B67314D085A633E5C9C5568F3BC04:440057","location":"Fort Belvoir, VA 22060","title":"Program Management Support (53743)"}
 {"company":"MIRACORP","employment":"full_time","first_seen":"2026-11-25","id":"paycom:957B67314D085A633E5C9C5568F3BC04:440193","location":"San Juan, PR 00918","title":"Lead Construction Project Manager (53750)"}
-{"company":"MIRACORP","employment":"full_time","first_seen":"2026-11-25","id":"paycom:957B67314D085A633E5C9C5568F3BC04:440231","location":"El Paso, TX 79901","title":"Lead Construction Project Manager (53759)"}
+{"closed_at":"2026-12-17","company":"MIRACORP","employment":"full_time","first_seen":"2026-11-25","id":"paycom:957B67314D085A633E5C9C5568F3BC04:440231","location":"El Paso, TX 79901","title":"Lead Construction Project Manager (53759)"}
 {"company":"MIRACORP","employment":"full_time","first_seen":"2026-11-25","id":"paycom:957B67314D085A633E5C9C5568F3BC04:440239","location":"El Paso, TX 79901","title":"Construction Project Manager IV (53760)"}
 {"company":"MIRACORP","employment":"full_time","first_seen":"2026-11-25","id":"paycom:957B67314D085A633E5C9C5568F3BC04:440269","location":"Remote, VA 99999","remote":true,"title":"Project Manager (53767)"}
 {"company":"MIRACORP","employment":"full_time","first_seen":"2026-11-25","id":"paycom:957B67314D085A633E5C9C5568F3BC04:440586","location":"Huntsville, AL 35898-0001","title":"Administrative Specialist (53774)"}
@@ -179,7 +179,7 @@
 {"company":"MIRACORP","employment":"full_time","first_seen":"2026-12-03","id":"paycom:957B67314D085A633E5C9C5568F3BC04:442617","location":"Lakewood, CO 80225-0001","title":"Construction Project Manager IV (53899)"}
 {"company":"MIRACORP","employment":"full_time","first_seen":"2026-12-08","id":"paycom:957B67314D085A633E5C9C5568F3BC04:443375","location":"Washington, DC 20597","title":"Program Manager II (53936)"}
 {"company":"MIRACORP","employment":"full_time","first_seen":"2026-12-08","id":"paycom:957B67314D085A633E5C9C5568F3BC04:443571","location":"Philadelphia, PA 19106","title":"Project Manager II (53947)"}
-{"company":"MIRACORP","employment":"full_time","first_seen":"2026-12-08","id":"paycom:957B67314D085A633E5C9C5568F3BC04:443650","location":"Phoenix, AZ 85009","title":"Power Delivery Project Manager/Engineer (53957)"}
+{"company":"MIRACORP","employment":"full_time","first_seen":"2026-12-08","id":"paycom:957B67314D085A633E5C9C5568F3BC04:443650","location":"Phoenix, AZ 85009","title":"Senior Transmission Project Manager (53957)"}
 {"company":"MIRACORP","employment":"full_time","first_seen":"2026-12-09","id":"paycom:957B67314D085A633E5C9C5568F3BC04:443785","remote":true,"title":"Fire Protection Engineer (53970)"}
 {"company":"MIRACORP","employment":"full_time","first_seen":"2026-12-11","id":"paycom:957B67314D085A633E5C9C5568F3BC04:444471","location":"West Los Angeles, CA 90024","title":"GSA Facility Manager (54016)"}
 {"company":"MIRACORP","employment":"full_time","first_seen":"2026-12-11","id":"paycom:957B67314D085A633E5C9C5568F3BC04:444475","location":"Los Angeles, CA 90012; Los Angeles, CA 90012","title":"GSA Facility Manager (54017)"}
@@ -188,3 +188,9 @@
 {"company":"MIRACORP","employment":"full_time","first_seen":"2026-12-16","id":"paycom:957B67314D085A633E5C9C5568F3BC04:445342","location":"Boise, ID 83724","title":"Project Manager III (54049)"}
 {"company":"MIRACORP","employment":"full_time","first_seen":"2026-12-16","id":"paycom:957B67314D085A633E5C9C5568F3BC04:445395","location":"Kansas City, MO 64131","title":"Lead Construction Project Manager (54055)"}
 {"company":"MIRACORP","employment":"full_time","first_seen":"2026-12-16","id":"paycom:957B67314D085A633E5C9C5568F3BC04:445443","location":"New York, NY 10007","title":"Construction Project Manager (54057)"}
+{"company":"MIRACORP","employment":"full_time","first_seen":"2026-12-17","id":"paycom:957B67314D085A633E5C9C5568F3BC04:445587","location":"Washington, DC 20597","title":"Construction Project Manager IV (54066)"}
+{"company":"MIRACORP","employment":"full_time","first_seen":"2026-12-17","id":"paycom:957B67314D085A633E5C9C5568F3BC04:445604","location":"El Paso, TX 79901","title":"Lead Construction Project Manager (54069)"}
+{"company":"MIRACORP","employment":"full_time","first_seen":"2026-12-17","id":"paycom:957B67314D085A633E5C9C5568F3BC04:445620","location":"Huntsville, AL 35898-0001","title":"Education Support Specialist (54071)"}
+{"company":"MIRACORP","employment":"full_time","first_seen":"2026-12-17","id":"paycom:957B67314D085A633E5C9C5568F3BC04:445624","location":"Huntsville, AL 35898-0001","title":"Education Support Specialist (54072)"}
+{"company":"MIRACORP","employment":"full_time","first_seen":"2026-12-17","id":"paycom:957B67314D085A633E5C9C5568F3BC04:445629","location":"Austin, TX 78701","title":"Lead Construction Project Manager (54073)"}
+{"company":"MIRACORP","employment":"full_time","first_seen":"2026-12-17","id":"paycom:957B67314D085A633E5C9C5568F3BC04:445636","location":"Huntsville, AL 35898-0001","title":"Education Support Specialist  (54074)"}

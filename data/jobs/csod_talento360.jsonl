@@ -86,7 +86,7 @@
 {"closed_at":"2026-11-28","company":"BAC Credomatic","first_seen":"2026-11-25","id":"csod:talento360:29948","location":"SV","posted":"2026-11-20","title":"ESPECIALISTA DE TRANSFORMACIÓN OPERATIVA  TI"}
 {"closed_at":"2026-12-12","company":"BAC Credomatic","first_seen":"2026-11-25","id":"csod:talento360:29949","location":"SV","posted":"2026-12-10","title":"EJECUTIVO DE SERVICIO FINANCIERO AG 25"}
 {"closed_at":"2026-12-12","company":"BAC Credomatic","first_seen":"2026-11-25","id":"csod:talento360:29950","location":"SV","posted":"2026-12-10","reposts":1,"title":"EJECUTIVO DE SERVICIO FINANCIERO AG SAN LUIS"}
-{"closed_at":"2026-12-09","company":"BAC Credomatic","first_seen":"2026-11-25","id":"csod:talento360:29951","location":"GT","posted":"2026-11-24","reposts":1,"title":"EJECUTIVO DE BANCA PREMIUM"}
+{"company":"BAC Credomatic","first_seen":"2026-11-25","id":"csod:talento360:29951","location":"GT","posted":"2026-11-24","reposts":1,"title":"EJECUTIVO DE BANCA PREMIUM"}
 {"closed_at":"2026-12-02","company":"BAC Credomatic","first_seen":"2026-11-25","id":"csod:talento360:29959","location":"GT","posted":"2026-11-24","title":"INGENIERO DE DATOS N1"}
 {"closed_at":"2026-12-03","company":"BAC Credomatic","first_seen":"2026-11-25","id":"csod:talento360:29968","location":"GT","posted":"2026-11-24","title":"COORDINADOR DE EXPERIENCIAS"}
 {"closed_at":"2026-12-10","company":"BAC Credomatic","first_seen":"2026-12-02","id":"csod:talento360:29987","location":"GT","posted":"2026-12-01","title":"JEFE DE NEGOCIOS BANCA PERSONAL - PRENDA"}
@@ -123,7 +123,9 @@
 {"closed_at":"2026-12-10","company":"BAC Credomatic","first_seen":"2026-11-26","id":"csod:talento360:30151","location":"SV","posted":"2026-11-26","title":"ADMINISTRADOR DE ESTRATEGIA"}
 {"closed_at":"2026-12-04","company":"BAC Credomatic","first_seen":"2026-11-26","id":"csod:talento360:30152","location":"CR","posted":"2026-11-26","title":"ESPECIALISTA DE AUTOMATIZACION - BAC SHARED SERVICES"}
 {"closed_at":"2026-12-15","company":"BAC Credomatic","first_seen":"2026-11-27","id":"csod:talento360:30161","location":"NI","posted":"2026-11-27","reposts":1,"title":"Ejecutivo de Ventas"}
+{"company":"BAC Credomatic","first_seen":"2026-12-17","id":"csod:talento360:30163","location":"NI","posted":"2026-12-17","reposts":3,"title":"Ejecutivo de Ventas"}
 {"closed_at":"2026-12-12","company":"BAC Credomatic","first_seen":"2026-11-28","id":"csod:talento360:30172","location":"CR","posted":"2026-11-27","title":"AUDITORÍA INTERNA"}
+{"company":"BAC Credomatic","first_seen":"2026-12-17","id":"csod:talento360:30181","location":"HN","posted":"2026-12-17","reposts":3,"title":"PASANTE"}
 {"closed_at":"2026-12-05","company":"BAC Credomatic","first_seen":"2026-11-28","id":"csod:talento360:30183","location":"CR","posted":"2026-11-27","title":"INGENIERO PLATAFORMA DATOS RIESGO TEMPORAL - BAC SHARED SERVICES"}
 {"closed_at":"2026-12-08","company":"BAC Credomatic","first_seen":"2026-12-01","id":"csod:talento360:30187","location":"CR","posted":"2026-11-30","title":"ANALISTA DE OPERACIONES CUMPLIMIENTO TEMPORAL - BAC SHARED SERVICES"}
 {"closed_at":"2026-12-10","company":"BAC Credomatic","first_seen":"2026-12-01","id":"csod:talento360:30188","location":"SV","posted":"2026-11-30","reposts":2,"title":"EJECUTIVO DE TELEVENTAS"}
@@ -141,7 +143,7 @@
 {"company":"BAC Credomatic","first_seen":"2026-12-04","id":"csod:talento360:30247","location":"SV","posted":"2026-12-04","title":"ADMINISTRADOR DE APLICACIONES II"}
 {"company":"BAC Credomatic","first_seen":"2026-12-10","id":"csod:talento360:30249","location":"GT","posted":"2026-12-10","title":"COORDINADOR DE PRODUCTO"}
 {"company":"BAC Credomatic","first_seen":"2026-12-10","id":"csod:talento360:30250","location":"GT","posted":"2026-12-10","title":"EJECUTIVO DE SERVICIO"}
-{"company":"BAC Credomatic","first_seen":"2026-12-05","id":"csod:talento360:30258","location":"NI","posted":"2026-12-04","title":"Oficial de Autorizaciones y Telepagos"}
+{"closed_at":"2026-12-17","company":"BAC Credomatic","first_seen":"2026-12-05","id":"csod:talento360:30258","location":"NI","posted":"2026-12-04","title":"Oficial de Autorizaciones y Telepagos"}
 {"company":"BAC Credomatic","first_seen":"2026-12-10","id":"csod:talento360:30259","location":"NI","posted":"2026-12-09","title":"Ejecutivo Corresponsal No Bancario"}
 {"company":"BAC Credomatic","first_seen":"2026-12-10","id":"csod:talento360:30272","location":"GT","posted":"2026-12-10","title":"Programa de Pasantías - BAC Guatemala"}
 {"company":"BAC Credomatic","first_seen":"2026-12-16","id":"csod:talento360:30274","location":"GT","posted":"2026-12-15","title":"SUBGERENTE DE CANALES ELECTRONICOS"}
@@ -174,16 +176,22 @@
 {"company":"BAC Credomatic","first_seen":"2026-12-16","id":"csod:talento360:30411","location":"SV","posted":"2026-12-15","title":"EJECUTIVO DE SERVICIO AL CLIENTE AG. GALERIAS"}
 {"company":"BAC Credomatic","first_seen":"2026-12-15","id":"csod:talento360:30413","location":"SV","posted":"2026-12-14","title":"EJECUTIVO DE SERVICIO AL CLIENTE SOYAPANGO"}
 {"company":"BAC Credomatic","first_seen":"2026-12-16","id":"csod:talento360:30417","location":"SV","posted":"2026-12-15","title":"ASESOR DE SERVICIO AG. AHUACHAPAN"}
+{"company":"BAC Credomatic","first_seen":"2026-12-17","id":"csod:talento360:30419","location":"SV","posted":"2026-12-17","reposts":1,"title":"EJECUTIVO REGULATORIO"}
 {"company":"BAC Credomatic","first_seen":"2026-12-15","id":"csod:talento360:30420","location":"SV","posted":"2026-12-14","title":"EJECUTIVO DE SERVICIO FINANCIERO ZONA ROSA"}
+{"company":"BAC Credomatic","first_seen":"2026-12-17","id":"csod:talento360:30421","location":"SV","posted":"2026-12-17","title":"ANALISTA DE CREDITO PROPEMI"}
 {"company":"BAC Credomatic","first_seen":"2026-12-16","id":"csod:talento360:30422","location":"SV","posted":"2026-12-15","title":"EJECUTIVO DE SERVICIO FINANCIERO AG. SANTA ELENA"}
 {"company":"BAC Credomatic","first_seen":"2026-12-15","id":"csod:talento360:30423","location":"SV","posted":"2026-12-14","title":"EJECUTIVO DE SERVICIO INTEGRAL LOURDES"}
 {"company":"BAC Credomatic","first_seen":"2026-12-16","id":"csod:talento360:30424","location":"SV","posted":"2026-12-15","title":"EJECUTIVO DE SERVICIO FINANCIERO AG MERLIOT"}
 {"company":"BAC Credomatic","first_seen":"2026-12-16","id":"csod:talento360:30427","location":"SV","posted":"2026-12-15","title":"EJECUTIVO VIDEOLLAMADA"}
 {"company":"BAC Credomatic","first_seen":"2026-12-16","id":"csod:talento360:30429","location":"SV","posted":"2026-12-15","reposts":1,"title":"EJECUTIVO WHATSAPP SERVICIO (OUTSOURCING)"}
+{"company":"BAC Credomatic","first_seen":"2026-12-17","id":"csod:talento360:30430","location":"SV","posted":"2026-12-17","title":"EJECUTIVO WHATSAPP SERVICIOS ESPECIALIZADOS"}
 {"company":"BAC Credomatic","first_seen":"2026-12-16","id":"csod:talento360:30431","location":"SV","posted":"2026-12-15","reposts":1,"title":"EJECUTIVO REGULATORIO"}
 {"company":"BAC Credomatic","first_seen":"2026-12-16","id":"csod:talento360:30435","location":"GT","posted":"2026-12-15","title":"SUBGERENTE DE ESTRATEGIA Y ANALYTICS"}
 {"company":"BAC Credomatic","first_seen":"2026-12-16","id":"csod:talento360:30436","location":"GT","posted":"2026-12-15","skills":["seo"],"title":"COORDINADOR WEB Y SEO"}
 {"company":"BAC Credomatic","first_seen":"2026-12-16","id":"csod:talento360:30440","location":"GT","posted":"2026-12-15","title":"LIDER DE ESTRATEGIA COMERCIAL"}
+{"company":"BAC Credomatic","first_seen":"2026-12-17","id":"csod:talento360:30441","location":"GT","posted":"2026-12-17","title":"LIDER DE GESTION OPERATIVA COMPASS"}
+{"company":"BAC Credomatic","first_seen":"2026-12-17","id":"csod:talento360:30442","location":"SV","posted":"2026-12-17","title":"ANALISTA PRECALIFICACION ADQUISICIONES"}
+{"company":"BAC Credomatic","first_seen":"2026-12-17","id":"csod:talento360:30474","location":"SV","posted":"2026-12-17","title":"ASESOR DE NEGOCIO"}
 {"closed_at":"2026-11-25","company":"BAC Credomatic","employment":"full_time","first_seen":"2026-10-04","id":"csod:talento360:4/12025","location":"United States","posted":"2026-10-29","title":"OPORTUNIDADES BAC PANAMÁ","url":"https://talento360.csod.com/ux/ats/careersite/4/home/requisition/12025?c=talento360"}
 {"closed_at":"2026-11-25","company":"BAC Credomatic","employment":"full_time","first_seen":"2026-10-04","id":"csod:talento360:4/21783","location":"GT","posted":"2026-10-29","title":"APRENDIZ DE EJECUTIVO DE TELEVENTAS","url":"https://talento360.csod.com/ux/ats/careersite/4/home/requisition/21783?c=talento360"}
 {"closed_at":"2026-11-25","company":"BAC Credomatic","employment":"full_time","first_seen":"2026-09-01","id":"csod:talento360:4/22089","location":"GT","posted":"2026-09-01","title":"ADMINISTRADOR DE INCIDENTES TI","url":"https://talento360.csod.com/ux/ats/careersite/4/home/requisition/22089?c=talento360"}

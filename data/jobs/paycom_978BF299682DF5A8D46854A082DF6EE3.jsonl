@@ -33,7 +33,7 @@
 {"closed_at":"2026-11-25","company":"Hanover Foods","first_seen":"2026-10-15","id":"paycom:978BF299682DF5A8D46854A082DF6EE3:82058","location":"United States","posted":"2026-10-08","title":"Heavy Laborer"}
 {"company":"Hanover Foods","first_seen":"2026-10-15","id":"paycom:978BF299682DF5A8D46854A082DF6EE3:82068","location":"Hanover, PA 17331","title":"U Utility Person - Canning"}
 {"closed_at":"2026-11-25","company":"Hanover Foods","first_seen":"2026-10-21","id":"paycom:978BF299682DF5A8D46854A082DF6EE3:82575","location":"United States","posted":"2026-10-08","title":"Production Scheduler"}
-{"company":"Hanover Foods","first_seen":"2026-10-22","id":"paycom:978BF299682DF5A8D46854A082DF6EE3:82622","location":"Ephrata, PA 17522","skills":["food_safety"],"title":"QA Technician"}
+{"closed_at":"2026-12-17","company":"Hanover Foods","first_seen":"2026-10-22","id":"paycom:978BF299682DF5A8D46854A082DF6EE3:82622","location":"Ephrata, PA 17522","skills":["food_safety"],"title":"QA Technician"}
 {"closed_at":"2026-11-25","company":"Hanover Foods","first_seen":"2026-10-22","id":"paycom:978BF299682DF5A8D46854A082DF6EE3:82643","location":"United States","posted":"2024-09-06","title":"3rd Shift Sanitation Person (Cleaner)"}
 {"closed_at":"2026-11-25","company":"Hanover Foods","first_seen":"2026-10-22","id":"paycom:978BF299682DF5A8D46854A082DF6EE3:82657","location":"United States","posted":"2025-04-07","title":"1st Shift Food Inspector"}
 {"closed_at":"2026-11-25","company":"Hanover Foods","first_seen":"2026-10-22","id":"paycom:978BF299682DF5A8D46854A082DF6EE3:82701","location":"United States","posted":"2026-10-08","title":"Packer/Boxmaker"}
@@ -53,9 +53,9 @@
 {"company":"Hanover Foods","first_seen":"2026-11-25","id":"paycom:978BF299682DF5A8D46854A082DF6EE3:85787","location":"Hanover, PA 17331","title":"U Heavy Laborer - Freezer"}
 {"company":"Hanover Foods","first_seen":"2026-11-25","id":"paycom:978BF299682DF5A8D46854A082DF6EE3:85818","location":"Vineland, NJ 08360","title":"Master Mechanic"}
 {"company":"Hanover Foods","first_seen":"2026-11-25","id":"paycom:978BF299682DF5A8D46854A082DF6EE3:85829","location":"Centre Hall, PA 16828","posted":"27 days ag","reposts":2,"title":"3rd Shift Sanitation Person (Cleaner)"}
-{"company":"Hanover Foods","first_seen":"2026-11-25","id":"paycom:978BF299682DF5A8D46854A082DF6EE3:85850","location":"Centre Hall, PA 16828","posted":"27 days ag","reposts":1,"title":"2nd Shift Production Laborer"}
-{"company":"Hanover Foods","first_seen":"2026-11-25","id":"paycom:978BF299682DF5A8D46854A082DF6EE3:85883","location":"Centre Hall, PA 16828","posted":"27 days ag","reposts":2,"title":"3rd Shift Food Inspector"}
-{"company":"Hanover Foods","first_seen":"2026-11-25","id":"paycom:978BF299682DF5A8D46854A082DF6EE3:85898","location":"Centre Hall, PA 16828","posted":"27 days ag","title":"3rd Shift Maintenance Mechanic"}
+{"closed_at":"2026-12-17","company":"Hanover Foods","first_seen":"2026-11-25","id":"paycom:978BF299682DF5A8D46854A082DF6EE3:85850","location":"Centre Hall, PA 16828","posted":"27 days ag","reposts":1,"title":"2nd Shift Production Laborer"}
+{"closed_at":"2026-12-17","company":"Hanover Foods","first_seen":"2026-11-25","id":"paycom:978BF299682DF5A8D46854A082DF6EE3:85883","location":"Centre Hall, PA 16828","posted":"27 days ag","reposts":2,"title":"3rd Shift Food Inspector"}
+{"closed_at":"2026-12-17","company":"Hanover Foods","first_seen":"2026-11-25","id":"paycom:978BF299682DF5A8D46854A082DF6EE3:85898","location":"Centre Hall, PA 16828","posted":"27 days ag","title":"3rd Shift Maintenance Mechanic"}
 {"company":"Hanover Foods","first_seen":"2026-11-25","id":"paycom:978BF299682DF5A8D46854A082DF6EE3:86103","location":"Hanover, PA 17331","title":"U Palletizer Operator"}
 {"company":"Hanover Foods","first_seen":"2026-11-25","id":"paycom:978BF299682DF5A8D46854A082DF6EE3:86369","location":"York, PA 17404","skills":["forklift"],"title":"Warehouse Person"}
 {"company":"Hanover Foods","first_seen":"2026-11-25","id":"paycom:978BF299682DF5A8D46854A082DF6EE3:86373","location":"York, PA 17404","title":"Packer/Boxmaker"}
@@ -71,3 +71,6 @@
 {"company":"Hanover Foods","first_seen":"2026-12-10","id":"paycom:978BF299682DF5A8D46854A082DF6EE3:87577","location":"Hanover, PA 17331","title":"Maintenance Supervisor - Freezer Plant"}
 {"company":"Hanover Foods","employment":"full_time","first_seen":"2026-12-10","id":"paycom:978BF299682DF5A8D46854A082DF6EE3:87620","location":"Hanover, PA 17331","title":"Collections Administrator"}
 {"company":"Hanover Foods","first_seen":"2026-12-16","id":"paycom:978BF299682DF5A8D46854A082DF6EE3:88144","location":"Hanover, PA 17331","title":"U Seamer Technician"}
+{"company":"Hanover Foods","first_seen":"2026-12-17","id":"paycom:978BF299682DF5A8D46854A082DF6EE3:88228","location":"Centre Hall, PA 16828","posted":"16 hours a","reposts":1,"title":"2nd Shift Production Laborer"}
+{"company":"Hanover Foods","first_seen":"2026-12-17","id":"paycom:978BF299682DF5A8D46854A082DF6EE3:88264","location":"Centre Hall, PA 16828","posted":"16 hours a","reposts":1,"title":"3rd Shift Food Inspector"}
+{"company":"Hanover Foods","first_seen":"2026-12-17","id":"paycom:978BF299682DF5A8D46854A082DF6EE3:88285","location":"Centre Hall, PA 16828","posted":"16 hours a","title":"3rd Shift Maintenance Mechanic"}

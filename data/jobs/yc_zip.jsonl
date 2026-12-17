@@ -24,7 +24,7 @@
 {"company":"Zip","employment":"full_time","first_seen":"2026-11-24","id":"yc:zip:115068","location":"San Francisco","skills":["procurement","salesforce"],"title":"Principal Product Manager, Global Payments Platform and Controls"}
 {"company":"Zip","employment":"full_time","first_seen":"2026-11-24","id":"yc:zip:115070","location":"San Francisco","skills":["procurement","salesforce"],"title":"Software Engineer, Core Infrastructure (Mid-Senior level)"}
 {"company":"Zip","employment":"full_time","first_seen":"2026-11-24","id":"yc:zip:115071","location":"Remote (US)","remote":true,"skills":["procurement","salesforce"],"title":"Commercial Account Executive"}
-{"company":"Zip","employment":"full_time","first_seen":"2026-11-24","id":"yc:zip:115072","location":"Australia / Sydney","skills":["procurement","salesforce"],"title":"Senior Support Engineer"}
+{"closed_at":"2026-12-17","company":"Zip","employment":"full_time","first_seen":"2026-11-24","id":"yc:zip:115072","location":"Australia / Sydney","skills":["procurement","salesforce"],"title":"Senior Support Engineer"}
 {"company":"Zip","employment":"contract","first_seen":"2026-11-24","id":"yc:zip:115073","location":"London","skills":["procurement","salesforce"],"title":"Workplace Operations Specialist - UK (Contract)"}
 {"closed_at":"2026-12-10","company":"Zip","employment":"full_time","first_seen":"2026-11-24","id":"yc:zip:115074","location":"Toronto","skills":["procurement","salesforce"],"title":"Senior Technical Enablement Manager"}
 {"company":"Zip","employment":"full_time","first_seen":"2026-11-24","id":"yc:zip:115075","location":"New York City","skills":["procurement","salesforce"],"title":"Commercial Account Executive"}
@@ -125,6 +125,7 @@
 {"company":"Zip","employment":"full_time","first_seen":"2026-12-13","id":"yc:zip:130041","location":"Remote (US)","remote":true,"skills":["procurement","salesforce"],"title":"Global Benefits Manager"}
 {"company":"Zip","employment":"full_time","first_seen":"2026-12-16","id":"yc:zip:131132","location":"San Francisco","skills":["procurement","salesforce"],"title":"Business Development Representative"}
 {"company":"Zip","employment":"full_time","first_seen":"2026-12-16","id":"yc:zip:131133","location":"Toronto","skills":["procurement","salesforce"],"title":"Business Development Representative"}
+{"company":"Zip","employment":"full_time","first_seen":"2026-12-17","id":"yc:zip:131464","location":"Remote (US)","remote":true,"skills":["procurement","salesforce"],"title":"Managing Director, Enterprise Transformation Office - Retail and Hospitality"}
 {"company":"Zip","employment":"full_time","first_seen":"2026-11-24","id":"yc:zip:49179","location":"San Francisco, CA","skills":["procurement","salesforce"],"title":"Software Engineer"}
 {"company":"Zip","employment":"full_time","first_seen":"2026-11-24","id":"yc:zip:65589","location":"San Francisco, CA, US","skills":["procurement","salesforce"],"title":"Senior Frontend Engineer"}
 {"company":"Zip","employment":"full_time","first_seen":"2026-11-24","id":"yc:zip:74111","location":"San Francisco, CA, US","skills":["procurement","salesforce"],"title":"Engineering Manager, Products"}

@@ -38,7 +38,7 @@
 {"company":"Livestock Nutrition Center","first_seen":"2026-11-25","id":"paycom:4CF13AEE9FC6176609108FA939FFB07D:569616","location":"Tenaha, TX 75974","reposts":1,"title":"Maintenance"}
 {"closed_at":"2026-11-25","company":"Livestock Nutrition Center","first_seen":"2026-10-16","id":"paycom:4CF13AEE9FC6176609108FA939FFB07D:570170","location":"United States","posted":"2025-05-05","title":"Quality Assurance and Compliance Coordinator"}
 {"closed_at":"2026-12-03","company":"Livestock Nutrition Center","first_seen":"2026-11-25","id":"paycom:4CF13AEE9FC6176609108FA939FFB07D:579046","location":"Hereford, TX 79045","reposts":2,"title":"Production Laborer"}
-{"company":"Livestock Nutrition Center","first_seen":"2026-10-22","id":"paycom:4CF13AEE9FC6176609108FA939FFB07D:582468","location":"Quanah, TX 79252","title":"Administrative Assistant"}
+{"closed_at":"2026-12-17","company":"Livestock Nutrition Center","first_seen":"2026-10-22","id":"paycom:4CF13AEE9FC6176609108FA939FFB07D:582468","location":"Quanah, TX 79252","title":"Administrative Assistant"}
 {"company":"Livestock Nutrition Center","first_seen":"2026-10-23","id":"paycom:4CF13AEE9FC6176609108FA939FFB07D:583599","location":"Keota, OK 74941","title":"Boat Pilot"}
 {"closed_at":"2026-11-25","company":"Livestock Nutrition Center","employment":"full_time","first_seen":"2026-10-23","id":"paycom:4CF13AEE9FC6176609108FA939FFB07D:586140","location":"United States","posted":"2025-05-05","title":"Regional Compliance Coordinator"}
 {"closed_at":"2026-12-04","company":"Livestock Nutrition Center","first_seen":"2026-11-25","id":"paycom:4CF13AEE9FC6176609108FA939FFB07D:586178","location":"Foreman, AR 71836","reposts":2,"title":"Production Laborer"}
@@ -76,7 +76,7 @@
 {"company":"Livestock Nutrition Center","first_seen":"2026-12-04","id":"paycom:4CF13AEE9FC6176609108FA939FFB07D:636390","location":"Foreman, AR 71836","reposts":5,"title":"Production Laborer"}
 {"company":"Livestock Nutrition Center","first_seen":"2026-12-04","id":"paycom:4CF13AEE9FC6176609108FA939FFB07D:636400","location":"Chickasha, OK 73018","title":"Fleet Maintenance"}
 {"company":"Livestock Nutrition Center","first_seen":"2026-12-04","id":"paycom:4CF13AEE9FC6176609108FA939FFB07D:636435","location":"Garden City, KS 67846","title":"Production Manager"}
-{"company":"Livestock Nutrition Center","first_seen":"2026-12-04","id":"paycom:4CF13AEE9FC6176609108FA939FFB07D:636442","location":"Overland Park, KS 66210","skills":["accounts_payable"],"title":"Accounts Payable Associate"}
+{"closed_at":"2026-12-17","company":"Livestock Nutrition Center","first_seen":"2026-12-04","id":"paycom:4CF13AEE9FC6176609108FA939FFB07D:636442","location":"Overland Park, KS 66210","skills":["accounts_payable"],"title":"Accounts Payable Associate"}
 {"company":"Livestock Nutrition Center","first_seen":"2026-12-09","id":"paycom:4CF13AEE9FC6176609108FA939FFB07D:639344","location":"Foreman, AR 71836","title":"Production Manager"}
 {"company":"Livestock Nutrition Center","first_seen":"2026-12-10","id":"paycom:4CF13AEE9FC6176609108FA939FFB07D:645243","location":"Foreman, AR 71836","title":"Owner Operator Program"}
 {"company":"Livestock Nutrition Center","first_seen":"2026-12-10","id":"paycom:4CF13AEE9FC6176609108FA939FFB07D:645250","location":"Gonzales, TX 78629","title":"Owner Operator Program"}
@@ -88,3 +88,4 @@
 {"company":"Livestock Nutrition Center","first_seen":"2026-12-16","id":"paycom:4CF13AEE9FC6176609108FA939FFB07D:651279","location":"Chickasha, OK 73018","reposts":6,"title":"Production Laborer"}
 {"company":"Livestock Nutrition Center","first_seen":"2026-12-17","id":"paycom:4CF13AEE9FC6176609108FA939FFB07D:656871","location":"Quanah, TX 79252","reposts":2,"title":"Sales Consultant"}
 {"company":"Livestock Nutrition Center","first_seen":"2026-12-17","id":"paycom:4CF13AEE9FC6176609108FA939FFB07D:656878","location":"Quanah, TX 79252","title":"Quanah Sales Associate"}
+{"company":"Livestock Nutrition Center","first_seen":"2026-12-17","id":"paycom:4CF13AEE9FC6176609108FA939FFB07D:658303","location":"Overland Park, KS 66210","skills":["accounts_payable"],"title":"Accounts Payable Associate"}

@@ -22,7 +22,7 @@
 {"company":"Ruby Tuesday","first_seen":"2026-10-01","id":"paycom:DC759EE9D89839231ED8741EA46A3E24:109659","location":"4907-Fletcher - FLETCHER, NC 28732","title":"Shift Leader - Fletcher - 4907"}
 {"company":"Ruby Tuesday","first_seen":"2026-10-01","id":"paycom:DC759EE9D89839231ED8741EA46A3E24:109814","location":"4373-South Florence - FLORENCE, SC 29505","title":"Shift Leader - South Florence - 4373"}
 {"company":"Ruby Tuesday","first_seen":"2026-10-01","id":"paycom:DC759EE9D89839231ED8741EA46A3E24:109821","title":"Shift Leader - Sumter Hwy - 5026"}
-{"company":"Ruby Tuesday","first_seen":"2026-10-01","id":"paycom:DC759EE9D89839231ED8741EA46A3E24:109829","location":"4385-Airport Road - JACKSONVILLE, FL 32218","title":"Shift Leader - Airport Road - 4385"}
+{"closed_at":"2026-12-17","company":"Ruby Tuesday","first_seen":"2026-10-01","id":"paycom:DC759EE9D89839231ED8741EA46A3E24:109829","location":"4385-Airport Road - JACKSONVILLE, FL 32218","title":"Shift Leader - Airport Road - 4385"}
 {"company":"Ruby Tuesday","first_seen":"2026-10-01","id":"paycom:DC759EE9D89839231ED8741EA46A3E24:109839","location":"4443-St. Augustine - State Road 16 - ST. AUGUSTINE, FL 32092","title":"Shift Leader - St. Augustine - State Rd 16 - 4443"}
 {"company":"Ruby Tuesday","first_seen":"2026-10-01","id":"paycom:DC759EE9D89839231ED8741EA46A3E24:109846","location":"4458-Eagle Harbor - ORANGE PARK, FL 32003","title":"Shift Leader - Eagle Harbor - 4458"}
 {"closed_at":"2026-12-15","company":"Ruby Tuesday","first_seen":"2026-10-01","id":"paycom:DC759EE9D89839231ED8741EA46A3E24:109855","location":"4625-Windsor Commons - JACKSONVILLE, FL 32224","title":"Shift Leader - Windsor Commons - 4625"}
@@ -38,7 +38,7 @@
 {"closed_at":"2026-11-08","company":"Ruby Tuesday","first_seen":"2026-10-01","id":"paycom:DC759EE9D89839231ED8741EA46A3E24:109932","location":"United States","posted":"2024-10-24","title":"Shift Leader - Spring Hill - 7162"}
 {"company":"Ruby Tuesday","first_seen":"2026-10-01","id":"paycom:DC759EE9D89839231ED8741EA46A3E24:109939","location":"7163-The Villages - THE VILLAGES, FL 32159","title":"Shift Leader - The Villages - 7163"}
 {"company":"Ruby Tuesday","first_seen":"2026-10-01","id":"paycom:DC759EE9D89839231ED8741EA46A3E24:109946","location":"7178-Zephyrhills - ZEPHYRHILLS, FL 33541","title":"Shift Leader - Zephyrhills - 7178"}
-{"company":"Ruby Tuesday","first_seen":"2026-10-01","id":"paycom:DC759EE9D89839231ED8741EA46A3E24:109953","location":"7210-Gibsonton - RIVERVIEW, FL 33578","title":"Shift Leader - Gibsonton - 7210"}
+{"closed_at":"2026-12-17","company":"Ruby Tuesday","first_seen":"2026-10-01","id":"paycom:DC759EE9D89839231ED8741EA46A3E24:109953","location":"7210-Gibsonton - RIVERVIEW, FL 33578","title":"Shift Leader - Gibsonton - 7210"}
 {"company":"Ruby Tuesday","first_seen":"2026-10-01","id":"paycom:DC759EE9D89839231ED8741EA46A3E24:109960","location":"3126-Greenbelt - GREENBELT, MD 20770","title":"Shift Leader - Greenbelt - 3126"}
 {"company":"Ruby Tuesday","first_seen":"2026-10-01","id":"paycom:DC759EE9D89839231ED8741EA46A3E24:109975","location":"4504-Culpeper - CULPEPER, VA 22701","title":"Shift Leader - Culpeper - 4504"}
 {"company":"Ruby Tuesday","first_seen":"2026-10-01","id":"paycom:DC759EE9D89839231ED8741EA46A3E24:109982","location":"4726-Linthicum - LINTHICUM, MD 21090","title":"Shift Leader - Linthicum - 4726"}
@@ -96,8 +96,8 @@
 {"closed_at":"2026-11-08","company":"Ruby Tuesday","first_seen":"2026-10-01","id":"paycom:DC759EE9D89839231ED8741EA46A3E24:126190","location":"United States","posted":"2024-10-24","title":"Assistant General Manager - Spring Hill - 7162"}
 {"closed_at":"2026-10-13","company":"Ruby Tuesday","first_seen":"2026-10-01","id":"paycom:DC759EE9D89839231ED8741EA46A3E24:127714","location":"United States","posted":"2024-10-24","title":"Assistant General Manager - Lewisburg - 5302"}
 {"closed_at":"2026-12-15","company":"Ruby Tuesday","first_seen":"2026-10-01","id":"paycom:DC759EE9D89839231ED8741EA46A3E24:132118","location":"3367-Capital Circle - TALLAHASSEE, FL 32308","title":"General Manager - Capital Circle - 3367"}
-{"company":"Ruby Tuesday","first_seen":"2026-11-25","id":"paycom:DC759EE9D89839231ED8741EA46A3E24:1337","location":"4385-Airport Road - JACKSONVILLE, FL 32218","reposts":3,"title":"Bartender"}
-{"company":"Ruby Tuesday","first_seen":"2026-11-25","id":"paycom:DC759EE9D89839231ED8741EA46A3E24:1342","location":"4385-Airport Road - JACKSONVILLE, FL 32218","reposts":3,"title":"Catering-Driver"}
+{"closed_at":"2026-12-17","company":"Ruby Tuesday","first_seen":"2026-11-25","id":"paycom:DC759EE9D89839231ED8741EA46A3E24:1337","location":"4385-Airport Road - JACKSONVILLE, FL 32218","reposts":3,"title":"Bartender"}
+{"closed_at":"2026-12-17","company":"Ruby Tuesday","first_seen":"2026-11-25","id":"paycom:DC759EE9D89839231ED8741EA46A3E24:1342","location":"4385-Airport Road - JACKSONVILLE, FL 32218","reposts":3,"title":"Catering-Driver"}
 {"company":"Ruby Tuesday","first_seen":"2026-11-25","id":"paycom:DC759EE9D89839231ED8741EA46A3E24:1351","location":"4913-Speedway Blvd. - CONCORD, NC 28027","reposts":3,"title":"Prep-Salad Bar"}
 {"company":"Ruby Tuesday","first_seen":"2026-11-25","id":"paycom:DC759EE9D89839231ED8741EA46A3E24:1355","location":"4913-Speedway Blvd. - CONCORD, NC 28027","reposts":3,"title":"Cook"}
 {"company":"Ruby Tuesday","first_seen":"2026-10-01","id":"paycom:DC759EE9D89839231ED8741EA46A3E24:135956","location":"7114-Waterville - WATERVILLE, ME 04901","title":"Assistant General Manager - Waterville - 7114"}
@@ -255,7 +255,7 @@
 {"company":"Ruby Tuesday","first_seen":"2026-11-25","id":"paycom:DC759EE9D89839231ED8741EA46A3E24:2012","location":"3149-Crossville - CROSSVILLE, TN 38555","reposts":3,"title":"Catering-Driver"}
 {"company":"Ruby Tuesday","first_seen":"2026-11-25","id":"paycom:DC759EE9D89839231ED8741EA46A3E24:20120","location":"7171-Rockledge - ROCKLEDGE, FL 32955","reposts":3,"title":"Server"}
 {"company":"Ruby Tuesday","first_seen":"2026-11-25","id":"paycom:DC759EE9D89839231ED8741EA46A3E24:20124","location":"7178-Zephyrhills - ZEPHYRHILLS, FL 33541","reposts":3,"title":"Server"}
-{"company":"Ruby Tuesday","first_seen":"2026-11-25","id":"paycom:DC759EE9D89839231ED8741EA46A3E24:20132","location":"7210-Gibsonton - RIVERVIEW, FL 33578","reposts":3,"title":"Server"}
+{"closed_at":"2026-12-17","company":"Ruby Tuesday","first_seen":"2026-11-25","id":"paycom:DC759EE9D89839231ED8741EA46A3E24:20132","location":"7210-Gibsonton - RIVERVIEW, FL 33578","reposts":3,"title":"Server"}
 {"company":"Ruby Tuesday","first_seen":"2026-11-25","id":"paycom:DC759EE9D89839231ED8741EA46A3E24:20137","location":"7244 -North 27th Street - LINCOLN, NE 68504","reposts":3,"title":"Server"}
 {"company":"Ruby Tuesday","first_seen":"2026-11-25","id":"paycom:DC759EE9D89839231ED8741EA46A3E24:20142","location":"7245 -North Platte - NORTH PLATTE, NE 69101","reposts":3,"title":"Server"}
 {"company":"Ruby Tuesday","first_seen":"2026-11-25","id":"paycom:DC759EE9D89839231ED8741EA46A3E24:20150","location":"7368 -Warsaw - WARSAW, IN 46582","reposts":3,"title":"Server"}
@@ -442,7 +442,7 @@
 {"company":"Ruby Tuesday","first_seen":"2026-11-25","id":"paycom:DC759EE9D89839231ED8741EA46A3E24:2371","location":"4202-Scottsboro - SCOTTSBORO, AL 35769","reposts":3,"title":"Dishwasher"}
 {"company":"Ruby Tuesday","first_seen":"2026-11-25","id":"paycom:DC759EE9D89839231ED8741EA46A3E24:2375","location":"4202-Scottsboro - SCOTTSBORO, AL 35769","reposts":3,"skills":["ruby"],"title":"Expo"}
 {"closed_at":"2026-12-15","company":"Ruby Tuesday","first_seen":"2026-11-25","id":"paycom:DC759EE9D89839231ED8741EA46A3E24:23759","location":"5128-Monkey Junction - WILMINGTON, NC 28412","reposts":3,"title":"Catering-Driver"}
-{"company":"Ruby Tuesday","first_seen":"2026-11-25","id":"paycom:DC759EE9D89839231ED8741EA46A3E24:2379","location":"4385-Airport Road - JACKSONVILLE, FL 32218","reposts":3,"title":"Cook"}
+{"closed_at":"2026-12-17","company":"Ruby Tuesday","first_seen":"2026-11-25","id":"paycom:DC759EE9D89839231ED8741EA46A3E24:2379","location":"4385-Airport Road - JACKSONVILLE, FL 32218","reposts":3,"title":"Cook"}
 {"company":"Ruby Tuesday","first_seen":"2026-11-25","id":"paycom:DC759EE9D89839231ED8741EA46A3E24:2383","location":"4202-Scottsboro - SCOTTSBORO, AL 35769","reposts":3,"title":"Prep-Salad Bar"}
 {"company":"Ruby Tuesday","first_seen":"2026-11-25","id":"paycom:DC759EE9D89839231ED8741EA46A3E24:2387","location":"4816-Diberville - DIBERVILLE, MS 39540","reposts":3,"title":"Cook"}
 {"company":"Ruby Tuesday","first_seen":"2026-11-25","id":"paycom:DC759EE9D89839231ED8741EA46A3E24:2391","location":"4202-Scottsboro - SCOTTSBORO, AL 35769","reposts":3,"title":"Server"}
@@ -451,10 +451,10 @@
 {"company":"Ruby Tuesday","first_seen":"2026-11-25","id":"paycom:DC759EE9D89839231ED8741EA46A3E24:2407","location":"4816-Diberville - DIBERVILLE, MS 39540","reposts":3,"title":"Dishwasher"}
 {"company":"Ruby Tuesday","first_seen":"2026-11-25","id":"paycom:DC759EE9D89839231ED8741EA46A3E24:2411","location":"4816-Diberville - DIBERVILLE, MS 39540","reposts":3,"title":"Catering-Driver"}
 {"company":"Ruby Tuesday","first_seen":"2026-11-25","id":"paycom:DC759EE9D89839231ED8741EA46A3E24:2415","location":"4816-Diberville - DIBERVILLE, MS 39540","reposts":3,"skills":["ruby"],"title":"Expo"}
-{"company":"Ruby Tuesday","first_seen":"2026-11-25","id":"paycom:DC759EE9D89839231ED8741EA46A3E24:2419","location":"4385-Airport Road - JACKSONVILLE, FL 32218","reposts":3,"title":"Dishwasher"}
-{"company":"Ruby Tuesday","first_seen":"2026-11-25","id":"paycom:DC759EE9D89839231ED8741EA46A3E24:2423","location":"4385-Airport Road - JACKSONVILLE, FL 32218","reposts":3,"skills":["ruby"],"title":"Expo"}
-{"company":"Ruby Tuesday","first_seen":"2026-11-25","id":"paycom:DC759EE9D89839231ED8741EA46A3E24:2427","location":"4385-Airport Road - JACKSONVILLE, FL 32218","reposts":3,"title":"Prep-Salad Bar"}
-{"company":"Ruby Tuesday","first_seen":"2026-11-25","id":"paycom:DC759EE9D89839231ED8741EA46A3E24:2431","location":"4385-Airport Road - JACKSONVILLE, FL 32218","reposts":3,"title":"Server"}
+{"closed_at":"2026-12-17","company":"Ruby Tuesday","first_seen":"2026-11-25","id":"paycom:DC759EE9D89839231ED8741EA46A3E24:2419","location":"4385-Airport Road - JACKSONVILLE, FL 32218","reposts":3,"title":"Dishwasher"}
+{"closed_at":"2026-12-17","company":"Ruby Tuesday","first_seen":"2026-11-25","id":"paycom:DC759EE9D89839231ED8741EA46A3E24:2423","location":"4385-Airport Road - JACKSONVILLE, FL 32218","reposts":3,"skills":["ruby"],"title":"Expo"}
+{"closed_at":"2026-12-17","company":"Ruby Tuesday","first_seen":"2026-11-25","id":"paycom:DC759EE9D89839231ED8741EA46A3E24:2427","location":"4385-Airport Road - JACKSONVILLE, FL 32218","reposts":3,"title":"Prep-Salad Bar"}
+{"closed_at":"2026-12-17","company":"Ruby Tuesday","first_seen":"2026-11-25","id":"paycom:DC759EE9D89839231ED8741EA46A3E24:2431","location":"4385-Airport Road - JACKSONVILLE, FL 32218","reposts":3,"title":"Server"}
 {"company":"Ruby Tuesday","first_seen":"2026-11-25","id":"paycom:DC759EE9D89839231ED8741EA46A3E24:2477","location":"4710-East Harrisburg - HARRISBURG, PA 17111","reposts":3,"title":"Server"}
 {"company":"Ruby Tuesday","first_seen":"2026-11-25","id":"paycom:DC759EE9D89839231ED8741EA46A3E24:2481","location":"4710-East Harrisburg - HARRISBURG, PA 17111","reposts":3,"title":"Bartender"}
 {"closed_at":"2026-12-15","company":"Ruby Tuesday","first_seen":"2026-11-25","id":"paycom:DC759EE9D89839231ED8741EA46A3E24:24827","location":"5128-Monkey Junction - WILMINGTON, NC 28412","reposts":3,"title":"Dishwasher"}
@@ -645,12 +645,12 @@
 {"company":"Ruby Tuesday","first_seen":"2026-11-25","id":"paycom:DC759EE9D89839231ED8741EA46A3E24:26452","location":"7178-Zephyrhills - ZEPHYRHILLS, FL 33541","reposts":3,"title":"Prep-Salad Bar"}
 {"company":"Ruby Tuesday","first_seen":"2026-11-25","id":"paycom:DC759EE9D89839231ED8741EA46A3E24:26456","location":"7178-Zephyrhills - ZEPHYRHILLS, FL 33541","reposts":1,"title":"Server Assistant"}
 {"company":"Ruby Tuesday","first_seen":"2026-11-25","id":"paycom:DC759EE9D89839231ED8741EA46A3E24:2647","location":"4654-Fayetteville - Owen Dr - FAYETTEVILLE, NC 28304","reposts":3,"title":"Dishwasher"}
-{"company":"Ruby Tuesday","first_seen":"2026-11-25","id":"paycom:DC759EE9D89839231ED8741EA46A3E24:26509","location":"7210-Gibsonton - RIVERVIEW, FL 33578","reposts":1,"title":"Server Assistant"}
+{"closed_at":"2026-12-17","company":"Ruby Tuesday","first_seen":"2026-11-25","id":"paycom:DC759EE9D89839231ED8741EA46A3E24:26509","location":"7210-Gibsonton - RIVERVIEW, FL 33578","reposts":1,"title":"Server Assistant"}
 {"company":"Ruby Tuesday","first_seen":"2026-11-25","id":"paycom:DC759EE9D89839231ED8741EA46A3E24:2651","location":"4654-Fayetteville - Owen Dr - FAYETTEVILLE, NC 28304","reposts":3,"title":"Catering-Driver"}
-{"company":"Ruby Tuesday","first_seen":"2026-11-25","id":"paycom:DC759EE9D89839231ED8741EA46A3E24:26513","location":"7210-Gibsonton - RIVERVIEW, FL 33578","reposts":3,"title":"Prep-Salad Bar"}
-{"company":"Ruby Tuesday","first_seen":"2026-11-25","id":"paycom:DC759EE9D89839231ED8741EA46A3E24:26517","location":"7210-Gibsonton - RIVERVIEW, FL 33578","reposts":3,"skills":["ruby"],"title":"Expo"}
-{"company":"Ruby Tuesday","first_seen":"2026-11-25","id":"paycom:DC759EE9D89839231ED8741EA46A3E24:26521","location":"7210-Gibsonton - RIVERVIEW, FL 33578","reposts":3,"title":"Dishwasher"}
-{"company":"Ruby Tuesday","first_seen":"2026-11-25","id":"paycom:DC759EE9D89839231ED8741EA46A3E24:26525","location":"7210-Gibsonton - RIVERVIEW, FL 33578","reposts":3,"title":"Catering-Driver"}
+{"closed_at":"2026-12-17","company":"Ruby Tuesday","first_seen":"2026-11-25","id":"paycom:DC759EE9D89839231ED8741EA46A3E24:26513","location":"7210-Gibsonton - RIVERVIEW, FL 33578","reposts":3,"title":"Prep-Salad Bar"}
+{"closed_at":"2026-12-17","company":"Ruby Tuesday","first_seen":"2026-11-25","id":"paycom:DC759EE9D89839231ED8741EA46A3E24:26517","location":"7210-Gibsonton - RIVERVIEW, FL 33578","reposts":3,"skills":["ruby"],"title":"Expo"}
+{"closed_at":"2026-12-17","company":"Ruby Tuesday","first_seen":"2026-11-25","id":"paycom:DC759EE9D89839231ED8741EA46A3E24:26521","location":"7210-Gibsonton - RIVERVIEW, FL 33578","reposts":3,"title":"Dishwasher"}
+{"closed_at":"2026-12-17","company":"Ruby Tuesday","first_seen":"2026-11-25","id":"paycom:DC759EE9D89839231ED8741EA46A3E24:26525","location":"7210-Gibsonton - RIVERVIEW, FL 33578","reposts":3,"title":"Catering-Driver"}
 {"company":"Ruby Tuesday","first_seen":"2026-11-25","id":"paycom:DC759EE9D89839231ED8741EA46A3E24:26530","location":"7226 -Tower Road - DENVER, CO 80249","reposts":3,"title":"Catering-Driver"}
 {"company":"Ruby Tuesday","first_seen":"2026-11-25","id":"paycom:DC759EE9D89839231ED8741EA46A3E24:26538","location":"7226 -Tower Road - DENVER, CO 80249","reposts":3,"title":"Dishwasher"}
 {"company":"Ruby Tuesday","first_seen":"2026-11-25","id":"paycom:DC759EE9D89839231ED8741EA46A3E24:26542","location":"7226 -Tower Road - DENVER, CO 80249","reposts":3,"skills":["ruby"],"title":"Expo"}
@@ -668,7 +668,7 @@
 {"company":"Ruby Tuesday","first_seen":"2026-11-25","id":"paycom:DC759EE9D89839231ED8741EA46A3E24:26624","location":"7368 -Warsaw - WARSAW, IN 46582","reposts":3,"skills":["ruby"],"title":"Expo"}
 {"company":"Ruby Tuesday","first_seen":"2026-11-25","id":"paycom:DC759EE9D89839231ED8741EA46A3E24:26628","location":"7368 -Warsaw - WARSAW, IN 46582","reposts":3,"title":"Dishwasher"}
 {"company":"Ruby Tuesday","first_seen":"2026-11-25","id":"paycom:DC759EE9D89839231ED8741EA46A3E24:26632","location":"7368 -Warsaw - WARSAW, IN 46582","reposts":3,"title":"Catering-Driver"}
-{"company":"Ruby Tuesday","first_seen":"2026-11-25","id":"paycom:DC759EE9D89839231ED8741EA46A3E24:2664","location":"4385-Airport Road - JACKSONVILLE, FL 32218","reposts":1,"title":"Server Assistant"}
+{"closed_at":"2026-12-17","company":"Ruby Tuesday","first_seen":"2026-11-25","id":"paycom:DC759EE9D89839231ED8741EA46A3E24:2664","location":"4385-Airport Road - JACKSONVILLE, FL 32218","reposts":1,"title":"Server Assistant"}
 {"closed_at":"2026-10-13","company":"Ruby Tuesday","first_seen":"2026-10-01","id":"paycom:DC759EE9D89839231ED8741EA46A3E24:26685","location":"United States","posted":"2025-04-07","title":"Catering-Driver"}
 {"closed_at":"2026-10-13","company":"Ruby Tuesday","first_seen":"2026-10-01","id":"paycom:DC759EE9D89839231ED8741EA46A3E24:26711","location":"United States","posted":"2025-04-07","title":"Dishwasher"}
 {"company":"Ruby Tuesday","first_seen":"2026-11-25","id":"paycom:DC759EE9D89839231ED8741EA46A3E24:2672","location":"4617-Austintown - AUSTINTOWN, OH 44515","reposts":3,"title":"Bartender"}
@@ -991,7 +991,7 @@
 {"company":"Ruby Tuesday","first_seen":"2026-11-25","id":"paycom:DC759EE9D89839231ED8741EA46A3E24:4444","location":"4509-Kingsland - KINGSLAND, GA 31548","reposts":1,"title":"Server Assistant"}
 {"company":"Ruby Tuesday","first_seen":"2026-11-25","id":"paycom:DC759EE9D89839231ED8741EA46A3E24:4453","location":"5169-Dallas - GA - DALLAS, GA 30132","reposts":3,"title":"Cook"}
 {"company":"Ruby Tuesday","first_seen":"2026-11-25","id":"paycom:DC759EE9D89839231ED8741EA46A3E24:4457","location":"5130-Elizabeth City - ELIZABETH CITY, NC 27909","reposts":3,"title":"Cook"}
-{"company":"Ruby Tuesday","first_seen":"2026-11-25","id":"paycom:DC759EE9D89839231ED8741EA46A3E24:4469","location":"7210-Gibsonton - RIVERVIEW, FL 33578","reposts":3,"title":"Cook"}
+{"closed_at":"2026-12-17","company":"Ruby Tuesday","first_seen":"2026-11-25","id":"paycom:DC759EE9D89839231ED8741EA46A3E24:4469","location":"7210-Gibsonton - RIVERVIEW, FL 33578","reposts":3,"title":"Cook"}
 {"closed_at":"2026-12-15","company":"Ruby Tuesday","first_seen":"2026-11-25","id":"paycom:DC759EE9D89839231ED8741EA46A3E24:4477","location":"5295-Hopewell - HOPEWELL, VA 23860","reposts":3,"title":"Cook"}
 {"company":"Ruby Tuesday","first_seen":"2026-11-25","id":"paycom:DC759EE9D89839231ED8741EA46A3E24:4481","location":"5539-Inverness - INVERNESS, FL 34453","reposts":3,"title":"Cook"}
 {"company":"Ruby Tuesday","first_seen":"2026-11-25","id":"paycom:DC759EE9D89839231ED8741EA46A3E24:4485","location":"7123-Leesburg - LEESBURG, FL 34788","reposts":3,"title":"Cook"}
@@ -1562,7 +1562,7 @@
 {"company":"Ruby Tuesday","first_seen":"2026-11-25","id":"paycom:DC759EE9D89839231ED8741EA46A3E24:849","location":"4174-Airport Interplex - PHILADELPHIA, PA 19153","reposts":3,"title":"Cook"}
 {"closed_at":"2026-12-05","company":"Ruby Tuesday","first_seen":"2026-10-01","id":"paycom:DC759EE9D89839231ED8741EA46A3E24:85640","location":"4215-Sheffield - ELYRIA, OH 44035","title":"Assistant General Manager - Sheffield"}
 {"company":"Ruby Tuesday","first_seen":"2026-10-01","id":"paycom:DC759EE9D89839231ED8741EA46A3E24:85664","location":"4215-Sheffield - ELYRIA, OH 44035","title":"General Manager - Sheffield"}
-{"company":"Ruby Tuesday","first_seen":"2026-11-25","id":"paycom:DC759EE9D89839231ED8741EA46A3E24:857","location":"7210-Gibsonton - RIVERVIEW, FL 33578","reposts":3,"title":"Bartender"}
+{"closed_at":"2026-12-17","company":"Ruby Tuesday","first_seen":"2026-11-25","id":"paycom:DC759EE9D89839231ED8741EA46A3E24:857","location":"7210-Gibsonton - RIVERVIEW, FL 33578","reposts":3,"title":"Bartender"}
 {"closed_at":"2026-11-08","company":"Ruby Tuesday","first_seen":"2026-10-01","id":"paycom:DC759EE9D89839231ED8741EA46A3E24:85748","location":"United States","posted":"2024-10-24","title":"Shift Leader - West Ashley"}
 {"company":"Ruby Tuesday","first_seen":"2026-11-25","id":"paycom:DC759EE9D89839231ED8741EA46A3E24:865","location":"4174-Airport Interplex - PHILADELPHIA, PA 19153","reposts":3,"title":"Dishwasher"}
 {"company":"Ruby Tuesday","first_seen":"2026-11-25","id":"paycom:DC759EE9D89839231ED8741EA46A3E24:869","location":"4174-Airport Interplex - PHILADELPHIA, PA 19153","reposts":3,"skills":["ruby"],"title":"Expo"}

@@ -7,7 +7,7 @@
 {"company":"Primrose Retirement Communities","first_seen":"2026-11-25","id":"rippling:prc:060bad5e-c62a-4bb6-9deb-b3491368c81c","location":"Lancaster, OH","team":"Clinical","title":"Licensed Practical Nurse"}
 {"company":"Primrose Retirement Communities","first_seen":"2026-11-25","id":"rippling:prc:06ae93c2-49db-418c-9512-579b9fcc9fab","location":"Mount Pleasant, WI","team":"Culinary","title":"Dietary Aide"}
 {"company":"Primrose Retirement Communities","first_seen":"2026-11-25","id":"rippling:prc:07bc68e3-9c7c-46fa-81eb-a8b203aa9ea4","location":"Mansfield, OH","team":"Clinical","title":"Licensed Practical Nurse"}
-{"company":"Primrose Retirement Communities","first_seen":"2026-11-25","id":"rippling:prc:08a661c2-a928-4231-b565-19237e7d275f","location":"Mount Pleasant, WI","team":"Clinical","title":"Resident Assistant"}
+{"closed_at":"2026-12-17","company":"Primrose Retirement Communities","first_seen":"2026-11-25","id":"rippling:prc:08a661c2-a928-4231-b565-19237e7d275f","location":"Mount Pleasant, WI","team":"Clinical","title":"Resident Assistant"}
 {"company":"Primrose Retirement Communities","first_seen":"2026-11-25","id":"rippling:prc:08bb4458-9adf-4436-9685-ad7c2d3e557a","location":"Sedalia, MO","team":"Clinical","title":"Resident Assistant"}
 {"company":"Primrose Retirement Communities","first_seen":"2026-11-19","id":"rippling:prc:09771cc4-92ea-436a-945a-130fed30a592","location":"Lima, OH","team":"Life Enrichment","title":"Life Enrichment Coordinator"}
 {"closed_at":"2026-12-09","company":"Primrose Retirement Communities","first_seen":"2026-11-25","id":"rippling:prc:0a104a74-53a5-4358-b051-ca0d3588c770","location":"Norman, OK","team":"Sales","title":"Sales Director-Norman"}
@@ -22,7 +22,7 @@
 {"closed_at":"2026-11-29","company":"Primrose Retirement Communities","first_seen":"2026-11-25","id":"rippling:prc:1db38827-3b30-406a-9d33-ba8a60b08479","location":"Jefferson City, MO","team":"Clinical","title":"Resident Assistant"}
 {"company":"Primrose Retirement Communities","first_seen":"2026-12-04","id":"rippling:prc:2030ccc2-1da8-431a-9e0f-4cdd18a3a4a1","location":"Kansas City, MO","team":"Clinical","title":"Certified Nursing Assistant-Kansas City"}
 {"company":"Primrose Retirement Communities","first_seen":"2026-11-25","id":"rippling:prc:2194924a-928e-4f81-98d5-4fcf8bfbe720","location":"Findlay, OH","team":"Clinical","title":"Resident Assistant"}
-{"company":"Primrose Retirement Communities","first_seen":"2026-11-24","id":"rippling:prc:22c7389f-23ea-4cc7-8096-35a946405438","location":"Rogers, AR","team":"Sales","title":"Sales Director"}
+{"closed_at":"2026-12-17","company":"Primrose Retirement Communities","first_seen":"2026-11-24","id":"rippling:prc:22c7389f-23ea-4cc7-8096-35a946405438","location":"Rogers, AR","team":"Sales","title":"Sales Director"}
 {"closed_at":"2026-12-12","company":"Primrose Retirement Communities","first_seen":"2026-12-04","id":"rippling:prc:23b25014-db2f-443d-a043-66376fa8146f","location":"Midland, MI","team":"Clinical","title":"Licensed Practical Nurse-Midland"}
 {"company":"Primrose Retirement Communities","first_seen":"2026-11-25","id":"rippling:prc:244c7f39-afa5-4d4b-9b48-122962233680","location":"Tyler, TX","team":"Culinary","title":"Cook-Tyler"}
 {"company":"Primrose Retirement Communities","first_seen":"2026-11-25","id":"rippling:prc:24aa201a-e7d9-4e26-9c18-0b2728de367b","location":"Findlay, OH","team":"Culinary","title":"Dietary Aide"}
@@ -59,7 +59,7 @@
 {"company":"Primrose Retirement Communities","first_seen":"2026-11-25","id":"rippling:prc:4b8fff84-ff8a-4344-9702-c956f3edd83f","location":"Kansas City, MO","team":"Clinical","title":"Medication Aide"}
 {"company":"Primrose Retirement Communities","first_seen":"2026-11-25","id":"rippling:prc:4cb2d4be-58d8-4908-ba48-210c4650512c","location":"Mishawaka, IN","team":"Culinary","title":"Cook"}
 {"company":"Primrose Retirement Communities","first_seen":"2026-11-25","id":"rippling:prc:4db02703-33e7-4316-a2f9-41e27311b721","location":"Newburgh, IN","team":"Clinical","title":"Certified Nursing Assistant"}
-{"company":"Primrose Retirement Communities","first_seen":"2026-11-25","id":"rippling:prc:4feb212d-e7cf-48e3-843d-2f3d3097a824","location":"Newburgh, IN","team":"Clinical","title":"Assistant Director of Nursing"}
+{"company":"Primrose Retirement Communities","first_seen":"2026-11-25","id":"rippling:prc:4feb212d-e7cf-48e3-843d-2f3d3097a824","location":"Newburgh, IN","team":"Clinical","title":"Assistant Director of Nursing-Newburgh"}
 {"company":"Primrose Retirement Communities","first_seen":"2026-12-01","id":"rippling:prc:5416c952-66bc-43b3-9026-df1a669bb702","location":"Council Bluffs, IA","team":"Culinary","title":"Cook-Council Bluffs"}
 {"company":"Primrose Retirement Communities","first_seen":"2026-11-25","id":"rippling:prc:54427deb-0549-47c7-ab36-2d7d6c8fe440","location":"Stillwater, OK","team":"Clinical","title":"Certified Nursing Assistant"}
 {"closed_at":"2026-12-09","company":"Primrose Retirement Communities","first_seen":"2026-10-19","id":"rippling:prc:54584b72-9e6a-4d98-b5a9-d928a63cef91","location":"Cheyenne, WY","team":"Life Enrichment","title":"Life Enrichment Assistant"}
@@ -67,11 +67,11 @@
 {"company":"Primrose Retirement Communities","first_seen":"2026-11-25","id":"rippling:prc:561f544c-acbd-4ae6-b2c0-ce8fbd63f148","location":"Tyler, TX","team":"Clinical","title":"Resident Assistant-Tyler"}
 {"company":"Primrose Retirement Communities","first_seen":"2026-10-19","id":"rippling:prc:56a46561-dd2b-45ba-996a-f1076c0e0341","location":"Lima, OH","team":"Housekeeping","title":"Housekeeper"}
 {"company":"Primrose Retirement Communities","first_seen":"2026-11-25","id":"rippling:prc:58510e58-12a5-4a14-94aa-86dd5fdec02d","location":"Sedalia, MO","team":"Culinary","title":"Dietary Aide"}
-{"company":"Primrose Retirement Communities","first_seen":"2026-11-25","id":"rippling:prc:59dd0028-7027-4d60-92bc-6956911e9e30","location":"Marion, OH","team":"Clinical","title":"Licensed Practical Nurse"}
+{"company":"Primrose Retirement Communities","first_seen":"2026-11-25","id":"rippling:prc:59dd0028-7027-4d60-92bc-6956911e9e30","location":"Marion, OH","team":"Clinical","title":"Licensed Practical Nurse-Marion"}
 {"closed_at":"2026-12-15","company":"Primrose Retirement Communities","first_seen":"2026-11-16","id":"rippling:prc:5a435c30-a19f-4ec9-a6af-a2a0d1fd7e31","location":"Anderson, IN","team":"Life Enrichment","title":"Life Enrichment Coordinator"}
 {"company":"Primrose Retirement Communities","first_seen":"2026-11-25","id":"rippling:prc:5e4d67d4-c321-41a3-934a-ac7d9db2ea6d","location":"Washington, UT","reposts":6,"team":"Housekeeping","title":"Housekeeper"}
 {"company":"Primrose Retirement Communities","first_seen":"2026-11-25","id":"rippling:prc:5f48d2ee-a80d-4263-bc29-1ec7015da727","location":"Sedalia, MO","team":"Clinical","title":"Licensed Practical Nurse"}
-{"company":"Primrose Retirement Communities","first_seen":"2026-11-25","id":"rippling:prc:6041fc4b-1f55-4ad8-ba6d-152718005bfb","location":"Remote (United States)","remote":true,"team":"Home Office","title":"Regional Operations Manager"}
+{"company":"Primrose Retirement Communities","first_seen":"2026-11-25","id":"rippling:prc:6041fc4b-1f55-4ad8-ba6d-152718005bfb","location":"Aberdeen, SD","team":"Home Office","title":"Regional Operations Manager"}
 {"company":"Primrose Retirement Communities","first_seen":"2026-11-25","id":"rippling:prc:624d1820-6467-494b-85fd-430f2c83953a","location":"Lancaster, OH","team":"Culinary","title":"Dietary Aide"}
 {"company":"Primrose Retirement Communities","first_seen":"2026-11-25","id":"rippling:prc:625fc6a2-8aa0-4129-b8df-14cc83ba4c65","location":"Aberdeen, SD","team":"Memory Care","title":"Medication Aide-AberdeenMC"}
 {"company":"Primrose Retirement Communities","first_seen":"2026-12-16","id":"rippling:prc:6394aae3-a88d-4d65-a08f-1ddfa30ecc02","location":"Mount Pleasant, WI","team":"Clinical","title":"Assistant Director of Nursing-Mt. Pleasant"}
@@ -85,7 +85,7 @@
 {"closed_at":"2026-12-08","company":"Primrose Retirement Communities","first_seen":"2026-11-20","id":"rippling:prc:6a1c2be7-0ef9-43a0-9176-1fd5e7b3f570","location":"Kansas City, MO","reposts":5,"team":"Administrative","title":"Business Office Manager"}
 {"closed_at":"2026-12-12","company":"Primrose Retirement Communities","first_seen":"2026-11-25","id":"rippling:prc:6a5d198c-d698-4a44-ae72-f944a4cf36de","location":"Stillwater, OK","reposts":3,"team":"Life Enrichment","title":"Life Enrichment Assistant"}
 {"company":"Primrose Retirement Communities","first_seen":"2026-11-25","id":"rippling:prc:6abb7e11-3cc8-44c7-9787-4a67b35ed4fa","location":"Zanesville, OH","team":"Clinical","title":"Certified Nursing Assistant"}
-{"company":"Primrose Retirement Communities","first_seen":"2026-10-19","id":"rippling:prc:6b2da65f-ba77-4eba-965e-73dc148a7053","location":"Norman, OK","team":"Administrative","title":"Executive Director - Norman"}
+{"closed_at":"2026-12-17","company":"Primrose Retirement Communities","first_seen":"2026-10-19","id":"rippling:prc:6b2da65f-ba77-4eba-965e-73dc148a7053","location":"Norman, OK","team":"Administrative","title":"Executive Director - Norman"}
 {"company":"Primrose Retirement Communities","first_seen":"2026-11-25","id":"rippling:prc:6e712893-7f58-49c5-93bc-1c43d51b4956","location":"Anderson, IN","team":"Clinical","title":"Medication Aide-Anderson"}
 {"company":"Primrose Retirement Communities","first_seen":"2026-11-25","id":"rippling:prc:6f2e016f-1f4e-493c-a5dd-2b22397f02ba","location":"Zanesville, OH","team":"Culinary","title":"Dietary Aide"}
 {"company":"Primrose Retirement Communities","first_seen":"2026-11-25","id":"rippling:prc:70741635-bcb2-454e-9f03-f5d51273c5d8","location":"Aberdeen, SD","team":"Home Office","title":"Executive Director of Nursing"}
@@ -97,7 +97,7 @@
 {"company":"Primrose Retirement Communities","first_seen":"2026-11-25","id":"rippling:prc:75d61c2c-47d7-48d6-b468-a3ea4b265f71","location":"Washington, UT","team":"Clinical","title":"Licensed Practical Nurse-Washington"}
 {"closed_at":"2026-12-08","company":"Primrose Retirement Communities","first_seen":"2026-11-25","id":"rippling:prc:77879d81-c1f7-4169-9673-682b20251a22","location":"Jefferson City, MO","team":"Culinary","title":"Cook"}
 {"company":"Primrose Retirement Communities","first_seen":"2026-12-11","id":"rippling:prc:7844d938-8ac1-4d3b-86f6-a14a6268f44b","location":"Marion, OH","team":"Culinary","title":"Sous Chef-Marion"}
-{"company":"Primrose Retirement Communities","first_seen":"2026-12-01","id":"rippling:prc:78b8ed3b-7a67-4eea-8f10-e84e6fc70b16","location":"Midland, MI","team":"Clinical","title":"Assistant Director of Nursing"}
+{"company":"Primrose Retirement Communities","first_seen":"2026-12-01","id":"rippling:prc:78b8ed3b-7a67-4eea-8f10-e84e6fc70b16","location":"Midland, MI","team":"Clinical","title":"Assistant Director of Nursing-Midland"}
 {"company":"Primrose Retirement Communities","first_seen":"2026-11-25","id":"rippling:prc:78ddbb57-0db9-414e-9469-268538d2c828","location":"Rogers, AR","team":"Clinical","title":"Nurse (LPN or RN)"}
 {"company":"Primrose Retirement Communities","first_seen":"2026-11-25","id":"rippling:prc:7a07e3e4-b9b5-43eb-84a4-4d3d7f0d0174","location":"Casper, WY","team":"Clinical","title":"Certified Nursing Assistant"}
 {"company":"Primrose Retirement Communities","first_seen":"2026-12-15","id":"rippling:prc:7b0a79ed-16aa-466e-87f6-1c9bfb6c090f","location":"Pleasant Prairie, WI","team":"Clinical","title":"Licensed Practical Nurse-Pleasant Prairie"}
@@ -161,7 +161,7 @@
 {"company":"Primrose Retirement Communities","first_seen":"2026-11-25","id":"rippling:prc:d55b52d3-7440-4c95-976b-9ab43f736430","location":"Mishawaka, IN","team":"Clinical","title":"Resident Assistant"}
 {"closed_at":"2026-11-10","company":"Primrose Retirement Communities","first_seen":"2026-10-19","id":"rippling:prc:d5b9a404-f3c7-4721-a090-70bdbeefe7ad","location":"Pleasant Prairie, WI","team":"Life Enrichment","title":"Life Enrichment Assistant"}
 {"company":"Primrose Retirement Communities","first_seen":"2026-11-25","id":"rippling:prc:d5f65cb5-803b-4d2d-89cb-4f4dd99d4234","location":"Cheyenne, WY","team":"Culinary","title":"Cook"}
-{"company":"Primrose Retirement Communities","first_seen":"2026-12-01","id":"rippling:prc:d6a842f4-8b6f-4a3a-b07f-d6a664242243","location":"Anderson, IN","team":"Sales","title":"Sales Director"}
+{"company":"Primrose Retirement Communities","first_seen":"2026-12-01","id":"rippling:prc:d6a842f4-8b6f-4a3a-b07f-d6a664242243","location":"Anderson, IN","team":"Sales","title":"Sales Director-Anderson"}
 {"company":"Primrose Retirement Communities","first_seen":"2026-11-25","id":"rippling:prc:d72ffda5-90b0-4196-ad46-d264854c4bf6","location":"Tyler, TX","team":"Culinary","title":"Dietary Aide"}
 {"company":"Primrose Retirement Communities","first_seen":"2026-11-25","id":"rippling:prc:d7c627c6-0687-42bc-8ef6-ac1bf4834eb6","location":"Pleasant Prairie, WI","team":"Clinical","title":"Resident Assistant"}
 {"closed_at":"2026-11-27","company":"Primrose Retirement Communities","first_seen":"2026-10-19","id":"rippling:prc:d8084de2-7fd5-40e6-86d6-d033e2131a0a","location":"Jefferson City, MO","team":"Housekeeping","title":"Housekeeper"}

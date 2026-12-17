@@ -250,7 +250,7 @@
 {"closed_at":"2026-12-11","company":"Juniper","first_seen":"2026-11-25","id":"paycom:4ED24484F39145874485C844F16A7BB0:227007","location":"Kissimmee, FL 34758-1801","title":"Enhancement Manager (51031)"}
 {"company":"Juniper","first_seen":"2026-11-25","id":"paycom:4ED24484F39145874485C844F16A7BB0:227029","location":"Fort Myers, FL 33905","title":"Driver Crew Member - Maintenance (51032)"}
 {"company":"Juniper","first_seen":"2026-11-25","id":"paycom:4ED24484F39145874485C844F16A7BB0:227060","location":"Fort Myers, FL 33905","title":"Crew Member - Maintenance (51033)"}
-{"company":"Juniper","first_seen":"2026-11-25","id":"paycom:4ED24484F39145874485C844F16A7BB0:227261","location":"Ocala, FL 33480","title":"Client Relations Manager - Maintenance (51037)"}
+{"closed_at":"2026-12-17","company":"Juniper","first_seen":"2026-11-25","id":"paycom:4ED24484F39145874485C844F16A7BB0:227261","location":"Ocala, FL 33480","title":"Client Relations Manager - Maintenance (51037)"}
 {"company":"Juniper","first_seen":"2026-11-25","id":"paycom:4ED24484F39145874485C844F16A7BB0:227302","location":"Greer, SC 29651","title":"Driver Foreman - Install (51041)"}
 {"company":"Juniper","first_seen":"2026-11-25","id":"paycom:4ED24484F39145874485C844F16A7BB0:227493","location":"Harrisburg, PA 17110","title":"Snow Removal Crew Member (51049)"}
 {"company":"Juniper","first_seen":"2026-11-25","id":"paycom:4ED24484F39145874485C844F16A7BB0:227524","location":"Carlisle, PA 17015","title":"Snow Removal Crew Member  (51050)"}
@@ -333,3 +333,4 @@
 {"company":"Juniper","first_seen":"2026-12-16","id":"paycom:4ED24484F39145874485C844F16A7BB0:230643","location":"Fort Myers, FL 33905","title":"Driver Crew Leader - Maintenance (51222)"}
 {"company":"Juniper","first_seen":"2026-12-16","id":"paycom:4ED24484F39145874485C844F16A7BB0:230656","location":"Fort Myers, FL 33905","title":"Crew Leader - Maintenance (51223)"}
 {"company":"Juniper","first_seen":"2026-12-16","id":"paycom:4ED24484F39145874485C844F16A7BB0:230671","location":"Fort Myers, FL 33905","title":"Driver Crew Member - Maintenance (51225)"}
+{"company":"Juniper","first_seen":"2026-12-17","id":"paycom:4ED24484F39145874485C844F16A7BB0:230742","location":"Fort Myers, FL 33916; Englewood, FL 34223; Bradenton, FL 34208; Winter Garden, FL 34787; Fort Myers, FL 33905","skills":["procurement"],"title":"Inventory Manager (Multi-Branch) (51233)"}

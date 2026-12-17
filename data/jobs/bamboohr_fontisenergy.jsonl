@@ -1,7 +1,7 @@
 {"company":"Fontis Energy","first_seen":"2026-11-08","id":"bamboohr:fontisenergy:116","location":"Mexico","title":"Motorman"}
 {"company":"Fontis Energy","first_seen":"2026-11-08","id":"bamboohr:fontisenergy:118","location":"Mexico","title":"Toolpusher"}
-{"company":"Fontis Energy","first_seen":"2026-11-08","id":"bamboohr:fontisenergy:122","location":"Mexico","title":"Crane Operator"}
-{"company":"Fontis Energy","first_seen":"2026-11-08","id":"bamboohr:fontisenergy:124","location":"Mexico","title":"Roustabout"}
+{"closed_at":"2026-12-17","company":"Fontis Energy","first_seen":"2026-11-08","id":"bamboohr:fontisenergy:122","location":"Mexico","title":"Crane Operator"}
+{"closed_at":"2026-12-17","company":"Fontis Energy","first_seen":"2026-11-08","id":"bamboohr:fontisenergy:124","location":"Mexico","title":"Roustabout"}
 {"company":"Fontis Energy","first_seen":"2026-11-08","id":"bamboohr:fontisenergy:125","location":"Mexico","title":"Night Toolpusher"}
 {"company":"Fontis Energy","first_seen":"2026-11-08","id":"bamboohr:fontisenergy:126","location":"Mexico","title":"Toolpusher"}
 {"company":"Fontis Energy","first_seen":"2026-11-08","id":"bamboohr:fontisenergy:127","location":"Mexico","title":"Driller"}
@@ -19,7 +19,8 @@
 {"company":"Fontis Energy","first_seen":"2026-11-08","id":"bamboohr:fontisenergy:139","location":"Mexico","title":"Safety Training Officer"}
 {"company":"Fontis Energy","first_seen":"2026-11-08","id":"bamboohr:fontisenergy:145","location":"Mexico","team":"CME I","title":"Roustabout"}
 {"company":"Fontis Energy","first_seen":"2026-11-08","id":"bamboohr:fontisenergy:147","location":"Carmen, Campeche","team":"Technical Support","title":"Project and Marine Manager"}
-{"company":"Fontis Energy","first_seen":"2026-11-09","id":"bamboohr:fontisenergy:148","location":"Carmen, Campeche","team":"Technical Support","title":"Project and Technical Support Manager"}
+{"closed_at":"2026-12-17","company":"Fontis Energy","first_seen":"2026-11-09","id":"bamboohr:fontisenergy:148","location":"Carmen, Campeche","team":"Technical Support","title":"Project and Technical Support Manager"}
 {"company":"Fontis Energy","first_seen":"2026-11-11","id":"bamboohr:fontisenergy:149","location":"Carmen, Campeche","team":"Supply Chain Management","title":"Logistics Supervisor"}
-{"company":"Fontis Energy","first_seen":"2026-11-12","id":"bamboohr:fontisenergy:150","location":"Carmen, Campeche","team":"Human Resources","title":"HR Advisor - Recruitment"}
+{"closed_at":"2026-12-17","company":"Fontis Energy","first_seen":"2026-11-12","id":"bamboohr:fontisenergy:150","location":"Carmen, Campeche","team":"Human Resources","title":"HR Advisor - Recruitment"}
 {"company":"Fontis Energy","first_seen":"2026-12-10","id":"bamboohr:fontisenergy:151","location":"Mexico","team":"Njord","title":"TOOLPUSHER - Cameron operating system"}
+{"company":"Fontis Energy","first_seen":"2026-12-17","id":"bamboohr:fontisenergy:152","location":"Carmen, Campeche","skills":["supply_chain"],"team":"Supply Chain Management","title":"SUPPLY CHAIN MANAGER"}

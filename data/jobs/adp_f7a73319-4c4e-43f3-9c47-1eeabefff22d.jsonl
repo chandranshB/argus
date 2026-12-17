@@ -42,7 +42,7 @@
 {"closed_at":"2026-11-19","company":"JENNMAR","first_seen":"2026-11-17","id":"adp:f7a73319-4c4e-43f3-9c47-1eeabefff22d:9201253016932_93","location":"Sinton, TX","posted":"2026-11-17","reposts":2,"title":"Material Handler"}
 {"company":"JENNMAR","first_seen":"2026-11-18","id":"adp:f7a73319-4c4e-43f3-9c47-1eeabefff22d:9201253030209_107","location":"Pittsburgh, PA","posted":"2026-11-18","title":"Billing Specialist"}
 {"company":"JENNMAR","first_seen":"2026-11-24","id":"adp:f7a73319-4c4e-43f3-9c47-1eeabefff22d:9201257000626_197","location":"Tooele, UT","posted":"2026-11-24","reposts":5,"title":"Plant Manager"}
-{"company":"JENNMAR","first_seen":"2026-11-20","id":"adp:f7a73319-4c4e-43f3-9c47-1eeabefff22d:9201257000626_36","location":"Clearfield, UT","posted":"2026-11-21","title":"Master Scheduler/Inventory Control"}
+{"closed_at":"2026-12-17","company":"JENNMAR","first_seen":"2026-11-20","id":"adp:f7a73319-4c4e-43f3-9c47-1eeabefff22d:9201257000626_36","location":"Clearfield, UT","posted":"2026-11-21","title":"Master Scheduler/Inventory Control"}
 {"company":"JENNMAR","first_seen":"2026-11-24","id":"adp:f7a73319-4c4e-43f3-9c47-1eeabefff22d:9201257000633_147","location":"Wyoming, MI","posted":"2026-11-24","title":"Senior Controls Engineer"}
 {"company":"JENNMAR","first_seen":"2026-11-24","id":"adp:f7a73319-4c4e-43f3-9c47-1eeabefff22d:9201257000633_27","location":"Clearfield, UT","posted":"2026-11-23","title":"Automation Technician"}
 {"company":"JENNMAR","first_seen":"2026-11-24","id":"adp:f7a73319-4c4e-43f3-9c47-1eeabefff22d:9201257000634_50","location":"Grand Junction, CO","pay":[79040,93600,"USD"],"posted":"2026-11-23","title":"Mechanic"}
@@ -68,9 +68,11 @@
 {"company":"JENNMAR","first_seen":"2026-12-04","id":"adp:f7a73319-4c4e-43f3-9c47-1eeabefff22d:9201266272477_9","location":"Cresson, PA","posted":"2026-12-04","reposts":1,"title":"Maintenance Supervisor JLOK PA"}
 {"company":"JENNMAR","first_seen":"2026-12-16","id":"adp:f7a73319-4c4e-43f3-9c47-1eeabefff22d:9201271325084_182","pay":[43680,66560,"USD"],"posted":"2026-12-16","title":"Millwright/ Welder"}
 {"company":"JENNMAR","first_seen":"2026-12-16","id":"adp:f7a73319-4c4e-43f3-9c47-1eeabefff22d:9201271325084_234","location":"South Point, OH","posted":"2026-12-16","title":"QA Tech"}
+{"company":"JENNMAR","first_seen":"2026-12-17","id":"adp:f7a73319-4c4e-43f3-9c47-1eeabefff22d:9201271325084_342","location":"Pittsburgh, PA","posted":"2026-12-17","reposts":3,"title":"Data Engineer"}
 {"company":"JENNMAR","first_seen":"2026-12-16","id":"adp:f7a73319-4c4e-43f3-9c47-1eeabefff22d:9201271327190_195","location":"JMS - Corporate; Graysville, PA","pay":[45760,52000,"USD"],"posted":"2026-12-16","title":"General Laborer - Graysville, PA"}
 {"company":"JENNMAR","first_seen":"2026-12-15","id":"adp:f7a73319-4c4e-43f3-9c47-1eeabefff22d:9201271357685_180","location":"Pittsburgh, PA","posted":"2026-12-15","reposts":1,"skills":["supply_chain"],"title":"D365 Supply Chain Analyst"}
 {"company":"JENNMAR","first_seen":"2026-12-12","id":"adp:f7a73319-4c4e-43f3-9c47-1eeabefff22d:9201271357685_39","location":"Huger, SC","posted":"2026-12-12","title":"Electrical / Automation / Controls Engineer"}
+{"company":"JENNMAR","first_seen":"2026-12-17","id":"adp:f7a73319-4c4e-43f3-9c47-1eeabefff22d:9201271357685_821","location":"Huger, SC","posted":"2026-12-18","reposts":1,"skills":["customer_service"],"title":"Customer Service Representative"}
 {"company":"JENNMAR","first_seen":"2026-12-15","id":"adp:f7a73319-4c4e-43f3-9c47-1eeabefff22d:9201271374388_233","location":"Pittsburgh, PA","posted":"2026-12-15","title":"Cost Accountant"}
 {"company":"JENNMAR","first_seen":"2026-12-12","id":"adp:f7a73319-4c4e-43f3-9c47-1eeabefff22d:9201271374388_32","location":"Huger, SC","posted":"2026-12-11","reposts":6,"title":"Plant Manager"}
 {"company":"JENNMAR","first_seen":"2026-12-16","id":"adp:f7a73319-4c4e-43f3-9c47-1eeabefff22d:9201271374388_343","location":"Avella, PA","pay":[49920,66560,"USD"],"posted":"2026-12-16","reposts":1,"skills":["cdl"],"title":"CDL Driver"}

@@ -51,9 +51,10 @@
 {"company":"Acme Tools","first_seen":"2026-12-10","id":"adp:323dbab0-8c0b-47a9-9a08-10c8d68785a0:9201254174404_205","location":"Grand Forks, ND","posted":"2026-12-01","title":"Retail Sales Associate"}
 {"company":"Acme Tools","first_seen":"2026-12-10","id":"adp:323dbab0-8c0b-47a9-9a08-10c8d68785a0:9201257146581_50","location":"Grand Forks, ND","posted":"2026-12-07","title":"Purchasing Data Associate"}
 {"company":"Acme Tools","first_seen":"2026-12-10","id":"adp:323dbab0-8c0b-47a9-9a08-10c8d68785a0:9201257146835_123","location":"Rochester, MN","pay":[55000,75000,"USD"],"posted":"2026-12-07","title":"Territory Sales"}
-{"company":"Acme Tools","first_seen":"2026-12-10","id":"adp:323dbab0-8c0b-47a9-9a08-10c8d68785a0:9201257146835_293","location":"Minot, ND","posted":"2026-12-09","title":"Warehouse Supervisor"}
+{"closed_at":"2026-12-17","company":"Acme Tools","first_seen":"2026-12-10","id":"adp:323dbab0-8c0b-47a9-9a08-10c8d68785a0:9201257146835_293","location":"Minot, ND","posted":"2026-12-09","title":"Warehouse Supervisor"}
 {"company":"Acme Tools","first_seen":"2026-12-10","id":"adp:323dbab0-8c0b-47a9-9a08-10c8d68785a0:9201257146835_415","location":"Minot, ND","posted":"2026-12-09","title":"Service Technician (Mechanic)"}
 {"company":"Acme Tools","first_seen":"2026-12-10","id":"adp:323dbab0-8c0b-47a9-9a08-10c8d68785a0:9201257147489_11","location":"Cedar Rapids, IA","pay":[115000,135000,"USD"],"posted":"2026-12-04","title":"General Manager"}
+{"company":"Acme Tools","first_seen":"2026-12-17","id":"adp:323dbab0-8c0b-47a9-9a08-10c8d68785a0:9201260749843_192","location":"Williston, ND","posted":"2026-12-17","reposts":2,"title":"Retail Sales Associate"}
 {"company":"Acme Tools","first_seen":"2026-12-15","id":"adp:323dbab0-8c0b-47a9-9a08-10c8d68785a0:9201260754222_111","location":"Bemidji, MN","pay":[41600,43680,"USD"],"posted":"2026-12-14","title":"Rental Associate"}
 {"company":"Acme Tools","first_seen":"2026-12-12","id":"adp:323dbab0-8c0b-47a9-9a08-10c8d68785a0:9201260754222_22","location":"Bismarck, ND","posted":"2026-12-11","title":"Diesel Mechanic"}
 {"company":"Acme Tools","first_seen":"2026-12-16","id":"adp:323dbab0-8c0b-47a9-9a08-10c8d68785a0:9201260757715_157","location":"Grand Forks, ND","posted":"2026-12-16","title":"Service Technician - Electric (Tool Technician)"}
