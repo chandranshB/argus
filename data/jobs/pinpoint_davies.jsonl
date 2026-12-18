@@ -3,7 +3,7 @@
 {"closed_at":"2026-12-01","company":"Davies Group","first_seen":"2026-11-08","id":"pinpoint:davies:013328d2-1a18-404d-8148-1f067fe189c6","location":"Home United Kingdom","remote":true,"title":"Client Service Lead - Motor"}
 {"closed_at":"2026-11-09","company":"Davies Group","first_seen":"2026-11-08","id":"pinpoint:davies:01b5f705-dfe9-4d4d-847f-213f8be5b665","location":"Preston","skills":["customer_service"],"title":"Customer Service Advisor - Weekends FTC"}
 {"closed_at":"2026-12-16","company":"Davies Group","first_seen":"2026-12-15","id":"pinpoint:davies:01b9ab03-6cae-4d7a-b70d-8ab7a44653d7","location":"Bolton","reposts":2,"skills":["ms_office"],"title":"Paralegal"}
-{"company":"Davies Group","first_seen":"2026-11-26","id":"pinpoint:davies:01dbe363-5e90-4e4d-925f-1ff5a0141d1e","location":"Pune","skills":["ms_office"],"title":"Sr. Associate - Claim Adjuster"}
+{"closed_at":"2026-12-18","company":"Davies Group","first_seen":"2026-11-26","id":"pinpoint:davies:01dbe363-5e90-4e4d-925f-1ff5a0141d1e","location":"Pune","skills":["ms_office"],"title":"Sr. Associate - Claim Adjuster"}
 {"closed_at":"2026-12-15","company":"Davies Group","first_seen":"2026-12-10","id":"pinpoint:davies:02504cab-ee5e-43be-998a-6ba973442e53","location":"Pune","skills":["customer_service","ms_office","time_management"],"title":"Associate - Client Service Coordinator","years":2}
 {"company":"Davies Group","first_seen":"2026-11-08","id":"pinpoint:davies:02a315a0-97e0-488f-82a3-e0256e3ba3db","location":"Home United States","pay":[48000,55000,"USD"],"remote":true,"skills":["negotiation"],"title":"Workers’ Compensation Medical Only Claims Adjuster (Remote)"}
 {"closed_at":"2026-12-14","company":"Davies Group","first_seen":"2026-12-03","id":"pinpoint:davies:02cd7e6e-ad93-4eb0-8fb3-38cd1f70b2d0","location":"Pune","title":"Lead Associate - ITSM Major Incident Management","years":10}
@@ -111,7 +111,7 @@
 {"closed_at":"2026-10-30","company":"Davies Group","first_seen":"2026-10-18","id":"pinpoint:davies:2b68e493-2e84-4f65-9b0d-405ebd2d3408","location":"Pune","skills":["react","typescript","agile","ci/cd","javascript","azure"],"title":"Lead Associate - React","years":8}
 {"closed_at":"2026-12-17","company":"Davies Group","first_seen":"2026-11-10","id":"pinpoint:davies:2c01966a-9ac1-4ea7-b24a-37f5c88e208c","location":"Home United States","pay":[70000,75000,"USD"],"remote":true,"skills":["bilingual","spanish","negotiation"],"title":"Bilingual Workers' Compensation Lost Time Adjuster - FL License (Remote)","years":3}
 {"closed_at":"2026-12-09","company":"Davies Group","first_seen":"2026-11-08","id":"pinpoint:davies:2c928fbf-3f51-41b0-b454-f2e95ca07de6","location":"Belfast","title":"Solicitor - Motor Role"}
-{"company":"Davies Group","first_seen":"2026-11-10","id":"pinpoint:davies:2d1c42bb-2b63-4b22-b3a0-b4dff672eca4","location":"Pune","title":"Senior Lead Associate - Network","years":9}
+{"closed_at":"2026-12-18","company":"Davies Group","first_seen":"2026-11-10","id":"pinpoint:davies:2d1c42bb-2b63-4b22-b3a0-b4dff672eca4","location":"Pune","title":"Senior Lead Associate - Network","years":9}
 {"company":"Davies Group","first_seen":"2026-12-09","id":"pinpoint:davies:2e7e4c0a-36d2-422a-956d-c134bae75d00","location":"Pune","reposts":4,"skills":["sql","agile","c#"],"title":"Senior Associate - Data"}
 {"company":"Davies Group","first_seen":"2026-11-08","id":"pinpoint:davies:2eba4e9e-904f-4f3c-8a9b-6c2b4a7c7cc5","location":"Home United Kingdom","remote":true,"title":"Head of Proposition - Motor"}
 {"company":"Davies Group","first_seen":"2026-11-08","id":"pinpoint:davies:2edd6664-c3f6-467c-b473-76245a95e159","location":"Preston","title":"Complaint Triage Lead"}
@@ -133,7 +133,7 @@
 {"closed_at":"2026-12-01","company":"Davies Group","first_seen":"2026-11-19","id":"pinpoint:davies:3401dc25-d967-40dc-926a-9797e1bece1c","location":"Home United States","pay":[75000,85000,"USD"],"remote":true,"title":"TPA Transportation Claims Supervisor","years":5}
 {"closed_at":"2026-12-16","company":"Davies Group","first_seen":"2026-11-08","id":"pinpoint:davies:3461f439-aa93-4a12-aeea-e66816a01ed3","location":"Pune","pay":[1845000,3075000,"INR"],"skills":["linux"],"title":"Senior Lead Associate - Hosting"}
 {"closed_at":"2026-12-10","company":"Davies Group","first_seen":"2026-11-24","id":"pinpoint:davies:34696570-3033-4a52-96e9-fc228d5d4351","location":"Bolton","reposts":3,"skills":["negotiation"],"title":"File Handler Pre Litigated Complex"}
-{"company":"Davies Group","first_seen":"2026-11-10","id":"pinpoint:davies:3488defa-2e0e-4882-80a0-6fe1f5ce862c","location":"Pune","title":"Lead Associate - Network Operations","years":5}
+{"closed_at":"2026-12-18","company":"Davies Group","first_seen":"2026-11-10","id":"pinpoint:davies:3488defa-2e0e-4882-80a0-6fe1f5ce862c","location":"Pune","title":"Lead Associate - Network Operations","years":5}
 {"company":"Davies Group","first_seen":"2026-12-03","id":"pinpoint:davies:34a5ad62-62e2-4393-9469-6078fa89e7e9","location":"Liverpool","skills":["customer_service"],"title":"EL/PL Claims Handler"}
 {"closed_at":"2026-11-18","company":"Davies Group","first_seen":"2026-11-08","id":"pinpoint:davies:352ba7c7-282c-440b-9742-f6cb6c8dd041","location":"Bolton","skills":["cpr","negotiation"],"title":"Fast Track Quantum Handler"}
 {"company":"Davies Group","first_seen":"2026-11-12","id":"pinpoint:davies:3545c35f-e1f2-4ae0-992b-fbb3c2788360","location":"Birmingham","title":"Recoveries Lawyer","years":0}
@@ -165,7 +165,7 @@
 {"closed_at":"2026-10-27","company":"Davies Group","first_seen":"2026-10-26","id":"pinpoint:davies:408de220-070b-49fc-8f12-83bab2c53edd","location":"Liverpool","reposts":1,"title":"Fast Track File Handler"}
 {"closed_at":"2026-12-16","company":"Davies Group","first_seen":"2026-11-10","id":"pinpoint:davies:414fcbef-3b6f-42b8-a8c5-44d81136c7df","location":"Home United Kingdom","remote":true,"skills":["time_management"],"title":"Field Based Property Loss Adjuster London and South East"}
 {"company":"Davies Group","first_seen":"2026-12-17","id":"pinpoint:davies:41728483-932d-4126-8bef-42344fd65b38","location":"Leeds","skills":["cpr","negotiation"],"title":"File Handler Litigated Tactical"}
-{"company":"Davies Group","first_seen":"2026-11-08","id":"pinpoint:davies:426b2cb7-d01b-45e9-9f4a-0628b81e22d2","location":"Home Spain","skills":["agile","ci/cd"],"title":"Fenergo (FenX) Configuration Analyst","years":2}
+{"closed_at":"2026-12-18","company":"Davies Group","first_seen":"2026-11-08","id":"pinpoint:davies:426b2cb7-d01b-45e9-9f4a-0628b81e22d2","location":"Home Spain","skills":["agile","ci/cd"],"title":"Fenergo (FenX) Configuration Analyst","years":2}
 {"company":"Davies Group","first_seen":"2026-11-08","id":"pinpoint:davies:430a7b70-e7d7-4f3d-9efc-3d522191b2d5","location":"Bolton","skills":["negotiation"],"title":"Costs Negotiator"}
 {"closed_at":"2026-12-08","company":"Davies Group","first_seen":"2026-11-08","id":"pinpoint:davies:438e234b-bd0c-4661-8cf9-80791d54e5ee","location":"Bolton","skills":["negotiation"],"title":"Small Claims Motor Handler"}
 {"closed_at":"2026-12-08","company":"Davies Group","first_seen":"2026-11-17","id":"pinpoint:davies:4409dde7-cc53-47b0-9ce0-bc4069113213","location":"Home United States","remote":true,"skills":["customer_service","hipaa","ms_office"],"title":"Policyholder Services Representative I (Remote)"}
@@ -365,7 +365,7 @@
 {"company":"Davies Group","first_seen":"2026-12-14","id":"pinpoint:davies:954adfd7-9327-4307-b021-28ebd6364f77","location":"Preston","title":"Pet Claims Handler"}
 {"company":"Davies Group","first_seen":"2026-12-14","id":"pinpoint:davies:961a117a-a56a-4a07-9cd1-5e5f31d59364","location":"Home United Kingdom","remote":true,"title":"Senior Manger - London & Home Counties"}
 {"company":"Davies Group","first_seen":"2026-11-08","id":"pinpoint:davies:9694a17a-36b4-4ff2-9a00-e7a8357bcdf1","location":"Pune","skills":["accounts_payable","accounts_receivable","sql","erp","project_management"],"title":"3E Systems Expert","years":10}
-{"company":"Davies Group","first_seen":"2026-12-04","id":"pinpoint:davies:96c58c50-d8f4-4fad-bd04-0701eb234afa","location":"Bolton","skills":["negotiation"],"title":"Costs Budgeter","years":2}
+{"closed_at":"2026-12-18","company":"Davies Group","first_seen":"2026-12-04","id":"pinpoint:davies:96c58c50-d8f4-4fad-bd04-0701eb234afa","location":"Bolton","skills":["negotiation"],"title":"Costs Budgeter","years":2}
 {"company":"Davies Group","first_seen":"2026-12-08","id":"pinpoint:davies:96cc64e0-2adb-4ece-99d5-c5080967b200","location":"Home United Kingdom","remote":true,"skills":["procurement","negotiation"],"title":"Client Director - Casualty Claims"}
 {"company":"Davies Group","first_seen":"2026-10-18","id":"pinpoint:davies:98d7f3a1-12bd-45a0-b131-a7a9fbd0c94d","location":"Southampton","skills":["typescript","negotiation"],"title":"Costs Negotiator"}
 {"company":"Davies Group","first_seen":"2026-10-26","id":"pinpoint:davies:99264bd2-9cd4-4618-931f-c4e5792dd778","location":"Vancouver","pay":[50000,65000,"CAD"],"skills":["ms_office"],"title":"Staff Accountant, Forensic Accounting","years":3}
@@ -456,7 +456,7 @@
 {"closed_at":"2026-12-14","company":"Davies Group","first_seen":"2026-12-10","id":"pinpoint:davies:ba3a6c42-9cf1-437a-bbce-afa541268ae4","location":"Pune","reposts":1,"skills":["sql","ms_office","time_management"],"title":"Senior Associate-.NET","years":3}
 {"closed_at":"2026-11-18","company":"Davies Group","first_seen":"2026-11-08","id":"pinpoint:davies:ba8e3132-e947-48cc-96f6-f484d2f7dd46","location":"Glasgow","skills":["customer_service"],"title":"Motor Claims Handler"}
 {"closed_at":"2026-11-26","company":"Davies Group","first_seen":"2026-11-13","id":"pinpoint:davies:bad43e91-3059-4ebf-b775-1d682166dd8b","location":"Belfast","skills":["agile"],"title":"Solicitor","years":2}
-{"company":"Davies Group","first_seen":"2026-11-08","id":"pinpoint:davies:bb563927-fe87-47cb-932c-21ae49d8e752","location":"Bolton","title":"Lead Lawyer - Linked & Organised Fraud"}
+{"closed_at":"2026-12-18","company":"Davies Group","first_seen":"2026-11-08","id":"pinpoint:davies:bb563927-fe87-47cb-932c-21ae49d8e752","location":"Bolton","title":"Lead Lawyer - Linked & Organised Fraud"}
 {"closed_at":"2026-12-17","company":"Davies Group","first_seen":"2026-11-08","id":"pinpoint:davies:bb9c5fbd-0cfb-4616-8d90-9c6b039a65fc","location":"Birmingham","title":"Assistant File Handler - Military Claims"}
 {"closed_at":"2026-10-30","company":"Davies Group","first_seen":"2026-10-18","id":"pinpoint:davies:bc5a65e9-850c-4883-a015-b0fe6b2ab64f","location":"Stoke","skills":["swift"],"title":"Claims Handler"}
 {"company":"Davies Group","first_seen":"2026-11-09","id":"pinpoint:davies:bc827fef-ba9d-4513-8304-da865503f7aa","location":"Birmingham","title":"File Handler"}

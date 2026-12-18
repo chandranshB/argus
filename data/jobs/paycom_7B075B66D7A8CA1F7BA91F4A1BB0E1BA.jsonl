@@ -50,7 +50,7 @@
 {"company":"Ivy Fertility","employment":"full_time","first_seen":"2026-11-25","id":"paycom:7B075B66D7A8CA1F7BA91F4A1BB0E1BA:209504","location":"DAIVF - McKinney - McKinney, TX 75071","title":"Advanced Practice Provider-Nurse Practitioner"}
 {"company":"Ivy Fertility","employment":"full_time","first_seen":"2026-11-25","id":"paycom:7B075B66D7A8CA1F7BA91F4A1BB0E1BA:209518","location":"RPMG - Beverly Hills - Los Angeles, CA 90211","title":"IVF Coordinator - RN/LVN/MA"}
 {"closed_at":"2026-12-17","company":"Ivy Fertility","employment":"full_time","first_seen":"2026-11-25","id":"paycom:7B075B66D7A8CA1F7BA91F4A1BB0E1BA:209542","location":"UFC - Pleasant Grove - Pleasant Grove, UT 84062","title":"3rd Party Assistant"}
-{"company":"Ivy Fertility","employment":"part_time","first_seen":"2026-11-25","id":"paycom:7B075B66D7A8CA1F7BA91F4A1BB0E1BA:209549","location":"UFC - Midvale - Midvale, UT 84047","title":"Phlebotomist"}
+{"closed_at":"2026-12-18","company":"Ivy Fertility","employment":"part_time","first_seen":"2026-11-25","id":"paycom:7B075B66D7A8CA1F7BA91F4A1BB0E1BA:209549","location":"UFC - Midvale - Midvale, UT 84047","title":"Phlebotomist"}
 {"company":"Ivy Fertility","first_seen":"2026-11-25","id":"paycom:7B075B66D7A8CA1F7BA91F4A1BB0E1BA:209568","location":"RPMG - Long Beach - Long Beach, CA 90808","title":"SART Coordinator"}
 {"closed_at":"2026-12-02","company":"Ivy Fertility","employment":"part_time","first_seen":"2026-11-25","id":"paycom:7B075B66D7A8CA1F7BA91F4A1BB0E1BA:209994","location":"LARC - Encino - Encino, CA 91436","title":"Registered Nurse"}
 {"company":"Ivy Fertility","first_seen":"2026-11-25","id":"paycom:7B075B66D7A8CA1F7BA91F4A1BB0E1BA:210011","location":"SDFC - Del Mar - San Diego, CA 92130","reposts":1,"title":"RN"}
@@ -72,3 +72,4 @@
 {"company":"Ivy Fertility","employment":"full_time","first_seen":"2026-12-10","id":"paycom:7B075B66D7A8CA1F7BA91F4A1BB0E1BA:211816","location":"Mission Valley - San Diego, CA 92108","title":"Office Coordinator"}
 {"company":"Ivy Fertility","employment":"full_time","first_seen":"2026-12-11","id":"paycom:7B075B66D7A8CA1F7BA91F4A1BB0E1BA:211948","location":"Ivy Fertility Chicago - Chicago, IL 60661","remote":true,"reposts":1,"skills":["patient_care"],"title":"Patient Care Coordinator"}
 {"company":"Ivy Fertility","first_seen":"2026-12-16","id":"paycom:7B075B66D7A8CA1F7BA91F4A1BB0E1BA:212576","location":"SDFC NY (Bryant Park) - New York, NY 10016","reposts":1,"title":"RN"}
+{"company":"Ivy Fertility","employment":"full_time","first_seen":"2026-12-18","id":"paycom:7B075B66D7A8CA1F7BA91F4A1BB0E1BA:212862","location":"SDFC NY (Bryant Park) - New York, NY 10016","skills":["patient_care"],"title":"3rd Party Coordinator"}
