@@ -41,7 +41,7 @@
 {"company":"Red Nucleus","employment":"full_time","first_seen":"2026-11-08","id":"bamboohr:rednucleus:791","remote":true,"team":"Clinical Research & ITC","title":"Associate, Clinical Operations (RID00214)"}
 {"company":"Red Nucleus","employment":"full_time","first_seen":"2026-11-08","id":"bamboohr:rednucleus:792","remote":true,"team":"Clinical Research & ITC","title":"Associate, Clinical Data Management (RID00216)"}
 {"closed_at":"2026-11-11","company":"Red Nucleus","employment":"full_time","first_seen":"2026-11-08","id":"bamboohr:rednucleus:794","location":"Toronto, Ontario","team":"Project Management","title":"Project Coordinator RID00190"}
-{"company":"Red Nucleus","employment":"full_time","first_seen":"2026-11-08","id":"bamboohr:rednucleus:795","remote":true,"team":"Clinical Research & ITC","title":"Senior Consultant, Advisory (RID00227)"}
+{"company":"Red Nucleus","employment":"full_time","first_seen":"2026-11-08","id":"bamboohr:rednucleus:795","remote":true,"team":"Clinical Research & ITC","title":"Senior Consultant, OCM (RID00227)"}
 {"company":"Red Nucleus","employment":"full_time","first_seen":"2026-11-08","id":"bamboohr:rednucleus:797","location":"Yardley, Pennsylvania","team":"Client Services","title":"Associate Client Engagement Manager - RID00207"}
 {"company":"Red Nucleus","employment":"full_time","first_seen":"2026-11-08","id":"bamboohr:rednucleus:798","remote":true,"team":"Pricing and Market Access","title":"Vice President Value and Access (RID00175)"}
 {"company":"Red Nucleus","employment":"full_time","first_seen":"2026-11-16","id":"bamboohr:rednucleus:799","location":"Pune, Maharashtra","title":"Editorial Associate - RID00223"}
@@ -58,8 +58,8 @@
 {"closed_at":"2026-12-16","company":"Red Nucleus","employment":"contract","first_seen":"2026-11-10","id":"bamboohr:rednucleus:820","location":"London, Greater London","team":"Development","title":"Portfolio Director - RID00240"}
 {"company":"Red Nucleus","employment":"full_time","first_seen":"2026-12-03","id":"bamboohr:rednucleus:824","location":"Toronto, Ontario","team":"Scientific Services","title":"Associate Director, Scientific Services (RID00254)"}
 {"closed_at":"2026-11-20","company":"Red Nucleus","employment":"full_time","first_seen":"2026-11-18","id":"bamboohr:rednucleus:826","location":"Toronto, Ontario","title":"Client Engagement Manager - RID00197"}
-{"company":"Red Nucleus","employment":"full_time","first_seen":"2026-11-19","id":"bamboohr:rednucleus:827","remote":true,"team":"Clinical Research & ITC","title":"Associate Director, R&D Advisory (Clinical)"}
-{"company":"Red Nucleus","employment":"full_time","first_seen":"2026-11-19","id":"bamboohr:rednucleus:828","remote":true,"team":"Clinical Research & ITC","title":"Associate Director, R&D Advisory (IT)"}
+{"company":"Red Nucleus","employment":"full_time","first_seen":"2026-11-19","id":"bamboohr:rednucleus:827","remote":true,"team":"Clinical Research & ITC","title":"Associate Director, R&D Advisory (Clinical) - RID00251"}
+{"company":"Red Nucleus","employment":"full_time","first_seen":"2026-11-19","id":"bamboohr:rednucleus:828","remote":true,"team":"Clinical Research & ITC","title":"Associate Director, R&D Advisory (IT) - RID00250"}
 {"company":"Red Nucleus","employment":"full_time","first_seen":"2026-11-19","id":"bamboohr:rednucleus:829","location":"London, Greater London","team":"Development","title":"Account Director - RID00249"}
 {"company":"Red Nucleus","employment":"full_time","first_seen":"2026-11-20","id":"bamboohr:rednucleus:830","remote":true,"team":"Corporate Services","title":"Director Business Development,  Commercial Solutions - RID00258"}
 {"closed_at":"2026-12-15","company":"Red Nucleus","employment":"full_time","first_seen":"2026-11-24","id":"bamboohr:rednucleus:832","remote":true,"team":"Corporate Services","title":"Inside Sales Associate - RID00127"}
@@ -79,3 +79,7 @@
 {"company":"Red Nucleus","employment":"full_time","first_seen":"2026-12-15","id":"bamboohr:rednucleus:850","remote":true,"team":"Development","title":"Project Manager L&D Solutions - RID00218"}
 {"company":"Red Nucleus","employment":"full_time","first_seen":"2026-12-15","id":"bamboohr:rednucleus:851","location":"London, Greater London","team":"Strategic","title":"Associate Director Medical Affairs Advisory - RID00263"}
 {"company":"Red Nucleus","employment":"contract","first_seen":"2026-12-16","id":"bamboohr:rednucleus:853","remote":true,"team":"COEUS","title":"National Account Director | Psychiatry / Neurology"}
+{"company":"Red Nucleus","employment":"full_time","first_seen":"2026-12-18","id":"bamboohr:rednucleus:854","remote":true,"team":"Clinical Research & ITC","title":"Senior Consultant, OCM (RID00273)"}
+{"company":"Red Nucleus","employment":"full_time","first_seen":"2026-12-18","id":"bamboohr:rednucleus:855","remote":true,"team":"Clinical Research & ITC","title":"Associate Director, Regulatory Advisory (RID00268)"}
+{"company":"Red Nucleus","employment":"full_time","first_seen":"2026-12-18","id":"bamboohr:rednucleus:856","remote":true,"team":"Clinical Research & ITC","title":"Associate Director, Regulatory Advisory (RID00268)"}
+{"company":"Red Nucleus","employment":"full_time","first_seen":"2026-12-18","id":"bamboohr:rednucleus:857","remote":true,"team":"Clinical Research & ITC","title":"Manager, Product Delivery (iTakeControl) - RID00274"}

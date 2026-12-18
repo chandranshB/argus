@@ -145,7 +145,7 @@
 {"company":"JD.com","first_seen":"2026-11-20","id":"jd:jd:222612","location":"广东省","posted":"2026-08-17","team":"京东集团","title":"财务BP岗"}
 {"company":"JD.com","first_seen":"2026-11-20","id":"jd:jd:222626","location":"陕西省","posted":"2026-08-14","reposts":1,"team":"京东物流","title":"骑手副站长岗"}
 {"closed_at":"2026-12-16","company":"JD.com","first_seen":"2026-11-20","id":"jd:jd:222644","location":"北京市","posted":"2026-08-17","team":"京东物流","title":"人才储备岗"}
-{"company":"JD.com","first_seen":"2026-11-09","id":"jd:jd:222662","location":"广东省","posted":"2026-09-04","team":"京东物流","title":"销售岗"}
+{"closed_at":"2026-12-18","company":"JD.com","first_seen":"2026-11-09","id":"jd:jd:222662","location":"广东省","posted":"2026-09-04","team":"京东物流","title":"销售岗"}
 {"company":"JD.com","first_seen":"2026-11-09","id":"jd:jd:222666","location":"河南省","posted":"2026-10-29","team":"京东物流","title":"销售岗"}
 {"closed_at":"2026-11-13","company":"JD.com","first_seen":"2026-11-09","id":"jd:jd:222669","location":"北京市","posted":"2026-10-10","team":"京东工业","title":"销售提升岗"}
 {"closed_at":"2026-11-14","company":"JD.com","first_seen":"2026-11-09","id":"jd:jd:222705","location":"北京市","posted":"2026-09-04","team":"京东零售","title":"软件开发岗"}
@@ -170,7 +170,7 @@
 {"closed_at":"2026-11-17","company":"JD.com","first_seen":"2026-11-09","id":"jd:jd:222816","location":"北京市","posted":"2026-11-03","team":"京东集团","title":"嵌入式工程师岗"}
 {"closed_at":"2026-12-11","company":"JD.com","first_seen":"2026-11-16","id":"jd:jd:222817","location":"北京市","posted":"2026-08-26","team":"京东零售","title":"嵌入式工程师岗"}
 {"closed_at":"2026-11-22","company":"JD.com","first_seen":"2026-11-15","id":"jd:jd:222823","location":"北京市","posted":"2026-09-01","team":"京东健康","title":"业务解决方案岗(非技术)"}
-{"company":"JD.com","first_seen":"2026-11-09","id":"jd:jd:222836","location":"广东省","posted":"2026-10-21","team":"京东工业","title":"解决方案岗"}
+{"closed_at":"2026-12-18","company":"JD.com","first_seen":"2026-11-09","id":"jd:jd:222836","location":"广东省","posted":"2026-10-21","team":"京东工业","title":"解决方案岗"}
 {"closed_at":"2026-12-03","company":"JD.com","first_seen":"2026-11-09","id":"jd:jd:222840","location":"北京市","posted":"2026-11-03","team":"京东集团","title":"算法开发岗"}
 {"closed_at":"2026-11-22","company":"JD.com","first_seen":"2026-11-20","id":"jd:jd:222842","location":"湖南省","posted":"2026-08-19","reposts":1,"team":"京东物流","title":"安全岗"}
 {"closed_at":"2026-12-03","company":"JD.com","first_seen":"2026-11-09","id":"jd:jd:222843","location":"北京市","posted":"2026-11-03","skills":["c++","pytorch","tensorflow"],"team":"京东集团","title":"算法开发岗"}
@@ -343,7 +343,7 @@
 {"company":"JD.com","first_seen":"2026-11-09","id":"jd:jd:223788","location":"辽宁省","posted":"2026-10-16","team":"京东零售","title":"买手岗"}
 {"closed_at":"2026-11-18","company":"JD.com","first_seen":"2026-11-09","id":"jd:jd:223791","location":"北京市","posted":"2026-09-03","team":"京东物流","title":"产品规划岗"}
 {"closed_at":"2026-11-12","company":"JD.com","first_seen":"2026-11-11","id":"jd:jd:223796","location":"北京市","posted":"2026-09-02","reposts":1,"team":"京东物流","title":"软件开发岗"}
-{"company":"JD.com","first_seen":"2026-11-09","id":"jd:jd:223800","location":"北京市","posted":"2026-09-09","team":"京东物流","title":"产品经理岗"}
+{"closed_at":"2026-12-18","company":"JD.com","first_seen":"2026-11-09","id":"jd:jd:223800","location":"北京市","posted":"2026-09-09","team":"京东物流","title":"产品经理岗"}
 {"closed_at":"2026-11-16","company":"JD.com","first_seen":"2026-11-09","id":"jd:jd:223801","location":"湖南省","posted":"2026-09-21","team":"京东物流","title":"仓储品类优化岗"}
 {"company":"JD.com","first_seen":"2026-11-09","id":"jd:jd:223802","location":"广东省","posted":"2026-09-07","team":"京东工业","title":"业务经营岗"}
 {"closed_at":"2026-11-18","company":"JD.com","first_seen":"2026-11-11","id":"jd:jd:223808","location":"北京市","posted":"2026-09-02","reposts":1,"team":"京东物流","title":"软件开发岗"}
@@ -622,7 +622,7 @@
 {"closed_at":"2026-12-10","company":"JD.com","first_seen":"2026-11-09","id":"jd:jd:224638","location":"上海市","posted":"2026-09-14","team":"京东物流","title":"KA销售岗"}
 {"closed_at":"2026-11-16","company":"JD.com","first_seen":"2026-11-09","id":"jd:jd:224641","location":"河南省","posted":"2026-10-09","team":"京东工业","title":"客户经理岗"}
 {"company":"JD.com","first_seen":"2026-11-09","id":"jd:jd:224653","location":"北京市","posted":"2026-09-14","team":"京东零售","title":"采销岗"}
-{"company":"JD.com","first_seen":"2026-11-09","id":"jd:jd:224655","location":"广东省","posted":"2026-10-26","team":"京东物流","title":"销售岗"}
+{"closed_at":"2026-12-18","company":"JD.com","first_seen":"2026-11-09","id":"jd:jd:224655","location":"广东省","posted":"2026-10-26","team":"京东物流","title":"销售岗"}
 {"closed_at":"2026-11-10","company":"JD.com","first_seen":"2026-11-09","id":"jd:jd:224656","location":"海南省","posted":"2026-09-21","team":"京东健康","title":"医技岗"}
 {"company":"JD.com","first_seen":"2026-11-09","id":"jd:jd:224660","location":"北京市","posted":"2026-09-14","team":"京东物流","title":"体验提升岗"}
 {"company":"JD.com","first_seen":"2026-11-09","id":"jd:jd:224662","location":"上海市","posted":"2026-09-14","team":"京东物流","title":"大客户经理岗"}
@@ -793,7 +793,7 @@
 {"closed_at":"2026-11-29","company":"JD.com","first_seen":"2026-11-09","id":"jd:jd:225167","location":"上海市","posted":"2026-10-15","team":"京东物流","title":"数据分析岗"}
 {"company":"JD.com","first_seen":"2026-11-09","id":"jd:jd:225168","location":"北京市","posted":"2026-09-20","team":"京东健康","title":"算法开发岗"}
 {"closed_at":"2026-12-10","company":"JD.com","first_seen":"2026-11-09","id":"jd:jd:225170","location":"北京市","posted":"2026-09-20","team":"京东零售","title":"软件开发岗"}
-{"company":"JD.com","first_seen":"2026-11-09","id":"jd:jd:225175","location":"广东省","posted":"2026-09-20","team":"京东物流","title":"嵌入式工程师岗"}
+{"closed_at":"2026-12-18","company":"JD.com","first_seen":"2026-11-09","id":"jd:jd:225175","location":"广东省","posted":"2026-09-20","team":"京东物流","title":"嵌入式工程师岗"}
 {"closed_at":"2026-11-16","company":"JD.com","first_seen":"2026-11-09","id":"jd:jd:225181","location":"北京市","posted":"2026-09-21","team":"京东物流","title":"服务运营岗"}
 {"company":"JD.com","first_seen":"2026-11-27","id":"jd:jd:225182","location":"内蒙古自治区","posted":"2026-11-27","reposts":59,"team":"京东物流","title":"销售岗"}
 {"closed_at":"2026-11-13","company":"JD.com","first_seen":"2026-11-09","id":"jd:jd:225185","location":"北京市","posted":"2026-09-28","team":"京东零售","title":"产品运营岗"}
@@ -1215,7 +1215,7 @@
 {"closed_at":"2026-11-24","company":"JD.com","first_seen":"2026-11-09","id":"jd:jd:226337","location":"广东省","posted":"2026-10-13","team":"京东零售","title":"产品运营岗"}
 {"company":"JD.com","first_seen":"2026-11-09","id":"jd:jd:226342","location":"北京市","posted":"2026-10-13","team":"京东物流","title":"测试开发岗"}
 {"closed_at":"2026-11-15","company":"JD.com","first_seen":"2026-11-09","id":"jd:jd:226346","location":"四川省","posted":"2026-10-16","team":"京东工业","title":"标案支持岗"}
-{"company":"JD.com","first_seen":"2026-11-09","id":"jd:jd:226347","location":"广东省","posted":"2026-10-13","skills":["c++"],"team":"京东物流","title":"算法开发岗"}
+{"closed_at":"2026-12-18","company":"JD.com","first_seen":"2026-11-09","id":"jd:jd:226347","location":"广东省","posted":"2026-10-13","skills":["c++"],"team":"京东物流","title":"算法开发岗"}
 {"closed_at":"2026-11-18","company":"JD.com","first_seen":"2026-11-09","id":"jd:jd:226349","location":"北京市","posted":"2026-10-13","team":"京东物流","title":"软件开发岗"}
 {"closed_at":"2026-11-19","company":"JD.com","first_seen":"2026-11-09","id":"jd:jd:226350","location":"北京市","posted":"2026-10-13","team":"京东物流","title":"测试开发岗"}
 {"company":"JD.com","first_seen":"2026-11-09","id":"jd:jd:226355","location":"北京市","posted":"2026-10-13","team":"京东零售","title":"商品运营岗"}
@@ -1369,7 +1369,7 @@
 {"company":"JD.com","first_seen":"2026-11-09","id":"jd:jd:226689","location":"北京市","posted":"2026-11-06","team":"京东健康","title":"商务拓展岗"}
 {"closed_at":"2026-11-22","company":"JD.com","first_seen":"2026-11-09","id":"jd:jd:226692","location":"山东省","posted":"2026-10-19","team":"京东物流","title":"运力规划岗"}
 {"company":"JD.com","first_seen":"2026-11-09","id":"jd:jd:226693","location":"新疆维吾尔自治区","posted":"2026-10-20","team":"京东物流","title":"配送运营岗"}
-{"company":"JD.com","first_seen":"2026-11-09","id":"jd:jd:226696","location":"广东省","posted":"2026-10-29","team":"京东物流","title":"仓经理岗(团队负责人)"}
+{"closed_at":"2026-12-18","company":"JD.com","first_seen":"2026-11-09","id":"jd:jd:226696","location":"广东省","posted":"2026-10-29","team":"京东物流","title":"仓经理岗(团队负责人)"}
 {"closed_at":"2026-11-30","company":"JD.com","first_seen":"2026-11-09","id":"jd:jd:226699","location":"广东省","posted":"2026-10-21","team":"京东零售","title":"软件开发岗"}
 {"company":"JD.com","first_seen":"2026-11-09","id":"jd:jd:226700","location":"北京市","posted":"2026-11-03","team":"京东零售","title":"采销岗"}
 {"closed_at":"2026-11-22","company":"JD.com","first_seen":"2026-11-09","id":"jd:jd:226702","location":"山东省","posted":"2026-10-21","team":"京东物流","title":"揽派运营岗"}
@@ -1613,7 +1613,7 @@
 {"closed_at":"2026-11-29","company":"JD.com","first_seen":"2026-11-09","id":"jd:jd:227305","location":"上海市","posted":"2026-11-02","team":"京东集团","title":"业务经理岗"}
 {"closed_at":"2026-12-13","company":"JD.com","first_seen":"2026-11-09","id":"jd:jd:227306","location":"海南省","posted":"2026-11-04","team":"京东健康","title":"信息流运营岗"}
 {"company":"JD.com","first_seen":"2026-11-09","id":"jd:jd:227307","location":"北京市","posted":"2026-11-03","team":"京东健康","title":"用户运营岗"}
-{"company":"JD.com","first_seen":"2026-11-09","id":"jd:jd:227308","location":"广东省","posted":"2026-11-02","team":"京东物流","title":"仓经理岗(团队负责人)"}
+{"closed_at":"2026-12-18","company":"JD.com","first_seen":"2026-11-09","id":"jd:jd:227308","location":"广东省","posted":"2026-11-02","team":"京东物流","title":"仓经理岗(团队负责人)"}
 {"closed_at":"2026-12-18","company":"JD.com","first_seen":"2026-11-09","id":"jd:jd:227309","location":"河南省","posted":"2026-11-03","team":"京东工业","title":"客户经理岗"}
 {"closed_at":"2026-12-06","company":"JD.com","first_seen":"2026-11-09","id":"jd:jd:227310","location":"上海市","posted":"2026-11-09","team":"京东物流","title":"KA项目经理岗"}
 {"closed_at":"2026-11-22","company":"JD.com","first_seen":"2026-11-09","id":"jd:jd:227311","location":"江苏省","posted":"2026-11-02","team":"京东物流","title":"业务经营岗"}
@@ -1649,7 +1649,7 @@
 {"company":"JD.com","first_seen":"2026-11-09","id":"jd:jd:227377","location":"北京市","posted":"2026-11-03","team":"京东物流","title":"大客户经理岗(团队负责人)"}
 {"closed_at":"2026-12-07","company":"JD.com","first_seen":"2026-11-09","id":"jd:jd:227381","location":"北京市","posted":"2026-11-03","team":"京东零售","title":"产品运营岗"}
 {"closed_at":"2026-11-29","company":"JD.com","first_seen":"2026-11-09","id":"jd:jd:227385","location":"四川省","posted":"2026-11-03","team":"京东物流","title":"销售岗"}
-{"company":"JD.com","first_seen":"2026-11-09","id":"jd:jd:227387","location":"北京市","posted":"2026-11-04","team":"京东零售","title":"软件开发岗"}
+{"closed_at":"2026-12-18","company":"JD.com","first_seen":"2026-11-09","id":"jd:jd:227387","location":"北京市","posted":"2026-11-04","team":"京东零售","title":"软件开发岗"}
 {"company":"JD.com","first_seen":"2026-11-09","id":"jd:jd:227392","location":"新疆维吾尔自治区","posted":"2026-11-10","team":"京东工业","title":"品类销售岗"}
 {"closed_at":"2026-12-09","company":"JD.com","first_seen":"2026-11-12","id":"jd:jd:227393","location":"北京市","posted":"2026-11-12","team":"京东物流","title":"算法开发岗"}
 {"company":"JD.com","first_seen":"2026-11-09","id":"jd:jd:227394","location":"北京市","posted":"2026-11-05","team":"京东健康","title":"服务咨询岗"}
@@ -1758,7 +1758,7 @@
 {"company":"JD.com","first_seen":"2026-11-10","id":"jd:jd:227603","location":"湖南省","posted":"2026-11-10","team":"京东物流","title":"KA项目经理岗"}
 {"company":"JD.com","first_seen":"2026-11-09","id":"jd:jd:227606","location":"广东省","posted":"2026-11-09","team":"京东物流","title":"硬件质量测试岗"}
 {"company":"JD.com","first_seen":"2026-11-10","id":"jd:jd:227610","location":"北京市","posted":"2026-11-10","reposts":1,"team":"京东物流","title":"服务方案设计岗"}
-{"company":"JD.com","first_seen":"2026-11-10","id":"jd:jd:227612","location":"北京市","posted":"2026-11-10","team":"京东工业","title":"客户经理岗"}
+{"closed_at":"2026-12-18","company":"JD.com","first_seen":"2026-11-10","id":"jd:jd:227612","location":"北京市","posted":"2026-11-10","team":"京东工业","title":"客户经理岗"}
 {"closed_at":"2026-11-29","company":"JD.com","first_seen":"2026-11-09","id":"jd:jd:227613","location":"天津市","posted":"2026-11-09","team":"京东零售","title":"店长储备岗"}
 {"company":"JD.com","first_seen":"2026-11-10","id":"jd:jd:227617","location":"北京市","posted":"2026-11-10","team":"京东健康","title":"服务咨询岗"}
 {"company":"JD.com","first_seen":"2026-11-24","id":"jd:jd:227618","location":"北京市","posted":"2026-11-24","reposts":2,"team":"京东健康","title":"服务咨询岗"}
@@ -1774,12 +1774,12 @@
 {"company":"JD.com","first_seen":"2026-11-10","id":"jd:jd:227640","location":"安徽省","posted":"2026-11-10","team":"京东零售","title":"店长储备岗"}
 {"company":"JD.com","first_seen":"2026-11-10","id":"jd:jd:227642","location":"北京市","posted":"2026-11-10","skills":["sql"],"team":"京东集团","title":"软件开发岗"}
 {"closed_at":"2026-12-11","company":"JD.com","first_seen":"2026-11-10","id":"jd:jd:227643","location":"北京市","posted":"2026-11-10","team":"京东零售","title":"软件开发岗"}
-{"company":"JD.com","first_seen":"2026-11-18","id":"jd:jd:227646","location":"广东省","posted":"2026-11-18","reposts":3,"team":"京东物流","title":"客户运营岗"}
+{"closed_at":"2026-12-18","company":"JD.com","first_seen":"2026-11-18","id":"jd:jd:227646","location":"广东省","posted":"2026-11-18","reposts":3,"team":"京东物流","title":"客户运营岗"}
 {"company":"JD.com","first_seen":"2026-11-24","id":"jd:jd:227649","location":"北京市","posted":"2026-11-24","reposts":7,"team":"京东零售","title":"采销岗"}
 {"company":"JD.com","first_seen":"2026-11-20","id":"jd:jd:227652","location":"江苏省","posted":"2026-11-20","reposts":4,"team":"京东物流","title":"解决方案岗"}
 {"closed_at":"2026-11-29","company":"JD.com","first_seen":"2026-11-13","id":"jd:jd:227658","location":"北京市","posted":"2026-11-13","team":"京东零售","title":"商品陈列岗"}
 {"company":"JD.com","first_seen":"2026-11-10","id":"jd:jd:227659","location":"海南省","posted":"2026-11-10","team":"京东物流","title":"分拣运营岗(团队负责人)"}
-{"company":"JD.com","first_seen":"2026-11-12","id":"jd:jd:227661","location":"天津市","posted":"2026-11-12","reposts":10,"team":"京东工业","title":"客户经理岗"}
+{"closed_at":"2026-12-18","company":"JD.com","first_seen":"2026-11-12","id":"jd:jd:227661","location":"天津市","posted":"2026-11-12","reposts":10,"team":"京东工业","title":"客户经理岗"}
 {"company":"JD.com","first_seen":"2026-11-10","id":"jd:jd:227662","location":"北京市","posted":"2026-11-10","team":"京东零售","title":"商品研发工程师"}
 {"closed_at":"2026-12-04","company":"JD.com","first_seen":"2026-11-11","id":"jd:jd:227666","location":"海南省","posted":"2026-11-11","team":"京东健康","title":"业务支持岗"}
 {"closed_at":"2026-12-17","company":"JD.com","first_seen":"2026-11-10","id":"jd:jd:227667","location":"贵州省","posted":"2026-11-10","reposts":2,"team":"京东零售","title":"门店拓展岗"}
@@ -1794,7 +1794,7 @@
 {"company":"JD.com","first_seen":"2026-11-25","id":"jd:jd:227685","location":"四川省","posted":"2026-11-25","reposts":56,"team":"京东物流","title":"销售岗"}
 {"company":"JD.com","first_seen":"2026-11-17","id":"jd:jd:227688","location":"北京市","posted":"2026-11-17","reposts":1,"team":"京东物流","title":"行业仓运营岗"}
 {"closed_at":"2026-12-11","company":"JD.com","first_seen":"2026-11-11","id":"jd:jd:227689","location":"上海市","posted":"2026-11-11","team":"京东零售","title":"工程项目经理岗"}
-{"company":"JD.com","first_seen":"2026-11-11","id":"jd:jd:227690","location":"北京市","posted":"2026-11-11","reposts":1,"team":"京东集团","title":"软件开发岗"}
+{"closed_at":"2026-12-18","company":"JD.com","first_seen":"2026-11-11","id":"jd:jd:227690","location":"北京市","posted":"2026-11-11","reposts":1,"team":"京东集团","title":"软件开发岗"}
 {"company":"JD.com","first_seen":"2026-11-17","id":"jd:jd:227691","location":"北京市","posted":"2026-11-17","reposts":1,"team":"京东物流","title":"行业仓运营岗"}
 {"closed_at":"2026-12-06","company":"JD.com","first_seen":"2026-11-12","id":"jd:jd:227692","location":"广东省","posted":"2026-11-12","reposts":4,"team":"京东物流","title":"销售岗"}
 {"company":"JD.com","first_seen":"2026-11-13","id":"jd:jd:227693","location":"北京市","posted":"2026-11-13","reposts":5,"skills":["python"],"team":"京东集团","title":"软件开发岗"}
@@ -1853,7 +1853,7 @@
 {"closed_at":"2026-12-13","company":"JD.com","first_seen":"2026-11-18","id":"jd:jd:227795","location":"北京市","posted":"2026-11-18","reposts":1,"team":"京东物流","title":"KA项目经理岗"}
 {"company":"JD.com","first_seen":"2026-11-24","id":"jd:jd:227796","location":"广东省","posted":"2026-11-23","reposts":4,"team":"京东物流","title":"KA销售岗"}
 {"closed_at":"2026-11-22","company":"JD.com","first_seen":"2026-11-16","id":"jd:jd:227799","location":"湖北省","posted":"2026-11-16","reposts":2,"team":"京东零售","title":"区域经理岗"}
-{"company":"JD.com","first_seen":"2026-11-16","id":"jd:jd:227802","location":"北京市","posted":"2026-11-16","reposts":2,"team":"京东工业","title":"客户运营岗"}
+{"closed_at":"2026-12-18","company":"JD.com","first_seen":"2026-11-16","id":"jd:jd:227802","location":"北京市","posted":"2026-11-16","reposts":2,"team":"京东工业","title":"客户运营岗"}
 {"company":"JD.com","first_seen":"2026-11-20","id":"jd:jd:227804","location":"北京市","posted":"2026-11-20","reposts":4,"team":"京东物流","title":"解决方案岗"}
 {"company":"JD.com","first_seen":"2026-11-17","id":"jd:jd:227806","location":"广东省","posted":"2026-11-17","reposts":1,"team":"京东物流","title":"KA项目经理岗"}
 {"company":"JD.com","first_seen":"2026-11-18","id":"jd:jd:227807","location":"广东省","posted":"2026-11-18","reposts":4,"team":"京东物流","title":"KA销售岗"}
@@ -2051,7 +2051,7 @@
 {"company":"JD.com","first_seen":"2026-12-03","id":"jd:jd:228184","location":"北京市","posted":"2026-12-02","reposts":19,"team":"京东零售","title":"算法开发岗"}
 {"closed_at":"2026-12-13","company":"JD.com","first_seen":"2026-11-27","id":"jd:jd:228186","location":"福建省","posted":"2026-11-27","team":"京东物流","title":"集配站站长岗"}
 {"company":"JD.com","first_seen":"2026-11-27","id":"jd:jd:228187","location":"河南省","posted":"2026-11-27","reposts":59,"team":"京东物流","title":"销售岗"}
-{"company":"JD.com","first_seen":"2026-11-27","id":"jd:jd:228188","location":"北京市","posted":"2026-11-27","reposts":11,"team":"京东零售","title":"算法开发岗"}
+{"closed_at":"2026-12-18","company":"JD.com","first_seen":"2026-11-27","id":"jd:jd:228188","location":"北京市","posted":"2026-11-27","reposts":11,"team":"京东零售","title":"算法开发岗"}
 {"company":"JD.com","first_seen":"2026-11-27","id":"jd:jd:228189","location":"北京市","posted":"2026-11-27","reposts":59,"team":"京东物流","title":"销售岗"}
 {"company":"JD.com","first_seen":"2026-11-27","id":"jd:jd:228192","location":"北京市","posted":"2026-11-27","reposts":1,"team":"京东集团","title":"金融商务拓展岗"}
 {"company":"JD.com","first_seen":"2026-12-02","id":"jd:jd:228193","location":"北京市","posted":"2026-12-01","reposts":4,"team":"京东零售","title":"商品运营岗"}
@@ -2247,6 +2247,7 @@
 {"company":"JD.com","first_seen":"2026-12-15","id":"jd:jd:228580","location":"北京市","posted":"2026-12-15","reposts":13,"team":"京东物流","title":"客户运营岗"}
 {"company":"JD.com","first_seen":"2026-12-15","id":"jd:jd:228582","location":"广东省","posted":"2026-12-15","reposts":6,"team":"京东健康","title":"业务销售岗"}
 {"company":"JD.com","first_seen":"2026-12-14","id":"jd:jd:228583","location":"四川省","posted":"2026-12-14","team":"京东集团","title":"理财师岗(金融)"}
+{"company":"JD.com","first_seen":"2026-12-18","id":"jd:jd:228584","location":"福建省","posted":"2026-12-18","reposts":21,"team":"京东物流","title":"KA项目经理岗"}
 {"company":"JD.com","first_seen":"2026-12-17","id":"jd:jd:228585","location":"北京市","posted":"2026-12-17","reposts":12,"team":"京东健康","title":"医师岗"}
 {"company":"JD.com","first_seen":"2026-12-17","id":"jd:jd:228586","location":"北京市","posted":"2026-12-17","reposts":12,"team":"京东健康","title":"医师岗"}
 {"company":"JD.com","first_seen":"2026-12-14","id":"jd:jd:228589","location":"北京市","posted":"2026-12-14","reposts":30,"team":"京东工业","title":"客户经理岗"}
@@ -2296,4 +2297,8 @@
 {"company":"JD.com","first_seen":"2026-12-17","id":"jd:jd:228698","location":"北京市","posted":"2026-12-17","team":"京东工业","title":"包装设计师"}
 {"company":"JD.com","first_seen":"2026-12-17","id":"jd:jd:228699","location":"江西省","posted":"2026-12-17","reposts":155,"team":"京东物流","title":"销售岗"}
 {"company":"JD.com","first_seen":"2026-12-17","id":"jd:jd:228704","location":"四川省","posted":"2026-12-17","reposts":155,"team":"京东物流","title":"销售岗"}
+{"company":"JD.com","first_seen":"2026-12-18","id":"jd:jd:228705","location":"上海市","posted":"2026-12-18","reposts":6,"team":"京东物流","title":"业务经营岗"}
 {"company":"JD.com","first_seen":"2026-12-18","id":"jd:jd:228711","location":"贵州省","posted":"2026-12-18","reposts":155,"team":"京东物流","title":"销售岗"}
+{"company":"JD.com","first_seen":"2026-12-18","id":"jd:jd:228718","location":"北京市","posted":"2026-12-18","reposts":6,"team":"京东健康","title":"服务咨询岗"}
+{"company":"JD.com","first_seen":"2026-12-18","id":"jd:jd:228719","location":"北京市","posted":"2026-12-18","reposts":6,"team":"京东健康","title":"服务咨询岗"}
+{"company":"JD.com","first_seen":"2026-12-18","id":"jd:jd:228726","location":"广东省","posted":"2026-12-18","reposts":12,"team":"京东健康","title":"医师岗"}

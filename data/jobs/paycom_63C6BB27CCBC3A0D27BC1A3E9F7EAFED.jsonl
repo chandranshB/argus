@@ -15,7 +15,7 @@
 {"company":"Avista Senior Living","first_seen":"2026-11-25","id":"paycom:63C6BB27CCBC3A0D27BC1A3E9F7EAFED:144580","location":"Apache Junction, AZ 85120","title":"Caregiver"}
 {"company":"Avista Senior Living","employment":"part_time","first_seen":"2026-12-16","id":"paycom:63C6BB27CCBC3A0D27BC1A3E9F7EAFED:147201","location":"Nampa, ID 83651","reposts":8,"title":"Cook"}
 {"company":"Avista Senior Living","first_seen":"2026-11-25","id":"paycom:63C6BB27CCBC3A0D27BC1A3E9F7EAFED:158535","location":"Midvale , UT 84047","reposts":2,"title":"Med Tech"}
-{"company":"Avista Senior Living","employment":"full_time","first_seen":"2026-12-16","id":"paycom:63C6BB27CCBC3A0D27BC1A3E9F7EAFED:160418","location":"Lindon, UT 84042","title":"Memory Care Coordinator"}
+{"closed_at":"2026-12-18","company":"Avista Senior Living","employment":"full_time","first_seen":"2026-12-16","id":"paycom:63C6BB27CCBC3A0D27BC1A3E9F7EAFED:160418","location":"Lindon, UT 84042","title":"Memory Care Coordinator"}
 {"company":"Avista Senior Living","first_seen":"2026-11-25","id":"paycom:63C6BB27CCBC3A0D27BC1A3E9F7EAFED:161062","location":"Midvale , UT 84047","title":"CNA"}
 {"closed_at":"2026-12-17","company":"Avista Senior Living","first_seen":"2026-10-01","id":"paycom:63C6BB27CCBC3A0D27BC1A3E9F7EAFED:164891","location":"Meridian, ID 83642","title":"NOC Med Tech/Caregiver"}
 {"closed_at":"2026-12-04","company":"Avista Senior Living","employment":"full_time","first_seen":"2026-11-25","id":"paycom:63C6BB27CCBC3A0D27BC1A3E9F7EAFED:167909","location":"Meridian, ID 83642","reposts":1,"title":"Dishwasher/Kitchen Help"}
@@ -57,7 +57,7 @@
 {"closed_at":"2026-10-08","company":"Avista Senior Living","employment":"full_time","first_seen":"2026-10-01","id":"paycom:63C6BB27CCBC3A0D27BC1A3E9F7EAFED:220295","location":"United States","posted":"2026-05-20","team":"Clinical Managers","title":"Care Coordinator"}
 {"company":"Avista Senior Living","first_seen":"2026-11-25","id":"paycom:63C6BB27CCBC3A0D27BC1A3E9F7EAFED:222900","location":"Mapleton, UT 84664","title":"CNA"}
 {"company":"Avista Senior Living","first_seen":"2026-11-25","id":"paycom:63C6BB27CCBC3A0D27BC1A3E9F7EAFED:222977","location":"Draper, UT 84020","reposts":1,"title":"Server"}
-{"company":"Avista Senior Living","employment":"full_time","first_seen":"2026-11-25","id":"paycom:63C6BB27CCBC3A0D27BC1A3E9F7EAFED:224182","location":"Heber City, UT 84032","reposts":2,"title":"Cook"}
+{"closed_at":"2026-12-18","company":"Avista Senior Living","employment":"full_time","first_seen":"2026-11-25","id":"paycom:63C6BB27CCBC3A0D27BC1A3E9F7EAFED:224182","location":"Heber City, UT 84032","reposts":2,"title":"Cook"}
 {"company":"Avista Senior Living","employment":"full_time","first_seen":"2026-11-25","id":"paycom:63C6BB27CCBC3A0D27BC1A3E9F7EAFED:225933","location":"Peoria, AZ 85383","reposts":1,"title":"Server"}
 {"company":"Avista Senior Living","first_seen":"2026-11-25","id":"paycom:63C6BB27CCBC3A0D27BC1A3E9F7EAFED:226884","location":"Albuquerque, NM 87111","reposts":2,"title":"Med Tech"}
 {"company":"Avista Senior Living","first_seen":"2026-11-25","id":"paycom:63C6BB27CCBC3A0D27BC1A3E9F7EAFED:229529","location":"Orem, UT 84057","reposts":1,"title":"Server"}
@@ -99,7 +99,7 @@
 {"closed_at":"2026-11-25","company":"Avista Senior Living","first_seen":"2026-10-21","id":"paycom:63C6BB27CCBC3A0D27BC1A3E9F7EAFED:240399","location":"United States","posted":"2025-04-07","team":"Sales/Marketing","title":"Move-In Coordinator"}
 {"closed_at":"2026-12-03","company":"Avista Senior Living","employment":"full_time","first_seen":"2026-10-21","id":"paycom:63C6BB27CCBC3A0D27BC1A3E9F7EAFED:240406","location":"Peoria, AZ 85383","title":"Sales Director"}
 {"company":"Avista Senior Living","first_seen":"2026-11-25","id":"paycom:63C6BB27CCBC3A0D27BC1A3E9F7EAFED:240546","location":"South Ogden, UT 84403-5362","title":"Caregiver"}
-{"company":"Avista Senior Living","employment":"full_time","first_seen":"2026-10-24","id":"paycom:63C6BB27CCBC3A0D27BC1A3E9F7EAFED:240630","location":"Mesa, AZ 85215","title":"Onboarding Coordinator"}
+{"closed_at":"2026-12-18","company":"Avista Senior Living","employment":"full_time","first_seen":"2026-10-24","id":"paycom:63C6BB27CCBC3A0D27BC1A3E9F7EAFED:240630","location":"Mesa, AZ 85215","title":"Onboarding Coordinator"}
 {"closed_at":"2026-12-05","company":"Avista Senior Living","employment":"part_time","first_seen":"2026-11-25","id":"paycom:63C6BB27CCBC3A0D27BC1A3E9F7EAFED:240640","location":"Lake Havasu City, AZ 86406","reposts":2,"title":"Cook"}
 {"closed_at":"2026-11-25","company":"Avista Senior Living","employment":"full_time","first_seen":"2026-10-27","id":"paycom:63C6BB27CCBC3A0D27BC1A3E9F7EAFED:240822","location":"United States","posted":"2026-05-20","team":"Admin - Clerical","title":"Receptionist"}
 {"company":"Avista Senior Living","first_seen":"2026-11-26","id":"paycom:63C6BB27CCBC3A0D27BC1A3E9F7EAFED:241579","location":"South Ogden, UT 84403-5362","reposts":1,"title":"Server"}
@@ -117,7 +117,7 @@
 {"closed_at":"2026-12-11","company":"Avista Senior Living","employment":"full_time","first_seen":"2026-12-01","id":"paycom:63C6BB27CCBC3A0D27BC1A3E9F7EAFED:244208","location":"Kingman, AZ 86409","title":"Driver"}
 {"closed_at":"2026-12-15","company":"Avista Senior Living","employment":"full_time","first_seen":"2026-12-02","id":"paycom:63C6BB27CCBC3A0D27BC1A3E9F7EAFED:244227","location":"Meridian, ID 83642","reposts":3,"title":"Dining Services Director"}
 {"closed_at":"2026-12-11","company":"Avista Senior Living","employment":"part_time","first_seen":"2026-12-03","id":"paycom:63C6BB27CCBC3A0D27BC1A3E9F7EAFED:244390","location":"NORTH OGDEN, UT 84414","reposts":2,"title":"Housekeeper"}
-{"company":"Avista Senior Living","first_seen":"2026-12-04","id":"paycom:63C6BB27CCBC3A0D27BC1A3E9F7EAFED:244517","location":"Murray, UT 84121","reposts":2,"title":"Server"}
+{"closed_at":"2026-12-18","company":"Avista Senior Living","first_seen":"2026-12-04","id":"paycom:63C6BB27CCBC3A0D27BC1A3E9F7EAFED:244517","location":"Murray, UT 84121","reposts":2,"title":"Server"}
 {"closed_at":"2026-12-16","company":"Avista Senior Living","first_seen":"2026-12-04","id":"paycom:63C6BB27CCBC3A0D27BC1A3E9F7EAFED:244527","location":"Ellensburg, WA 98926","reposts":2,"title":"Server"}
 {"company":"Avista Senior Living","first_seen":"2026-12-05","id":"paycom:63C6BB27CCBC3A0D27BC1A3E9F7EAFED:244753","location":"Bullhead City, AZ 86442","reposts":2,"title":"Server"}
 {"closed_at":"2026-12-17","company":"Avista Senior Living","employment":"full_time","first_seen":"2026-12-07","id":"paycom:63C6BB27CCBC3A0D27BC1A3E9F7EAFED:244840","location":"Prescott, AZ 86303","reposts":6,"title":"Cook"}
