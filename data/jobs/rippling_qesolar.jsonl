@@ -1,4 +1,4 @@
-{"company":"QE Solar","first_seen":"2026-11-25","id":"rippling:qesolar:0d3494bf-e2ff-4171-88d7-f4849bd9305e","location":"Marietta, GA","team":"DG","title":"Solar Field Technician - Marietta, Georgia"}
+{"closed_at":"2026-12-18","company":"QE Solar","first_seen":"2026-11-25","id":"rippling:qesolar:0d3494bf-e2ff-4171-88d7-f4849bd9305e","location":"Marietta, GA","team":"DG","title":"Solar Field Technician - Marietta, Georgia"}
 {"company":"QE Solar","first_seen":"2026-12-12","id":"rippling:qesolar:193d3809-821a-42cf-b673-06c57028179d","location":"Fresno, CA","team":"DG","title":"Solar Field Technician - Fresno, CA"}
 {"company":"QE Solar","first_seen":"2026-11-08","id":"rippling:qesolar:19abd91e-4275-4179-be00-ff2ee5666b37","location":"San Francisco , CA","team":"DG","title":"Journeyman Electrician -San Francisco"}
 {"company":"QE Solar","first_seen":"2026-11-08","id":"rippling:qesolar:1a483a13-c0af-4a2e-909d-57750996a03c","location":"Springfield, NJ","skills":["payroll"],"team":"CORP","title":"Payroll Administrator - Springfield, NJ"}
@@ -30,9 +30,10 @@
 {"closed_at":"2026-12-04","company":"QE Solar","first_seen":"2026-11-25","id":"rippling:qesolar:802efb61-920a-4918-b30e-8fbfa4ca4043","location":"Pittsburgh, PA","team":"DG","title":"Solar Field Technician - Pittsburgh, PA"}
 {"closed_at":"2026-12-09","company":"QE Solar","first_seen":"2026-11-25","id":"rippling:qesolar:817d5586-0cad-454e-b846-bd76f63b7d46","location":"Arcadia, FL","team":"VEG","title":"Tractor Mower Operator"}
 {"company":"QE Solar","first_seen":"2026-10-19","id":"rippling:qesolar:82b2e0e6-442c-4105-b80a-856427ab4ac9","location":"Philadelphia, PA","team":"DG","title":"Portfolio Lead"}
-{"company":"QE Solar","first_seen":"2026-12-12","id":"rippling:qesolar:86eb3910-8836-4c57-bb79-b2119d7900d9","location":"Chicago, IL","reposts":1,"team":"DG","title":"Solar Field Technician - Chicago, IL"}
+{"company":"QE Solar","first_seen":"2026-12-18","id":"rippling:qesolar:867ff9d5-7ac3-4595-aafc-34b131049015","location":"Ocotillo Wells, CA","team":"UTL","title":"Solar Field Technician - Ocotillo Well, CA"}
+{"closed_at":"2026-12-18","company":"QE Solar","first_seen":"2026-12-12","id":"rippling:qesolar:86eb3910-8836-4c57-bb79-b2119d7900d9","location":"Chicago, IL","reposts":1,"team":"DG","title":"Solar Field Technician - Chicago, IL"}
 {"closed_at":"2026-12-09","company":"QE Solar","first_seen":"2026-11-25","id":"rippling:qesolar:8979754c-35c0-4c58-aae1-c3c899072bbb","location":"Boise, ID","team":"UTL","title":"Solar Field Technician - Boise, ID"}
-{"company":"QE Solar","first_seen":"2026-12-12","id":"rippling:qesolar:8ec75ff1-4efa-48d0-b6fa-e61208129360","location":"Worcester, MA","team":"DG","title":"Journeyman Electrician - Worcester, MA"}
+{"closed_at":"2026-12-18","company":"QE Solar","first_seen":"2026-12-12","id":"rippling:qesolar:8ec75ff1-4efa-48d0-b6fa-e61208129360","location":"Worcester, MA","team":"DG","title":"Journeyman Electrician - Worcester, MA"}
 {"company":"QE Solar","first_seen":"2026-12-15","id":"rippling:qesolar:8fb37050-03a9-47cb-8f51-616315ab8090","location":"Remote (United States)","remote":true,"team":"ENG","title":"Senior Engineering Designer - Remote"}
 {"closed_at":"2026-11-25","company":"QE Solar","first_seen":"2026-10-19","id":"rippling:qesolar:9bfb9e4e-9187-4941-871e-dc318e5ce022","location":"Philadelphia, PA","team":"DG","title":"Portfolio Lead"}
 {"company":"QE Solar","first_seen":"2026-12-02","id":"rippling:qesolar:9c698b1c-6adb-4768-892c-2e4b8566cdf3","location":"Calipatria, CA","team":"UTL","title":"Solar Field Technician - CA"}
@@ -41,7 +42,7 @@
 {"company":"QE Solar","first_seen":"2026-12-15","id":"rippling:qesolar:aa74710a-4abd-4914-9b49-c91bd99813ab","location":"Pittsburgh, PA","reposts":1,"team":"DG","title":"Solar Field Technician - Pittsburgh, PA"}
 {"closed_at":"2026-12-15","company":"QE Solar","first_seen":"2026-12-12","id":"rippling:qesolar:acd2fba7-70eb-432b-b79c-cefb0e0f40dd","location":"Baltimore, MD","team":"DG","title":"Journeyman Electrician - Baltimore, MD"}
 {"closed_at":"2026-12-09","company":"QE Solar","first_seen":"2026-11-25","id":"rippling:qesolar:b1d2b5c1-424d-41c5-b654-2d8c8f4684ed","location":"NJ","team":"DG","title":"Traveling Solar Field Technician - NJ"}
-{"company":"QE Solar","first_seen":"2026-12-12","id":"rippling:qesolar:b31c01da-1106-4a07-89e5-f8e375b773af","location":"Denver, CO","team":"DG","title":"Solar Field Technician - Denver, CO"}
+{"closed_at":"2026-12-18","company":"QE Solar","first_seen":"2026-12-12","id":"rippling:qesolar:b31c01da-1106-4a07-89e5-f8e375b773af","location":"Denver, CO","team":"DG","title":"Solar Field Technician - Denver, CO"}
 {"company":"QE Solar","first_seen":"2026-12-12","id":"rippling:qesolar:b4fb9328-fbee-4435-ae1f-0afc18d2d3a0","location":"Ithaca, NY","team":"DG","title":"Solar Field Technician - Ithaca, NY"}
 {"closed_at":"2026-12-11","company":"QE Solar","first_seen":"2026-11-25","id":"rippling:qesolar:b6b8400a-a743-4751-b431-ce894607bbeb","location":"Scottsdale, AZ","team":"UTL","title":"Control Center Operator - Scottsdale, AZ"}
 {"closed_at":"2026-12-04","company":"QE Solar","first_seen":"2026-11-25","id":"rippling:qesolar:b6ffe286-4820-4f5c-b745-edef4cb38df3","location":"Los Angeles, CA","team":"DG","title":"Solar Field Technician - Los Angeles"}

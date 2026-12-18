@@ -236,6 +236,7 @@
 {"company":"DRW","first_seen":"2026-12-15","id":"greenhouse:drweng:8470759","location":"Chicago","posted":"2026-12-14","skills":["ml","c++","python","java"],"team":"Campus","title":"Discover DRW Technology"}
 {"company":"DRW","first_seen":"2026-12-10","id":"greenhouse:drweng:8472762","location":"London","posted":"2026-12-10","skills":["node.js"],"team":"Cumberland","title":"Business Development Lead - Canton"}
 {"company":"DRW","first_seen":"2026-12-15","id":"greenhouse:drweng:8474234","location":"Singapore","posted":"2026-12-14","team":"Campus","title":"Discover DRW Trading"}
+{"company":"DRW","first_seen":"2026-12-18","id":"greenhouse:drweng:8476101","location":"Singapore","posted":"2026-12-18","skills":["python","linux","airflow","docker","kubernetes"],"team":"IO - Linux Engineering","title":"HPC Solutions Engineer"}
 {"company":"DRW","first_seen":"2026-12-11","id":"greenhouse:drweng:8476610","location":"London","posted":"2026-12-11","skills":["talent_acquisition","payroll","hris"],"team":"Talent Acquisition Operations","title":"Talent Acquisition Operations Lead","years":3}
 {"company":"DRW","first_seen":"2026-12-16","id":"greenhouse:drweng:8477538","location":"Chicago","pay":[130000,170000,"USD"],"posted":"2026-12-15","skills":["linux","sql","python"],"team":"Security","title":"Senior Vulnerability Management Analyst"}
 {"company":"DRW","first_seen":"2026-12-15","id":"greenhouse:drweng:8485009","location":"London","posted":"2026-12-14","team":"Campus","title":"Discover DRW - London"}
@@ -243,4 +244,5 @@
 {"company":"DRW","first_seen":"2026-12-16","id":"greenhouse:drweng:8488507","location":"Austin","posted":"2026-12-16","skills":["linux","sql","python"],"team":"Security","title":"Senior Vulnerability Management Analyst","years":3}
 {"company":"DRW","first_seen":"2026-12-16","id":"greenhouse:drweng:8488527","location":"New York City","pay":[130000,170000,"USD"],"posted":"2026-12-16","skills":["linux","sql","python"],"team":"Security","title":"Senior Vulnerability Management Analyst"}
 {"company":"DRW","first_seen":"2026-12-16","id":"greenhouse:drweng:8488767","location":"London","posted":"2026-12-15","skills":["python","linux","airflow","docker","kubernetes"],"team":"IO - Linux Engineering","title":"HPC Solutions Engineer - Enterprise Infrastructure"}
+{"company":"DRW","first_seen":"2026-12-18","id":"greenhouse:drweng:8497710","location":"London","posted":"2026-12-18","skills":["python","sql","excel","tableau","git"],"team":"Risk Management","title":"Risk Analyst - Risk Management","years":3}
 {"company":"DRW","first_seen":"2026-10-29","id":"greenhouse:drweng:981628","location":"London","posted":"2026-06-22","team":"Cumberland","title":"OTC Cryptocurrency Trader","years":2}

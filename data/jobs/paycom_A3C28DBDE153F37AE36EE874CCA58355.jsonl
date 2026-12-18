@@ -65,7 +65,7 @@
 {"closed_at":"2026-11-28","company":"Flowco","employment":"full_time","first_seen":"2026-10-27","id":"paycom:A3C28DBDE153F37AE36EE874CCA58355:547494","location":"El Reno Manufacturing - El Reno, OK 73036","skills":["welding"],"title":"Welder 3G"}
 {"closed_at":"2026-11-25","company":"Flowco","first_seen":"2026-10-28","id":"paycom:A3C28DBDE153F37AE36EE874CCA58355:547540","location":"United States","posted":"2026-07-27","title":"Warehouse Associate NM"}
 {"closed_at":"2026-12-02","company":"Flowco","employment":"full_time","first_seen":"2026-10-28","id":"paycom:A3C28DBDE153F37AE36EE874CCA58355:547542","location":"Flowco Corporate - Houston, TX 77056","title":"Engineering Rotational Program, 2027"}
-{"closed_at":"2026-12-02","company":"Flowco","first_seen":"2026-10-29","id":"paycom:A3C28DBDE153F37AE36EE874CCA58355:547757","location":"Manufacturing WY - Gillette, WY 82716","title":"Field Service Technician WY"}
+{"company":"Flowco","first_seen":"2026-10-29","id":"paycom:A3C28DBDE153F37AE36EE874CCA58355:547757","location":"Manufacturing WY - Gillette, WY 82716","title":"Field Service Technician WY"}
 {"company":"Flowco","first_seen":"2026-11-25","id":"paycom:A3C28DBDE153F37AE36EE874CCA58355:547813","location":"SSOK - El Reno, OK 73036","title":"Area Supervisor"}
 {"closed_at":"2026-11-28","company":"Flowco","first_seen":"2026-11-25","id":"paycom:A3C28DBDE153F37AE36EE874CCA58355:548384","location":"TX-ESP-MIDLD - Midland, TX 79706","title":"Gas Lift Technician"}
 {"closed_at":"2026-12-04","company":"Flowco","first_seen":"2026-11-25","id":"paycom:A3C28DBDE153F37AE36EE874CCA58355:548596","location":"McClung Management Legal Address (K1) - Kilgore, TX 75662","title":"Material Handler"}
@@ -110,3 +110,5 @@
 {"company":"Flowco","employment":"full_time","first_seen":"2026-12-16","id":"paycom:A3C28DBDE153F37AE36EE874CCA58355:559196","location":"Field Shop Bakken - Watford City, ND 58854","title":"Yard and Warehouse Associate"}
 {"company":"Flowco","first_seen":"2026-12-17","id":"paycom:A3C28DBDE153F37AE36EE874CCA58355:559698","location":"El Reno Manufacturing - El Reno, OK 73036","skills":["welding"],"title":"Welder - Bottle Shop"}
 {"company":"Flowco","first_seen":"2026-12-17","id":"paycom:A3C28DBDE153F37AE36EE874CCA58355:559702","location":"El Reno Manufacturing - El Reno, OK 73036","title":"Panel Builder"}
+{"company":"Flowco","employment":"full_time","first_seen":"2026-12-18","id":"paycom:A3C28DBDE153F37AE36EE874CCA58355:559893","location":"Flowco Corporate - Houston, TX 77056","title":"Administrative Assistant/Receptionist"}
+{"company":"Flowco","first_seen":"2026-12-18","id":"paycom:A3C28DBDE153F37AE36EE874CCA58355:559991","location":"ENM-C & NWNM - Carlsbad, NM 88220","title":"Area Supervisor"}

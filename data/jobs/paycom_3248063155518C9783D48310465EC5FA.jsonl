@@ -128,8 +128,8 @@
 {"closed_at":"2026-12-16","company":"MEDIKO","first_seen":"2026-12-08","id":"paycom:3248063155518C9783D48310465EC5FA:562665","location":"Accomack County Jail - Accomack, VA 23301","title":"Licensed Practical Nurse PM SHIFT"}
 {"company":"MEDIKO","first_seen":"2026-12-08","id":"paycom:3248063155518C9783D48310465EC5FA:562674","location":"Accomack County Jail - Accomack, VA 23301","title":"Licensed Practical Nurse PM SHIFT - PT"}
 {"company":"MEDIKO","employment":"part_time","first_seen":"2026-12-08","id":"paycom:3248063155518C9783D48310465EC5FA:562685","location":"Catawba County Detention - Newton, NC 28658","title":"Certified Medical Assistant CCMA Required Part Time"}
-{"company":"MEDIKO","first_seen":"2026-12-08","id":"paycom:3248063155518C9783D48310465EC5FA:562697","location":"Pender County Jail - Burgaw, NC 28425","title":"Licensed Practical Nurse AM SHIFT - PT"}
-{"company":"MEDIKO","first_seen":"2026-12-08","id":"paycom:3248063155518C9783D48310465EC5FA:562704","location":"Union County Detention Center - Monroe, NC 28112","title":"Licensed Practical Nurse Weekend Days"}
+{"company":"MEDIKO","employment":"part_time","first_seen":"2026-12-08","id":"paycom:3248063155518C9783D48310465EC5FA:562697","location":"Pender County Jail - Burgaw, NC 28425","title":"Licensed Practical Nurse AM SHIFT - Part time"}
+{"company":"MEDIKO","first_seen":"2026-12-08","id":"paycom:3248063155518C9783D48310465EC5FA:562704","location":"Union County Detention Center - Monroe, NC 28112","title":"Licensed Practical Nurse Weekend Day Shift"}
 {"company":"MEDIKO","first_seen":"2026-12-08","id":"paycom:3248063155518C9783D48310465EC5FA:562717","location":"Athens Clarke County Jail - Athens, GA 30605","reposts":1,"skills":["patient_care"],"title":"Registered Nurse Day Shift"}
 {"company":"MEDIKO","first_seen":"2026-12-08","id":"paycom:3248063155518C9783D48310465EC5FA:562726","location":"Athens Clarke County Jail - Athens, GA 30605","reposts":1,"skills":["patient_care"],"title":"Registered Nurse Night Shift"}
 {"company":"MEDIKO","first_seen":"2026-12-08","id":"paycom:3248063155518C9783D48310465EC5FA:562737","location":"Athens Clarke County Jail - Athens, GA 30605","title":"Licensed Practical Nurse Night Shift"}
@@ -224,7 +224,7 @@
 {"company":"MEDIKO","first_seen":"2026-12-10","id":"paycom:3248063155518C9783D48310465EC5FA:564199","location":"Lynnwood City Jail - Lynwood, WA 98036","reposts":1,"skills":["patient_care"],"title":"Registered Nurse PM SHIFT"}
 {"company":"MEDIKO","first_seen":"2026-12-10","id":"paycom:3248063155518C9783D48310465EC5FA:564210","location":"Lynnwood City Jail - Lynwood, WA 98036","reposts":2,"title":"Health Services Administrator RN"}
 {"company":"MEDIKO","first_seen":"2026-12-10","id":"paycom:3248063155518C9783D48310465EC5FA:564639","location":"Dauphin County Prison - Harrisburg, PA 17111","title":"Licensed Practical Nurse MAT M-F"}
-{"company":"MEDIKO","first_seen":"2026-12-10","id":"paycom:3248063155518C9783D48310465EC5FA:564657","location":"Catawba County Detention - Newton, NC 28658","skills":["patient_care"],"title":"Registered Nurse AM SHIFT"}
+{"company":"MEDIKO","first_seen":"2026-12-10","id":"paycom:3248063155518C9783D48310465EC5FA:564657","location":"Catawba County Detention - Newton, NC 28658","title":"Registered Nurse AM Shift"}
 {"company":"MEDIKO","first_seen":"2026-12-10","id":"paycom:3248063155518C9783D48310465EC5FA:564673","location":"Rockbridge Regional Jail - Lexington, VA 24450","title":"Licensed Mental Health Professional AM SHIFT"}
 {"company":"MEDIKO","first_seen":"2026-12-10","id":"paycom:3248063155518C9783D48310465EC5FA:564984","location":"MEDIKO Corporate - HENRICO, VA 23233","title":"Chief Financial Officer"}
 {"company":"MEDIKO","first_seen":"2026-12-10","id":"paycom:3248063155518C9783D48310465EC5FA:564995","location":"Accomack County Jail - Accomack, VA 23301","reposts":1,"title":"Licensed Practical Nurse - PRN"}
@@ -233,7 +233,7 @@
 {"company":"MEDIKO","first_seen":"2026-12-12","id":"paycom:3248063155518C9783D48310465EC5FA:565220","location":"Bedford County Jail - Bedford, PA 15522","title":"Licensed Mental Health Professional PRN"}
 {"company":"MEDIKO","first_seen":"2026-12-12","id":"paycom:3248063155518C9783D48310465EC5FA:565227","location":"Catawba County Detention - Newton, NC 28658","title":"Licensed Mental Health Professional - PRN"}
 {"company":"MEDIKO","first_seen":"2026-12-12","id":"paycom:3248063155518C9783D48310465EC5FA:565231","location":"Cowlitz County Correctional Facilities - Longview, WA 98632","title":"Licensed Mental Health Professional - PRN"}
-{"company":"MEDIKO","first_seen":"2026-12-12","id":"paycom:3248063155518C9783D48310465EC5FA:565261","location":"Catawba County Detention - Newton, NC 28658","skills":["patient_care"],"title":"Registered Nurse - PRN"}
+{"company":"MEDIKO","first_seen":"2026-12-12","id":"paycom:3248063155518C9783D48310465EC5FA:565261","location":"Catawba County Detention - Newton, NC 28658","title":"Registered Nurse - PRN"}
 {"company":"MEDIKO","first_seen":"2026-12-12","id":"paycom:3248063155518C9783D48310465EC5FA:565269","location":"Nisqually Correctional Facility - Olympia, WA 98513","title":"Licensed Mental Health Professional - PRN"}
 {"closed_at":"2026-12-16","company":"MEDIKO","first_seen":"2026-12-12","id":"paycom:3248063155518C9783D48310465EC5FA:565304","location":"Norfolk City Jail - Norfolk, VA 23510","reposts":1,"title":"Licensed Practical Nurse - PRN"}
 {"closed_at":"2026-12-16","company":"MEDIKO","first_seen":"2026-12-12","id":"paycom:3248063155518C9783D48310465EC5FA:565318","location":"Norfolk City Jail - Norfolk, VA 23510","skills":["patient_care"],"title":"Registered Nurse - PRN"}
@@ -249,7 +249,7 @@
 {"company":"MEDIKO","first_seen":"2026-12-12","id":"paycom:3248063155518C9783D48310465EC5FA:565430","location":"San Benito County Jail - Hollister, CA 95023","title":"Licensed Mental Health Professional - PRN"}
 {"company":"MEDIKO","first_seen":"2026-12-12","id":"paycom:3248063155518C9783D48310465EC5FA:565436","location":"South Correctional Entity (SCORE) - Des Moines, WA 98198","title":"Registered Nurse - PRN"}
 {"company":"MEDIKO","first_seen":"2026-12-12","id":"paycom:3248063155518C9783D48310465EC5FA:565449","location":"South Correctional Entity (SCORE) - Des Moines, WA 98198","reposts":1,"title":"Licensed Practical Nurse - PRN"}
-{"company":"MEDIKO","first_seen":"2026-12-12","id":"paycom:3248063155518C9783D48310465EC5FA:565464","location":"Union County Detention Center - Monroe, NC 28112","skills":["patient_care"],"title":"Registered Nurse -PRN"}
+{"company":"MEDIKO","first_seen":"2026-12-12","id":"paycom:3248063155518C9783D48310465EC5FA:565464","location":"Union County Detention Center - Monroe, NC 28112","title":"Registered Nurse -PRN"}
 {"company":"MEDIKO","first_seen":"2026-12-12","id":"paycom:3248063155518C9783D48310465EC5FA:565472","location":"Union County Detention Center - Monroe, NC 28112","reposts":1,"title":"Licensed Practical Nurse - PRN"}
 {"company":"MEDIKO","first_seen":"2026-12-12","id":"paycom:3248063155518C9783D48310465EC5FA:565480","location":"Union County Detention Center - Monroe, NC 28112","title":"Licensed Mental Health Professional - PRN"}
 {"company":"MEDIKO","first_seen":"2026-12-12","id":"paycom:3248063155518C9783D48310465EC5FA:565486","location":"York County Prison - York, PA 17402","reposts":1,"title":"Licensed Practical Nurse - PRN"}
@@ -295,6 +295,7 @@
 {"company":"MEDIKO","first_seen":"2026-12-16","id":"paycom:3248063155518C9783D48310465EC5FA:566463","location":"Rockbridge Regional Jail - Lexington, VA 24450","reposts":6,"title":"Licensed Practical Nurse - PRN"}
 {"company":"MEDIKO","first_seen":"2026-12-16","id":"paycom:3248063155518C9783D48310465EC5FA:566475","location":"York County Prison - York, PA 17402","reposts":1,"title":"Licensed Mental Health Professional - PRN"}
 {"company":"MEDIKO","first_seen":"2026-12-16","id":"paycom:3248063155518C9783D48310465EC5FA:566487","location":"Pender County Jail - Burgaw, NC 28425","reposts":6,"title":"Licensed Practical Nurse - PRN"}
-{"company":"MEDIKO","first_seen":"2026-12-16","id":"paycom:3248063155518C9783D48310465EC5FA:566500","location":"Pender County Jail - Burgaw, NC 28425","reposts":6,"skills":["patient_care"],"title":"Registered Nurse - PRN"}
+{"company":"MEDIKO","first_seen":"2026-12-16","id":"paycom:3248063155518C9783D48310465EC5FA:566500","location":"Pender County Jail - Burgaw, NC 28425","reposts":6,"title":"Registered Nurse - PRN"}
 {"company":"MEDIKO","first_seen":"2026-12-16","id":"paycom:3248063155518C9783D48310465EC5FA:566551","location":"South Correctional Entity (SCORE) - Des Moines, WA 98198","reposts":1,"title":"Psychiatric Nurse Practitioner - PRN"}
 {"company":"MEDIKO","first_seen":"2026-12-16","id":"paycom:3248063155518C9783D48310465EC5FA:566893","location":"Accomack County Jail - Accomack, VA 23301","title":"Licensed Practical Nurse AM SHIFT - PT"}
+{"company":"MEDIKO","first_seen":"2026-12-18","id":"paycom:3248063155518C9783D48310465EC5FA:567194","location":"Cowlitz County Correctional Facilities - Longview, WA 98632","reposts":1,"title":"Psychiatrist"}

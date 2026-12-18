@@ -54,7 +54,7 @@
 {"company":"Patriot At Home","employment":"full_time","first_seen":"2026-10-30","id":"bamboohr:patriotathome:689","location":"Akron, Ohio","team":"Nursing","title":"Home Health Wound Care CERTIFIED Nurse - (LPN or RN)"}
 {"closed_at":"2026-12-10","company":"Patriot At Home","first_seen":"2026-10-30","id":"bamboohr:patriotathome:691","location":"Bethel, Ohio","team":"Therapy","title":"Occupational Therapist- PRN"}
 {"company":"Patriot At Home","first_seen":"2026-10-30","id":"bamboohr:patriotathome:692","location":"Girard, Ohio","team":"Outpatient","title":"Outpatient Physical Therapist Assistant, PRN"}
-{"company":"Patriot At Home","employment":"full_time","first_seen":"2026-10-30","id":"bamboohr:patriotathome:693","location":"Girard, Ohio","team":"Admin","title":"Medical Biller"}
+{"closed_at":"2026-12-18","company":"Patriot At Home","employment":"full_time","first_seen":"2026-10-30","id":"bamboohr:patriotathome:693","location":"Girard, Ohio","team":"Admin","title":"Medical Biller"}
 {"closed_at":"2026-11-08","company":"Patriot At Home","employment":"full_time","first_seen":"2026-10-30","id":"bamboohr:patriotathome:694","location":"Uniontown, Ohio","team":"Admin","title":"Medical Biller"}
 {"company":"Patriot At Home","first_seen":"2026-10-30","id":"bamboohr:patriotathome:695","location":"Cortland, Ohio","team":"Therapy","title":"Occupational Therapist Assistant, PRN"}
 {"closed_at":"2026-11-08","company":"Patriot At Home","employment":"full_time","first_seen":"2026-10-30","id":"bamboohr:patriotathome:696","location":"Warren, Ohio","team":"Nursing","title":"LPN (Licensed Practical Nurse) - Homecare"}
@@ -68,7 +68,7 @@
 {"company":"Patriot At Home","employment":"full_time","first_seen":"2026-11-08","id":"bamboohr:patriotathome:705","location":"Girard, Ohio","team":"Hospice","title":"Hospice RN Case Manager"}
 {"company":"Patriot At Home","employment":"full_time","first_seen":"2026-11-08","id":"bamboohr:patriotathome:706","location":"Cincinnati, Ohio","team":"Nursing","title":"Weekend On-Call Homecare RN"}
 {"closed_at":"2026-11-16","company":"Patriot At Home","employment":"full_time","first_seen":"2026-11-08","id":"bamboohr:patriotathome:707","location":"Delhi, Ohio","team":"Nursing","title":"LPN (Licensed Practical Nurse)"}
-{"company":"Patriot At Home","employment":"full_time","first_seen":"2026-11-08","id":"bamboohr:patriotathome:708","location":"Girard, Ohio","skills":["payroll"],"team":"Admin","title":"Payroll & Benefits Specialist"}
+{"closed_at":"2026-12-18","company":"Patriot At Home","employment":"full_time","first_seen":"2026-11-08","id":"bamboohr:patriotathome:708","location":"Girard, Ohio","skills":["payroll"],"team":"Admin","title":"Payroll & Benefits Specialist"}
 {"closed_at":"2026-11-16","company":"Patriot At Home","employment":"full_time","first_seen":"2026-11-10","id":"bamboohr:patriotathome:709","location":"Girard, Ohio","team":"Admin","title":"Medical Administrative Assistant"}
 {"company":"Patriot At Home","employment":"part_time","first_seen":"2026-11-13","id":"bamboohr:patriotathome:710","location":"Medina, Ohio","team":"HHA","title":"Home Health STNA - Part-Time/STNA"}
 {"closed_at":"2026-12-10","company":"Patriot At Home","employment":"full_time","first_seen":"2026-11-13","id":"bamboohr:patriotathome:711","location":"Cincinnati, Ohio","team":"Admin","title":"Therapy Scheduler"}
@@ -78,3 +78,7 @@
 {"company":"Patriot At Home","employment":"full_time","first_seen":"2026-12-08","id":"bamboohr:patriotathome:715","location":"Girard, Ohio","skills":["accounts_payable"],"team":"Admin","title":"Accounts Payable & Purchasing Specialist"}
 {"company":"Patriot At Home","employment":"full_time","first_seen":"2026-12-10","id":"bamboohr:patriotathome:717","location":"Barberton, Ohio","reposts":3,"team":"Nursing","title":"RN Homecare Field Case Manager"}
 {"company":"Patriot At Home","employment":"full_time","first_seen":"2026-12-14","id":"bamboohr:patriotathome:718","location":"Girard, Ohio","reposts":1,"team":"Hospice","title":"Hospice Weekend RN"}
+{"company":"Patriot At Home","employment":"full_time","first_seen":"2026-12-18","id":"bamboohr:patriotathome:719","location":"Massillon, Ohio","reposts":4,"team":"Nursing","title":"RN Homecare Field Case Manager"}
+{"company":"Patriot At Home","employment":"full_time","first_seen":"2026-12-18","id":"bamboohr:patriotathome:720","location":"Canton , Ohio","reposts":4,"team":"Nursing","title":"RN Homecare Field Case Manager"}
+{"company":"Patriot At Home","employment":"full_time","first_seen":"2026-12-18","id":"bamboohr:patriotathome:722","location":"Akron, Ohio","team":"Nursing","title":"RN Homecare Field Case Manager PRN"}
+{"company":"Patriot At Home","first_seen":"2026-12-18","id":"bamboohr:patriotathome:723","location":"Canton , Ohio","team":"Nursing","title":"RN Homecare Field Case Manager PRN"}

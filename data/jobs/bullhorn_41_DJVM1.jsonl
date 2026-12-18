@@ -14,7 +14,7 @@
 {"company":"Optomi","employment":"internship","first_seen":"2026-11-08","id":"bullhorn:41/DJVM1:39759","location":"Nacogdoches, Texas","skills":["javascript","python","java","git","agile","c++"],"title":"Software Engineer Intern"}
 {"company":"Optomi","employment":"internship","first_seen":"2026-11-08","id":"bullhorn:41/DJVM1:39762","location":"Nacogdoches, Texas","title":"Meridian Program Internship Coordinator"}
 {"company":"Optomi","first_seen":"2026-11-08","id":"bullhorn:41/DJVM1:41023","location":"Brewton, Alabama","title":"Tech Foundry Analyst"}
-{"company":"Optomi","employment":"contract","first_seen":"2026-11-08","id":"bullhorn:41/DJVM1:43580","location":"Charlotte, North Carolina","skills":["ml","llm","python","aws","azure"],"title":"AI Security Detection Engineer","years":3}
+{"closed_at":"2026-12-18","company":"Optomi","employment":"contract","first_seen":"2026-11-08","id":"bullhorn:41/DJVM1:43580","location":"Charlotte, North Carolina","skills":["ml","llm","python","aws","azure"],"title":"AI Security Detection Engineer","years":3}
 {"closed_at":"2026-11-09","company":"Optomi","first_seen":"2026-11-08","id":"bullhorn:41/DJVM1:44411","location":"Reston, Virginia","title":"Pre-Sales Architect – Network Security"}
 {"closed_at":"2026-11-10","company":"Optomi","first_seen":"2026-11-08","id":"bullhorn:41/DJVM1:44651","location":"Fort Worth, Texas","skills":["python","linux","java","git","ci/cd"],"title":"Staff Software Engineer- Server Infrastructure & Automation"}
 {"closed_at":"2026-11-24","company":"Optomi","first_seen":"2026-11-08","id":"bullhorn:41/DJVM1:44704","location":"Edenton, North Carolina","posted":"2026-08-20","skills":["forecasting","customer_service","excel","powerpoint"],"team":"Edenton, NC","title":"WFM Analyst","years":2}
@@ -90,7 +90,7 @@
 {"company":"Optomi","first_seen":"2026-11-08","id":"bullhorn:41/DJVM1:463","location":"Dallas, Texas","skills":["project_management","pmp"],"title":"Senior Project Manager"}
 {"closed_at":"2026-12-08","company":"Optomi","first_seen":"2026-11-25","id":"bullhorn:41/DJVM1:46310","location":"Tahlequah, Oklahoma","skills":["customer_service"],"title":"IT Site Administrator"}
 {"closed_at":"2026-12-16","company":"Optomi","first_seen":"2026-11-20","id":"bullhorn:41/DJVM1:46321","location":"Wilmington, Delaware","title":"Directory Services Leader"}
-{"company":"Optomi","employment":"contract","first_seen":"2026-12-02","id":"bullhorn:41/DJVM1:46331","location":"chicago, Illinois","title":"Technical Program Lead – Cybersecurity / SOC Migration"}
+{"closed_at":"2026-12-18","company":"Optomi","employment":"contract","first_seen":"2026-12-02","id":"bullhorn:41/DJVM1:46331","location":"chicago, Illinois","title":"Technical Program Lead – Cybersecurity / SOC Migration"}
 {"closed_at":"2026-12-08","company":"Optomi","first_seen":"2026-11-24","id":"bullhorn:41/DJVM1:46349","location":"Jasper, Texas","posted":"2026-11-23","reposts":7,"skills":["customer_service","crm"],"team":"Jasper, TX","title":"Tech Foundry Analyst"}
 {"company":"Optomi","first_seen":"2026-11-25","id":"bullhorn:41/DJVM1:46368","location":"Brewton, Alabama","posted":"2026-12-04","reposts":1,"team":"Brewton, AL","title":"SOC Analyst","years":1}
 {"company":"Optomi","first_seen":"2026-11-25","id":"bullhorn:41/DJVM1:46373","location":"Brewton, Alabama","posted":"2026-11-30","skills":["social_media","ms_office"],"team":"Brewton, AL","title":"Talent Sourcer/Recruiter"}
@@ -105,7 +105,7 @@
 {"company":"Optomi","first_seen":"2026-12-16","id":"bullhorn:41/DJVM1:46624","location":"North Wilkesboro, North Carolina","posted":"2026-12-15","reposts":15,"skills":["negotiation","crm","react"],"team":"North Wilkesboro, NC","title":"Tech Foundry Analyst","years":2}
 {"company":"Optomi","first_seen":"2026-12-16","id":"bullhorn:41/DJVM1:46664","location":"Round Rock, Texas","skills":["kubernetes","agile","scrum","python","c#","java","javascript","typescript"],"title":"Senior Cloud Platform Infrastructure Engineer"}
 {"company":"Optomi","first_seen":"2026-12-16","id":"bullhorn:41/DJVM1:46668","location":"Crockett, Texas","posted":"2026-12-16","skills":["customer_service"],"team":"Crockett, TX","title":"Team Lead"}
-{"company":"Optomi","first_seen":"2026-12-16","id":"bullhorn:41/DJVM1:46671","location":"Crockett, Texas","posted":"2026-12-16","team":"Crockett, TX","title":"Operations Manager"}
+{"closed_at":"2026-12-18","company":"Optomi","first_seen":"2026-12-16","id":"bullhorn:41/DJVM1:46671","location":"Crockett, Texas","posted":"2026-12-16","team":"Crockett, TX","title":"Operations Manager"}
 {"company":"Optomi","first_seen":"2026-12-17","id":"bullhorn:41/DJVM1:46696","location":"Brewton, Alabama","posted":"2026-12-17","reposts":6,"skills":["customer_service"],"team":"Brewton, AL","title":"CX Analyst"}
 {"company":"Optomi","employment":"contract","first_seen":"2026-11-08","id":"bullhorn:41/DJVM1:468","location":"Dallas, Texas","skills":["agile","sql","ms_office","powerpoint"],"title":"Business Analyst","years":5}
 {"company":"Optomi","employment":"contract","first_seen":"2026-11-08","id":"bullhorn:41/DJVM1:718","location":"Marietta, Georgia","title":"Sr. Network Engineer"}

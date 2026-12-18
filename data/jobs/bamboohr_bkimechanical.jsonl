@@ -35,7 +35,7 @@
 {"closed_at":"2026-11-12","company":"Batchelor & Kimball","first_seen":"2026-11-08","id":"bamboohr:bkimechanical:517","location":"Fayetteville, Georgia","team":"BKI Georgia Field","title":"Administrative Assistant"}
 {"company":"Batchelor & Kimball","first_seen":"2026-11-08","id":"bamboohr:bkimechanical:518","location":"Haskell, Texas","team":"BKI Texas Office","title":"Senior Project Manager"}
 {"company":"Batchelor & Kimball","first_seen":"2026-11-08","id":"bamboohr:bkimechanical:519","location":"Conyers, Georgia","team":"BKI Georgia Main Office","title":"Database Engineer"}
-{"company":"Batchelor & Kimball","first_seen":"2026-11-08","id":"bamboohr:bkimechanical:520","location":"Conyers, Georgia","skills":["cdl"],"team":"BKI Field Based Office","title":"CDL A Driver/Warehouse Associate"}
+{"closed_at":"2026-12-18","company":"Batchelor & Kimball","first_seen":"2026-11-08","id":"bamboohr:bkimechanical:520","location":"Conyers, Georgia","skills":["cdl"],"team":"BKI Field Based Office","title":"CDL A Driver/Warehouse Associate"}
 {"company":"Batchelor & Kimball","first_seen":"2026-10-30","id":"bamboohr:bkimechanical:521","location":"Atlanta, Georgia","team":"BKI Georgia Field","title":"Project Engineer - Mechanical MEP"}
 {"company":"Batchelor & Kimball","first_seen":"2026-11-08","id":"bamboohr:bkimechanical:522","location":"Conyers, Georgia","skills":["payroll"],"team":"BKI Georgia Field","title":"Payroll Specialist"}
 {"closed_at":"2026-11-12","company":"Batchelor & Kimball","first_seen":"2026-11-08","id":"bamboohr:bkimechanical:523","location":"Fayetteville, Georgia","team":"BKI Georgia Field","title":"Project Administrator"}
@@ -58,4 +58,5 @@
 {"company":"Batchelor & Kimball","first_seen":"2026-12-10","id":"bamboohr:bkimechanical:542","location":"Haskell, Texas","team":"BKI Texas Office","title":"Project Manager - Mechanical MEP"}
 {"closed_at":"2026-12-17","company":"Batchelor & Kimball","first_seen":"2026-12-15","id":"bamboohr:bkimechanical:543","location":"Atlanta, Georgia","team":"BKI Georgia Main Office","title":"Senior Project Manager - Mechanical Athens"}
 {"company":"Batchelor & Kimball","first_seen":"2026-12-16","id":"bamboohr:bkimechanical:545","location":"Apex, North Carolina","team":"BKI Carolinas Office","title":"QAQC Manager"}
+{"company":"Batchelor & Kimball","first_seen":"2026-12-18","id":"bamboohr:bkimechanical:546","location":"Conyers, Georgia","skills":["cdl"],"team":"BKI Field Based Office","title":"CDL A Driver/Warehouse Associate"}
 {"company":"Batchelor & Kimball","first_seen":"2026-11-08","id":"bamboohr:bkimechanical:77","location":"Conyers, Georgia","team":"BKI Georgia Main Office","title":"VDC (BIM) Spooler"}

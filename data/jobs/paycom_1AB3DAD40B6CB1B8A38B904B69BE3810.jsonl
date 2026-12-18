@@ -13,7 +13,7 @@
 {"company":"LifeCare Medical Transports","first_seen":"2026-11-25","id":"paycom:1AB3DAD40B6CB1B8A38B904B69BE3810:119948","location":"Athens, GA 30605","reposts":2,"title":"Paramedic"}
 {"closed_at":"2026-10-16","company":"LifeCare Medical Transports","first_seen":"2026-10-01","id":"paycom:1AB3DAD40B6CB1B8A38B904B69BE3810:123850","location":"United States","posted":"2024-06-14","team":"Automotive Mechanical","title":"Fleet Mechanic"}
 {"company":"LifeCare Medical Transports","first_seen":"2026-11-25","id":"paycom:1AB3DAD40B6CB1B8A38B904B69BE3810:124526","location":"Panama City, FL 32404","reposts":2,"title":"Paramedic"}
-{"closed_at":"2026-11-28","company":"LifeCare Medical Transports","first_seen":"2026-10-09","id":"paycom:1AB3DAD40B6CB1B8A38B904B69BE3810:125828","location":"Charleston, SC 29406; Charleston, SC 29401","title":"Port City Ambulance"}
+{"company":"LifeCare Medical Transports","first_seen":"2026-10-09","id":"paycom:1AB3DAD40B6CB1B8A38B904B69BE3810:125828","location":"Charleston, SC 29406; Charleston, SC 29401","title":"Port City Ambulance"}
 {"closed_at":"2026-11-25","company":"LifeCare Medical Transports","first_seen":"2026-10-26","id":"paycom:1AB3DAD40B6CB1B8A38B904B69BE3810:126726","location":"United States","posted":"2024-06-14","team":"Quality Assurance","title":"CQI Specialist"}
 {"closed_at":"2026-12-03","company":"LifeCare Medical Transports","first_seen":"2026-11-25","id":"paycom:1AB3DAD40B6CB1B8A38B904B69BE3810:128525","location":"Columbus, MS 39705","reposts":1,"title":"EMT"}
 {"company":"LifeCare Medical Transports","first_seen":"2026-11-25","id":"paycom:1AB3DAD40B6CB1B8A38B904B69BE3810:128528","location":"Columbus, MS 39705","reposts":2,"title":"Paramedic"}
@@ -174,7 +174,7 @@
 {"closed_at":"2026-12-10","company":"LifeCare Medical Transports","first_seen":"2026-12-09","id":"paycom:1AB3DAD40B6CB1B8A38B904B69BE3810:165677","location":"Roswell, GA 30076","title":"EMS Academy - Central EMS (Roswell)"}
 {"closed_at":"2026-12-10","company":"LifeCare Medical Transports","first_seen":"2026-12-09","id":"paycom:1AB3DAD40B6CB1B8A38B904B69BE3810:165686","location":"Augusta, GA 30906","title":"EMS Academy - Central EMS (Augusta)"}
 {"closed_at":"2026-12-10","company":"LifeCare Medical Transports","first_seen":"2026-12-09","id":"paycom:1AB3DAD40B6CB1B8A38B904B69BE3810:165694","location":"Savannah, GA 31405","title":"EMS Academy - Central EMS (Savannah)"}
-{"company":"LifeCare Medical Transports","first_seen":"2026-12-05","id":"paycom:1AB3DAD40B6CB1B8A38B904B69BE3810:165721","location":"Victorville, CA 92392","reposts":5,"title":"EMT"}
+{"closed_at":"2026-12-18","company":"LifeCare Medical Transports","first_seen":"2026-12-05","id":"paycom:1AB3DAD40B6CB1B8A38B904B69BE3810:165721","location":"Victorville, CA 92392","reposts":5,"title":"EMT"}
 {"closed_at":"2026-12-16","company":"LifeCare Medical Transports","first_seen":"2026-12-05","id":"paycom:1AB3DAD40B6CB1B8A38B904B69BE3810:165728","location":"Victorville, CA 92392","reposts":2,"title":"Paramedic"}
 {"company":"LifeCare Medical Transports","first_seen":"2026-12-08","id":"paycom:1AB3DAD40B6CB1B8A38B904B69BE3810:165954","location":"Madison, GA 30650","title":"Field Supervisor"}
 {"company":"LifeCare Medical Transports","first_seen":"2026-12-08","id":"paycom:1AB3DAD40B6CB1B8A38B904B69BE3810:166039","location":"Carthage, MS 39051","reposts":1,"title":"Emergency Medical Technician (Basic & Advanced)"}
@@ -206,9 +206,10 @@
 {"company":"LifeCare Medical Transports","first_seen":"2026-12-17","id":"paycom:1AB3DAD40B6CB1B8A38B904B69BE3810:167505","location":"Selmer, TN 38375","reposts":8,"title":"EMT"}
 {"company":"LifeCare Medical Transports","first_seen":"2026-12-17","id":"paycom:1AB3DAD40B6CB1B8A38B904B69BE3810:167574","location":"Chattanooga, TN 37407","reposts":8,"title":"EMT"}
 {"company":"LifeCare Medical Transports","first_seen":"2026-12-17","id":"paycom:1AB3DAD40B6CB1B8A38B904B69BE3810:167684","location":"Rancho Cucamonga, CA 91737","reposts":4,"title":"Vehicle Supply Technician"}
-{"company":"LifeCare Medical Transports","first_seen":"2026-12-17","id":"paycom:1AB3DAD40B6CB1B8A38B904B69BE3810:167707","location":"San Bernardino, CA 92408-1407","reposts":8,"title":"EMT"}
-{"company":"LifeCare Medical Transports","first_seen":"2026-12-17","id":"paycom:1AB3DAD40B6CB1B8A38B904B69BE3810:167725","location":"Rancho Cucamonga, CA 91737","reposts":4,"title":"Paramedic"}
+{"closed_at":"2026-12-18","company":"LifeCare Medical Transports","first_seen":"2026-12-17","id":"paycom:1AB3DAD40B6CB1B8A38B904B69BE3810:167707","location":"San Bernardino, CA 92408-1407","reposts":8,"title":"EMT"}
+{"closed_at":"2026-12-18","company":"LifeCare Medical Transports","first_seen":"2026-12-17","id":"paycom:1AB3DAD40B6CB1B8A38B904B69BE3810:167725","location":"Rancho Cucamonga, CA 91737","reposts":4,"title":"Paramedic"}
 {"company":"LifeCare Medical Transports","first_seen":"2026-12-17","id":"paycom:1AB3DAD40B6CB1B8A38B904B69BE3810:167733","location":"San Bernardino, CA 92408-1407","reposts":4,"title":"Paramedic"}
+{"company":"LifeCare Medical Transports","first_seen":"2026-12-18","id":"paycom:1AB3DAD40B6CB1B8A38B904B69BE3810:167879","location":"Phoenix, AZ 85021","title":"Dispatcher"}
 {"company":"LifeCare Medical Transports","first_seen":"2026-11-25","id":"paycom:1AB3DAD40B6CB1B8A38B904B69BE3810:89922","location":"Olean, NY 14760","reposts":1,"skills":["bls"],"title":"Emergency Medical Technician (Basic & Advanced)"}
 {"company":"LifeCare Medical Transports","first_seen":"2026-11-25","id":"paycom:1AB3DAD40B6CB1B8A38B904B69BE3810:89926","location":"Olean, NY 14760","reposts":2,"skills":["patient_care"],"title":"Paramedic"}
 {"company":"LifeCare Medical Transports","first_seen":"2026-11-25","id":"paycom:1AB3DAD40B6CB1B8A38B904B69BE3810:89951","location":"Indianapolis, IN 46218","reposts":1,"title":"Emergency Medical Technician (Basic & Advanced)"}

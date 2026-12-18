@@ -11,7 +11,7 @@
 {"company":"Phihong","employment":"full_time","first_seen":"2026-11-08","id":"bamboohr:phihong:499","location":"Fremont, California","team":"Sales","title":"Inside Sales Coordinator"}
 {"company":"Phihong","employment":"full_time","first_seen":"2026-11-08","id":"bamboohr:phihong:504","location":"Bohemia, New York","team":"Engineering","title":"Electronics Technician"}
 {"company":"Phihong","employment":"full_time","first_seen":"2026-11-08","id":"bamboohr:phihong:508","location":"Fremont, California","team":"Sales","title":"Regional Sales Manager"}
-{"company":"Phihong","employment":"full_time","first_seen":"2026-11-08","id":"bamboohr:phihong:515","location":"Fremont, California","team":"Administration","title":"Operations Specialist"}
+{"closed_at":"2026-12-18","company":"Phihong","employment":"full_time","first_seen":"2026-11-08","id":"bamboohr:phihong:515","location":"Fremont, California","team":"Administration","title":"Operations Specialist"}
 {"company":"Phihong","employment":"full_time","first_seen":"2026-11-08","id":"bamboohr:phihong:516","location":"Fremont, California","team":"Marketing","title":"Marketing Manager"}
 {"company":"Phihong","employment":"full_time","first_seen":"2026-12-08","id":"bamboohr:phihong:520","remote":true,"team":"Sales","title":"Channel Sales Manager"}
 {"company":"Phihong","employment":"full_time","first_seen":"2026-11-08","id":"bamboohr:phihong:521","location":"Fremont, California","team":"Engineering","title":"Sr. Electrical Design Engineer / Project Engineer III"}
@@ -37,3 +37,4 @@
 {"company":"Phihong","employment":"full_time","first_seen":"2026-11-08","id":"bamboohr:phihong:550","location":"Fremont, California","team":"Engineering","title":"Power Electronics Application Engineer"}
 {"closed_at":"2026-11-18","company":"Phihong","employment":"full_time","first_seen":"2026-11-08","id":"bamboohr:phihong:551","location":"Fremont, California","skills":["bilingual"],"team":"Marketing","title":"Bilingual Marketing Manager"}
 {"closed_at":"2026-12-08","company":"Phihong","employment":"full_time","first_seen":"2026-11-08","id":"bamboohr:phihong:552","location":"Bohemia, New York","team":"Engineering","title":"Project Engineer I"}
+{"company":"Phihong","employment":"full_time","first_seen":"2026-12-18","id":"bamboohr:phihong:554","location":"Fremont, California","team":"Administration","title":"Facilities & Operations Specialist"}

@@ -268,7 +268,7 @@
 {"company":"Saint Peter's Healthcare System","first_seen":"2026-11-25","id":"csod:saintpeters:7402","location":"New Brunswick, NJ, US","posted":"2026-07-10","title":"Medical Technologist Per Diem"}
 {"company":"Saint Peter's Healthcare System","first_seen":"2026-11-25","id":"csod:saintpeters:7435","location":"New Brunswick, NJ, US","posted":"2026-07-21","reposts":1,"title":"MRI Technologist Per Diem"}
 {"company":"Saint Peter's Healthcare System","first_seen":"2026-12-17","id":"csod:saintpeters:7453","location":"Monroe, NJ, US","posted":"2026-12-17","reposts":1,"title":"Registrar Receptionist"}
-{"company":"Saint Peter's Healthcare System","first_seen":"2026-11-25","id":"csod:saintpeters:7468","location":"Lakewood, NJ, US","posted":"2026-07-30","title":"Medical Assistant - Per Diem, Weekday Shifts"}
+{"closed_at":"2026-12-18","company":"Saint Peter's Healthcare System","first_seen":"2026-11-25","id":"csod:saintpeters:7468","location":"Lakewood, NJ, US","posted":"2026-07-30","title":"Medical Assistant - Per Diem, Weekday Shifts"}
 {"company":"Saint Peter's Healthcare System","first_seen":"2026-11-25","id":"csod:saintpeters:7478","location":"New Brunswick, NJ, US","posted":"2026-08-11","title":"Lead Radiology/CT Technologist Evenings & Nights"}
 {"company":"Saint Peter's Healthcare System","first_seen":"2026-11-25","id":"csod:saintpeters:7484","location":"Somerset, NJ, US","posted":"2026-07-28","title":"Physical Therapist Per Diem"}
 {"company":"Saint Peter's Healthcare System","first_seen":"2026-11-25","id":"csod:saintpeters:7500","location":"New Brunswick, NJ, US","posted":"2026-08-03","title":"Child Life Specialist"}
@@ -350,7 +350,7 @@
 {"closed_at":"2026-12-11","company":"Saint Peter's Healthcare System","first_seen":"2026-11-25","id":"csod:saintpeters:7949","location":"US","posted":"2026-10-19","title":"Revenue Integrity Analyst"}
 {"closed_at":"2026-12-17","company":"Saint Peter's Healthcare System","first_seen":"2026-11-25","id":"csod:saintpeters:7950","location":"New Brunswick, NJ, US","posted":"2026-12-07","reposts":1,"title":"Adult ED Nurse Practitioner/Physician Assistant, PD"}
 {"closed_at":"2026-12-16","company":"Saint Peter's Healthcare System","first_seen":"2026-11-25","id":"csod:saintpeters:7954","location":"New Brunswick, NJ, US","posted":"2026-11-25","reposts":1,"title":"Office Coordinator"}
-{"closed_at":"2026-12-04","company":"Saint Peter's Healthcare System","first_seen":"2026-11-25","id":"csod:saintpeters:7955","location":"New Brunswick, NJ, US","posted":"2026-11-25","title":"Transport Aide Per Diem"}
+{"company":"Saint Peter's Healthcare System","first_seen":"2026-11-25","id":"csod:saintpeters:7955","location":"New Brunswick, NJ, US","posted":"2026-12-18","title":"Transport Aide Per Diem"}
 {"company":"Saint Peter's Healthcare System","first_seen":"2026-11-25","id":"csod:saintpeters:7959","location":"New Brunswick, NJ, US","posted":"2026-10-21","title":"Gynecologic Oncologist"}
 {"company":"Saint Peter's Healthcare System","first_seen":"2026-11-25","id":"csod:saintpeters:7963","location":"New Brunswick, NJ, US","posted":"2026-11-03","reposts":1,"title":"Cardiac Cath Lab RN Per Diem"}
 {"company":"Saint Peter's Healthcare System","first_seen":"2026-11-25","id":"csod:saintpeters:7966","location":"New Brunswick, NJ, US","posted":"2026-10-27","title":"Gastroenterology Nurse Practitioner APN"}
@@ -369,15 +369,15 @@
 {"closed_at":"2026-12-15","company":"Saint Peter's Healthcare System","first_seen":"2026-11-25","id":"csod:saintpeters:7998","location":"New Brunswick, NJ, US","posted":"2026-11-10","title":"RN Per Diem Pediatrics"}
 {"closed_at":"2026-12-15","company":"Saint Peter's Healthcare System","employment":"part_time","first_seen":"2026-11-25","id":"csod:saintpeters:8000","location":"New Brunswick, NJ, US","posted":"2026-11-25","title":"Recovery Room RN Part Time"}
 {"company":"Saint Peter's Healthcare System","first_seen":"2026-11-25","id":"csod:saintpeters:8008","location":"New Brunswick, NJ, US","posted":"2026-11-11","title":"Oncology RN Per Diem Nights"}
-{"company":"Saint Peter's Healthcare System","first_seen":"2026-11-25","id":"csod:saintpeters:8009","location":"New Brunswick, NJ, US","posted":"2026-11-11","title":"Adult Medicine RN Per Diem Days"}
+{"company":"Saint Peter's Healthcare System","first_seen":"2026-11-25","id":"csod:saintpeters:8009","location":"New Brunswick, NJ, US","posted":"2026-11-11","title":"Adult Medicine RN Per Diem"}
 {"company":"Saint Peter's Healthcare System","first_seen":"2026-12-09","id":"csod:saintpeters:8010","location":"New Brunswick, NJ, US","posted":"2026-12-09","title":"Surgical Unit RN"}
-{"company":"Saint Peter's Healthcare System","first_seen":"2026-11-25","id":"csod:saintpeters:8014","location":"New Brunswick, NJ, US","posted":"2026-11-11","title":"Surgical Unit RN Per Diem Days"}
+{"company":"Saint Peter's Healthcare System","first_seen":"2026-11-25","id":"csod:saintpeters:8014","location":"New Brunswick, NJ, US","posted":"2026-11-11","title":"Surgical Unit RN Per Diem"}
 {"company":"Saint Peter's Healthcare System","first_seen":"2026-11-25","id":"csod:saintpeters:8016","location":"New Brunswick, NJ, US","posted":"2026-11-11","title":"Surgical Unit RN Per Diem Nights"}
 {"company":"Saint Peter's Healthcare System","first_seen":"2026-11-25","id":"csod:saintpeters:8021","location":"New Brunswick, NJ, US","posted":"2026-11-11","title":"Metabolic Unit RN Per Diem Day"}
 {"company":"Saint Peter's Healthcare System","first_seen":"2026-11-25","id":"csod:saintpeters:8022","location":"New Brunswick, NJ, US","posted":"2026-11-11","title":"Metabolic Unit RN Per Diem Nights"}
 {"closed_at":"2026-12-04","company":"Saint Peter's Healthcare System","first_seen":"2026-11-25","id":"csod:saintpeters:8026","location":"Somerset, NJ, US","posted":"2026-11-25","title":"Physical Therapist"}
 {"company":"Saint Peter's Healthcare System","first_seen":"2026-11-25","id":"csod:saintpeters:8027","location":"New Brunswick, NJ, US","posted":"2026-11-11","title":"Environmental Services Aide - Per Diem Overnight"}
-{"company":"Saint Peter's Healthcare System","first_seen":"2026-11-25","id":"csod:saintpeters:8042","location":"New Brunswick, NJ, US","posted":"2026-11-23","title":"Access Representative Per Diem Nights"}
+{"closed_at":"2026-12-18","company":"Saint Peter's Healthcare System","first_seen":"2026-11-25","id":"csod:saintpeters:8042","location":"New Brunswick, NJ, US","posted":"2026-11-23","title":"Access Representative Per Diem Nights"}
 {"company":"Saint Peter's Healthcare System","first_seen":"2026-11-25","id":"csod:saintpeters:8049","location":"New Brunswick, NJ, US","posted":"2026-11-07","title":"Palliative Care & Hospice Physician"}
 {"company":"Saint Peter's Healthcare System","first_seen":"2026-11-25","id":"csod:saintpeters:8050","location":"US","posted":"2026-11-19","reposts":2,"title":"Outpatient RN Per Diem"}
 {"closed_at":"2026-12-15","company":"Saint Peter's Healthcare System","first_seen":"2026-11-25","id":"csod:saintpeters:8056","location":"New Brunswick, NJ, US","posted":"2026-11-19","title":"EKG Technician Per Diem"}
@@ -386,7 +386,7 @@
 {"company":"Saint Peter's Healthcare System","first_seen":"2026-11-25","id":"csod:saintpeters:8059","location":"New Brunswick, NJ, US","posted":"2026-11-19","reposts":1,"title":"Registered Cardiac Sonographer Per Diem"}
 {"closed_at":"2026-12-11","company":"Saint Peter's Healthcare System","first_seen":"2026-11-25","id":"csod:saintpeters:8061","location":"New Brunswick, NJ, US","posted":"2026-11-25","reposts":1,"title":"Operating Room RN"}
 {"closed_at":"2026-12-11","company":"Saint Peter's Healthcare System","first_seen":"2026-12-11","id":"csod:saintpeters:8062","location":"New Brunswick, NJ, US","posted":"2026-12-10","title":"EEG Monitor Technician Nights"}
-{"company":"Saint Peter's Healthcare System","first_seen":"2026-12-10","id":"csod:saintpeters:8065","location":"US","posted":"2026-12-09","reposts":1,"title":"Cardiac Progressive Care Unit RN"}
+{"company":"Saint Peter's Healthcare System","first_seen":"2026-12-10","id":"csod:saintpeters:8065","location":"New Brunswick, NJ, US","posted":"2026-12-09","reposts":1,"title":"Cardiac Progressive Care Unit RN Nights"}
 {"company":"Saint Peter's Healthcare System","first_seen":"2026-12-03","id":"csod:saintpeters:8067","location":"New Brunswick, NJ, US","posted":"2026-12-17","title":"Infusion Room Medical Assistant - Per Diem Day Shift"}
 {"closed_at":"2026-12-08","company":"Saint Peter's Healthcare System","first_seen":"2026-12-03","id":"csod:saintpeters:8068","location":"New Brunswick, NJ, US","posted":"2026-12-02","title":"Registrar Receptionist - Per Diem Day Shift"}
 {"closed_at":"2026-12-04","company":"Saint Peter's Healthcare System","first_seen":"2026-12-03","id":"csod:saintpeters:8070","location":"New Brunswick, NJ, US","posted":"2026-12-02","reposts":1,"title":"Labor and Delivery RN Nights"}
@@ -409,7 +409,7 @@
 {"closed_at":"2026-12-12","company":"Saint Peter's Healthcare System","first_seen":"2026-12-08","id":"csod:saintpeters:8099","location":"New Brunswick, NJ, US","posted":"2026-12-07","title":"Neurology Nurse Practitioner APN"}
 {"closed_at":"2026-12-04","company":"Saint Peter's Healthcare System","first_seen":"2026-11-25","id":"csod:saintpeters:8100","location":"New Brunswick, NJ, US","posted":"2026-11-18","title":"Adolescent Medicine Physician"}
 {"closed_at":"2026-12-16","company":"Saint Peter's Healthcare System","first_seen":"2026-12-10","id":"csod:saintpeters:8101","location":"Somerset, NJ, US","posted":"2026-12-09","title":"Practice Administrator"}
-{"company":"Saint Peter's Healthcare System","employment":"part_time","first_seen":"2026-11-25","id":"csod:saintpeters:8102","location":"New Brunswick, NJ, US","posted":"2026-11-25","title":"Med Surg Float Pool RN Part Time Days"}
+{"company":"Saint Peter's Healthcare System","employment":"part_time","first_seen":"2026-11-25","id":"csod:saintpeters:8102","location":"New Brunswick, NJ, US","posted":"2026-11-25","title":"Med Surg Float Pool RN Part Time"}
 {"company":"Saint Peter's Healthcare System","employment":"part_time","first_seen":"2026-11-25","id":"csod:saintpeters:8103","location":"New Brunswick, NJ, US","posted":"2026-11-25","reposts":1,"title":"Med Surg Float Pool RN Part Time Nights"}
 {"company":"Saint Peter's Healthcare System","first_seen":"2026-12-03","id":"csod:saintpeters:8106","location":"New Brunswick, NJ, US","posted":"2026-12-02","reposts":1,"title":"NICU RN Nights"}
 {"closed_at":"2026-12-17","company":"Saint Peter's Healthcare System","first_seen":"2026-12-03","id":"csod:saintpeters:8107","location":"New Brunswick, NJ, US","posted":"2026-12-02","reposts":2,"title":"NICU RN Per Diem Nights"}

@@ -308,7 +308,7 @@
 {"company":"GMV","first_seen":"2026-11-25","id":"csod:gmv:4673","location":"DIDCOT, Oxfordshire, GB; Nottingham, GB","posted":"2026-04-28","title":"UK Space & Defence Business Development Manager"}
 {"company":"GMV","first_seen":"2026-11-25","id":"csod:gmv:4688","location":"Tres Cantos, Madrid, ES","posted":"2026-11-04","title":"Aerospace Software Engineer"}
 {"closed_at":"2026-12-16","company":"GMV","first_seen":"2026-11-25","id":"csod:gmv:4704","location":"Tres Cantos, Madrid, ES","posted":"2026-12-14","skills":["kubernetes"],"title":"Kubernetes Administrator"}
-{"company":"GMV","employment":"internship","first_seen":"2026-11-25","id":"csod:gmv:4705","location":"Warsaw, Warsaw, PL","posted":"2026-05-08","title":"Internship: RF and Navigation Engineer"}
+{"closed_at":"2026-12-18","company":"GMV","employment":"internship","first_seen":"2026-11-25","id":"csod:gmv:4705","location":"Warsaw, Warsaw, PL","posted":"2026-05-08","title":"Internship: RF and Navigation Engineer"}
 {"company":"GMV","first_seen":"2026-11-25","id":"csod:gmv:4707","location":"Tres Cantos, Madrid, ES","posted":"2026-12-14","title":"Microsoft & Cloud system administrator"}
 {"closed_at":"2026-12-01","company":"GMV","first_seen":"2026-11-25","id":"csod:gmv:4708","location":"Darmstadt, Hesse, DE","posted":"2026-05-08","title":"Space Optics System Engineer"}
 {"company":"GMV","first_seen":"2026-11-25","id":"csod:gmv:4712","location":"Hospitalet de Llobregat, Barcelona, ES; Tres Cantos, Madrid, ES; Sevilla, Sevilla, ES; Valencia, Valencia, ES","posted":"2026-11-06","title":"Data Architect"}
@@ -510,3 +510,4 @@
 {"company":"GMV","first_seen":"2026-12-17","id":"csod:gmv:5256","location":"Tres Cantos, Madrid, ES","posted":"2026-12-17","reposts":1,"title":"System administrator"}
 {"company":"GMV","first_seen":"2026-12-17","id":"csod:gmv:5257","location":"Tres Cantos, Madrid, ES","posted":"2026-12-17","skills":["kubernetes"],"title":"Senior Software Architect — Distributed Systems, Virtualisation and Kubernetes"}
 {"company":"GMV","first_seen":"2026-12-15","id":"csod:gmv:5260","location":"Tres Cantos, Madrid, ES","posted":"2026-12-14","reposts":3,"title":"Embedded Software Engineer"}
+{"company":"GMV","first_seen":"2026-12-18","id":"csod:gmv:5264","location":"Lisbon, Lisbon, PT","posted":"2026-12-18","title":"Embedded Software Developer"}

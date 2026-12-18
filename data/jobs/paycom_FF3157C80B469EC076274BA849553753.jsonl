@@ -66,10 +66,10 @@
 {"company":"The Car Park","employment":"full_time","first_seen":"2026-11-25","id":"paycom:FF3157C80B469EC076274BA849553753:306999","location":"Boise, ID 83702-8933","skills":["bilingual","spanish","customer_service"],"title":"Bilingual (Spanish/English) Customer Service Representative 22141"}
 {"company":"The Car Park","employment":"full_time","first_seen":"2026-11-25","id":"paycom:FF3157C80B469EC076274BA849553753:307074","location":"Louisville, KY 40202-5404","title":"Office Assistant"}
 {"closed_at":"2026-12-11","company":"The Car Park","employment":"full_time","first_seen":"2026-11-25","id":"paycom:FF3157C80B469EC076274BA849553753:307242","location":"Boise, ID 83702","reposts":1,"title":"Maintenance Tech"}
-{"company":"The Car Park","employment":"full_time","first_seen":"2026-11-25","id":"paycom:FF3157C80B469EC076274BA849553753:307549","location":"Boise, ID 83705","title":"Parking Operations Supervisor at BOI Airport"}
+{"closed_at":"2026-12-18","company":"The Car Park","employment":"full_time","first_seen":"2026-11-25","id":"paycom:FF3157C80B469EC076274BA849553753:307549","location":"Boise, ID 83705","title":"Parking Operations Supervisor at BOI Airport"}
 {"company":"The Car Park","employment":"full_time","first_seen":"2026-11-25","id":"paycom:FF3157C80B469EC076274BA849553753:307564","location":"Boise, ID 83702-8933","reposts":1,"title":"Custodial Tech"}
 {"company":"The Car Park","employment":"full_time","first_seen":"2026-11-25","id":"paycom:FF3157C80B469EC076274BA849553753:307600","location":"Boise, ID 83702-8933","reposts":1,"title":"Parking Ambassador"}
-{"company":"The Car Park","employment":"full_time","first_seen":"2026-11-25","id":"paycom:FF3157C80B469EC076274BA849553753:307626","location":"Greenville, NC 27834","reposts":3,"title":"Valet"}
+{"closed_at":"2026-12-18","company":"The Car Park","employment":"full_time","first_seen":"2026-11-25","id":"paycom:FF3157C80B469EC076274BA849553753:307626","location":"Greenville, NC 27834","reposts":3,"title":"Valet"}
 {"company":"The Car Park","employment":"part_time","first_seen":"2026-11-25","id":"paycom:FF3157C80B469EC076274BA849553753:307846","location":"Tampa, FL 33602","reposts":3,"title":"Valet"}
 {"company":"The Car Park","employment":"full_time","first_seen":"2026-11-25","id":"paycom:FF3157C80B469EC076274BA849553753:308104","location":"Raleigh, NC 27601-1701","reposts":1,"title":"Maintenance Tech"}
 {"company":"The Car Park","employment":"part_time","first_seen":"2026-11-25","id":"paycom:FF3157C80B469EC076274BA849553753:308119","location":"Jacksonville, FL 32202","reposts":1,"title":"Parking Ambassador"}
@@ -92,3 +92,5 @@
 {"company":"The Car Park","employment":"full_time","first_seen":"2026-12-12","id":"paycom:FF3157C80B469EC076274BA849553753:311580","location":"Chapel Hill, NC 27514-4220; Chapel Hill, NC 27514","title":"Assistant General Manager"}
 {"company":"The Car Park","employment":"full_time","first_seen":"2026-12-16","id":"paycom:FF3157C80B469EC076274BA849553753:312231","location":"Boise, ID 83702-8933; Boise, ID 83702-8933","title":"Facilities Manager"}
 {"company":"The Car Park","employment":"full_time","first_seen":"2026-12-17","id":"paycom:FF3157C80B469EC076274BA849553753:312326","location":"Boise, ID 83702-8933","title":"Assistant General Manager"}
+{"company":"The Car Park","employment":"full_time","first_seen":"2026-12-18","id":"paycom:FF3157C80B469EC076274BA849553753:312456","location":"Chapel Hill, NC 27514-4220","reposts":1,"title":"Valet Captain"}
+{"company":"The Car Park","first_seen":"2026-12-18","id":"paycom:FF3157C80B469EC076274BA849553753:312464","location":"Raleigh, NC 27601-1883","reposts":1,"skills":["bilingual","customer_service","spanish"],"title":"Bilingual Customer Service Representative 22141"}

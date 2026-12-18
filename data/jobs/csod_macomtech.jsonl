@@ -299,7 +299,7 @@
 {"company":"MACOM","first_seen":"2026-11-25","id":"csod:macomtech:3864","location":"Milpitas, CA, US","posted":"2026-11-23","reposts":1,"title":"Senior MMIC Design Engineer"}
 {"company":"MACOM","first_seen":"2026-11-25","id":"csod:macomtech:3865","location":"Lowell, MA, US; Hamilton Township, NJ, US; Milpitas, CA, US","posted":"2026-11-23","reposts":1,"title":"Principal Laser Design Engineer"}
 {"company":"MACOM","first_seen":"2026-11-25","id":"csod:macomtech:3866","location":"Lowell, MA, US; Hamilton Township, NJ, US","posted":"2026-11-23","reposts":1,"title":"Principal Reliability Engineer"}
-{"company":"MACOM","first_seen":"2026-11-25","id":"csod:macomtech:3867","location":"Durham, NC, US","posted":"2026-11-23","reposts":1,"title":"Process Engineer"}
+{"closed_at":"2026-12-18","company":"MACOM","first_seen":"2026-11-25","id":"csod:macomtech:3867","location":"Durham, NC, US","posted":"2026-11-23","reposts":1,"title":"Process Engineer"}
 {"company":"MACOM","first_seen":"2026-11-25","id":"csod:macomtech:3868","location":"Morgan Hill, CA, US","posted":"2026-11-23","title":"SMT AOI Machine Technician"}
 {"closed_at":"2026-12-02","company":"MACOM","first_seen":"2026-11-25","id":"csod:macomtech:3870","location":"Durham, NC, US","posted":"2026-11-23","title":"Process Engineer 1"}
 {"closed_at":"2026-12-08","company":"MACOM","first_seen":"2026-11-25","id":"csod:macomtech:3871","location":"Pangyo, KR","posted":"2026-11-23","title":"Analog / Mixed Signal IC Design Engineer"}
@@ -341,11 +341,11 @@
 {"company":"MACOM","first_seen":"2026-12-09","id":"csod:macomtech:3918","location":"Lowell, MA, US","posted":"2026-12-08","reposts":1,"title":"Semiconductor Manufacturing Tech- Back End Nights"}
 {"company":"MACOM","first_seen":"2026-12-09","id":"csod:macomtech:3919","location":"Hillsboro, OR, US","posted":"2026-12-08","reposts":2,"title":"Analog / Mixed Signal IC Design Engineer"}
 {"company":"MACOM","first_seen":"2026-12-09","id":"csod:macomtech:3920","location":"Lowell, MA, US","posted":"2026-12-08","title":"Reliability Engineer"}
-{"company":"MACOM","first_seen":"2026-12-09","id":"csod:macomtech:3921","location":"Lowell, MA, US","posted":"2026-12-08","reposts":1,"title":"Semiconductor Manufacturing Tech - Front End Days"}
+{"closed_at":"2026-12-18","company":"MACOM","first_seen":"2026-12-09","id":"csod:macomtech:3921","location":"Lowell, MA, US","posted":"2026-12-08","reposts":1,"title":"Semiconductor Manufacturing Tech - Front End Days"}
 {"company":"MACOM","first_seen":"2026-12-09","id":"csod:macomtech:3922","location":"Newport Beach, CA, US","posted":"2026-12-08","reposts":1,"title":"Validation Engineer, Senior/Principal"}
 {"company":"MACOM","first_seen":"2026-12-10","id":"csod:macomtech:3924","location":"Lowell, MA, US","posted":"2026-12-09","title":"Co -Op Engineering Tech"}
 {"company":"MACOM","first_seen":"2026-12-10","id":"csod:macomtech:3925","location":"Lowell, MA, US","posted":"2026-12-09","reposts":2,"title":"Product Engineer"}
-{"company":"MACOM","first_seen":"2026-12-10","id":"csod:macomtech:3926","location":"Nashua, NH, US","posted":"2026-12-09","title":"NPI Manufacturing/Engineering Manager"}
+{"closed_at":"2026-12-18","company":"MACOM","first_seen":"2026-12-10","id":"csod:macomtech:3926","location":"Nashua, NH, US","posted":"2026-12-09","title":"NPI Manufacturing/Engineering Manager"}
 {"company":"MACOM","first_seen":"2026-12-10","id":"csod:macomtech:3927","location":"Hamilton Township, NJ, US","posted":"2026-12-09","title":"Logistics Coordinator-Shipping/Receiving"}
 {"company":"MACOM","first_seen":"2026-12-10","id":"csod:macomtech:3928","location":"Morgan Hill, CA, US","posted":"2026-12-09","title":"Test Engineer 1"}
 {"company":"MACOM","first_seen":"2026-12-10","id":"csod:macomtech:3929","location":"Newport Beach, CA, US","posted":"2026-12-09","reposts":2,"title":"Applications Engineer - Principal"}
@@ -373,6 +373,8 @@
 {"company":"MACOM","first_seen":"2026-12-17","id":"csod:macomtech:3954","location":"Lowell, MA, US","posted":"2026-12-17","title":"Governance, Risk, and Compliance Analyst I"}
 {"company":"MACOM","first_seen":"2026-12-17","id":"csod:macomtech:3955","location":"Morgan Hill, CA, US","posted":"2026-12-17","reposts":1,"title":"Production Test Technician 2"}
 {"company":"MACOM","first_seen":"2026-12-18","id":"csod:macomtech:3956","location":"Newport Beach, CA, US","posted":"2026-12-17","reposts":2,"title":"Analog / Mixed Signal IC Design Engineer"}
+{"company":"MACOM","employment":"internship","first_seen":"2026-12-18","id":"csod:macomtech:3957","location":"Lowell, MA, US","posted":"2026-12-18","title":"Microwave and RF IC design intern"}
+{"company":"MACOM","first_seen":"2026-12-18","id":"csod:macomtech:3958","location":"Lowell, MA, US","posted":"2026-12-18","title":"Buyer"}
 {"closed_at":"2026-11-08","company":"MACOM","employment":"full_time","first_seen":"2026-10-04","id":"csod:macomtech:4/2102","location":"France","posted":"2026-10-29","title":"Process Development Engineer","url":"https://macomtech.csod.com/ux/ats/careersite/4/home/requisition/2102?c=macomtech"}
 {"closed_at":"2026-11-08","company":"MACOM","employment":"full_time","first_seen":"2026-07-14","id":"csod:macomtech:4/2120","location":"France","posted":"2026-07-14","title":"Manufacturing Technician","url":"https://macomtech.csod.com/ux/ats/careersite/4/home/requisition/2120?c=macomtech"}
 {"closed_at":"2026-11-08","company":"MACOM","employment":"full_time","first_seen":"2026-10-04","id":"csod:macomtech:4/2269","location":"France","posted":"2026-10-29","title":"Materials Technician","url":"https://macomtech.csod.com/ux/ats/careersite/4/home/requisition/2269?c=macomtech"}

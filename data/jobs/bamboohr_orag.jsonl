@@ -72,7 +72,7 @@
 {"company":"OpenRoad Auto","first_seen":"2026-11-08","id":"bamboohr:orag:5021","location":"Vancouver, British Columbia","team":"Sales","title":"Lease Portfolio Specialist - The BMW Store"}
 {"company":"OpenRoad Auto","first_seen":"2026-11-08","id":"bamboohr:orag:5022","location":"Vancouver, British Columbia","team":"Sales","title":"Service to Sales Team Member - The BMW Store"}
 {"company":"OpenRoad Auto","first_seen":"2026-11-08","id":"bamboohr:orag:5023","location":"Vancouver, British Columbia","team":"Sales","title":"Product Advisor - Mini Vancouver"}
-{"company":"OpenRoad Auto","first_seen":"2026-11-08","id":"bamboohr:orag:5024","location":"Langley, British Columbia","team":"Sales","title":"Lease Portfolio Specialist - BMW/MINI Langley"}
+{"closed_at":"2026-12-18","company":"OpenRoad Auto","first_seen":"2026-11-08","id":"bamboohr:orag:5024","location":"Langley, British Columbia","team":"Sales","title":"Lease Portfolio Specialist - BMW/MINI Langley"}
 {"company":"OpenRoad Auto","first_seen":"2026-11-08","id":"bamboohr:orag:5025","location":"Langley, British Columbia","team":"Sales","title":"Product Advisor - MINI Langley"}
 {"company":"OpenRoad Auto","first_seen":"2026-11-08","id":"bamboohr:orag:5028","location":"Langley, British Columbia","team":"Sales","title":"Product Advisor - BMW Langley"}
 {"company":"OpenRoad Auto","first_seen":"2026-11-08","id":"bamboohr:orag:5029","location":"Richmond, British Columbia","team":"Sales","title":"Porsche Host - Porsche Centre Richmond"}
@@ -135,7 +135,7 @@
 {"closed_at":"2026-12-15","company":"OpenRoad Auto","first_seen":"2026-11-17","id":"bamboohr:orag:5111","location":"Langley, British Columbia","team":"Service","title":"3rd/4th Year Apprentice - BMW/MINI Langley"}
 {"company":"OpenRoad Auto","first_seen":"2026-11-19","id":"bamboohr:orag:5112","location":"London, Ontario","team":"Service","title":"Service Manager - Toyota Town"}
 {"company":"OpenRoad Auto","first_seen":"2026-11-18","id":"bamboohr:orag:5113","location":"Richmond, British Columbia","team":"Sales","title":"Product Advisor - OpenRoad Toyota Richmond"}
-{"company":"OpenRoad Auto","first_seen":"2026-11-18","id":"bamboohr:orag:5114","location":"Langley, British Columbia","team":"Sales","title":"Delivery Specialist - BMW/MINI Langley"}
+{"closed_at":"2026-12-18","company":"OpenRoad Auto","first_seen":"2026-11-18","id":"bamboohr:orag:5114","location":"Langley, British Columbia","team":"Sales","title":"Delivery Specialist - BMW/MINI Langley"}
 {"company":"OpenRoad Auto","first_seen":"2026-11-20","id":"bamboohr:orag:5115","location":"Abbotsford, British Columbia","team":"Sales","title":"Product Advisor - OpenRoad Toyota Abbotsford"}
 {"company":"OpenRoad Auto","first_seen":"2026-11-24","id":"bamboohr:orag:5116","location":"Burnaby, British Columbia","skills":["payroll"],"team":"Accounting","title":"Payroll Associate - OpenRoad Auto"}
 {"closed_at":"2026-12-08","company":"OpenRoad Auto","first_seen":"2026-11-24","id":"bamboohr:orag:5117","location":"Richmond, British Columbia","team":"Accounting","title":"General Accounting Associate - Head Office Richmond - OpenRoad Auto"}
@@ -160,3 +160,6 @@
 {"company":"OpenRoad Auto","first_seen":"2026-12-16","id":"bamboohr:orag:5139","location":"Richmond, British Columbia","team":"Sales","title":"Product Advisor - OpenRoad Lexus Richmond"}
 {"company":"OpenRoad Auto","first_seen":"2026-12-16","id":"bamboohr:orag:5140","location":"Burnaby, British Columbia","team":"Service","title":"Mobility Coordinator - OpenRoad Audi Boundary"}
 {"company":"OpenRoad Auto","first_seen":"2026-12-17","id":"bamboohr:orag:5141","location":"Langley, British Columbia","team":"Sales","title":"Reception Associate - Porsche Centre Langley"}
+{"company":"OpenRoad Auto","first_seen":"2026-12-18","id":"bamboohr:orag:5142","location":"Brampton, Ontario","team":"Sales","title":"Lot Associate - Brampton East Toyota"}
+{"company":"OpenRoad Auto","first_seen":"2026-12-18","id":"bamboohr:orag:5143","location":"Langley, British Columbia","team":"Service","title":"Service Advisor - Jaguar Land Rover Langley"}
+{"company":"OpenRoad Auto","first_seen":"2026-12-18","id":"bamboohr:orag:5145","location":"Abbotsford, British Columbia","team":"Sales","title":"Sales Administrator - OpenRoad Toyota Abbotsford"}

@@ -32,6 +32,7 @@
 {"company":"Community Options","first_seen":"2026-11-24","id":"jobvite:communityoptions:o3u8AfwZ","title":"Community-Based DSP"}
 {"company":"Community Options","first_seen":"2026-11-27","id":"jobvite:communityoptions:o3u9Bfw1","title":"Handyman Assistant (Full-Time)"}
 {"company":"Community Options","first_seen":"2026-11-25","id":"jobvite:communityoptions:o407Afwv","title":"Director of Day Services"}
+{"company":"Community Options","first_seen":"2026-12-18","id":"jobvite:communityoptions:o41fBfwF","reposts":26,"title":"Direct Support Professional"}
 {"company":"Community Options","first_seen":"2026-11-25","id":"jobvite:communityoptions:o49ZAfww","reposts":12,"title":"Direct Support Professional"}
 {"company":"Community Options","first_seen":"2026-11-25","id":"jobvite:communityoptions:o4X9Bfwv","reposts":1,"title":"Employment Specialist"}
 {"company":"Community Options","first_seen":"2026-10-30","id":"jobvite:communityoptions:o4e1AfwD","title":"Behavioral Specialist"}
@@ -125,7 +126,7 @@
 {"closed_at":"2026-12-01","company":"Community Options","first_seen":"2026-11-08","id":"jobvite:communityoptions:oCX4AfwX","title":"Licensed Practical Nurse (LPN)"}
 {"company":"Community Options","first_seen":"2026-12-10","id":"jobvite:communityoptions:oCZdBfw9","title":"Recruiting Coordinator"}
 {"company":"Community Options","first_seen":"2026-11-25","id":"jobvite:communityoptions:oCqMAfw8","title":"Direct Support Professional 1:1  (Full-Time)"}
-{"company":"Community Options","first_seen":"2026-11-27","id":"jobvite:communityoptions:oCu9BfwA","reposts":8,"title":"Direct Support Professional"}
+{"closed_at":"2026-12-18","company":"Community Options","first_seen":"2026-11-27","id":"jobvite:communityoptions:oCu9BfwA","reposts":8,"title":"Direct Support Professional"}
 {"company":"Community Options","first_seen":"2026-12-08","id":"jobvite:communityoptions:oD2cBfwc","reposts":20,"title":"Direct Support Professional"}
 {"closed_at":"2026-11-24","company":"Community Options","first_seen":"2026-11-08","id":"jobvite:communityoptions:oDQ1AfwO","reposts":1,"title":"Direct Support Professional"}
 {"closed_at":"2026-11-24","company":"Community Options","first_seen":"2026-10-30","id":"jobvite:communityoptions:oDS1AfwQ","title":"Day and Employment Program Manager"}
@@ -153,13 +154,14 @@
 {"company":"Community Options","first_seen":"2026-12-08","id":"jobvite:communityoptions:oFKbBfwV","title":"Program Specialist"}
 {"closed_at":"2026-11-24","company":"Community Options","first_seen":"2026-10-30","id":"jobvite:communityoptions:oFS1AfwS","title":"Day Program DSP"}
 {"closed_at":"2026-12-04","company":"Community Options","first_seen":"2026-11-08","id":"jobvite:communityoptions:oFYHAfwE","title":"Behavioral Specialist"}
+{"company":"Community Options","employment":"part_time","first_seen":"2026-12-18","id":"jobvite:communityoptions:oFafBfwp","title":"Direct Support Professional (Part-Time, Supported Living)"}
 {"closed_at":"2026-12-01","company":"Community Options","employment":"part_time","first_seen":"2026-11-25","id":"jobvite:communityoptions:oFn0Afwm","title":"Direct Support Professional Part-Time ("}
 {"company":"Community Options","first_seen":"2026-11-27","id":"jobvite:communityoptions:oFu9BfwD","title":"Employment Specialist (ACCESS-VR)"}
 {"company":"Community Options","first_seen":"2026-11-25","id":"jobvite:communityoptions:oFv8AfwC","reposts":12,"title":"Direct Support Professional"}
 {"closed_at":"2026-12-04","company":"Community Options","first_seen":"2026-11-08","id":"jobvite:communityoptions:oG2IAfwK","reposts":1,"title":"Direct Support Professional"}
 {"company":"Community Options","first_seen":"2026-12-02","id":"jobvite:communityoptions:oG6aBfwh","reposts":1,"title":"Foster Care/Host Home Provider"}
 {"closed_at":"2026-11-08","company":"Community Options","first_seen":"2026-10-30","id":"jobvite:communityoptions:oGNVAfwI","title":"Intake Coordinator"}
-{"company":"Community Options","first_seen":"2026-11-08","id":"jobvite:communityoptions:oGS2AfwU","skills":["accounts_payable"],"title":"Accounts Payable Coordinator"}
+{"closed_at":"2026-12-18","company":"Community Options","first_seen":"2026-11-08","id":"jobvite:communityoptions:oGS2AfwU","skills":["accounts_payable"],"title":"Accounts Payable Coordinator"}
 {"company":"Community Options","first_seen":"2026-11-25","id":"jobvite:communityoptions:oGb9Bfwl","title":"Host Home Provider"}
 {"company":"Community Options","first_seen":"2026-11-25","id":"jobvite:communityoptions:oGq4Afwu","title":"Senior Direct Support Professional"}
 {"company":"Community Options","first_seen":"2026-12-16","id":"jobvite:communityoptions:oGqeBfwF","reposts":3,"title":"Day and Employment Program Manager"}
@@ -167,7 +169,7 @@
 {"company":"Community Options","employment":"part_time","first_seen":"2026-11-27","id":"jobvite:communityoptions:oGu9BfwE","title":"Community Integration Counselor (CIC) Part Time"}
 {"company":"Community Options","first_seen":"2026-11-24","id":"jobvite:communityoptions:oGw8AfwE","title":"Day Program DSP"}
 {"company":"Community Options","first_seen":"2026-11-08","id":"jobvite:communityoptions:oH7ZAfw7","title":"Day Program Manager"}
-{"company":"Community Options","employment":"contract","first_seen":"2026-11-24","id":"jobvite:communityoptions:oHE8AfwN","title":"Temporary Registered Nurse (IDD Services)"}
+{"closed_at":"2026-12-18","company":"Community Options","employment":"contract","first_seen":"2026-11-24","id":"jobvite:communityoptions:oHE8AfwN","title":"Temporary Registered Nurse (IDD Services)"}
 {"company":"Community Options","first_seen":"2026-12-01","id":"jobvite:communityoptions:oHI9BfwT","title":"Direct Support Professional (Weekend Warrior)"}
 {"closed_at":"2026-11-24","company":"Community Options","first_seen":"2026-11-08","id":"jobvite:communityoptions:oHO1AfwQ","title":"Day Program DSP"}
 {"company":"Community Options","employment":"part_time","first_seen":"2026-12-04","id":"jobvite:communityoptions:oHTaBfw5","title":"Delivery Driver (Part-Time)"}
@@ -228,11 +230,13 @@
 {"company":"Community Options","first_seen":"2026-11-25","id":"jobvite:communityoptions:oMs2AfwA","title":"Direct Support Professional (DSP)"}
 {"company":"Community Options","first_seen":"2026-11-24","id":"jobvite:communityoptions:oMu8AfwI","title":"Community-Based DSP"}
 {"company":"Community Options","employment":"part_time","first_seen":"2026-11-27","id":"jobvite:communityoptions:oMu9BfwK","reposts":1,"title":"Direct Support Professional (Part-Time)"}
-{"company":"Community Options","employment":"part_time","first_seen":"2026-11-24","id":"jobvite:communityoptions:oMv8AfwJ","title":"Community Integration Counselor (Part-Time)"}
+{"closed_at":"2026-12-18","company":"Community Options","employment":"part_time","first_seen":"2026-11-24","id":"jobvite:communityoptions:oMv8AfwJ","title":"Community Integration Counselor (Part-Time)"}
 {"closed_at":"2026-11-27","company":"Community Options","employment":"part_time","first_seen":"2026-11-25","id":"jobvite:communityoptions:oNAXAfwE","title":"Direct Support Professional (Part-Time ALL SHIFTS)"}
+{"company":"Community Options","first_seen":"2026-12-18","id":"jobvite:communityoptions:oNcfBfwz","reposts":2,"title":"Quality Assurance Coordinator (IDD Services)"}
 {"closed_at":"2026-11-25","company":"Community Options","employment":"part_time","first_seen":"2026-11-25","id":"jobvite:communityoptions:oNm2Afwv","title":"Direct Support Professional (Part-Time)"}
 {"company":"Community Options","first_seen":"2026-11-24","id":"jobvite:communityoptions:oNp8AfwE","title":"Registered Nurse"}
 {"closed_at":"2026-12-16","company":"Community Options","first_seen":"2026-11-25","id":"jobvite:communityoptions:oNw8AfwL","reposts":1,"title":"Medical Coordinator"}
+{"company":"Community Options","first_seen":"2026-12-18","id":"jobvite:communityoptions:oO2fBfwq","reposts":7,"title":"Licensed Practical Nurse (LPN)"}
 {"company":"Community Options","first_seen":"2026-12-15","id":"jobvite:communityoptions:oOFdBfw1","reposts":1,"title":"Community Integration Counselor"}
 {"company":"Community Options","employment":"part_time","first_seen":"2026-11-11","id":"jobvite:communityoptions:oOG5AfwT","reposts":2,"title":"Employment Specialist (Part Time)"}
 {"closed_at":"2026-11-24","company":"Community Options","first_seen":"2026-10-30","id":"jobvite:communityoptions:oOZ2Afw9","title":"Director of Residential Services"}
@@ -269,6 +273,7 @@
 {"company":"Community Options","employment":"part_time","first_seen":"2026-11-25","id":"jobvite:communityoptions:oR19Bfwm","title":"Direct Support Professional (Part-time)"}
 {"company":"Community Options","first_seen":"2026-12-02","id":"jobvite:communityoptions:oR1aBfwn","title":"TBI Service Director"}
 {"closed_at":"2026-11-24","company":"Community Options","employment":"part_time","first_seen":"2026-10-30","id":"jobvite:communityoptions:oRS1Afw4","title":"Community Integration Counselor (Part-Time)"}
+{"company":"Community Options","first_seen":"2026-12-18","id":"jobvite:communityoptions:oRcfBfwD","title":"Director of Nursing"}
 {"closed_at":"2026-12-17","company":"Community Options","first_seen":"2026-11-25","id":"jobvite:communityoptions:oRr2AfwE","reposts":2,"title":"Provider Service Coordinator"}
 {"closed_at":"2026-12-02","company":"Community Options","first_seen":"2026-11-25","id":"jobvite:communityoptions:oRs2AfwF","title":"Senior Direct Support Professional"}
 {"company":"Community Options","first_seen":"2026-11-25","id":"jobvite:communityoptions:oRw8AfwP","reposts":12,"title":"Direct Support Professional"}
@@ -355,7 +360,7 @@
 {"closed_at":"2026-12-17","company":"Community Options","first_seen":"2026-11-25","id":"jobvite:communityoptions:oZUXAfwa","title":"Direct Support Professional (Floater)"}
 {"company":"Community Options","first_seen":"2026-12-04","id":"jobvite:communityoptions:oZUaBfwo","reposts":12,"title":"Direct Support Professional"}
 {"closed_at":"2026-12-04","company":"Community Options","first_seen":"2026-11-25","id":"jobvite:communityoptions:oZqHAfwq","title":"Direct Support Professionals (DSP)"}
-{"company":"Community Options","first_seen":"2026-11-27","id":"jobvite:communityoptions:oZu9BfwX","reposts":8,"title":"Direct Support Professional"}
+{"closed_at":"2026-12-18","company":"Community Options","first_seen":"2026-11-27","id":"jobvite:communityoptions:oZu9BfwX","reposts":8,"title":"Direct Support Professional"}
 {"closed_at":"2026-11-17","company":"Community Options","first_seen":"2026-11-12","id":"jobvite:communityoptions:oa36AfwD","reposts":1,"title":"Program Manager"}
 {"company":"Community Options","first_seen":"2026-12-10","id":"jobvite:communityoptions:oaCcBfwj","reposts":2,"title":"Help Desk Analyst"}
 {"closed_at":"2026-12-08","company":"Community Options","first_seen":"2026-11-25","id":"jobvite:communityoptions:oag9BfwU","reposts":2,"title":"Administrative Assistant"}
@@ -385,6 +390,7 @@
 {"company":"Community Options","first_seen":"2026-11-24","id":"jobvite:communityoptions:ocv8Afw9","title":"Day and Employment Program Manager"}
 {"closed_at":"2026-12-08","company":"Community Options","first_seen":"2026-11-24","id":"jobvite:communityoptions:ocw8Afwa","title":"Director of Residential Services"}
 {"company":"Community Options","first_seen":"2026-11-08","id":"jobvite:communityoptions:od3PAfwp","title":"Registered Nurse"}
+{"company":"Community Options","first_seen":"2026-12-18","id":"jobvite:communityoptions:od4fBfwR","reposts":1,"title":"Registered Nurse"}
 {"company":"Community Options","first_seen":"2026-11-24","id":"jobvite:communityoptions:odN8Afws","title":"Intake & Compliance Specialist"}
 {"closed_at":"2026-12-16","company":"Community Options","first_seen":"2026-11-25","id":"jobvite:communityoptions:odQ7Afwu","title":"Recruiting Coordinator"}
 {"company":"Community Options","first_seen":"2026-12-08","id":"jobvite:communityoptions:odTaBfwB","reposts":1,"title":"DCF Direct Support Professional"}
@@ -440,6 +446,7 @@
 {"company":"Community Options","first_seen":"2026-11-24","id":"jobvite:communityoptions:oiN8Afwx","title":"Intake & Compliance Specialist"}
 {"closed_at":"2026-12-02","company":"Community Options","first_seen":"2026-11-24","id":"jobvite:communityoptions:oiQ8AfwA","reposts":2,"title":"Behavioral Specialist"}
 {"company":"Community Options","first_seen":"2026-12-04","id":"jobvite:communityoptions:oiUaBfwH","title":"Direct Support Professionals (DSP)"}
+{"company":"Community Options","first_seen":"2026-12-18","id":"jobvite:communityoptions:oiWWAfwu","title":"Day Treatment for Adults (DTA)"}
 {"closed_at":"2026-11-24","company":"Community Options","first_seen":"2026-11-08","id":"jobvite:communityoptions:oiqTAfwV","title":"Executive Director (IDD Services)"}
 {"company":"Community Options","employment":"contract","first_seen":"2026-11-08","id":"jobvite:communityoptions:oir2Afw5","title":"Contract Registered Nurse (RN)"}
 {"company":"Community Options","employment":"part_time","first_seen":"2026-11-24","id":"jobvite:communityoptions:oiu8Afwe","title":"Community Integration Counselor (Part-Time)"}
@@ -484,6 +491,7 @@
 {"company":"Community Options","first_seen":"2026-12-08","id":"jobvite:communityoptions:omRbBfwJ","reposts":6,"title":"Behavioral Specialist"}
 {"company":"Community Options","first_seen":"2026-12-04","id":"jobvite:communityoptions:omWbBfwO","reposts":12,"title":"Direct Support Professional"}
 {"closed_at":"2026-12-16","company":"Community Options","first_seen":"2026-12-09","id":"jobvite:communityoptions:omdcBfw6","reposts":3,"title":"Residential Program Manager (IDD Services)"}
+{"company":"Community Options","employment":"contract","first_seen":"2026-12-18","id":"jobvite:communityoptions:omefBfwa","title":"Administrative Assistant  (Human Resources)Temporary"}
 {"company":"Community Options","first_seen":"2026-12-09","id":"jobvite:communityoptions:omfcBfw8","reposts":25,"title":"Direct Support Professional"}
 {"company":"Community Options","first_seen":"2026-12-16","id":"jobvite:communityoptions:omgeBfwb","title":"Day Program DSP (Floater)"}
 {"company":"Community Options","first_seen":"2026-11-24","id":"jobvite:communityoptions:omu8Afwi","reposts":5,"title":"Program Manager"}
@@ -590,7 +598,7 @@
 {"company":"Community Options","first_seen":"2026-11-25","id":"jobvite:communityoptions:owx8Afwv","reposts":12,"title":"Direct Support Professional"}
 {"company":"Community Options","first_seen":"2026-10-30","id":"jobvite:communityoptions:owxHAfw4","title":"Direct Support Professional"}
 {"closed_at":"2026-11-24","company":"Community Options","first_seen":"2026-11-08","id":"jobvite:communityoptions:ox02AfwT","title":"Program Manager"}
-{"company":"Community Options","first_seen":"2026-12-15","id":"jobvite:communityoptions:oxBdBfwG","title":"Provider Service Coordinator (PSC)"}
+{"closed_at":"2026-12-18","company":"Community Options","first_seen":"2026-12-15","id":"jobvite:communityoptions:oxBdBfwG","title":"Provider Service Coordinator (PSC)"}
 {"company":"Community Options","first_seen":"2026-11-25","id":"jobvite:communityoptions:oxIHAfwg","reposts":12,"title":"Direct Support Professional"}
 {"closed_at":"2026-11-24","company":"Community Options","first_seen":"2026-11-08","id":"jobvite:communityoptions:oxT1AfwL","reposts":1,"title":"Direct Support Professional"}
 {"company":"Community Options","first_seen":"2026-11-12","id":"jobvite:communityoptions:oxU5AfwQ","title":"Director of Residential Services"}
@@ -607,6 +615,7 @@
 {"company":"Community Options","first_seen":"2026-12-04","id":"jobvite:communityoptions:oykbBfwo","title":"Direct Support Professional (Overnight Weekend)"}
 {"closed_at":"2026-12-09","company":"Community Options","first_seen":"2026-11-25","id":"jobvite:communityoptions:oyn0Afwf","title":"Host Home / Family Model Provider"}
 {"company":"Community Options","first_seen":"2026-11-24","id":"jobvite:communityoptions:oyw8Afww","title":"Community- Based DSP"}
+{"company":"Community Options","first_seen":"2026-12-18","id":"jobvite:communityoptions:oz0fBfw9","reposts":26,"title":"Direct Support Professional"}
 {"company":"Community Options","first_seen":"2026-11-25","id":"jobvite:communityoptions:oz19Bfw4","title":"Lead Direct Support Professional"}
 {"company":"Community Options","first_seen":"2026-11-25","id":"jobvite:communityoptions:oz98Afwa","title":"Residential Program Manager (IDD)"}
 {"company":"Community Options","first_seen":"2026-12-04","id":"jobvite:communityoptions:ozTaBfwX","reposts":12,"title":"Direct Support Professional"}

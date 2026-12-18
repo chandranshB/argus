@@ -25,7 +25,7 @@
 {"closed_at":"2026-11-25","company":"iPower Technologies","first_seen":"2026-10-27","id":"paycom:A81E24EFD44C464AD2D937A40A67BEC3:297364","location":"United States","posted":"2025-05-05","title":"NOC Technician Tier 2"}
 {"company":"iPower Technologies","first_seen":"2026-09-19","id":"paycom:A81E24EFD44C464AD2D937A40A67BEC3:298139","location":"Brooklyn, NY 11231","title":"Customer Care Representative"}
 {"closed_at":"2026-11-25","company":"iPower Technologies","first_seen":"2026-09-22","id":"paycom:A81E24EFD44C464AD2D937A40A67BEC3:298520","location":"United States","posted":"2025-05-05","title":"Onsite (Level 1) IT Technician"}
-{"company":"iPower Technologies","first_seen":"2026-09-25","id":"paycom:A81E24EFD44C464AD2D937A40A67BEC3:299142","location":"Boca Raton, FL 33487","title":"Sr Microsoft Cloud Architect"}
+{"company":"iPower Technologies","first_seen":"2026-09-25","id":"paycom:A81E24EFD44C464AD2D937A40A67BEC3:299142","remote":true,"title":"Sr Microsoft Cloud Architect"}
 {"company":"iPower Technologies","first_seen":"2026-09-25","id":"paycom:A81E24EFD44C464AD2D937A40A67BEC3:299256","location":"Boca Raton, FL 33487","title":"IT Sales Engineer"}
 {"company":"iPower Technologies","first_seen":"2026-11-25","id":"paycom:A81E24EFD44C464AD2D937A40A67BEC3:299551","location":"Doral, FL 33122","reposts":2,"title":"Field Service Technician"}
 {"closed_at":"2026-11-25","company":"iPower Technologies","first_seen":"2026-10-01","id":"paycom:A81E24EFD44C464AD2D937A40A67BEC3:300316","location":"United States","posted":"2025-05-05","title":"Finance Coordinator"}
@@ -49,3 +49,4 @@
 {"company":"iPower Technologies","first_seen":"2026-12-04","id":"paycom:A81E24EFD44C464AD2D937A40A67BEC3:308663","location":"West Caldwell, NJ 07006","reposts":1,"title":"Equipment Leasing Coordinator"}
 {"company":"iPower Technologies","first_seen":"2026-12-04","id":"paycom:A81E24EFD44C464AD2D937A40A67BEC3:308781","location":"Brooklyn, NY 11231; West Caldwell, NJ 07006","title":"Network & Systems Engineer"}
 {"company":"iPower Technologies","first_seen":"2026-12-04","id":"paycom:A81E24EFD44C464AD2D937A40A67BEC3:308785","location":"Boca Raton, FL 33487; Fort Lauderdale, FL 33309","title":"Network & Systems Engineer"}
+{"company":"iPower Technologies","first_seen":"2026-12-18","id":"paycom:A81E24EFD44C464AD2D937A40A67BEC3:310202","location":"Brooklyn, NY 11231","title":"Installation Field Manager"}
