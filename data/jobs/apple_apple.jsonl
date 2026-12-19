@@ -5,13 +5,17 @@
 {"company":"Apple","first_seen":"2026-10-15","id":"apple:apple:114438017","location":"Switzerland","posted":"2026-12-19","skills":["customer_service"],"team":"Apple Retail","title":"CH-Specialist (m/f/d)"}
 {"company":"Apple","first_seen":"2026-10-15","id":"apple:apple:114438027","location":"China","posted":"2026-12-19","team":"Apple Retail","title":"CN-Manager"}
 {"company":"Apple","first_seen":"2026-10-15","id":"apple:apple:114438029","location":"China","posted":"2026-12-19","team":"Apple Retail","title":"CN-Store Leader"}
+{"company":"Apple","first_seen":"2026-12-19","id":"apple:apple:114438030","location":"China","posted":"2026-12-19","skills":["customer_service"],"team":"Apple Retail","title":"CN-Specialist"}
 {"company":"Apple","first_seen":"2026-10-15","id":"apple:apple:114438033","location":"Germany","posted":"2026-12-19","team":"Apple Retail","title":"DE-Business Expert (m/f/d)"}
 {"company":"Apple","first_seen":"2026-10-15","id":"apple:apple:114438037","location":"Germany","posted":"2026-12-19","team":"Apple Retail","title":"DE-Operations Expert (m/f/d)"}
 {"company":"Apple","first_seen":"2026-10-15","id":"apple:apple:114438043","location":"Germany","posted":"2026-12-19","skills":["customer_service"],"team":"Apple Retail","title":"DE - Specialist"}
 {"company":"Apple","first_seen":"2026-10-29","id":"apple:apple:114438048","location":"Spain","posted":"2026-12-19","team":"Apple Retail","title":"ES-Expert"}
+{"company":"Apple","first_seen":"2026-12-19","id":"apple:apple:114438049","location":"Spain","posted":"2026-12-19","team":"Apple Retail","title":"ES-Genius"}
 {"company":"Apple","first_seen":"2026-10-15","id":"apple:apple:114438056","location":"Spain","posted":"2026-12-19","skills":["customer_service"],"team":"Apple Retail","title":"ES - Specialist"}
 {"company":"Apple","first_seen":"2026-10-15","id":"apple:apple:114438061","location":"France","posted":"2026-12-19","team":"Apple Retail","title":"FR-Expert"}
 {"company":"Apple","first_seen":"2026-10-15","id":"apple:apple:114438069","location":"France","posted":"2026-12-19","skills":["customer_service"],"team":"Apple Retail","title":"FR - Specialist"}
+{"company":"Apple","first_seen":"2026-12-19","id":"apple:apple:114438082","location":"Hong Kong","posted":"2026-12-19","skills":["customer_service"],"team":"Apple Retail","title":"HK - Specialist"}
+{"company":"Apple","first_seen":"2026-12-19","id":"apple:apple:114438087","location":"Italy","posted":"2026-12-19","team":"Apple Retail","title":"IT-Expert"}
 {"company":"Apple","first_seen":"2026-10-15","id":"apple:apple:114438095","location":"Italy","posted":"2026-12-19","skills":["customer_service"],"team":"Apple Retail","title":"IT - Specialist"}
 {"company":"Apple","first_seen":"2026-10-15","id":"apple:apple:114438102","location":"Japan","posted":"2026-12-19","team":"Apple Retail","title":"JP-Operations Expert"}
 {"company":"Apple","first_seen":"2026-10-15","id":"apple:apple:114438107","location":"Japan","posted":"2026-12-19","skills":["customer_service"],"team":"Apple Retail","title":"JP-Specialist"}
@@ -19,22 +23,19 @@
 {"company":"Apple","first_seen":"2026-10-15","id":"apple:apple:114438119","location":"Netherlands","posted":"2026-12-19","skills":["customer_service"],"team":"Apple Retail","title":"NL - Specialist"}
 {"company":"Apple","first_seen":"2026-10-15","id":"apple:apple:114438124","location":"Sweden","posted":"2026-12-19","team":"Apple Retail","title":"SE-Expert"}
 {"company":"Apple","first_seen":"2026-10-15","id":"apple:apple:114438132","location":"Sweden","posted":"2026-12-19","skills":["customer_service"],"team":"Apple Retail","title":"SE - Specialist"}
-{"company":"Apple","first_seen":"2026-11-20","id":"apple:apple:114438139","location":"United Kingdom","posted":"2026-12-19","team":"Apple Retail","title":"UK-Operations Expert"}
 {"company":"Apple","first_seen":"2026-10-15","id":"apple:apple:114438145","location":"United Kingdom","posted":"2026-12-19","skills":["customer_service"],"team":"Apple Retail","title":"UK - Specialist"}
 {"company":"Apple","first_seen":"2026-10-15","id":"apple:apple:114438158","location":"United States of America","posted":"2026-12-19","skills":["customer_service"],"team":"Apple Retail","title":"US - Specialist"}
 {"company":"Apple","first_seen":"2026-10-15","id":"apple:apple:114438164","location":"Türkiye","posted":"2026-12-19","skills":["customer_service"],"team":"Apple Retail","title":"TR - Specialist"}
 {"company":"Apple","first_seen":"2026-12-19","id":"apple:apple:114438165","location":"Türkiye","posted":"2026-12-19","team":"Apple Retail","title":"TR-Expert"}
 {"company":"Apple","first_seen":"2026-10-15","id":"apple:apple:114438203","location":"Türkiye","posted":"2026-12-19","team":"Apple Retail","title":"TR-Technical Specialist"}
-{"company":"Apple","first_seen":"2026-11-20","id":"apple:apple:114438204","location":"Switzerland","posted":"2026-12-19","team":"Apple Retail","title":"CH-Technical Specialist (m/f/d)"}
-{"company":"Apple","first_seen":"2026-11-08","id":"apple:apple:114438205","location":"Sweden","posted":"2026-12-19","team":"Apple Retail","title":"SE-Technical Specialist"}
 {"company":"Apple","first_seen":"2026-10-15","id":"apple:apple:114438206","location":"France","posted":"2026-12-19","team":"Apple Retail","title":"FR-Technical Specialist"}
-{"company":"Apple","first_seen":"2026-12-19","id":"apple:apple:114438207","location":"Germany","posted":"2026-12-19","team":"Apple Retail","title":"DE-Technical Specialist (m/f/d)"}
 {"company":"Apple","first_seen":"2026-11-09","id":"apple:apple:114438209","location":"Italy","posted":"2026-12-19","team":"Apple Retail","title":"IT-Technical Specialist"}
 {"company":"Apple","first_seen":"2026-10-15","id":"apple:apple:114438210","location":"Japan","posted":"2026-12-19","team":"Apple Retail","title":"JP-Technical Specialist"}
 {"company":"Apple","first_seen":"2026-11-16","id":"apple:apple:114438211","location":"Netherlands","posted":"2026-12-19","team":"Apple Retail","title":"NL-Technical Specialist"}
 {"company":"Apple","employment":"contract","first_seen":"2026-12-18","id":"apple:apple:114438212","location":"Spain","posted":"2026-12-19","team":"Apple Retail","title":"ES - Technical Specialist: Full-Time, Part-Time, and Part-Time Temporary"}
 {"company":"Apple","first_seen":"2026-10-16","id":"apple:apple:114438216","location":"United Arab Emirates","posted":"2026-12-19","team":"Apple Retail","title":"UAE-Business Expert"}
 {"company":"Apple","first_seen":"2026-10-30","id":"apple:apple:114438217","location":"United Arab Emirates","posted":"2026-12-19","team":"Apple Retail","title":"UAE-Creative"}
+{"company":"Apple","first_seen":"2026-12-19","id":"apple:apple:114438218","location":"United Arab Emirates","posted":"2026-12-19","team":"Apple Retail","title":"UAE-Expert"}
 {"company":"Apple","first_seen":"2026-11-16","id":"apple:apple:114438219","location":"United Arab Emirates","posted":"2026-12-19","team":"Apple Retail","title":"UAE-Genius"}
 {"company":"Apple","first_seen":"2026-10-15","id":"apple:apple:114438224","location":"United Arab Emirates","posted":"2026-12-19","team":"Apple Retail","title":"UAE-Technical Specialist"}
 {"company":"Apple","first_seen":"2026-10-15","id":"apple:apple:114438225","location":"United Arab Emirates","posted":"2026-12-19","skills":["customer_service"],"team":"Apple Retail","title":"UAE - Specialist"}
@@ -45,7 +46,6 @@
 {"company":"Apple","first_seen":"2026-10-15","id":"apple:apple:114438251","location":"Belgium","posted":"2026-12-19","skills":["customer_service"],"team":"Apple Retail","title":"BE-Specialist"}
 {"company":"Apple","first_seen":"2026-10-15","id":"apple:apple:114438252","location":"Australia","posted":"2026-12-19","team":"Apple Retail","title":"AU-Senior Manager"}
 {"company":"Apple","first_seen":"2026-10-15","id":"apple:apple:114438255","location":"China","posted":"2026-12-19","team":"Apple Retail","title":"CN-Senior Manager"}
-{"company":"Apple","first_seen":"2026-12-19","id":"apple:apple:114438282","location":"Macao","posted":"2026-12-19","skills":["customer_service"],"team":"Apple Retail","title":"MO - Specialist"}
 {"company":"Apple","first_seen":"2026-10-15","id":"apple:apple:114438297","location":"Mexico","posted":"2026-12-19","skills":["customer_service"],"team":"Apple Retail","title":"MX - Specialist"}
 {"company":"Apple","first_seen":"2026-11-11","id":"apple:apple:114438307","location":"Taiwan","posted":"2026-12-19","team":"Apple Retail","title":"TW-Operations Expert"}
 {"company":"Apple","first_seen":"2026-12-06","id":"apple:apple:114438311","location":"Taiwan","posted":"2026-12-19","skills":["customer_service"],"team":"Apple Retail","title":"TW-Specialist"}
@@ -54,7 +54,6 @@
 {"company":"Apple","first_seen":"2026-10-15","id":"apple:apple:114438346","location":"Thailand","posted":"2026-12-19","skills":["customer_service"],"team":"Apple Retail","title":"TH - Specialist"}
 {"company":"Apple","first_seen":"2026-11-08","id":"apple:apple:200007574","location":"United States of America","posted":"2024-06-19","team":"Design","title":"Industrial Designer"}
 {"company":"Apple","first_seen":"2026-11-08","id":"apple:apple:200034213","location":"Japan","posted":"2025-06-17","team":"Corporate Functions","title":"Apple Diversity Program - 障がい者採用"}
-{"company":"Apple","first_seen":"2026-10-15","id":"apple:apple:200125467","location":"United Arab Emirates","posted":"2026-12-19","team":"Apple Retail","title":"AE-Business Pro"}
 {"company":"Apple","first_seen":"2026-11-08","id":"apple:apple:200237136","location":"China","posted":"2021-04-07","team":"Hardware","title":"iPad Hardware Systems Integration Engineer"}
 {"company":"Apple","first_seen":"2026-10-15","id":"apple:apple:200313970","location":"India","posted":"2026-12-19","team":"Apple Retail","title":"IN-Business Expert"}
 {"company":"Apple","first_seen":"2026-10-15","id":"apple:apple:200313991","location":"India","posted":"2026-12-19","team":"Apple Retail","title":"IN-Creative"}
@@ -2072,8 +2071,6 @@
 {"company":"Apple","first_seen":"2026-11-08","id":"apple:apple:200680928","location":"United States of America","posted":"2026-08-31","team":"Operations and Supply Chain","title":"WW Business Operations Analytics Manager"}
 {"company":"Apple","first_seen":"2026-11-08","id":"apple:apple:200680931","location":"United States of America","posted":"2026-08-31","team":"Marketing","title":"Employee Engagement Program Manager"}
 {"company":"Apple","first_seen":"2026-11-08","id":"apple:apple:200680939","location":"United States of America","posted":"2026-09-15","team":"Corporate Functions","title":"Senior Finance Operations Manager - Services"}
-{"company":"Apple","first_seen":"2026-12-11","id":"apple:apple:200680950","location":"United States of America","posted":"2026-12-10","skills":["ml"],"team":"Machine Learning and AI","title":"Full Stack Engineer, Graphics, Games, and ML"}
-{"company":"Apple","first_seen":"2026-11-08","id":"apple:apple:200680953","location":"United States of America","posted":"2026-09-02","skills":["financial_modeling","forecasting"],"team":"Corporate Functions","title":"Retail Financial Analyst (People Retail)"}
 {"company":"Apple","first_seen":"2026-11-08","id":"apple:apple:200680978","location":"United States of America","posted":"2026-08-31","skills":["ml"],"team":"Machine Learning and AI","title":"AIML - Staff ML Infrastructure Engineer, ML Platform & Technology - Pre-training Infrastructure"}
 {"company":"Apple","first_seen":"2026-10-19","id":"apple:apple:200680981","location":"United States of America","posted":"2026-10-19","team":"Software and Services","title":"AI Quality & Test Automation Engineer"}
 {"company":"Apple","first_seen":"2026-10-20","id":"apple:apple:200680982","location":"United States of America","posted":"2026-10-20","team":"Design","title":"Senior Product Designer, Find My"}
