@@ -1,6 +1,7 @@
 """Unit tests for pipeline orchestration, scrape guard verdicts, and company analytics."""
 import json
 import tempfile
+import threading
 import unittest
 from pathlib import Path
 from unittest.mock import patch
@@ -11,6 +12,73 @@ from argus.normalize import url_of
 
 
 class TestPipeline(unittest.TestCase):
+    def test_queue_batches_prioritize_never_and_least_recently_attempted_boards(self):
+        tasks = [
+            ("greenhouse:recent", lambda: []),
+            ("greenhouse:never", lambda: []),
+            ("greenhouse:older", lambda: []),
+        ]
+        open_n = {task[0]: 10 for task in tasks}
+        health = {
+            "greenhouse:recent": {"last_attempted_at": "2026-12-19T12:00:00+00:00"},
+            "greenhouse:older": {"last_attempted_at": "2026-12-19T06:00:00+00:00"},
+        }
+
+        ordered = scraper.prioritize_tasks(tasks, open_n, health, set())
+
+        self.assertEqual(
+            [task[0] for task in ordered],
+            ["greenhouse:never", "greenhouse:older", "greenhouse:recent"],
+        )
+
+    def test_run_all_does_not_report_cancelled_queued_tasks_as_attempts(self):
+        started = threading.Event()
+        release = threading.Event()
+
+        def block():
+            started.set()
+            release.wait(timeout=2)
+            return []
+
+        try:
+            results, unfinished = scraper.run_all(
+                [("testbatch:first", block), ("testbatch:queued", lambda: [])],
+                budget=0.1,
+            )
+        finally:
+            release.set()
+
+        self.assertTrue(started.is_set())
+        self.assertEqual([result[0] for result in results], ["testbatch:first"])
+        self.assertIsInstance(results[0][2], TimeoutError)
+        self.assertCountEqual(unfinished, ["testbatch:first", "testbatch:queued"])
+
+    def test_workday_shard_partition_keeps_shared_host_together(self):
+        tasks = [
+            ("greenhouse:one", lambda: []),
+            ("workday:ensign.wd1.myworkdayjobs.com/site-a", lambda: []),
+            ("lever:two", lambda: []),
+            ("workday:ensign.wd1.myworkdayjobs.com/site-b", lambda: []),
+            ("workday:pennant.wd1.myworkdayjobs.com/site-a", lambda: []),
+            ("ashby:three", lambda: []),
+            ("workday:ensign.wd1.myworkdayjobs.com/site-c", lambda: []),
+            ("workday:pennant.wd1.myworkdayjobs.com/site-b", lambda: []),
+            ("greenhouse:four", lambda: []),
+            ("workday:other.wd1.myworkdayjobs.com/site-a", lambda: []),
+        ]
+        shards = scraper.partition_tasks(tasks, 2)
+
+        self.assertEqual(sum(map(len, shards)), len(tasks))
+        for host in ("ensign.wd1.myworkdayjobs.com", "pennant.wd1.myworkdayjobs.com"):
+            host_shards = {
+                shard_index
+                for shard_index, shard in enumerate(shards)
+                for task in shard
+                if task[0].startswith(f"workday:{host}/")
+            }
+            self.assertEqual(len(host_shards), 1)
+        self.assertEqual([len(shard) for shard in shards], [5, 5])
+
     def test_url_of_derivation(self):
         cases = [
             ("greenhouse:stripe:123", "https://job-boards.greenhouse.io/stripe/jobs/123"),
@@ -162,6 +230,7 @@ class TestPipeline(unittest.TestCase):
 
     def test_companies_registry_clean(self):
         data = json.loads(Path("companies.json").read_text(encoding="utf-8"))
+        self.assertEqual(set(data) - set(scraper.ATS), set())
         ora = data.get("oracle", {})
         self.assertEqual([s for s in ora if "." not in s], [])
         self.assertEqual([s for s in data.get("icims", {}) if "." not in s], [])
@@ -219,6 +288,15 @@ class TestPipeline(unittest.TestCase):
             df_jobs = scraper.dayforce("acme/portal", "Acme")
         self.assertEqual(len(df_jobs), 1)
         self.assertEqual(df_jobs[0]["title"], "Nurse")
+
+        wd_429 = requests.Response()
+        wd_429.status_code = 429
+        http_429 = requests.exceptions.HTTPError(response=wd_429)
+        with patch.object(scraper, "body", side_effect=http_429), \
+             patch.object(scraper, "stealth_post") as stealth:
+            with self.assertRaises(requests.exceptions.HTTPError):
+                scraper.workday("acme.wd5.myworkdayjobs.com/site", "Acme")
+        stealth.assert_not_called()
 
 
 if __name__ == "__main__":

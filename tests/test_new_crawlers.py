@@ -2,12 +2,137 @@
 import html
 import json
 import unittest
+from datetime import datetime, timedelta, timezone
+from email.utils import format_datetime
 from unittest.mock import MagicMock, patch
 
+import requests
+
+import argus.client
 import scraper
 
 
 class TestNewCrawlers(unittest.TestCase):
+    @patch("scraper.get")
+    def test_himalayas_stops_at_recent_job_cap(self, mock_get):
+        def listing(number):
+            return {
+                "guid": f"https://himalayas.app/jobs/{number}",
+                "companyName": "Acme",
+                "title": f"Role {number}",
+                "applicationLink": f"https://example.test/{number}",
+            }
+
+        mock_get.side_effect = [
+            {"jobs": [listing(i) for i in range(20)], "nextCursor": "next"},
+            {"jobs": [listing(i) for i in range(20, 40)], "nextCursor": "more"},
+        ]
+        with patch.object(scraper, "HIM_CAP", 40):
+            jobs = scraper.himalayas()
+
+        self.assertEqual(len(jobs), 40)
+        self.assertEqual(mock_get.call_count, 2)
+
+    @patch("scraper.get")
+    def test_himalayas_rejects_repeated_cursor(self, mock_get):
+        def listing(number):
+            return {
+                "guid": f"https://himalayas.app/jobs/{number}",
+                "companyName": "Acme",
+                "title": f"Role {number}",
+                "applicationLink": f"https://example.test/{number}",
+            }
+
+        mock_get.side_effect = [
+            {"jobs": [listing(1)], "nextCursor": "repeat"},
+            {"jobs": [listing(2)], "nextCursor": "repeat"},
+        ]
+        with patch.object(scraper, "HIM_CAP", 40):
+            with self.assertRaisesRegex(RuntimeError, "repeated pagination cursor"):
+                scraper.himalayas()
+        self.assertEqual(mock_get.call_count, 2)
+
+    def test_lane_queue_rotation_fairly_schedules_each_provider(self):
+        tasks = [
+            ("workday:new-a", lambda: []),
+            ("workday:new-b", lambda: []),
+            ("workday:old-a", lambda: []),
+            ("workday:old-b", lambda: []),
+            ("remotive", lambda: []),
+        ]
+        open_n = {"workday:old-a": 20, "workday:old-b": 10}
+
+        def workday_order(slot):
+            return [
+                task[0] for task in scraper.rotate_lane_tasks(tasks, open_n, {"remotive"}, slot)
+                if task[0].startswith("workday:")
+            ]
+
+        self.assertEqual(workday_order(0), [
+            "workday:new-a", "workday:new-b", "workday:old-a", "workday:old-b"
+        ])
+        self.assertEqual(workday_order(1), [
+            "workday:new-b", "workday:new-a", "workday:old-b", "workday:old-a"
+        ])
+
+    def test_client_respects_429_cooldown_without_nested_retries(self):
+        retry_at = format_datetime(datetime.now(timezone.utc) + timedelta(seconds=20), usegmt=True)
+        date_delay = scraper.Client._retry_after(retry_at, 0)
+        self.assertGreaterEqual(date_delay, 19)
+        self.assertLessEqual(date_delay, 20)
+
+        def response(status, content=b"", retry_after="2"):
+            result = requests.Response()
+            result.status_code = status
+            result.url = "https://jobs.example.test/api"
+            result.headers["Retry-After"] = retry_after
+            result._content = content
+            result.raw = MagicMock()
+            return result
+
+        for client_type, parse_body in (
+            (scraper.Client, scraper.body),
+            (argus.client.Client, argus.client.body),
+        ):
+            with self.subTest(client=client_type.__module__):
+                client = client_type()
+                clock = [100.0]
+                sleeps = []
+
+                def fake_sleep(seconds, clock=clock, sleeps=sleeps):
+                    sleeps.append(seconds)
+                    clock[0] += seconds
+
+                with patch("time.time", side_effect=lambda clock=clock: clock[0]), \
+                     patch("time.sleep", side_effect=fake_sleep), \
+                     patch.object(requests.Session, "request", side_effect=[
+                         response(429), response(200, b'{"ok": true}')
+                     ]) as request:
+                    self.assertEqual(parse_body(lambda client=client: client.get("https://jobs.example.test/api")), {"ok": True})
+                self.assertEqual(request.call_count, 2)
+                self.assertEqual(sleeps, [2])
+
+                client = client_type()
+                with patch("time.sleep"), patch.object(requests.Session, "request", side_effect=[
+                    response(429, retry_after="0"),
+                    response(429, retry_after="0"),
+                    response(429, retry_after="0"),
+                ]) as request:
+                    with self.assertRaises(requests.exceptions.HTTPError):
+                        parse_body(lambda client=client: client.get("https://jobs.example.test/api"))
+                self.assertEqual(request.call_count, 3)
+
+                client = client_type()
+                with patch("time.time", return_value=100.0), \
+                     patch("time.sleep") as sleep, \
+                     patch.object(requests.Session, "request", return_value=response(429, retry_after="3600")) as request:
+                    with self.assertRaises(requests.exceptions.HTTPError):
+                         parse_body(lambda client=client: client.get("https://jobs.example.test/api"))
+                    with self.assertRaises(requests.exceptions.HTTPError):
+                         parse_body(lambda client=client: client.get("https://jobs.example.test/api"))
+                self.assertEqual(request.call_count, 1)
+                sleep.assert_not_called()
+
     @patch("scraper.get")
     def test_hireology_parser(self, mock_get):
         mock_get.return_value = {

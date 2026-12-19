@@ -7,7 +7,9 @@ import re
 import socket
 import threading
 import time
+from email.utils import parsedate_to_datetime
 from typing import Any, Callable, Optional
+from urllib.parse import urlsplit
 
 import requests
 from requests.adapters import HTTPAdapter
@@ -19,23 +21,71 @@ from argus.config import TIMEOUT
 class Client(requests.Session):
     """Session subclass handling transient socket drops and chunked read interruptions."""
     waits = (1, 3)  # seconds before 2nd and 3rd retry
+    max_inline_cooldown = 60
+
+    def __init__(self, *args, **kwargs):
+        super().__init__(*args, **kwargs)
+        self._cooldown_lock = threading.Lock()
+        self._host_cooldowns: dict[str, float] = {}
+
+    @staticmethod
+    def _retry_after(value: Optional[str], fallback: float) -> float:
+        if not value:
+            return fallback
+        try:
+            return max(0.0, float(value))
+        except ValueError:
+            try:
+                retry_at = parsedate_to_datetime(value)
+                if retry_at.tzinfo is None:
+                    retry_at = retry_at.replace(tzinfo=dt.timezone.utc)
+                return max(0.0, (retry_at - dt.datetime.now(dt.timezone.utc)).total_seconds())
+            except (TypeError, ValueError, OverflowError):
+                return fallback
+
+    @staticmethod
+    def _cooldown_response(url: str, remaining: float) -> requests.Response:
+        response = requests.Response()
+        response.status_code = 429
+        response.reason = "Too Many Requests"
+        response.url = url
+        response.headers["Retry-After"] = str(max(1, int(remaining) + 1))
+        response._content = b""
+        response._content_consumed = True
+        return response
+
+    def _wait_for_host(self, host: str, url: str) -> Optional[requests.Response]:
+        while host:
+            with self._cooldown_lock:
+                remaining = self._host_cooldowns.get(host, 0.0) - time.time()
+            if remaining <= 0:
+                return None
+            if remaining > self.max_inline_cooldown:
+                return self._cooldown_response(url, remaining)
+            time.sleep(remaining)
+        return None
 
     def request(self, *a, **kw):
         url = str(a[1] if len(a) > 1 else kw.get("url") or "")
-        is_workday = "myworkdayjobs.com" in url
+        host = urlsplit(url).netloc.lower()
         for attempt in range(3):
             w = self.waits[attempt] if attempt < len(self.waits) else None
             try:
+                cooldown_response = self._wait_for_host(host, url)
+                if cooldown_response is not None:
+                    return cooldown_response
                 r = super().request(*a, **kw)
-                if getattr(r, "status_code", None) == 429 and attempt < 2:
-                    if not is_workday:
-                        rot = rotate_ip()
-                        if rot:
-                            kw["proxies"] = {"http": rot, "https": rot}
-                    ra = r.headers.get("Retry-After")
-                    wait_s = min(6, int(ra)) if ra and ra.isdigit() else 2 * (attempt + 1)
-                    time.sleep(wait_s)
-                    continue
+                if getattr(r, "status_code", None) == 429:
+                    wait_s = self._retry_after(r.headers.get("Retry-After"), 2 * (attempt + 1))
+                    with self._cooldown_lock:
+                        self._host_cooldowns[host] = max(
+                            self._host_cooldowns.get(host, 0.0), time.time() + wait_s
+                        )
+                    if attempt < 2:
+                        if wait_s > self.max_inline_cooldown:
+                            return r
+                        r.close()
+                        continue
                 return r
             except (requests.exceptions.ChunkedEncodingError,
                     requests.exceptions.ConnectionError,
@@ -65,7 +115,7 @@ S.mount(
 
 
 def body(call: Callable[[], requests.Response], tries: int = 3) -> Any:
-    """Execute request callback and parse JSON body, retrying decode errors, 429s and 5xxs."""
+    """Execute request callback and parse JSON body, retrying decode errors and transient failures."""
     for i in range(tries):
         try:
             r = call()
@@ -73,6 +123,9 @@ def body(call: Callable[[], requests.Response], tries: int = 3) -> Any:
             return r.json()
         except (ValueError, requests.exceptions.RequestException) as e:
             if isinstance(e, requests.exceptions.HTTPError) and e.response is not None and 400 <= e.response.status_code < 500 and e.response.status_code != 429:
+                raise
+            if isinstance(e, requests.exceptions.HTTPError) and e.response is not None and e.response.status_code == 429:
+                e.response.close()
                 raise
             if i == tries - 1:
                 raise

@@ -275,9 +275,9 @@ SKIP = {"remotive", "remoteok", "himalayas", "jobicy", "weworkremotely", "getonb
 # Lane concurrency defaults (boards fetched in parallel per provider)
 LANE_OF = {"microsoft": "eightfold"}
 LANES = {
-    "greenhouse": 24, "lever": 16, "ashby": 16, "smartrecruiters": 12, "workday": 10, "teamtailor": 4, "oracle": 16, "workable": 2,
+    "greenhouse": 24, "lever": 16, "ashby": 16, "smartrecruiters": 12, "workday": 7, "teamtailor": 4, "oracle": 16, "workable": 2,
     "personio": 12, "recruitee": 2, "phenom": 4, "apple": 1, "pinpoint": 8, "breezy": 8, "bamboohr": 16, "rippling": 8, "join": 16,
-    "adp": 6, "jazzhr": 16, "jobvite": 8, "trakstar_hire": 8, "jobscore": 8, "zoho": 16, "icims": 8, "ultipro": 16, "dayforce": 16,
+    "adp": 6, "jazzhr": 16, "jobvite": 8, "trakstar_hire": 8, "jobscore": 8, "zoho": 16, "icims": 2, "ultipro": 16, "dayforce": 16,
     "paylocity": 24, "paycom": 24, "applicantpro": 8, "isolved": 8, "betterteam": 8, "gohire": 8, "freshteam": 4, "gem": 4,
     "recooty": 4, "csod": 4, "taleo": 2, "bullhorn": 8, "successfactors": 8, "avature": 8, "recruiterflow": 8, "manatal": 8,
     "loxo": 8, "careerplug": 8, "comeet": 8, "crelate": 8, "clearcompany": 8, "pageup": 8,
@@ -307,7 +307,7 @@ WD_CAP = 50000
 PH_CAP = 50000
 EF_CAP = 100000
 ORA_CAP = 50000
-HIM_CAP = 10000000
+HIM_CAP = 5000
 MUSE_CAP = 10000000
 APPLE_CAP = 10000000
 JT_CAP = 10000000

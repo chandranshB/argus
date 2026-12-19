@@ -36,23 +36,71 @@ KEEP_CLOSED_DAYS = 90  # closed jobs older than this are pruned (git history sti
 
 class Client(requests.Session):
     waits = (1, 3)  # seconds before the 2nd and 3rd try
+    max_inline_cooldown = 60
+
+    def __init__(self, *args, **kwargs):
+        super().__init__(*args, **kwargs)
+        self._cooldown_lock = threading.Lock()
+        self._host_cooldowns = {}
+
+    @staticmethod
+    def _retry_after(value, fallback):
+        if not value:
+            return fallback
+        try:
+            return max(0.0, float(value))
+        except ValueError:
+            try:
+                retry_at = parsedate_to_datetime(value)
+                if retry_at.tzinfo is None:
+                    retry_at = retry_at.replace(tzinfo=dt.timezone.utc)
+                return max(0.0, (retry_at - dt.datetime.now(dt.timezone.utc)).total_seconds())
+            except (TypeError, ValueError, OverflowError):
+                return fallback
+
+    @staticmethod
+    def _cooldown_response(url, remaining):
+        response = requests.Response()
+        response.status_code = 429
+        response.reason = "Too Many Requests"
+        response.url = url
+        response.headers["Retry-After"] = str(max(1, int(remaining) + 1))
+        response._content = b""
+        response._content_consumed = True
+        return response
+
+    def _wait_for_host(self, host, url):
+        while host:
+            with self._cooldown_lock:
+                remaining = self._host_cooldowns.get(host, 0.0) - time.time()
+            if remaining <= 0:
+                return None
+            if remaining > self.max_inline_cooldown:
+                return self._cooldown_response(url, remaining)
+            time.sleep(remaining)
+        return None
 
     def request(self, *a, **kw):  # urllib3's Retry stops once the response starts, so connection cuts / timeouts / 429s are retried here
-        for attempt in range(4):
+        url = str(a[1] if len(a) > 1 else kw.get("url") or "")
+        host = urllib.parse.urlsplit(url).netloc.lower()
+        for attempt in range(3):
             w = self.waits[attempt] if attempt < len(self.waits) else None
             try:
+                cooldown_response = self._wait_for_host(host, url)
+                if cooldown_response is not None:
+                    return cooldown_response
                 r = super().request(*a, **kw)
-                if getattr(r, "status_code", None) == 429 and attempt < 3:
-                    try:
-                        from argus.client import rotate_ip
-                        rot = rotate_ip()
-                        if rot:
-                            kw["proxies"] = {"http": rot, "https": rot}
-                    except Exception:
-                        pass
-                    ra = r.headers.get("Retry-After")
-                    time.sleep(min(60, int(ra)) if ra and ra.isdigit() else 5 * (2 ** attempt))
-                    continue
+                if getattr(r, "status_code", None) == 429:
+                    wait_s = self._retry_after(r.headers.get("Retry-After"), 2 * (attempt + 1))
+                    with self._cooldown_lock:
+                        self._host_cooldowns[host] = max(
+                            self._host_cooldowns.get(host, 0.0), time.time() + wait_s
+                        )
+                    if attempt < 2:
+                        if wait_s > self.max_inline_cooldown:
+                            return r
+                        r.close()
+                        continue
                 return r
             except (requests.exceptions.ChunkedEncodingError, requests.exceptions.ConnectionError, requests.exceptions.ReadTimeout) as exc:
                 msg = str(exc)
@@ -283,7 +331,7 @@ def company_stats(jobs, min_roles=5):
     return sorted(out, key=lambda r: (-r["fresher_share"], -r["open_roles"]))
 
 
-def body(call, tries=3):  # retries JSON decoding errors, rate-limits, and transient network / 5xx hiccups
+def body(call, tries=3):  # retries JSON decoding errors and transient network / 5xx hiccups
     for i in range(tries):
         try:
             r = call()
@@ -292,16 +340,12 @@ def body(call, tries=3):  # retries JSON decoding errors, rate-limits, and trans
         except (ValueError, requests.exceptions.RequestException) as e:
             if isinstance(e, requests.exceptions.HTTPError) and e.response is not None and 400 <= e.response.status_code < 500 and e.response.status_code != 429:
                 raise
+            if isinstance(e, requests.exceptions.HTTPError) and e.response is not None and e.response.status_code == 429:
+                e.response.close()
+                raise
             if i == tries - 1:
                 raise
-            is_429 = isinstance(e, requests.exceptions.HTTPError) and e.response is not None and e.response.status_code == 429
-            if is_429:
-                try:
-                    from argus.client import rotate_ip
-                    rotate_ip()
-                except Exception:
-                    pass
-            time.sleep(5 * (2 ** i) if is_429 else 2 * (i + 1))
+            time.sleep(2 * (i + 1))
 
 
 def get(url, **kw):
@@ -682,7 +726,7 @@ def workday(s, name):  # s = "<tenant>.<pod>.myworkdayjobs.com/<site>"; the list
                 res = body(lambda: S.post(url, json=payload, timeout=TIMEOUT), tries=1)
             except requests.exceptions.HTTPError as e:
                 code = e.response.status_code if e.response is not None else 0
-                if off == 0 and code in (429, 403):
+                if off == 0 and code == 403:
                     r = stealth_post(url, json=payload, headers={"Accept": "application/json", "Content-Type": "application/json"})
                     r.raise_for_status()
                     res = r.json()
@@ -736,7 +780,7 @@ def workday(s, name):  # s = "<tenant>.<pod>.myworkdayjobs.com/<site>"; the list
 
 CAPPED = {"workday", "eightfold", "himalayas", "jobicy", "jobtech", "usajobs", "oracle", "phenom", "apple", "themuse", "aidevboard", "nofluffjobs", "arbeitsagentur", "mycareersfuture", "freehire", "workatastartup", "talentbrew", "workable_marketplace", "welcometothejungle", "eures", "seek", "bdjobs", "eightythousandhours", "uber", "builtin", "naukri", "bayt", "hellowork", "jobbankca", "googlejobs", "jobsch", "wanted", "jobs_cz", "infojobs_es", "brightermonday", "jobberman", "programathor", "emploitic", "google", "meta", "tesla", "wellfound"}
 AIDEV_CAP = 50000  # AI Dev Jobs (~9k total)
-HIM_CAP = 10000000
+HIM_CAP = 5000
 MUSE_CAP = 10000000
 ORA_CAP = 10000000
 USAJOBS_CAP = 10000000
@@ -932,18 +976,27 @@ def rss_day(s):
 
 
 def himalayas():  # remote jobs worldwide; 117k listed, so only the newest HIM_CAP (20 per page, cursor paging)
-    out, cur, deadline = [], None, time.time() + 1800
+    out, cur, deadline, seen_cursors = [], None, time.time() + 1800, set()
     while len(out) < HIM_CAP and time.time() < deadline:
+        if cur:
+            if cur in seen_cursors:
+                raise RuntimeError("Himalayas feed repeated pagination cursor")
+            seen_cursors.add(cur)
         d = get("https://himalayas.app/jobs/api", params={"limit": 20, **({"cursor": cur} if cur else {})})
+        page_jobs = d.get("jobs") or []
+        remaining = HIM_CAP - len(out)
         out += [job("himalayas", "himalayas", j["guid"].rstrip("/").rsplit("/", 1)[-1], clean_company(j["companyName"]), j["title"],
                     j["applicationLink"], ", ".join(j.get("locationRestrictions") or []) or "Worldwide", True, j.get("pubDate"),
                     desc=text(j.get("description")), team=" ".join(j.get("parentCategories") or []), emp=[j.get("employmentType")],
                     tags=j.get("categories") or [], hint="junior" if "Entry-level" in (j.get("seniority") or []) else None,
                     pay=[int(j["minSalary"]), int(j["maxSalary"]), j["currency"]] if j.get("minSalary") and j.get("maxSalary") and j.get("currency")
-                    and j.get("salaryPeriod") == "annual" else None) for j in d["jobs"]]
-        cur = d.get("nextCursor")
-        if not cur or not d["jobs"]:
+                    and j.get("salaryPeriod") == "annual" else None) for j in page_jobs[:remaining]]
+        next_cursor = d.get("nextCursor")
+        if not next_cursor or not page_jobs:
             break
+        if next_cursor == cur or next_cursor in seen_cursors:
+            raise RuntimeError("Himalayas feed repeated pagination cursor")
+        cur = next_cursor
     return out
 
 
@@ -6355,11 +6408,75 @@ def verdict(jobs, err, prev, strikes):
     return None
 
 
+def partition_tasks(tasks, total_shards):
+    """Keep all boards for a shared Workday tenant on one shard while balancing board counts."""
+    shards = [[] for _ in range(total_shards)]
+    loads = [0] * total_shards
+    workday_hosts = {}
+    for index, task in enumerate(tasks):
+        scope = task[0]
+        if scope.startswith("workday:"):
+            host = scope.partition(":")[2].split("/", 1)[0].casefold()
+            workday_hosts.setdefault(host, []).append(task)
+        else:
+            shard = index % total_shards
+            shards[shard].append(task)
+            loads[shard] += 1
+
+    for group in sorted(workday_hosts.values(), key=lambda boards: (-len(boards), boards[0][0])):
+        shard = min(range(total_shards), key=lambda index: (loads[index], index))
+        shards[shard].extend(group)
+        loads[shard] += len(group)
+    return shards
+
+
+def rotate_lane_tasks(tasks, open_n, feeds, slot):
+    """Keep feeds and new boards ahead, but rotate each lane's queue to avoid starving its tail."""
+    lanes = {}
+    for task in tasks:
+        source = task[0].split(":")[0]
+        lane = LANE_OF.get(source, source)
+        lanes.setdefault(lane, []).append(task)
+
+    ordered = []
+    for lane_tasks in lanes.values():
+        feed_tasks = [task for task in lane_tasks if task[0] in feeds]
+        new_tasks = [task for task in lane_tasks if task[0] not in feeds and task[0] not in open_n]
+        existing_tasks = [task for task in lane_tasks if task[0] not in feeds and task[0] in open_n]
+        if new_tasks:
+            offset = slot % len(new_tasks)
+            new_tasks = new_tasks[offset:] + new_tasks[:offset]
+        if existing_tasks:
+            offset = slot % len(existing_tasks)
+            existing_tasks = existing_tasks[offset:] + existing_tasks[:offset]
+        ordered.extend(feed_tasks + new_tasks + existing_tasks)
+    return ordered
+
+
+def prioritize_tasks(tasks, open_n, health, feeds):
+    def priority(task):
+        scope = task[0]
+        history = health.get(scope, {})
+        last_attempt = (
+            history.get("last_attempted_at")
+            or history.get("last_try")
+            or history.get("last_ok")
+            or ""
+        )
+        if scope in feeds:
+            return (0, last_attempt, 0, scope)
+        if scope not in open_n:
+            return (1, last_attempt, 0, scope)
+        return (2, last_attempt, -open_n.get(scope, 0), scope)
+
+    return sorted(tasks, key=priority)
+
+
 # Every provider is its own lane and all lanes start at once, so a slow or rate-limited provider only ever delays its own boards, never someone else's.
 # The number is how many boards of that provider are fetched at the same time (conservative defaults, not published limits); a provider not listed
 # here (Arbeitnow, every feed, Amazon, Microsoft...) gets one worker, i.e. one board at a time. Workable and Arbeitnow also pause a second between requests.
 LANE_OF = {"microsoft": "eightfold"}  # Microsoft's careers site is Eightfold-hosted: one lane, one site at a time, so their bot protection never sees a burst
-LANES = {"greenhouse": 24, "lever": 16, "ashby": 16, "smartrecruiters": 12, "workday": 10, "teamtailor": 4, "oracle": 16, "workable": 2, "personio": 12, "recruitee": 2, "phenom": 4, "apple": 1, "pinpoint": 8, "breezy": 8, "bamboohr": 16, "rippling": 8, "join": 16, "adp": 6, "jazzhr": 16, "jobvite": 8, "trakstar_hire": 8, "jobscore": 8, "zoho": 16, "icims": 8, "ultipro": 16, "dayforce": 16, "paylocity": 24, "paycom": 24, "applicantpro": 8, "isolved": 8, "betterteam": 8, "gohire": 8, "freshteam": 4, "gem": 4, "recooty": 4, "csod": 4, "taleo": 2, "bullhorn": 8, "successfactors": 8, "avature": 8, "recruiterflow": 8, "manatal": 8, "loxo": 8, "careerplug": 8, "comeet": 8, "crelate": 8, "clearcompany": 8, "pageup": 8, "catsone": 8, "talentlyft": 8, "jobadder": 8, "jobsoid": 8, "tribepad": 8, "applicantstack": 8, "factorial": 4, "hireology": 12, "feishu": 12, "moka": 12, "beisen": 8, "tencent": 4, "bytedance": 4, "netease": 4, "jd": 4, "unitree": 2, "baidu": 4, "arbeitsagentur": 4, "mycareersfuture": 4, "freehire": 4, "yc": 16, "workatastartup": 4, "jibe": 8, "talentbrew": 8, "aidevboard": 2, "larajobs": 2, "fourdayweek": 2, "nodesk": 2, "remotepython": 2, "nofluffjobs": 2, "landingjobs": 2, "cryptocurrencyjobs": 2, "cryptojobslist": 2, "golangprojects": 2, "dover": 8, "hibob": 12, "homerun": 8, "dvinci": 12, "traffit": 8, "softgarden": 12, "darwinbox": 8, "keka": 8, "gupy": 8, "tiktok": 2, "workable_marketplace": 1, "welcometothejungle": 2, "mercor": 2, "eures": 4, "seek": 2, "bdjobs": 2, "pythonorg": 2, "eightythousandhours": 2, "hnhiring": 2, "brassring": 4, "neogov": 4, "ukg": 8, "paycor": 8, "rexx": 8, "varbi": 8, "jobylon": 8, "umantis": 8, "talentsoft": 8, "jsonld": 4, "uber": 1, "builtin": 2, "naukri": 2, "bayt": 2, "hellowork": 2, "jobbankca": 2, "googlejobs": 1, "applitrack": 4, "greeting": 8, "herp": 8, "hiringthing": 8, "hrmos": 8, "ninehire": 8, "onlyfy": 8, "pandape": 8, "peopleadmin": 4, "talentio": 8, "wantedly": 4, "wintalent": 4, "jobsch": 2, "manfred": 2, "thehub": 2, "wanted": 2, "programathor": 2, "brightermonday": 2, "jobberman": 2, "emploitic": 2, "jobs_cz": 2, "infojobs_es": 1, "google": 1, "meta": 1, "tesla": 1, "wellfound": 1}
+LANES = {"greenhouse": 24, "lever": 16, "ashby": 16, "smartrecruiters": 12, "workday": 7, "teamtailor": 4, "oracle": 16, "workable": 2, "personio": 12, "recruitee": 2, "phenom": 4, "apple": 1, "pinpoint": 8, "breezy": 8, "bamboohr": 16, "rippling": 8, "join": 16, "adp": 6, "jazzhr": 16, "jobvite": 8, "trakstar_hire": 8, "jobscore": 8, "zoho": 16, "icims": 2, "ultipro": 16, "dayforce": 16, "paylocity": 24, "paycom": 24, "applicantpro": 8, "isolved": 8, "betterteam": 8, "gohire": 8, "freshteam": 4, "gem": 4, "recooty": 4, "csod": 4, "taleo": 2, "bullhorn": 8, "successfactors": 8, "avature": 8, "recruiterflow": 8, "manatal": 8, "loxo": 8, "careerplug": 8, "comeet": 8, "crelate": 8, "clearcompany": 8, "pageup": 8, "catsone": 8, "talentlyft": 8, "jobadder": 8, "jobsoid": 8, "tribepad": 8, "applicantstack": 8, "factorial": 4, "hireology": 12, "feishu": 12, "moka": 12, "beisen": 8, "tencent": 4, "bytedance": 4, "netease": 4, "jd": 4, "unitree": 2, "baidu": 4, "arbeitsagentur": 4, "mycareersfuture": 4, "freehire": 4, "yc": 16, "workatastartup": 4, "jibe": 8, "talentbrew": 8, "aidevboard": 2, "larajobs": 2, "fourdayweek": 2, "nodesk": 2, "remotepython": 2, "nofluffjobs": 2, "landingjobs": 2, "cryptocurrencyjobs": 2, "cryptojobslist": 2, "golangprojects": 2, "dover": 8, "hibob": 12, "homerun": 8, "dvinci": 12, "traffit": 8, "softgarden": 12, "darwinbox": 8, "keka": 8, "gupy": 8, "tiktok": 2, "workable_marketplace": 1, "welcometothejungle": 2, "mercor": 2, "eures": 4, "seek": 2, "bdjobs": 2, "pythonorg": 2, "eightythousandhours": 2, "hnhiring": 2, "brassring": 4, "neogov": 4, "ukg": 8, "paycor": 8, "rexx": 8, "varbi": 8, "jobylon": 8, "umantis": 8, "talentsoft": 8, "jsonld": 4, "uber": 1, "builtin": 2, "naukri": 2, "bayt": 2, "hellowork": 2, "jobbankca": 2, "googlejobs": 1, "applitrack": 4, "greeting": 8, "herp": 8, "hiringthing": 8, "hrmos": 8, "ninehire": 8, "onlyfy": 8, "pandape": 8, "peopleadmin": 4, "talentio": 8, "wantedly": 4, "wintalent": 4, "jobsch": 2, "manfred": 2, "thehub": 2, "wanted": 2, "programathor": 2, "brightermonday": 2, "jobberman": 2, "emploitic": 2, "jobs_cz": 2, "infojobs_es": 1, "google": 1, "meta": 1, "tesla": 1, "wellfound": 1}
 RUN_BUDGET = 150 * 60  # seconds: graceful cutoff so in-flight tasks finish, disk saves, and shards exit cleanly within CI limits
 
 
@@ -6394,7 +6511,17 @@ def run_all(tasks, budget=RUN_BUDGET):
             print(f"  progress: {len(done)}/{len(futs)} ({ok_n} ok, {len(done) - ok_n} err) | {time.time() - t0:.0f}s", flush=True)
     for ex in pools.values():
         ex.shutdown(wait=False, cancel_futures=True)
-    return [f.result() for f in done] + [(futs[f], None, TimeoutError(f"still running after {budget}s"), budget) for f in pending], [futs[f] for f in pending]
+    completed = {f for f in pending if f.done() and not f.cancelled()}
+    running = {f for f in pending if not f.done() and not f.cancelled()}
+    queued = {f for f in pending if f.cancelled()}
+    done.update(completed)
+    results = [f.result() for f in done]
+    results.extend(
+        (futs[f], None, TimeoutError(f"still running after {budget}s"), budget)
+        for f in running
+    )
+    unfinished = [futs[f] for f in futs if f in running or f in queued]
+    return results, unfinished
 
 
 def export_parquet(out_dir="kaggle", fmt="parquet", max_files=None, compression="snappy"):
@@ -6654,7 +6781,7 @@ def main():
         target_scopes = {t[0] for t in tasks}
         print(f"Feeds shard {args.shard + 1}/{args.total_shards}: assigned {len(tasks)} feeds", flush=True)
     elif args.total_shards > 1:
-        tasks = [t for i, t in enumerate(tasks) if i % args.total_shards == args.shard]
+        tasks = partition_tasks(tasks, args.total_shards)[args.shard]
         target_scopes = {t[0] for t in tasks}
         print(f"Shard {args.shard + 1}/{args.total_shards}: assigned {len(tasks)} boards", flush=True)
 
@@ -6663,18 +6790,9 @@ def main():
     for i, o in db.items():
         if o["closed_at"] is None:
             open_n[i.rsplit(":", 1)[0]] = open_n.get(i.rsplit(":", 1)[0], 0) + 1
-    def task_priority(t):
-        scope = t[0]
-        if scope in FEEDS:
-            return -100_000
-        if scope not in open_n:
-            return -50_000
-        return -open_n.get(scope, 0)
-
-    tasks.sort(key=task_priority)  # feeds & new boards first, then biggest boards
-
     lines = [l for l in HEALTH.read_text(encoding="utf-8").split(chr(10)) if l] if HEALTH.exists() else []
     health = {r.pop("b"): r for r in map(json.loads, lines)}
+    tasks = prioritize_tasks(tasks, open_n, health, FEEDS)
 
     month_ago = (dt.date.fromisoformat(today) - dt.timedelta(days=30)).isoformat()
     quarantined = 0
@@ -6696,11 +6814,13 @@ def main():
     if quarantined:
         print(f"Quarantined {quarantined} dead 404/410/422/DNS/403 boards (30d backoff)", flush=True)
 
+    active_tasks = rotate_lane_tasks(active_tasks, open_n, FEEDS, int(time.time() // (6 * 60 * 60)))
     results, unfinished = run_all(active_tasks, budget=args.budget)
 
     fetched, ats_keys, failed, err_rows = {}, set(), [], []
     norm = lambda j: re.sub(r"\W", "", clean_company(j["company"]) + j["title"]).lower()
     new_health = {}
+    attempted_at = dt.datetime.now(dt.timezone.utc).isoformat(timespec="seconds")
     for scope, jobs, err, elapsed in sorted(results, key=lambda r: r[0] in FEEDS):  # ATS first, so feed dupes of them get dropped
         h = health.get(scope, {})
         why = verdict(jobs, err, open_n.get(scope, 0), h.get("strikes", 0))
@@ -6709,10 +6829,21 @@ def main():
             err_s = str(err or "")
             perm = any(x in err_s for x in _DEAD_TOKENS) or ("403" in err_s and open_n.get(scope, 0) == 0)
             strikes = h.get("strikes", 0) + (not err or perm)
-            new_health[scope] = {"strikes": strikes, "last_ok": h.get("last_ok", ""), "last_try": today, "why": why}
+            new_health[scope] = {
+                "strikes": strikes,
+                "last_ok": h.get("last_ok", ""),
+                "last_try": today,
+                "last_attempted_at": attempted_at,
+                "why": why,
+            }
             err_rows.append(json.dumps({"ts": today, "scope": scope, "why": why, "elapsed": round(elapsed, 2), "strikes": strikes}, sort_keys=True))
             continue
-        new_health[scope] = {"strikes": 0, "last_ok": today, "last_try": today}
+        new_health[scope] = {
+            "strikes": 0,
+            "last_ok": today,
+            "last_try": today,
+            "last_attempted_at": attempted_at,
+        }
         if scope in FEEDS:
             jobs = [j for j in jobs if norm(j) not in ats_keys]
         else:
@@ -6732,10 +6863,9 @@ def main():
     for r in results:
         busy[r[0].split(":")[0]] = busy.get(r[0].split(":")[0], 0) + r[3]
     print("busy per lane (seconds of work / workers): " + ", ".join(f"{k} {v:.0f}/{LANES.get(k, 1)}" for k, v in sorted(busy.items(), key=lambda kv: -kv[1])[:6]))
-    if not fetched and tasks:
+    all_failed = not fetched and bool(tasks)
+    if all_failed:
         print("all assigned sources failed")
-        sys.stdout.flush()
-        os._exit(1)
 
     before, pruned = set(db), []
     db = merge(db, fetched, today, pruned)
@@ -6768,9 +6898,9 @@ def main():
     elif err_rows:
         Path("data/errors.jsonl").write_text("\n".join(err_rows) + "\n", encoding="utf-8", newline="\n")
     if unfinished:  # everything is saved; threads stuck in a slow request must not keep the process (and the Actions job) alive
-        print(f"::warning title=scrape timed out::{len(unfinished)} sources did not finish: {', '.join(unfinished[:10])}")
+        print(f"::warning title=scrape incomplete::{len(unfinished)} sources running or deferred: {', '.join(unfinished[:10])}")
     sys.stdout.flush()
-    os._exit(0)
+    os._exit(1 if all_failed else 0)
 
 
 if __name__ == "__main__":
