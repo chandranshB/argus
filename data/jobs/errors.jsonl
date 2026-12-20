@@ -1,2 +1,2 @@
-{"elapsed": 398.1, "scope": "mycareersfuture", "strikes": 0, "ts": "2026-12-20", "why": "error: 429 Client Error:  for url: https://api.mycareersfuture.gov.sg/v2/search?limit=100&page=1"}
-{"elapsed": 0.52, "scope": "themuse", "strikes": 1, "ts": "2026-12-20", "why": "empty answer"}
+{"elapsed": 0.65, "scope": "themuse", "strikes": 2, "ts": "2026-12-20", "why": "empty answer"}
+{"elapsed": 317.57, "scope": "mycareersfuture", "strikes": 0, "ts": "2026-12-20", "why": "error: 429 Client Error:  for url: https://api.mycareersfuture.gov.sg/v2/search?limit=100&page=28"}
