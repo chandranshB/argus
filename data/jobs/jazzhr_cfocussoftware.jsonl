@@ -20,7 +20,7 @@
 {"closed_at":"2026-11-09","company":"cFocus Software","first_seen":"2026-10-30","id":"jazzhr:cfocussoftware:CO7VrZHGhY","title":"USAF - Security Operations Analyst"}
 {"closed_at":"2026-11-09","company":"cFocus Software","first_seen":"2026-10-30","id":"jazzhr:cfocussoftware:DQk3czyO6W","title":"USAF - Knowledge Management Analyst"}
 {"company":"cFocus Software","first_seen":"2026-10-30","id":"jazzhr:cfocussoftware:DXKkJsh97N","title":"AOUSC - Cybersecurity Technical Writer"}
-{"closed_at":"2026-12-08","company":"cFocus Software","first_seen":"2026-11-08","id":"jazzhr:cfocussoftware:Dp01Ia95IB","title":"FBI - Systems Analyst- CI Poly REQUIRED"}
+{"company":"cFocus Software","first_seen":"2026-11-08","id":"jazzhr:cfocussoftware:Dp01Ia95IB","title":"FBI - Systems Analyst- CI Poly REQUIRED"}
 {"closed_at":"2026-12-15","company":"cFocus Software","first_seen":"2026-12-08","id":"jazzhr:cfocussoftware:Dtf6NqCXQN","title":"Program Manager"}
 {"closed_at":"2026-12-15","company":"cFocus Software","first_seen":"2026-12-08","id":"jazzhr:cfocussoftware:E7Y2jkTYG6","title":"Systems Administrator - Tier 1/2"}
 {"company":"cFocus Software","first_seen":"2026-10-30","id":"jazzhr:cfocussoftware:EVr70jISu2","title":"AOUSC - Insider Threat Program Lead"}
@@ -30,7 +30,7 @@
 {"company":"cFocus Software","first_seen":"2026-10-30","id":"jazzhr:cfocussoftware:GvJnGpPjbH","title":"AOUSC - SOC Operations Lead / Managed Detection & Response (MDR) Lead"}
 {"closed_at":"2026-11-09","company":"cFocus Software","first_seen":"2026-10-30","id":"jazzhr:cfocussoftware:HE5c4y3p14","title":"USAF - CODE - CIO Task Lead / ISSM"}
 {"closed_at":"2026-11-09","company":"cFocus Software","first_seen":"2026-10-30","id":"jazzhr:cfocussoftware:HbjtdCAqRr","skills":["linux","kubernetes"],"title":"USAF - Linux/Kubernetes Automation Engineer"}
-{"closed_at":"2026-12-08","company":"cFocus Software","first_seen":"2026-11-08","id":"jazzhr:cfocussoftware:IUYQPTIgzE","title":"FBI - Information Security Specialist - CI Poly REQUIRED"}
+{"company":"cFocus Software","first_seen":"2026-11-08","id":"jazzhr:cfocussoftware:IUYQPTIgzE","title":"FBI - Information Security Specialist - CI Poly REQUIRED"}
 {"company":"cFocus Software","first_seen":"2026-11-08","id":"jazzhr:cfocussoftware:Jzo3CRMb3Z","title":"FBI - IT Project Lead - CI Poly REQUIRED"}
 {"company":"cFocus Software","first_seen":"2026-10-30","id":"jazzhr:cfocussoftware:K8nVUaRUgW","title":"AOUSC - Blue Team Lead"}
 {"closed_at":"2026-11-09","company":"cFocus Software","first_seen":"2026-10-30","id":"jazzhr:cfocussoftware:KB6Y0NCsHI","title":"USAF - Software Developer"}
@@ -41,9 +41,11 @@
 {"company":"cFocus Software","first_seen":"2026-12-08","id":"jazzhr:cfocussoftware:OjYiXeRg5k","title":"FBI - Systems Administrator - CI Poly REQUIRED"}
 {"closed_at":"2026-11-09","company":"cFocus Software","first_seen":"2026-10-30","id":"jazzhr:cfocussoftware:Q3eRZIIoff","title":"USAF - Data Scientist"}
 {"company":"cFocus Software","first_seen":"2026-11-08","id":"jazzhr:cfocussoftware:QIPRrEFM4n","title":"FBI - Systems Administrator - CI Poly REQUIRED"}
+{"company":"cFocus Software","first_seen":"2026-12-21","id":"jazzhr:cfocussoftware:QUupoucn4P","title":"Program Manager - CenTAM"}
+{"company":"cFocus Software","first_seen":"2026-12-21","id":"jazzhr:cfocussoftware:QvvrYydavl","title":"GIS Analyst - CenTAM"}
 {"closed_at":"2026-11-09","company":"cFocus Software","first_seen":"2026-10-30","id":"jazzhr:cfocussoftware:SGTIP23JM3","title":"USAF - Enterprise Requirements Engineer"}
 {"closed_at":"2026-12-15","company":"cFocus Software","first_seen":"2026-12-08","id":"jazzhr:cfocussoftware:SRdXyrLFrg","title":"Senior Cloud Architect"}
-{"closed_at":"2026-12-08","company":"cFocus Software","first_seen":"2026-11-08","id":"jazzhr:cfocussoftware:SmJjh0pOkD","title":"FBI - Cloud Developer - CI Poly REQUIRED"}
+{"company":"cFocus Software","first_seen":"2026-11-08","id":"jazzhr:cfocussoftware:SmJjh0pOkD","title":"FBI - Cloud Developer - CI Poly REQUIRED"}
 {"closed_at":"2026-11-09","company":"cFocus Software","first_seen":"2026-10-30","id":"jazzhr:cfocussoftware:TA2KDUuYPW","title":"USAF - Cryptologist"}
 {"company":"cFocus Software","first_seen":"2026-10-30","id":"jazzhr:cfocussoftware:TeVWn5hsph","title":"Mid-Level Test Engineer - DHS"}
 {"company":"cFocus Software","first_seen":"2026-10-30","id":"jazzhr:cfocussoftware:U6ktNTxMg5","title":"Cyber Threat Hunter"}
@@ -51,7 +53,7 @@
 {"company":"cFocus Software","first_seen":"2026-11-08","id":"jazzhr:cfocussoftware:VNx1AazMyj","title":"FBI - Developer - CI Poly REQUIRED"}
 {"closed_at":"2026-11-09","company":"cFocus Software","first_seen":"2026-10-30","id":"jazzhr:cfocussoftware:VPekIVjcEl","title":"USAF - Software Quality Assurance Engineer"}
 {"company":"cFocus Software","first_seen":"2026-10-30","id":"jazzhr:cfocussoftware:WdynusEAR1","title":"AOUSC - Threat Hunt Analyst"}
-{"company":"cFocus Software","first_seen":"2026-12-08","id":"jazzhr:cfocussoftware:Wm1LEJxvBh","title":"FBI - Information Security Specialist - CI Poly REQUIRED"}
+{"closed_at":"2026-12-21","company":"cFocus Software","first_seen":"2026-12-08","id":"jazzhr:cfocussoftware:Wm1LEJxvBh","title":"FBI - Information Security Specialist - CI Poly REQUIRED"}
 {"closed_at":"2026-12-15","company":"cFocus Software","first_seen":"2026-12-08","id":"jazzhr:cfocussoftware:YWZABNdT04","title":"Cybersecurity Program Manager"}
 {"closed_at":"2026-11-09","company":"cFocus Software","first_seen":"2026-10-30","id":"jazzhr:cfocussoftware:YpNQa78hgq","title":"USAF - Network Administrator"}
 {"closed_at":"2026-12-15","company":"cFocus Software","first_seen":"2026-12-08","id":"jazzhr:cfocussoftware:ZXLr4Nhe7R","title":"Lead Systems Administrator - Tier 2/3"}
@@ -63,6 +65,7 @@
 {"company":"cFocus Software","first_seen":"2026-11-08","id":"jazzhr:cfocussoftware:cLWO53yPdz","title":"FBI - Systems Analyst - CI Poly REQUIRED"}
 {"company":"cFocus Software","first_seen":"2026-10-30","id":"jazzhr:cfocussoftware:ejXLikUuM5","title":"AOUSC - Digital Forensics Analyst"}
 {"company":"cFocus Software","first_seen":"2026-10-30","id":"jazzhr:cfocussoftware:evap5tHywJ","title":"AOUSC - Cybersecurity Shift Lead"}
+{"company":"cFocus Software","first_seen":"2026-12-21","id":"jazzhr:cfocussoftware:fCWdcjZnGD","title":"Geospatial Analyst - Senior/SME - CenTAM"}
 {"closed_at":"2026-11-09","company":"cFocus Software","first_seen":"2026-10-30","id":"jazzhr:cfocussoftware:fa9iH20y5a","title":"USAF - Software Test Automation Engineer"}
 {"closed_at":"2026-12-15","company":"cFocus Software","first_seen":"2026-12-08","id":"jazzhr:cfocussoftware:gSZ7ArslTd","title":"Senior Systems and Network Engineer"}
 {"company":"cFocus Software","first_seen":"2026-10-30","id":"jazzhr:cfocussoftware:ggxsjXBx3Y","title":"AOUSC - Cyber Threat Intelligence & Threat Hunting Lead"}
@@ -72,19 +75,21 @@
 {"closed_at":"2026-11-09","company":"cFocus Software","first_seen":"2026-10-30","id":"jazzhr:cfocussoftware:ikRhnYZBzC","title":"USAF - Technical Writer"}
 {"company":"cFocus Software","first_seen":"2026-12-17","id":"jazzhr:cfocussoftware:iybatrKUXx","title":"Mid-Level Application Developer - DHS"}
 {"closed_at":"2026-12-15","company":"cFocus Software","first_seen":"2026-12-08","id":"jazzhr:cfocussoftware:j5D7cLiTno","title":"Senior Information Security Test Specialist"}
-{"closed_at":"2026-12-08","company":"cFocus Software","first_seen":"2026-11-08","id":"jazzhr:cfocussoftware:jL7Ke8jkLx","title":"FBI - Systems Administrator - CI Poly REQUIRED"}
+{"company":"cFocus Software","first_seen":"2026-11-08","id":"jazzhr:cfocussoftware:jL7Ke8jkLx","title":"FBI - Systems Administrator - CI Poly REQUIRED"}
 {"company":"cFocus Software","first_seen":"2026-10-30","id":"jazzhr:cfocussoftware:kRrt3Voryv","title":"AOUSC - Threat Emulation & Readiness Lead / Red Team Lead"}
 {"company":"cFocus Software","first_seen":"2026-10-30","id":"jazzhr:cfocussoftware:lD4K8q96QQ","title":"AOUSC - Threat Hunt Lead"}
 {"closed_at":"2026-11-09","company":"cFocus Software","first_seen":"2026-10-30","id":"jazzhr:cfocussoftware:lLxYQwSyF3","title":"USAF - SharePoint Backend Developer"}
 {"closed_at":"2026-11-09","company":"cFocus Software","first_seen":"2026-10-30","id":"jazzhr:cfocussoftware:lcEGBXaNWR","title":"USAF - Program Manager"}
 {"closed_at":"2026-11-09","company":"cFocus Software","first_seen":"2026-10-30","id":"jazzhr:cfocussoftware:mtS3OfnM4d","title":"USAF - DevSecOps Engineer"}
 {"closed_at":"2026-11-09","company":"cFocus Software","first_seen":"2026-10-30","id":"jazzhr:cfocussoftware:n3GqlfPtj3","title":"USAF - Database Administrator"}
+{"company":"cFocus Software","first_seen":"2026-12-21","id":"jazzhr:cfocussoftware:nSxA8gAbfS","title":"Systems Engineer - CenTAM"}
 {"closed_at":"2026-11-09","company":"cFocus Software","first_seen":"2026-10-30","id":"jazzhr:cfocussoftware:nenFYrKVmz","title":"USAF - Crestron Computer Programmer"}
 {"company":"cFocus Software","first_seen":"2026-10-30","id":"jazzhr:cfocussoftware:p8XKXM0U4f","title":"AOUSC - Malware Analyst"}
 {"closed_at":"2026-11-09","company":"cFocus Software","first_seen":"2026-10-30","id":"jazzhr:cfocussoftware:pcXwb0Z1XM","title":"USAF - Cloud Architect"}
 {"closed_at":"2026-11-09","company":"cFocus Software","first_seen":"2026-10-30","id":"jazzhr:cfocussoftware:r0rzN1fHkN","title":"USAF - Enterprise Architect"}
 {"company":"cFocus Software","first_seen":"2026-10-30","id":"jazzhr:cfocussoftware:raBJd53nOT","title":"AOUSC - Cyber Exercises Support Lead"}
 {"closed_at":"2026-12-15","company":"cFocus Software","first_seen":"2026-12-08","id":"jazzhr:cfocussoftware:rgEcc9bAOQ","title":"Senior Systems and Network Engineer"}
+{"company":"cFocus Software","first_seen":"2026-12-21","id":"jazzhr:cfocussoftware:ss91i0IF63","title":"Data Engineer - Senior/SME - CenTAM"}
 {"company":"cFocus Software","first_seen":"2026-10-30","id":"jazzhr:cfocussoftware:tKro2tg5TR","title":"AOUSC - Insider Threat Analyst"}
 {"closed_at":"2026-11-09","company":"cFocus Software","first_seen":"2026-10-30","id":"jazzhr:cfocussoftware:uozAYMYvws","title":"USAF - Service Desk / NOC Lead"}
 {"closed_at":"2026-11-09","company":"cFocus Software","first_seen":"2026-10-30","id":"jazzhr:cfocussoftware:vfV20CLxqq","title":"USAF - CODE Service Task Lead / CODE Strategy Support"}

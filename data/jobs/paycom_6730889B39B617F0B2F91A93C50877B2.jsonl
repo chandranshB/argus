@@ -133,7 +133,7 @@
 {"company":"City Electric Supply","first_seen":"2026-06-04","id":"paycom:6730889B39B617F0B2F91A93C50877B2:535905","location":"Dedham Branch - Westwood, MA 02090","title":"COUNTER SALES WAREHOUSE (46954)"}
 {"company":"City Electric Supply","first_seen":"2026-06-05","id":"paycom:6730889B39B617F0B2F91A93C50877B2:536604","location":"Crown Point Branch - Crown Point, IN 46307","title":"COUNTER SALES WAREHOUSE (46978)"}
 {"closed_at":"2026-11-20","company":"City Electric Supply","first_seen":"2026-06-06","id":"paycom:6730889B39B617F0B2F91A93C50877B2:537487","location":"United States","posted":"2026-05-21","title":"GEAR QUOTATION SPECIALIST (47014)"}
-{"company":"City Electric Supply","first_seen":"2026-06-09","id":"paycom:6730889B39B617F0B2F91A93C50877B2:538492","location":"Sidney Branch - Sidney, OH 45365","title":"OPERATIONS MANAGER (47026)"}
+{"closed_at":"2026-12-21","company":"City Electric Supply","first_seen":"2026-06-09","id":"paycom:6730889B39B617F0B2F91A93C50877B2:538492","location":"Sidney Branch - Sidney, OH 45365","title":"OPERATIONS MANAGER (47026)"}
 {"company":"City Electric Supply","first_seen":"2026-06-09","id":"paycom:6730889B39B617F0B2F91A93C50877B2:538602","location":"Greer Branch - Greer, SC 29651","title":"COUNTER SALES WAREHOUSE (47025)"}
 {"closed_at":"2026-11-20","company":"City Electric Supply","first_seen":"2026-06-09","id":"paycom:6730889B39B617F0B2F91A93C50877B2:538805","location":"United States","posted":"2026-05-21","title":"VAN DRIVER WAREHOUSE (47038)"}
 {"closed_at":"2026-10-08","company":"City Electric Supply","first_seen":"2026-06-11","id":"paycom:6730889B39B617F0B2F91A93C50877B2:540293","location":"United States","posted":"2026-05-21","title":"COUNTER SALES WAREHOUSE (47069)"}
@@ -629,7 +629,7 @@
 {"company":"City Electric Supply","first_seen":"2026-12-16","id":"paycom:6730889B39B617F0B2F91A93C50877B2:625521","location":"Cedar Park Branch - Cedar Park, TX 78613","title":"VAN DRIVER WAREHOUSE (50437)"}
 {"company":"City Electric Supply","first_seen":"2026-12-17","id":"paycom:6730889B39B617F0B2F91A93C50877B2:625618","location":"Fort Worth Branch - Fort Worth, TX 76111","title":"COUNTER SALES WAREHOUSE (50442)"}
 {"company":"City Electric Supply","first_seen":"2026-12-17","id":"paycom:6730889B39B617F0B2F91A93C50877B2:625638","location":"Phoenix Airport Branch - Phoenix, AZ 85034","title":"COUNTER SALES WAREHOUSE (50444)"}
-{"company":"City Electric Supply","first_seen":"2026-12-18","id":"paycom:6730889B39B617F0B2F91A93C50877B2:625753","location":"San Bernardino Location - San Bernardino, CA 92408","title":"COUNTER SALES WAREHOUSE (50445)"}
+{"closed_at":"2026-12-21","company":"City Electric Supply","first_seen":"2026-12-18","id":"paycom:6730889B39B617F0B2F91A93C50877B2:625753","location":"San Bernardino Location - San Bernardino, CA 92408","title":"COUNTER SALES WAREHOUSE (50445)"}
 {"company":"City Electric Supply","first_seen":"2026-12-18","id":"paycom:6730889B39B617F0B2F91A93C50877B2:625813","location":"Stafford Branch - Houston, TX 77031","title":"COUNTER SALES WAREHOUSE (50457)"}
 {"company":"City Electric Supply","first_seen":"2026-12-18","id":"paycom:6730889B39B617F0B2F91A93C50877B2:625835","location":"Hutto Branch - Hutto, TX 78634","title":"COUNTER SALES WAREHOUSE (50459)"}
 {"company":"City Electric Supply","first_seen":"2026-12-18","id":"paycom:6730889B39B617F0B2F91A93C50877B2:625840","location":"Monroe NC Branch - Monroe, NC 28110","title":"VAN DRIVER WAREHOUSE (50460)"}
@@ -639,4 +639,8 @@
 {"company":"City Electric Supply","first_seen":"2026-12-18","id":"paycom:6730889B39B617F0B2F91A93C50877B2:626029","location":"Delaware Branch - Delaware, OH 43015","title":"COUNTER SALES WAREHOUSE (50429)"}
 {"company":"City Electric Supply","first_seen":"2026-12-18","id":"paycom:6730889B39B617F0B2F91A93C50877B2:626036","location":"Wellington Branch - Wellington, FL 33414","title":"COUNTER SALES WAREHOUSE (50435)"}
 {"company":"City Electric Supply","first_seen":"2026-12-18","id":"paycom:6730889B39B617F0B2F91A93C50877B2:626043","location":"Wellington Branch - Wellington, FL 33414; Boynton Beach Branch - Boynton Beach, FL 33435","title":"SALES REPRESENTATIVE - BRANCH (50441)"}
+{"company":"City Electric Supply","first_seen":"2026-12-21","id":"paycom:6730889B39B617F0B2F91A93C50877B2:626163","location":"Aquidneck - Portsmouth, RI 02871","title":"COUNTER SALES WAREHOUSE (50468)"}
+{"company":"City Electric Supply","first_seen":"2026-12-21","id":"paycom:6730889B39B617F0B2F91A93C50877B2:626176","location":"Dallas Fulfillment Center - Fort Worth, TX 76177","title":"WAREHOUSE ASSOCIATE (50469)"}
+{"company":"City Electric Supply","first_seen":"2026-12-21","id":"paycom:6730889B39B617F0B2F91A93C50877B2:626183","location":"Medford Branch - Medford, MA 02155","title":"VAN DRIVER WAREHOUSE (50474)"}
+{"company":"City Electric Supply","first_seen":"2026-12-21","id":"paycom:6730889B39B617F0B2F91A93C50877B2:626190","location":"Charlestown Branch - Charlestown, MA 02129","title":"VAN DRIVER WAREHOUSE (50475)"}
 {"company":"City Electric Supply","first_seen":"2026-10-16","id":"paycom:6730889B39B617F0B2F91A93C50877B2:97714","location":"Youngsville Branch - Youngsville, NC 27596","title":"VAN DRIVER WAREHOUSE (29566)"}

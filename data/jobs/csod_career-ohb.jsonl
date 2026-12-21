@@ -344,7 +344,7 @@
 {"company":"OHB","first_seen":"2026-11-25","id":"csod:career-ohb:7259","location":"Bremen, Bremen, DE","title":"Student:in für Abschlussarbeit (initiativ) (m/w/d)"}
 {"company":"OHB","first_seen":"2026-11-25","id":"csod:career-ohb:7267","location":"Bremen, DE","title":"Enterprise Architect (m/w/d)"}
 {"company":"OHB","first_seen":"2026-11-25","id":"csod:career-ohb:7329","location":"Bremen, Bremen, DE","title":"(Senior) Systemingenieur:in SATCOM (m/w/d)"}
-{"company":"OHB","first_seen":"2026-11-25","id":"csod:career-ohb:7442","location":"Bremen, Bremen, DE","title":"Engineer AOCS & GNC and Propulsion (m/f/d)"}
+{"closed_at":"2026-12-21","company":"OHB","first_seen":"2026-11-25","id":"csod:career-ohb:7442","location":"Bremen, Bremen, DE","title":"Engineer AOCS & GNC and Propulsion (m/f/d)"}
 {"company":"OHB","first_seen":"2026-11-25","id":"csod:career-ohb:7454","location":"Bremen, Bremen, DE; Salem, Baden-Württemberg, DE","title":"(Lead) Systemarchitekt:in Satellite Missions (m/w/d)"}
 {"company":"OHB","first_seen":"2026-11-25","id":"csod:career-ohb:7573","location":"Bremen, Bremen, DE","title":"Systems Engineer for Telecommunication Missions (m/f/d)"}
 {"company":"OHB","first_seen":"2026-11-25","id":"csod:career-ohb:7574","location":"Bremen, Bremen, DE","title":"Systems Engineer for Telecommunication Missions (m/f/d)"}
@@ -431,7 +431,7 @@
 {"closed_at":"2026-12-15","company":"OHB","first_seen":"2026-11-25","id":"csod:career-ohb:8597","location":"Mainz, Rheinland-Pfalz, DE","title":"Senior Projektleiter:in (m/w/d)"}
 {"closed_at":"2026-12-11","company":"OHB","first_seen":"2026-11-25","id":"csod:career-ohb:8598","location":"Bremen, Bremen, DE; Mainz, Rheinland-Pfalz, DE","title":"Project Chief Engineer (m/f/d)"}
 {"closed_at":"2026-12-10","company":"OHB","first_seen":"2026-11-25","id":"csod:career-ohb:8613","location":"Brno-Medlánky, CZ","title":"Spacecraft Design Engineer"}
-{"company":"OHB","first_seen":"2026-11-25","id":"csod:career-ohb:8629","location":"Augsburg, Bayern, DE","title":"Fluggerätbauer*in / Industriemechaniker*in (m/w/d)"}
+{"closed_at":"2026-12-21","company":"OHB","first_seen":"2026-11-25","id":"csod:career-ohb:8629","location":"Augsburg, Bayern, DE","title":"Fluggerätbauer*in / Industriemechaniker*in (m/w/d)"}
 {"company":"OHB","employment":"internship","first_seen":"2026-11-25","id":"csod:career-ohb:8635","location":"Mainz, Rheinland-Pfalz, DE","title":"Werkstudent:in (m/w/d) Engineering Initiativ"}
 {"closed_at":"2026-11-27","company":"OHB","first_seen":"2026-11-25","id":"csod:career-ohb:8640","location":"Bremen, Bremen, DE; Weßling bei München, Bayern, DE","title":"Systems Engineer (m/f/d) - Navigation"}
 {"company":"OHB","first_seen":"2026-12-11","id":"csod:career-ohb:8641","location":"Weßling bei München, Bayern, DE","title":"AIT Ingenieur:in (m/w/d)"}
@@ -518,6 +518,7 @@
 {"company":"OHB","first_seen":"2026-11-25","id":"csod:career-ohb:8888","location":"Bremen, Bremen, DE; Mainz, Rheinland-Pfalz, DE","title":"Senior IT Security Engineer (m/w/d)"}
 {"closed_at":"2026-12-10","company":"OHB","first_seen":"2026-11-25","id":"csod:career-ohb:8890","location":"Bremen, Bremen, DE","title":"Fachkraft Finanzbuchhaltung (m/w/d)"}
 {"company":"OHB","first_seen":"2026-12-14","id":"csod:career-ohb:8891","location":"DE","title":"AIT Manager:in (m/w/d)"}
+{"company":"OHB","first_seen":"2026-12-21","id":"csod:career-ohb:8895","location":"Bremen, Bremen, DE","reposts":1,"title":"Manager:in (m/w/d) Messen & Events"}
 {"company":"OHB","first_seen":"2026-11-25","id":"csod:career-ohb:8896","location":"Augsburg, Bayern, DE","title":"Industriekauffrau/-mann für Versicherungen (m/w/d)"}
 {"company":"OHB","first_seen":"2026-11-25","id":"csod:career-ohb:8897","location":"Bremen, Bremen, DE","title":"Referent:in (m/w/d) Legal Corporate Office"}
 {"company":"OHB","employment":"internship","first_seen":"2026-11-25","id":"csod:career-ohb:8898","location":"Augsburg, Bayern, DE","title":"Ausbildung Industriemechaniker*in (m/w/d) ab 2027 in unserer Technologiewerkstatt"}
@@ -638,7 +639,11 @@
 {"company":"OHB","first_seen":"2026-12-16","id":"csod:career-ohb:9168","location":"Weßling bei München, Bayern, DE","reposts":2,"title":"Manager:in Produktsicherung (m/w/d)"}
 {"company":"OHB","employment":"internship","first_seen":"2026-12-17","id":"csod:career-ohb:9172","location":"Bremen, Bremen, DE","title":"Praktikant:in (m/w/d): Product Development Applications"}
 {"company":"OHB","first_seen":"2026-12-14","id":"csod:career-ohb:9176","location":"Bremen, Bremen, DE","title":"Projektleitung (m/w/d)  Raumfahrtsystemstudien"}
+{"company":"OHB","first_seen":"2026-12-21","id":"csod:career-ohb:9177","location":"Weßling bei München, Bayern, DE","title":"Thermal Ingenieur:in (m/w/d)"}
 {"company":"OHB","employment":"internship","first_seen":"2026-12-14","id":"csod:career-ohb:9178","location":"Weßling bei München, DE","title":"Praktikant:in Elektronikentwicklung – Quantenkommunikation (m/w/d)"}
+{"company":"OHB","first_seen":"2026-12-21","id":"csod:career-ohb:9181","location":"Bremen, Bremen, DE","title":"Systems Engineer (m/f/d) - Security Systems Engineering"}
+{"company":"OHB","first_seen":"2026-12-21","id":"csod:career-ohb:9182","location":"Bremen, Bremen, DE","title":"Cyber Security Manager (m/f/d)"}
+{"company":"OHB","first_seen":"2026-12-21","id":"csod:career-ohb:9184","location":"Bremen, Bremen, DE","title":"Payload Data Handling Unit Engineer (m/f/d)"}
 {"company":"OHB","first_seen":"2026-12-15","id":"csod:career-ohb:9188","location":"Bremen, Bremen, DE","title":"Systemingenieur:in (m/w/d) Con-Ops für Satellitenkommunikationssysteme"}
 {"company":"OHB","first_seen":"2026-12-15","id":"csod:career-ohb:9189","location":"Bremen, Bremen, DE","title":"Systemingenieur:in (m/w/d) FDIR für Satellitenkommunikationssysteme"}
 {"company":"OHB","first_seen":"2026-12-15","id":"csod:career-ohb:9191","location":"Weßling bei München, Bayern, DE","title":"Systems Engineer - Instrument Performance & Calibration (m/f/d)"}
@@ -647,11 +652,15 @@
 {"company":"OHB","first_seen":"2026-12-18","id":"csod:career-ohb:9212","location":"Bremen, Bremen, DE","title":"Development Operations Ingenieur:in (m/w/d)"}
 {"company":"OHB","first_seen":"2026-12-16","id":"csod:career-ohb:9213","location":"Mainz, Rheinland-Pfalz, DE","title":"Vertriebsingenieur:in (m/w/d)"}
 {"company":"OHB","first_seen":"2026-12-18","id":"csod:career-ohb:9217","location":"Bremen, Bremen, DE","title":"Qualitäts- & Prozessmanager:in (m/w/d)"}
+{"company":"OHB","first_seen":"2026-12-21","id":"csod:career-ohb:9220","location":"Weßling bei München, Bayern, DE","title":"Project Manager Quantum Systems & Missions (m/f/d)"}
+{"company":"OHB","first_seen":"2026-12-21","id":"csod:career-ohb:9221","location":"Weßling bei München, Bayern, DE","title":"Quantum Systems Engineer (m/f/d)"}
+{"company":"OHB","first_seen":"2026-12-21","id":"csod:career-ohb:9222","location":"Bremen, Bremen, DE","title":"Thermal Engineer (m/w/d)"}
+{"company":"OHB","first_seen":"2026-12-21","id":"csod:career-ohb:9223","location":"Bremen, Bremen, DE","title":"AOCS and GNC Architect (m/f/d)"}
 {"company":"OHB","first_seen":"2026-12-17","id":"csod:career-ohb:9225","location":"Bremen, Bremen, DE","title":"Systemingenieur:in (m/w/d) RF Space to Ground für Satellitenkommunikationssysteme"}
-{"company":"OHB","first_seen":"2026-12-18","id":"csod:career-ohb:9227","location":"Bremen, Bremen, DE","title":"Head of Systems Engineering Division (m/f/d)"}
-{"company":"OHB","first_seen":"2026-12-18","id":"csod:career-ohb:9228","location":"Bremen, Bremen, DE","title":"Head of Avionics & Electrical Engineering Division (m/f/d)"}
-{"company":"OHB","first_seen":"2026-12-18","id":"csod:career-ohb:9229","location":"Bremen, Bremen, DE","title":"Head of System Architecture, Management & Verification (m/f/d)"}
-{"company":"OHB","first_seen":"2026-12-18","id":"csod:career-ohb:9230","location":"Bremen, Bremen, DE","title":"Head of Mission Engineering & Peformance Department (m/f/d)"}
+{"company":"OHB","first_seen":"2026-12-18","id":"csod:career-ohb:9227","location":"Bremen, Bremen, DE; Weßling bei München, Bayern, DE","title":"Head of Division (m/f/d) Systems Engineering"}
+{"company":"OHB","first_seen":"2026-12-18","id":"csod:career-ohb:9228","location":"Bremen, Bremen, DE; Weßling bei München, Bayern, DE","title":"Head of Division (m/f/d) Avionics & Electrical Engineering"}
+{"company":"OHB","first_seen":"2026-12-18","id":"csod:career-ohb:9229","location":"Bremen, Bremen, DE; Weßling bei München, Bayern, DE","title":"Head of Department (m/f/d) System Architecture, Management & Verification"}
+{"company":"OHB","first_seen":"2026-12-18","id":"csod:career-ohb:9230","location":"Bremen, Bremen, DE; Weßling bei München, Bayern, DE","title":"Head of Department (m/f/d) Mission Engineering & Peformance"}
 {"company":"OHB","first_seen":"2026-12-18","id":"csod:career-ohb:9236","location":"Bremen, Bremen, DE","title":"Systemingenieur:in (m/w/d) RAMS / Dependability Engineering für Satellitenkommunikationssysteme"}
 {"company":"OHB","first_seen":"2026-12-18","id":"csod:career-ohb:9237","location":"Bremen, Bremen, DE","title":"Systemingenieur (m/w/d) Model-Based Systems Engineering (MBSE) für Satellitenkommunikationssysteme"}
 {"company":"OHB","first_seen":"2026-12-18","id":"csod:career-ohb:9238","location":"Bremen, Bremen, DE","title":"Systemingenieur:in (m/w/d) Integrated Logistics Support (ILS) für Satellitenkommunikationssysteme"}
@@ -659,3 +668,5 @@
 {"company":"OHB","first_seen":"2026-12-18","id":"csod:career-ohb:9240","location":"Bremen, Bremen, DE","title":"Systemingenieur:in (m/w/d) Netzwerk für Satellitenkommunikationssysteme"}
 {"company":"OHB","first_seen":"2026-12-18","id":"csod:career-ohb:9241","location":"Bremen, Bremen, DE","title":"Systemingenieur:in (m/w/d) Performance für Satellitenkommunikationssysteme"}
 {"company":"OHB","first_seen":"2026-12-18","id":"csod:career-ohb:9242","location":"Bremen, Bremen, DE","title":"Lead Systemingenieur:in (m/w/d) Raumsegment für Satellitenkommunikationssysteme"}
+{"company":"OHB","first_seen":"2026-12-21","id":"csod:career-ohb:9243","location":"Bremen, Bremen, DE","title":"Thermal Engineer (m/w/d)"}
+{"company":"OHB","first_seen":"2026-12-21","id":"csod:career-ohb:9252","location":"Bremen, Bremen, DE","title":"Information Security Expert (m/w/d)"}

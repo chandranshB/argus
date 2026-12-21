@@ -39,7 +39,7 @@
 {"company":"Blount Fine Foods","first_seen":"2026-11-08","id":"jobvite:blountfinefoods-internal:oFIZAfwG","title":"FSQ Lab Tech II"}
 {"closed_at":"2026-11-20","company":"Blount Fine Foods","first_seen":"2026-11-08","id":"jobvite:blountfinefoods-internal:oFWYAfwT","title":"Expeditor"}
 {"company":"Blount Fine Foods","first_seen":"2026-11-24","id":"jobvite:blountfinefoods-internal:oGU8Afw2","title":"FSQ Tech III"}
-{"company":"Blount Fine Foods","first_seen":"2026-11-08","id":"jobvite:blountfinefoods-internal:oGnNAfwa","title":"Prep I"}
+{"closed_at":"2026-12-21","company":"Blount Fine Foods","first_seen":"2026-11-08","id":"jobvite:blountfinefoods-internal:oGnNAfwa","title":"Prep I"}
 {"company":"Blount Fine Foods","first_seen":"2026-11-08","id":"jobvite:blountfinefoods-internal:oHJFAfwp","title":"Prep I"}
 {"company":"Blount Fine Foods","first_seen":"2026-11-08","id":"jobvite:blountfinefoods-internal:oHRRAfwJ","title":"Maintenance Tech III"}
 {"company":"Blount Fine Foods","first_seen":"2026-11-20","id":"jobvite:blountfinefoods-internal:oI48Afwe","title":"Expeditor"}
@@ -88,7 +88,7 @@
 {"company":"Blount Fine Foods","first_seen":"2026-11-08","id":"jobvite:blountfinefoods-internal:oYAnzfwe","skills":["data_entry"],"title":"Data Entry Clerk"}
 {"closed_at":"2026-12-02","company":"Blount Fine Foods","first_seen":"2026-11-08","id":"jobvite:blountfinefoods-internal:oYRCAfwL","title":"Packout I"}
 {"company":"Blount Fine Foods","first_seen":"2026-11-08","id":"jobvite:blountfinefoods-internal:oYTaAfwl","title":"Packaging Technician II"}
-{"company":"Blount Fine Foods","first_seen":"2026-11-08","id":"jobvite:blountfinefoods-internal:oYfYAfwv","title":"Senior Maintenance Manager"}
+{"closed_at":"2026-12-21","company":"Blount Fine Foods","first_seen":"2026-11-08","id":"jobvite:blountfinefoods-internal:oYfYAfwv","title":"Senior Maintenance Manager"}
 {"company":"Blount Fine Foods","first_seen":"2026-11-08","id":"jobvite:blountfinefoods-internal:oYtkAfw5","title":"Assistant Filler Operator"}
 {"closed_at":"2026-11-24","company":"Blount Fine Foods","first_seen":"2026-11-08","id":"jobvite:blountfinefoods-internal:oaCzAfwF","title":"Filler Operator I"}
 {"closed_at":"2026-12-03","company":"Blount Fine Foods","first_seen":"2026-11-12","id":"jobvite:blountfinefoods-internal:oaX6Afwx","title":"Materials Office Support"}
@@ -101,7 +101,7 @@
 {"company":"Blount Fine Foods","first_seen":"2026-11-08","id":"jobvite:blountfinefoods-internal:oe3mAfwX","title":"FSQ Senior Tech"}
 {"company":"Blount Fine Foods","first_seen":"2026-11-08","id":"jobvite:blountfinefoods-internal:ofGFAfwU","title":"FSQ Tech II"}
 {"company":"Blount Fine Foods","first_seen":"2026-12-08","id":"jobvite:blountfinefoods-internal:ofGbBfwr","title":"Supervisor Prep Cup"}
-{"company":"Blount Fine Foods","first_seen":"2026-11-12","id":"jobvite:blountfinefoods-internal:ofL5Afwp","title":"Prep I"}
+{"closed_at":"2026-12-21","company":"Blount Fine Foods","first_seen":"2026-11-12","id":"jobvite:blountfinefoods-internal:ofL5Afwp","title":"Prep I"}
 {"closed_at":"2026-11-24","company":"Blount Fine Foods","first_seen":"2026-11-08","id":"jobvite:blountfinefoods-internal:ofSHAfw8","title":"Lead I Prep / 2nd shift"}
 {"closed_at":"2026-12-01","company":"Blount Fine Foods","employment":"internship","first_seen":"2026-11-08","id":"jobvite:blountfinefoods-internal:ofiMAfwD","title":"Continuous Improvement Intern"}
 {"company":"Blount Fine Foods","first_seen":"2026-11-08","id":"jobvite:blountfinefoods-internal:ofsOAfwP","title":"Supervisor Prep"}
@@ -123,8 +123,10 @@
 {"company":"Blount Fine Foods","first_seen":"2026-11-08","id":"jobvite:blountfinefoods-internal:omvGAfwR","title":"Inventory Control /Prep 1st shift"}
 {"company":"Blount Fine Foods","employment":"internship","first_seen":"2026-11-08","id":"jobvite:blountfinefoods-internal:ond3AfwX","title":"Cont Improvement Intern"}
 {"closed_at":"2026-12-03","company":"Blount Fine Foods","first_seen":"2026-11-08","id":"jobvite:blountfinefoods-internal:onhKAfwI","title":"Prep II"}
+{"company":"Blount Fine Foods","first_seen":"2026-12-21","id":"jobvite:blountfinefoods-internal:onpfBfwm","reposts":1,"title":"Prep I"}
 {"company":"Blount Fine Foods","first_seen":"2026-11-08","id":"jobvite:blountfinefoods-internal:oo5WAfwJ","title":"Inventory Coordinator"}
 {"closed_at":"2026-11-16","company":"Blount Fine Foods","first_seen":"2026-11-08","id":"jobvite:blountfinefoods-internal:opiYAfwZ","title":"R&D Project Coordinator"}
+{"company":"Blount Fine Foods","first_seen":"2026-12-21","id":"jobvite:blountfinefoods-internal:oppfBfwo","reposts":1,"title":"Prep I"}
 {"company":"Blount Fine Foods","first_seen":"2026-12-02","id":"jobvite:blountfinefoods-internal:oq4aBfwZ","title":"Packout I 2nd shift BPO"}
 {"company":"Blount Fine Foods","first_seen":"2026-11-08","id":"jobvite:blountfinefoods-internal:oqAqAfwK","title":"FSQ Tech II"}
 {"closed_at":"2026-12-10","company":"Blount Fine Foods","first_seen":"2026-11-08","id":"jobvite:blountfinefoods-internal:oqGZAfwp","title":"Inventory Supervisor"}

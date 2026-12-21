@@ -1,8 +1,8 @@
 {"company":"Sumitomo Electric","first_seen":"2026-12-04","id":"jobvite:sumitomo-electric:o023zfwo","title":"Sr. Finance Center Supervisor"}
 {"company":"Sumitomo Electric","first_seen":"2026-11-08","id":"jobvite:sumitomo-electric:o043yfwp","title":"Production Planner"}
-{"company":"Sumitomo Electric","first_seen":"2026-11-25","id":"jobvite:sumitomo-electric:o059Bfwz","title":"HRBP Supervisor"}
+{"closed_at":"2026-12-21","company":"Sumitomo Electric","first_seen":"2026-11-25","id":"jobvite:sumitomo-electric:o059Bfwz","title":"HRBP Supervisor"}
 {"company":"Sumitomo Electric","first_seen":"2026-12-02","id":"jobvite:sumitomo-electric:o07aBfwC","skills":["bilingual"],"title":"Sales Specialist II (Japanese-English Bilingual)"}
-{"company":"Sumitomo Electric","first_seen":"2026-12-03","id":"jobvite:sumitomo-electric:o0AaBfw5","title":"Learning & Development and Compliance Specialist"}
+{"closed_at":"2026-12-21","company":"Sumitomo Electric","first_seen":"2026-12-03","id":"jobvite:sumitomo-electric:o0AaBfw5","title":"Learning & Development and Compliance Specialist"}
 {"company":"Sumitomo Electric","first_seen":"2026-11-25","id":"jobvite:sumitomo-electric:o0GaAfwa","title":"Operador de Producción"}
 {"closed_at":"2026-12-09","company":"Sumitomo Electric","first_seen":"2026-11-08","id":"jobvite:sumitomo-electric:o0Jixfwi","title":"IT Associate - Systems Technical Engineer"}
 {"company":"Sumitomo Electric","first_seen":"2026-12-17","id":"jobvite:sumitomo-electric:o0NeBfwm","title":"Product Operation Specialist"}
@@ -42,6 +42,7 @@
 {"company":"Sumitomo Electric","first_seen":"2026-11-08","id":"jobvite:sumitomo-electric:o549AfwC","title":"Responsable Diversifié et Inclusion Sociale"}
 {"company":"Sumitomo Electric","first_seen":"2026-12-03","id":"jobvite:sumitomo-electric:o5BaBfwb","skills":["bilingual"],"title":"Bilingual Logistics Planning Specialist"}
 {"company":"Sumitomo Electric","first_seen":"2026-11-08","id":"jobvite:sumitomo-electric:o5gRAfww","title":"Accounting & Finance Jr. Manager"}
+{"company":"Sumitomo Electric","first_seen":"2026-12-21","id":"jobvite:sumitomo-electric:o5nfBfw2","title":"Lead Technician"}
 {"company":"Sumitomo Electric","first_seen":"2026-11-25","id":"jobvite:sumitomo-electric:o645Afwz","title":"Sr. Process Design Engineer"}
 {"company":"Sumitomo Electric","first_seen":"2026-11-09","id":"jobvite:sumitomo-electric:o6INzfwU","title":"Responsable Magasin"}
 {"closed_at":"2026-11-17","company":"Sumitomo Electric","first_seen":"2026-11-08","id":"jobvite:sumitomo-electric:o6KUAfw4","title":"Staff Accountant"}
@@ -50,6 +51,7 @@
 {"company":"Sumitomo Electric","first_seen":"2026-11-08","id":"jobvite:sumitomo-electric:o6bAAfwb","title":"Quality Systems Improvement Staff"}
 {"closed_at":"2026-12-09","company":"Sumitomo Electric","first_seen":"2026-11-25","id":"jobvite:sumitomo-electric:o6e6AfwK","title":"Shipping Clerk"}
 {"closed_at":"2026-12-12","company":"Sumitomo Electric","first_seen":"2026-12-04","id":"jobvite:sumitomo-electric:o6lbBfwX","title":"Process Analyst"}
+{"company":"Sumitomo Electric","first_seen":"2026-12-21","id":"jobvite:sumitomo-electric:o6nfBfw3","title":"Kaizen Engineer"}
 {"closed_at":"2026-11-20","company":"Sumitomo Electric","first_seen":"2026-11-08","id":"jobvite:sumitomo-electric:o6wGAfwC","title":"Invoice Specialist II"}
 {"company":"Sumitomo Electric","first_seen":"2026-12-18","id":"jobvite:sumitomo-electric:o7VfBfwC","title":"Lead Manufacturing Operator - Finished Goods"}
 {"company":"Sumitomo Electric","first_seen":"2026-11-25","id":"jobvite:sumitomo-electric:o7gqyfw5","title":"Quality Engineer"}
@@ -58,7 +60,8 @@
 {"company":"Sumitomo Electric","first_seen":"2026-11-09","id":"jobvite:sumitomo-electric:o8L4Afwh","title":"Systems Engineer (I.S.)"}
 {"company":"Sumitomo Electric","first_seen":"2026-11-08","id":"jobvite:sumitomo-electric:o8btqfwW","title":"Assistant(e) de Direction"}
 {"company":"Sumitomo Electric","first_seen":"2026-11-08","id":"jobvite:sumitomo-electric:o8eEAfwk","title":"Design Engineer III - Electronics"}
-{"company":"Sumitomo Electric","first_seen":"2026-11-08","id":"jobvite:sumitomo-electric:o8jMAfwx","title":"Component Manager"}
+{"closed_at":"2026-12-21","company":"Sumitomo Electric","first_seen":"2026-11-08","id":"jobvite:sumitomo-electric:o8jMAfwx","title":"Component Manager"}
+{"company":"Sumitomo Electric","first_seen":"2026-12-21","id":"jobvite:sumitomo-electric:o8nfBfw5","title":"Industrial Engineer"}
 {"company":"Sumitomo Electric","first_seen":"2026-12-11","id":"jobvite:sumitomo-electric:o8qwAfwo","skills":["supply_chain"],"title":"Senior Supply Chain Systems Engineer"}
 {"company":"Sumitomo Electric","first_seen":"2026-11-08","id":"jobvite:sumitomo-electric:o8vJufwA","title":"Chef d'équipe Production"}
 {"company":"Sumitomo Electric","first_seen":"2026-11-08","id":"jobvite:sumitomo-electric:o9bAAfwe","title":"Quality Systems Internal Auditor"}
@@ -191,7 +194,7 @@
 {"company":"Sumitomo Electric","first_seen":"2026-11-08","id":"jobvite:sumitomo-electric:oOUIAfwK","skills":["customer_service"],"title":"Customer Service Planner III"}
 {"company":"Sumitomo Electric","first_seen":"2026-10-30","id":"jobvite:sumitomo-electric:oOvmlfwK","title":"Chef de Projet"}
 {"closed_at":"2026-11-09","company":"Sumitomo Electric","first_seen":"2026-11-08","id":"jobvite:sumitomo-electric:oOzJAfwq","title":"PLANEADOR DE MATERIALES"}
-{"company":"Sumitomo Electric","first_seen":"2026-11-25","id":"jobvite:sumitomo-electric:oP59Bfwo","title":"Accounting Specialist"}
+{"closed_at":"2026-12-21","company":"Sumitomo Electric","first_seen":"2026-11-25","id":"jobvite:sumitomo-electric:oP59Bfwo","title":"Accounting Specialist"}
 {"company":"Sumitomo Electric","first_seen":"2026-11-08","id":"jobvite:sumitomo-electric:oP9qmfwu","title":"Production Team Leader"}
 {"company":"Sumitomo Electric","first_seen":"2026-11-25","id":"jobvite:sumitomo-electric:oPHRyfwF","title":"Equipment Engineer"}
 {"company":"Sumitomo Electric","first_seen":"2026-11-19","id":"jobvite:sumitomo-electric:oPT7Afw9","title":"Braid Operator - 2nd Shift"}
@@ -212,7 +215,7 @@
 {"company":"Sumitomo Electric","first_seen":"2026-11-25","id":"jobvite:sumitomo-electric:oRc5Afws","skills":["supply_chain"],"title":"Supply Chain Analyst III (Production / Material Planning)"}
 {"company":"Sumitomo Electric","first_seen":"2026-11-08","id":"jobvite:sumitomo-electric:oRctvfwL","title":"Technicien HSE"}
 {"company":"Sumitomo Electric","first_seen":"2026-11-08","id":"jobvite:sumitomo-electric:oRibAfwE","title":"Sr. Human Resource Manager"}
-{"company":"Sumitomo Electric","first_seen":"2026-11-26","id":"jobvite:sumitomo-electric:oRl9BfwG","title":"Organizational Develpment Specialist"}
+{"closed_at":"2026-12-21","company":"Sumitomo Electric","first_seen":"2026-11-26","id":"jobvite:sumitomo-electric:oRl9BfwG","title":"Organizational Develpment Specialist"}
 {"company":"Sumitomo Electric","first_seen":"2026-12-12","id":"jobvite:sumitomo-electric:oS4pAfwF","title":"Electrician"}
 {"closed_at":"2026-11-09","company":"Sumitomo Electric","first_seen":"2026-11-08","id":"jobvite:sumitomo-electric:oS8Xzfwg","skills":["customer_service"],"title":"Customer Service Clerk III"}
 {"company":"Sumitomo Electric","first_seen":"2026-11-08","id":"jobvite:sumitomo-electric:oSPdAfwe","title":"Human Resource Business Partner Specialist"}
@@ -223,7 +226,7 @@
 {"company":"Sumitomo Electric","first_seen":"2026-11-08","id":"jobvite:sumitomo-electric:oT4OAfw5","title":"Déclarant en douane"}
 {"company":"Sumitomo Electric","first_seen":"2026-12-02","id":"jobvite:sumitomo-electric:oT4aBfws","title":"GPP Planner"}
 {"company":"Sumitomo Electric","first_seen":"2026-11-25","id":"jobvite:sumitomo-electric:oTGPAfwI","title":"Process Engineer - In-person role in San Diego County, California"}
-{"company":"Sumitomo Electric","first_seen":"2026-12-07","id":"jobvite:sumitomo-electric:oTYjzfwt","title":"Safety Engineer"}
+{"closed_at":"2026-12-21","company":"Sumitomo Electric","first_seen":"2026-12-07","id":"jobvite:sumitomo-electric:oTYjzfwt","title":"Safety Engineer"}
 {"company":"Sumitomo Electric","first_seen":"2026-11-08","id":"jobvite:sumitomo-electric:oTqZAfwC","title":"Production Planner/Buyer"}
 {"company":"Sumitomo Electric","first_seen":"2026-11-25","id":"jobvite:sumitomo-electric:oTzaAfwW","title":"Mold Set Up Technician"}
 {"company":"Sumitomo Electric","first_seen":"2026-11-08","id":"jobvite:sumitomo-electric:oU3PAfw6","title":"Network Administrator"}
@@ -264,14 +267,15 @@
 {"company":"Sumitomo Electric","first_seen":"2026-11-08","id":"jobvite:sumitomo-electric:oZ55yfwr","title":"Impex Staff"}
 {"company":"Sumitomo Electric","first_seen":"2026-11-24","id":"jobvite:sumitomo-electric:oZK8Afwb","title":"PRODUCTION STAFF"}
 {"company":"Sumitomo Electric","first_seen":"2026-11-08","id":"jobvite:sumitomo-electric:oZKSAfwV","title":"Contamination Control & Standardization Engineer (Engineer 1)"}
-{"company":"Sumitomo Electric","first_seen":"2026-11-26","id":"jobvite:sumitomo-electric:oZk9BfwN","title":"Occupational Health Officer"}
+{"closed_at":"2026-12-21","company":"Sumitomo Electric","first_seen":"2026-11-26","id":"jobvite:sumitomo-electric:oZk9BfwN","title":"Occupational Health Officer"}
 {"closed_at":"2026-12-16","company":"Sumitomo Electric","first_seen":"2026-11-08","id":"jobvite:sumitomo-electric:oZp4AfwM","title":"Material Handler (Hourly Position)"}
 {"company":"Sumitomo Electric","first_seen":"2026-11-25","id":"jobvite:sumitomo-electric:oZwrofw4","title":"Responsable Planification Coupe & Préparation"}
-{"company":"Sumitomo Electric","first_seen":"2026-11-25","id":"jobvite:sumitomo-electric:oa59BfwJ","title":"Japanese Interpreter"}
+{"closed_at":"2026-12-21","company":"Sumitomo Electric","first_seen":"2026-11-25","id":"jobvite:sumitomo-electric:oa59BfwJ","title":"Japanese Interpreter"}
 {"company":"Sumitomo Electric","first_seen":"2026-12-11","id":"jobvite:sumitomo-electric:oa9dBfwR","title":"Chemisch-Technischer Assistent (m/w/d)"}
 {"company":"Sumitomo Electric","first_seen":"2026-12-08","id":"jobvite:sumitomo-electric:oaEbBfwk","title":"Customer Relations Specialist II"}
 {"closed_at":"2026-11-13","company":"Sumitomo Electric","first_seen":"2026-11-08","id":"jobvite:sumitomo-electric:oaXYAfwp","title":"2nd Shift Manufacturing Supervisor"}
 {"company":"Sumitomo Electric","first_seen":"2026-11-25","id":"jobvite:sumitomo-electric:oaYZAfwr","title":"Production Supervisor"}
+{"company":"Sumitomo Electric","first_seen":"2026-12-21","id":"jobvite:sumitomo-electric:oanfBfw7","title":"Maintenance Technician"}
 {"company":"Sumitomo Electric","first_seen":"2026-11-08","id":"jobvite:sumitomo-electric:oaoMAfwE","title":"Management Accountant"}
 {"company":"Sumitomo Electric","first_seen":"2026-11-25","id":"jobvite:sumitomo-electric:oasXvfwO","title":"Responsable Programmation de Production"}
 {"company":"Sumitomo Electric","first_seen":"2026-11-25","id":"jobvite:sumitomo-electric:obKSAfw7","title":"Responsable Planification, Programmation et Logistique (PPL)"}
@@ -387,7 +391,7 @@
 {"closed_at":"2026-12-08","company":"Sumitomo Electric","first_seen":"2026-11-25","id":"jobvite:sumitomo-electric:ooccAfw6","title":"Manufacturing Engineer"}
 {"company":"Sumitomo Electric","first_seen":"2026-11-25","id":"jobvite:sumitomo-electric:ootZAfwa","title":"Process Innovation and Automation Engineer (Engineer 1)"}
 {"company":"Sumitomo Electric","first_seen":"2026-11-08","id":"jobvite:sumitomo-electric:ooubafwX","title":"General Application for SAT-A"}
-{"company":"Sumitomo Electric","first_seen":"2026-12-07","id":"jobvite:sumitomo-electric:oozbBfwt","title":"Safety Engineer"}
+{"closed_at":"2026-12-21","company":"Sumitomo Electric","first_seen":"2026-12-07","id":"jobvite:sumitomo-electric:oozbBfwt","title":"Safety Engineer"}
 {"company":"Sumitomo Electric","first_seen":"2026-11-08","id":"jobvite:sumitomo-electric:opHSyfwg","title":"Software Development Engineer"}
 {"company":"Sumitomo Electric","first_seen":"2026-11-25","id":"jobvite:sumitomo-electric:opQzAfw8","title":"Japanese Speaking Fiber Optic Cable QC Engineer(m/w/d)"}
 {"company":"Sumitomo Electric","first_seen":"2026-11-08","id":"jobvite:sumitomo-electric:opYjsfwS","title":"Chef d'équipe Production"}

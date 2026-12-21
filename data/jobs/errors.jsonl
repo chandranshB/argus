@@ -1,2 +1,3 @@
-{"elapsed": 35.05, "scope": "aidevboard", "strikes": 2, "ts": "2026-12-21", "why": "dropped from 7039 to 2200"}
-{"elapsed": 79.03, "scope": "jobbankca", "strikes": 0, "ts": "2026-12-21", "why": "error: HTTPSConnectionPool(host='www.jobbank.gc.ca', port=443): Max retries exceeded with url: /jobsearch/jobsearch?searchstring=&sort=D&page=1 (Caused by ResponseError('too many 503 error responses'))"}
+{"elapsed": 0.4, "scope": "themuse", "strikes": 2, "ts": "2026-12-21", "why": "empty answer"}
+{"elapsed": 330.3, "scope": "mycareersfuture", "strikes": 0, "ts": "2026-12-21", "why": "error: 429 Client Error:  for url: https://api.mycareersfuture.gov.sg/v2/search?limit=100&page=0"}
+{"elapsed": 1.61, "scope": "hellowork", "strikes": 1, "ts": "2026-12-21", "why": "empty answer"}

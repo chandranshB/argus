@@ -34,7 +34,7 @@
 {"company":"CFC","first_seen":"2026-11-08","id":"pinpoint:cfc:4de3da3f-2d0f-4012-93cc-919cf943efd7","location":"US - California","pay":[110000,150000,"USD"],"title":"US Media Underwriter"}
 {"company":"CFC","first_seen":"2026-10-19","id":"pinpoint:cfc:4ff77aa2-2b4e-41a1-a72d-b020531853eb","location":"AU - Gold Coast","skills":["project_management"],"title":"Cyber Incident Manager"}
 {"company":"CFC","first_seen":"2026-11-08","id":"pinpoint:cfc:5014aedd-5628-40bf-96be-6a3256b34325","location":"UK - London","skills":["python","spark","sql","azure","aws","gcp"],"title":"Lead Data Engineer"}
-{"company":"CFC","first_seen":"2026-12-04","id":"pinpoint:cfc:53567cbf-c726-46a5-9fd9-ab9de0f57cc8","location":"UK - London","skills":["erp"],"title":"Head of Finance Systems"}
+{"closed_at":"2026-12-21","company":"CFC","first_seen":"2026-12-04","id":"pinpoint:cfc:53567cbf-c726-46a5-9fd9-ab9de0f57cc8","location":"UK - London","skills":["erp"],"title":"Head of Finance Systems"}
 {"closed_at":"2026-12-11","company":"CFC","first_seen":"2026-11-08","id":"pinpoint:cfc:56767157-2fd3-4097-9eff-84dd91975d2e","location":"UK - London","title":"Senior Professional Services Consultant"}
 {"closed_at":"2026-12-16","company":"CFC","first_seen":"2026-12-15","id":"pinpoint:cfc:58b03ae1-b0da-49cd-858a-9e5cd7246164","location":"Remote","remote":true,"skills":["sql"],"title":"MDR Analyst"}
 {"company":"CFC","first_seen":"2026-11-08","id":"pinpoint:cfc:5bb3787a-8b04-47d7-9321-2020320507e7","location":"UK - London","title":"Senior DFIR Investigator"}
@@ -50,6 +50,7 @@
 {"company":"CFC","first_seen":"2026-11-24","id":"pinpoint:cfc:7ec67b98-2cb2-4f53-ae2e-302cc89db744","location":"US - Texas","title":"Senior DFIR Investigator"}
 {"closed_at":"2026-12-11","company":"CFC","first_seen":"2026-11-13","id":"pinpoint:cfc:802cb0cc-d4df-4166-a49d-4502fcc82dd0","location":"AU - Melbourne","skills":["customer_service"],"title":"Technical Business Analyst","years":2}
 {"company":"CFC","first_seen":"2026-11-08","id":"pinpoint:cfc:8630e4b4-6eae-492a-83ff-940871d7ee88","location":"UK - London","title":"Threat Intellience Analyst"}
+{"company":"CFC","first_seen":"2026-12-21","id":"pinpoint:cfc:89854d06-e7e1-46ce-8fae-910387c1fc10","location":"UK - London","skills":["excel"],"title":"Credit Controller 12m FTC"}
 {"closed_at":"2026-12-09","company":"CFC","first_seen":"2026-11-08","id":"pinpoint:cfc:8bd8c371-27e3-4891-9971-b412f1ff8192","location":"UK - London","title":"Talent & Development Partner"}
 {"closed_at":"2026-11-18","company":"CFC","first_seen":"2026-11-08","id":"pinpoint:cfc:8daf71db-74f0-4904-90a9-91a93a4ffa02","location":"UK - London","title":"Quality Assurance & Controls Team Lead"}
 {"closed_at":"2026-12-15","company":"CFC","first_seen":"2026-11-08","id":"pinpoint:cfc:8e5675f0-78bd-4af7-9e7d-02aa7955a6a5","location":"US - Texas","skills":["time_management","ms_office"],"title":"Executive Assistant"}
@@ -82,7 +83,7 @@
 {"company":"CFC","first_seen":"2026-11-08","id":"pinpoint:cfc:bdb54b95-2c68-4462-96fb-9e3315161e35","location":"UK - London","title":"Lead Security Engineer (Data)"}
 {"company":"CFC","first_seen":"2026-11-20","id":"pinpoint:cfc:bf8daa2f-031e-48fb-9e7f-136178f8f280","location":"UK - London","skills":["customer_service","ml"],"title":"Underwriter - UK Management Liability"}
 {"company":"CFC","first_seen":"2026-11-08","id":"pinpoint:cfc:c30496bc-626c-425f-ab72-808f7e44d130","location":"UK - London","skills":["ml","terraform","llm","python","java","c#","postgres","azure"],"title":"Senior Software Engineer (AI & ML)"}
-{"company":"CFC","first_seen":"2026-11-24","id":"pinpoint:cfc:c922c19d-244a-4608-8e74-5e8687e2b901","location":"US - Texas","skills":["azure"],"title":"Senior Platform Engineer"}
+{"closed_at":"2026-12-21","company":"CFC","first_seen":"2026-11-24","id":"pinpoint:cfc:c922c19d-244a-4608-8e74-5e8687e2b901","location":"US - Texas","skills":["azure"],"title":"Senior Platform Engineer"}
 {"company":"CFC","first_seen":"2026-11-08","id":"pinpoint:cfc:c986d7b0-ff38-4ccb-a5bf-aafa576a69a5","location":"US - New York","pay":[180000,220000,"USD"],"skills":["excel","sql","python"],"title":"Pricing Manager"}
 {"closed_at":"2026-11-18","company":"CFC","first_seen":"2026-11-08","id":"pinpoint:cfc:ca06a7ac-4bfb-4f1a-93bb-cf3af5fd3edc","location":"UK - London","skills":["ml","llm","ci/cd","python","sql","azure","databricks","docker"],"title":"Data Scientist"}
 {"company":"CFC","first_seen":"2026-11-08","id":"pinpoint:cfc:cc5fa3d0-058b-4efd-a6b0-1a5df4a03d4c","location":"UK - London","title":"Senior Reporting Accountant"}
