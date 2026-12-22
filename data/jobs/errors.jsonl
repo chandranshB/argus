@@ -1,1 +1,2 @@
-{"elapsed": 24.43, "scope": "aidevboard", "strikes": 1, "ts": "2026-12-22", "why": "dropped from 2800 to 800"}
+{"elapsed": 0.9, "scope": "themuse", "strikes": 1, "ts": "2026-12-22", "why": "empty answer"}
+{"elapsed": 376.71, "scope": "mycareersfuture", "strikes": 0, "ts": "2026-12-22", "why": "error: 429 Client Error:  for url: https://api.mycareersfuture.gov.sg/v2/search?limit=100&page=1"}

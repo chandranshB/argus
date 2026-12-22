@@ -266,7 +266,7 @@
 {"closed_at":"2026-11-25","company":"GMV","employment":"full_time","first_seen":"2026-10-29","id":"csod:gmv:4/5161","location":"Spain","posted":"2026-10-30","title":"Data Analyst for cybersecurity and anti-fraud","url":"https://gmv.csod.com/ux/ats/careersite/4/home/requisition/5161?c=gmv"}
 {"closed_at":"2026-11-25","company":"GMV","employment":"full_time","first_seen":"2026-10-29","id":"csod:gmv:4/5162","location":"Spain","posted":"2026-10-29","title":"Administrative Accountant","url":"https://gmv.csod.com/ux/ats/careersite/4/home/requisition/5162?c=gmv"}
 {"closed_at":"2026-11-25","company":"GMV","employment":"full_time","first_seen":"2026-10-29","id":"csod:gmv:4/5163","location":"Spain","posted":"2026-10-29","title":"Junior electronic systems engineer - Telecommunications","url":"https://gmv.csod.com/ux/ats/careersite/4/home/requisition/5163?c=gmv"}
-{"company":"GMV","first_seen":"2026-11-25","id":"csod:gmv:4047","location":"Tres Cantos, Madrid, ES","posted":"2026-01-12","title":"SW Technical Lead"}
+{"closed_at":"2026-12-22","company":"GMV","first_seen":"2026-11-25","id":"csod:gmv:4047","location":"Tres Cantos, Madrid, ES","posted":"2026-01-12","title":"SW Technical Lead"}
 {"closed_at":"2026-12-10","company":"GMV","first_seen":"2026-11-25","id":"csod:gmv:4055","location":"Tres Cantos, Madrid, ES","posted":"2026-08-26","title":"RF Navigation Payloads Technical Lead"}
 {"company":"GMV","first_seen":"2026-11-25","id":"csod:gmv:4108","location":"Tres Cantos, Madrid, ES","posted":"2026-08-27","title":"Validation and verification software engineer for Galileo"}
 {"company":"GMV","first_seen":"2026-11-25","id":"csod:gmv:4172","location":"Tres Cantos, Madrid, ES","posted":"2026-09-29","title":"Senior Integration and V&V Engineer"}
@@ -380,7 +380,7 @@
 {"company":"GMV","first_seen":"2026-11-25","id":"csod:gmv:5066","location":"Nigrán, Pontevedra, ES","posted":"2026-09-15","title":"Flight Software Engineer"}
 {"company":"GMV","first_seen":"2026-11-25","id":"csod:gmv:5067","location":"Tres Cantos, Madrid, ES; Boecillo, Valladolid, ES","posted":"2026-11-23","title":"SOC/CERT Service Manager"}
 {"company":"GMV","first_seen":"2026-11-25","id":"csod:gmv:5069","location":"Warsaw, Warsaw, PL","posted":"2026-09-16","title":"Mission Analysis Engineer"}
-{"company":"GMV","first_seen":"2026-11-25","id":"csod:gmv:5070","location":"Tres Cantos, Madrid, ES","posted":"2026-09-17","title":"Cybersecurity Infrastructure Engineer"}
+{"closed_at":"2026-12-22","company":"GMV","first_seen":"2026-11-25","id":"csod:gmv:5070","location":"Tres Cantos, Madrid, ES","posted":"2026-09-17","title":"Cybersecurity Infrastructure Engineer"}
 {"company":"GMV","first_seen":"2026-11-25","id":"csod:gmv:5075","location":"Lisbon, Lisbon, PT","posted":"2026-09-18","skills":["c++"],"title":"C++ Software Engineer for GNSS"}
 {"company":"GMV","employment":"internship","first_seen":"2026-11-25","id":"csod:gmv:5076","location":"Lisbon, Lisbon, PT","posted":"2026-09-18","reposts":1,"title":"Internship: Software engineer"}
 {"company":"GMV","first_seen":"2026-11-25","id":"csod:gmv:5078","location":"Lisbon, Lisbon, PT","posted":"2026-09-21","title":"FPGA Engineer"}
@@ -437,7 +437,7 @@
 {"company":"GMV","first_seen":"2026-11-25","id":"csod:gmv:5159","location":"Nigrán, Pontevedra, ES","posted":"2026-10-28","title":"Space Project Manager"}
 {"closed_at":"2026-12-09","company":"GMV","first_seen":"2026-11-25","id":"csod:gmv:5160","location":"Hospitalet de Llobregat, Barcelona, ES; Tres Cantos, Madrid, ES","posted":"2026-10-29","title":"Big Data engineer for Cibersecurity and Anti-fraud"}
 {"closed_at":"2026-12-09","company":"GMV","first_seen":"2026-11-25","id":"csod:gmv:5161","location":"Hospitalet de Llobregat, Barcelona, ES","posted":"2026-11-19","title":"Data Analyst for Cybersecurity and Anti-fraud"}
-{"company":"GMV","first_seen":"2026-11-25","id":"csod:gmv:5162","location":"Tres Cantos, Madrid, ES","posted":"2026-10-29","title":"Administrative Accountant"}
+{"closed_at":"2026-12-22","company":"GMV","first_seen":"2026-11-25","id":"csod:gmv:5162","location":"Tres Cantos, Madrid, ES","posted":"2026-10-29","title":"Administrative Accountant"}
 {"closed_at":"2026-12-21","company":"GMV","first_seen":"2026-11-25","id":"csod:gmv:5163","location":"Tres Cantos, Madrid, ES","posted":"2026-10-29","title":"Junior electronic systems engineer - Telecommunications"}
 {"company":"GMV","first_seen":"2026-11-25","id":"csod:gmv:5165","location":"Lisbon, Lisbon, PT","posted":"2026-11-02","title":"SW developer for satellite data processors"}
 {"company":"GMV","employment":"internship","first_seen":"2026-11-25","id":"csod:gmv:5167","location":"Ramonville St. Agne, Toulouse, FR","posted":"2026-11-03","title":"Internship: Collision assessment in cislunar space"}
@@ -512,3 +512,5 @@
 {"company":"GMV","first_seen":"2026-12-15","id":"csod:gmv:5260","location":"Tres Cantos, Madrid, ES","posted":"2026-12-14","reposts":3,"title":"Embedded Software Engineer"}
 {"company":"GMV","first_seen":"2026-12-18","id":"csod:gmv:5264","location":"Lisbon, Lisbon, PT","posted":"2026-12-18","title":"Embedded Software Developer"}
 {"company":"GMV","first_seen":"2026-12-21","id":"csod:gmv:5265","location":"Gilching, Baviera, DE","posted":"2026-12-21","title":"Galileo Ground Systems Deployment & Integration Engineer"}
+{"company":"GMV","first_seen":"2026-12-22","id":"csod:gmv:5266","location":"Gilching, Baviera, DE","posted":"2026-12-21","title":"Network Engineer (L2) – Galileo Ground Segment Operations"}
+{"company":"GMV","first_seen":"2026-12-22","id":"csod:gmv:5267","location":"Gilching, Baviera, DE","posted":"2026-12-22","title":"Ground Systems Integration & Operations Engineer"}

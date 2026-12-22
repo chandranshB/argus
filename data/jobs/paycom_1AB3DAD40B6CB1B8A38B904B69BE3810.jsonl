@@ -71,7 +71,7 @@
 {"company":"LifeCare Medical Transports","first_seen":"2026-11-25","id":"paycom:1AB3DAD40B6CB1B8A38B904B69BE3810:152411","location":"Utica, NY 13501","reposts":2,"title":"Paramedic"}
 {"closed_at":"2026-11-25","company":"LifeCare Medical Transports","first_seen":"2026-10-01","id":"paycom:1AB3DAD40B6CB1B8A38B904B69BE3810:152453","location":"United States","posted":"2024-06-14","team":"Paramedic / CC Paramedic","title":"Operations Supervisor"}
 {"company":"LifeCare Medical Transports","first_seen":"2026-11-25","id":"paycom:1AB3DAD40B6CB1B8A38B904B69BE3810:152545","location":"Dickson, TN 37056","reposts":1,"title":"EMT"}
-{"company":"LifeCare Medical Transports","first_seen":"2026-10-01","id":"paycom:1AB3DAD40B6CB1B8A38B904B69BE3810:152749","location":"Cordova, TN 38016","title":"EMT Academy - Baptist Ambulance"}
+{"closed_at":"2026-12-22","company":"LifeCare Medical Transports","first_seen":"2026-10-01","id":"paycom:1AB3DAD40B6CB1B8A38B904B69BE3810:152749","location":"Cordova, TN 38016","title":"EMT Academy - Baptist Ambulance"}
 {"closed_at":"2026-10-14","company":"LifeCare Medical Transports","first_seen":"2026-10-01","id":"paycom:1AB3DAD40B6CB1B8A38B904B69BE3810:152998","location":"United States","posted":"2024-06-14","team":"Automotive Mechanical","title":"Mechanic Assistant - 1203"}
 {"closed_at":"2026-11-25","company":"LifeCare Medical Transports","first_seen":"2026-10-04","id":"paycom:1AB3DAD40B6CB1B8A38B904B69BE3810:153035","location":"United States","posted":"2024-06-14","team":"Billing / Finance","title":"DQA Representative"}
 {"company":"LifeCare Medical Transports","employment":"part_time","first_seen":"2026-10-01","id":"paycom:1AB3DAD40B6CB1B8A38B904B69BE3810:153411","location":"Florence, SC 29501; Columbia, SC 29169","skills":["preventive_maintenance"],"title":"Fleet Mechanic - Part Time"}
@@ -146,7 +146,7 @@
 {"company":"LifeCare Medical Transports","first_seen":"2026-11-25","id":"paycom:1AB3DAD40B6CB1B8A38B904B69BE3810:162104","location":"Maryville, TN 37801","reposts":1,"title":"EMT"}
 {"company":"LifeCare Medical Transports","first_seen":"2026-11-25","id":"paycom:1AB3DAD40B6CB1B8A38B904B69BE3810:162279","location":"Southaven, MS 38671","reposts":2,"title":"Paramedic"}
 {"company":"LifeCare Medical Transports","first_seen":"2026-11-25","id":"paycom:1AB3DAD40B6CB1B8A38B904B69BE3810:162819","location":"Knoxville, TN 37912","title":"Ambulance Operator"}
-{"company":"LifeCare Medical Transports","first_seen":"2026-11-25","id":"paycom:1AB3DAD40B6CB1B8A38B904B69BE3810:162834","location":"Cordova, TN 38016","title":"Dispatcher"}
+{"closed_at":"2026-12-22","company":"LifeCare Medical Transports","first_seen":"2026-11-25","id":"paycom:1AB3DAD40B6CB1B8A38B904B69BE3810:162834","location":"Cordova, TN 38016","title":"Dispatcher"}
 {"company":"LifeCare Medical Transports","first_seen":"2026-11-25","id":"paycom:1AB3DAD40B6CB1B8A38B904B69BE3810:162851","location":"Newport News, VA 23607","reposts":2,"title":"EMT Academy"}
 {"company":"LifeCare Medical Transports","first_seen":"2026-11-25","id":"paycom:1AB3DAD40B6CB1B8A38B904B69BE3810:162861","location":"Virginia Beach, VA 23454","reposts":2,"title":"EMT Academy"}
 {"company":"LifeCare Medical Transports","first_seen":"2026-11-25","id":"paycom:1AB3DAD40B6CB1B8A38B904B69BE3810:162870","location":"Mechanicsville, VA 23111","reposts":2,"title":"EMT Academy"}
@@ -213,6 +213,7 @@
 {"company":"LifeCare Medical Transports","first_seen":"2026-12-22","id":"paycom:1AB3DAD40B6CB1B8A38B904B69BE3810:168244","location":"Indianapolis, IN 46218","title":"EMT - Valparaiso, Indiana | Seals Ambulance Service"}
 {"company":"LifeCare Medical Transports","first_seen":"2026-12-22","id":"paycom:1AB3DAD40B6CB1B8A38B904B69BE3810:168312","location":"Athens, GA 30605","reposts":1,"title":"Emergency Medical Technician (Basic & Advanced)"}
 {"company":"LifeCare Medical Transports","first_seen":"2026-12-22","id":"paycom:1AB3DAD40B6CB1B8A38B904B69BE3810:168319","location":"Madison, GA 30650","reposts":1,"title":"Emergency Medical Technician (Basic & Advanced)"}
+{"company":"LifeCare Medical Transports","first_seen":"2026-12-22","id":"paycom:1AB3DAD40B6CB1B8A38B904B69BE3810:168371","location":"Indianapolis, IN 46218","title":"Paramedic - Valparaiso, Indiana | Seals Ambulance Service"}
 {"company":"LifeCare Medical Transports","first_seen":"2026-11-25","id":"paycom:1AB3DAD40B6CB1B8A38B904B69BE3810:89922","location":"Olean, NY 14760","reposts":1,"skills":["bls"],"title":"Emergency Medical Technician (Basic & Advanced)"}
 {"company":"LifeCare Medical Transports","first_seen":"2026-11-25","id":"paycom:1AB3DAD40B6CB1B8A38B904B69BE3810:89926","location":"Olean, NY 14760","reposts":2,"skills":["patient_care"],"title":"Paramedic"}
 {"company":"LifeCare Medical Transports","first_seen":"2026-11-25","id":"paycom:1AB3DAD40B6CB1B8A38B904B69BE3810:89951","location":"Indianapolis, IN 46218","reposts":1,"title":"Emergency Medical Technician (Basic & Advanced)"}
