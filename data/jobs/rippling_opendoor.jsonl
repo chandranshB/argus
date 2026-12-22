@@ -5,7 +5,7 @@
 {"company":"Opendoor","first_seen":"2026-12-04","id":"rippling:opendoor:0a9c38af-cf87-43b3-bfbd-93e189259e7f","location":"Toronto, Canada","team":"Research & Development","title":"Applied Scientist, Pricing"}
 {"company":"Opendoor","first_seen":"2026-12-04","id":"rippling:opendoor:0b9a6e69-40fe-4dc5-a940-21bf57f804bc","location":"San Francisco, CA","team":"Finance","title":"Senior Manager, Finance"}
 {"company":"Opendoor","first_seen":"2026-12-04","id":"rippling:opendoor:180626d2-2e13-4c2f-b5dc-7ebbf8069359","location":"Miami, FL","team":"Research & Development","title":"Applied Scientist, Pricing"}
-{"company":"Opendoor","first_seen":"2026-12-04","id":"rippling:opendoor:2317c499-4f7d-4cbb-9c03-ab796cf2ff12","location":"Toronto, Canada","team":"Trust","title":"Senior Investigator, Home Safety"}
+{"closed_at":"2026-12-22","company":"Opendoor","first_seen":"2026-12-04","id":"rippling:opendoor:2317c499-4f7d-4cbb-9c03-ab796cf2ff12","location":"Toronto, Canada","team":"Trust","title":"Senior Investigator, Home Safety"}
 {"company":"Opendoor","first_seen":"2026-12-04","id":"rippling:opendoor:28730226-50cb-4d07-9584-2628555c3405","location":"Columbia, SC","team":"Sales & Partnership","title":"Listing Partner — South Carolina Real Estate License Required"}
 {"company":"Opendoor","first_seen":"2026-12-04","id":"rippling:opendoor:2da7805d-efef-476a-afc6-e7a933d3f02c","location":"Toronto, Canada","team":"Operations","title":"Project Manager, Homes"}
 {"company":"Opendoor","first_seen":"2026-12-04","id":"rippling:opendoor:31767849-dbef-484a-8928-29cd33436f62","location":"Miami, FL","team":"Operations","title":"Homes Project Manager"}
@@ -41,7 +41,7 @@
 {"company":"Opendoor","first_seen":"2026-12-04","id":"rippling:opendoor:9bc276c6-f2c0-4775-98f5-e01d22dfcb47","location":"Toronto, Canada","team":"Research & Development","title":"Software Engineer"}
 {"company":"Opendoor","first_seen":"2026-12-04","id":"rippling:opendoor:9d51e170-8f6d-4569-8aa0-350b2aec8c46","location":"Toronto, Canada","team":"Trust","title":"Application Security Engineer"}
 {"company":"Opendoor","first_seen":"2026-12-04","id":"rippling:opendoor:9f3c0a06-46e5-48dc-ba47-710fffcefdee","location":"Tempe, AZ","team":"Operations","title":"Executive Experience Specialist"}
-{"company":"Opendoor","first_seen":"2026-12-04","id":"rippling:opendoor:ad600d77-63ea-4d2b-8e33-63f0bc8e6200","location":"Los Angeles, CA","team":"Sales & Partnership","title":"Listing Partner - CA Real Estate License Required"}
+{"company":"Opendoor","first_seen":"2026-12-04","id":"rippling:opendoor:ad600d77-63ea-4d2b-8e33-63f0bc8e6200","location":"Remote (United States)","remote":true,"team":"Sales & Partnership","title":"Listing Partner - CA Real Estate License Required"}
 {"closed_at":"2026-12-08","company":"Opendoor","first_seen":"2026-12-04","id":"rippling:opendoor:b1222fd4-b074-4cb2-9a21-0c067049c7d0","location":"Miami, FL","team":"Legal","title":"Title & Escrow Compliance Lead"}
 {"company":"Opendoor","first_seen":"2026-12-04","id":"rippling:opendoor:b2f70c26-195c-4560-a54a-6e6903e4a529","location":"Miami, FL","team":"Trust","title":"Enterprise Security Engineer"}
 {"company":"Opendoor","first_seen":"2026-12-04","id":"rippling:opendoor:b4ee28fd-dd2f-4018-8911-a7a6afd84383","location":"Nashville, TN","team":"Sales & Partnership","title":"Listing Partner — Tennessee Real Estate License Required"}
@@ -53,7 +53,7 @@
 {"company":"Opendoor","first_seen":"2026-12-06","id":"rippling:opendoor:cfbda6de-d254-4be0-826f-843e7f0b2e19","location":"Austin, TX","team":"Operations","title":"Homes Project Manager"}
 {"company":"Opendoor","first_seen":"2026-12-04","id":"rippling:opendoor:d4f5c334-a069-4bbc-8f86-163f8d02f03a","location":"Toronto, Canada","team":"Trust","title":"Enterprise Security Engineer"}
 {"company":"Opendoor","first_seen":"2026-12-04","id":"rippling:opendoor:d5fac314-4438-4463-824a-406c63126b25","location":"Toronto, Canada","team":"Finance","title":"Senior Manager, Finance"}
-{"company":"Opendoor","first_seen":"2026-12-04","id":"rippling:opendoor:d9e0a5b4-9768-4938-89d0-e9472547b23a","location":"Seattle, WA","team":"Research & Development","title":"Applied Scientist, Growth"}
+{"company":"Opendoor","first_seen":"2026-12-04","id":"rippling:opendoor:d9e0a5b4-9768-4938-89d0-e9472547b23a","location":"Miami, FL","team":"Research & Development","title":"Applied Scientist, Growth"}
 {"company":"Opendoor","first_seen":"2026-12-04","id":"rippling:opendoor:da6256fa-3bf9-4334-a0c1-eb6c1b97db15","location":"Phoenix, AZ","team":"Sales & Partnership","title":"Customer Experience Specialist"}
 {"company":"Opendoor","first_seen":"2026-12-04","id":"rippling:opendoor:e2ea6b22-2166-46bb-a547-109474727fd6","location":"Seattle, WA","team":"Research & Development","title":"Data Scientist"}
 {"company":"Opendoor","first_seen":"2026-12-04","id":"rippling:opendoor:e872bdf5-c5ae-45f8-85a5-21ac5fae7f54","location":"Tempe, AZ","team":"Pricing","title":"Portfolio Manager"}

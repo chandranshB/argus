@@ -3,9 +3,9 @@
 {"company":"Orderco","first_seen":"2026-12-12","id":"rippling:orderco:26e85731-9f88-498b-9edd-af8e9f1ce003","location":"New York, NY","team":"230 - Marketing","title":"Director, Product Marketing"}
 {"company":"Orderco","first_seen":"2026-12-04","id":"rippling:orderco:59ffb555-4ce7-4dd5-aaf9-7818f83f2157","location":"New York, NY","skills":["accounts_payable"],"team":"360 - Vendor Management","title":"Vendor Operations Associate, Accounts Payable"}
 {"company":"Orderco","first_seen":"2026-12-16","id":"rippling:orderco:5a19c1f9-09a8-47c9-bec4-25215f583f1e","location":"New York, NY","team":"310 - Operations","title":"Automation Engineer"}
-{"company":"Orderco","first_seen":"2026-12-04","id":"rippling:orderco:6d20530d-3d51-4b87-984a-f7e87f5b7429","location":"New York, NY","team":"220 - Sales Development","title":"Business Development Representative"}
+{"closed_at":"2026-12-22","company":"Orderco","first_seen":"2026-12-04","id":"rippling:orderco:6d20530d-3d51-4b87-984a-f7e87f5b7429","location":"New York, NY","team":"220 - Sales Development","title":"Business Development Representative"}
 {"company":"Orderco","first_seen":"2026-12-04","id":"rippling:orderco:8050e383-6aa3-4f16-a4bb-a8d7115fc484","location":"New York, NY","team":"320 - Catalog Operations","title":"Director, Supplier & Category Strategy"}
-{"company":"Orderco","first_seen":"2026-12-04","id":"rippling:orderco:a9e4d60f-4696-419c-822a-1d4f96a437e3","location":"New York, NY","team":"110 - Executive Team","title":"Executive Assistant to the CEO"}
+{"closed_at":"2026-12-22","company":"Orderco","first_seen":"2026-12-04","id":"rippling:orderco:a9e4d60f-4696-419c-822a-1d4f96a437e3","location":"New York, NY","team":"110 - Executive Team","title":"Executive Assistant to the CEO"}
 {"company":"Orderco","first_seen":"2026-12-16","id":"rippling:orderco:c5772cb2-d0cc-4839-b253-6259f4aa07a2","location":"New York, NY","team":"310 - Operations","title":"Process Engineer"}
 {"company":"Orderco","first_seen":"2026-12-04","id":"rippling:orderco:e98682b9-a78a-4015-bff4-ee609f81ce22","location":"Remote (United States)","remote":true,"team":"350 - Implementation","title":"Director of Onboarding"}
 {"company":"Orderco","first_seen":"2026-12-16","id":"rippling:orderco:ebd2cf2b-77a7-4757-bb72-875ecdceb13a","location":"New York, NY","team":"360 - Vendor Management","title":"Vendor Operations Associate"}

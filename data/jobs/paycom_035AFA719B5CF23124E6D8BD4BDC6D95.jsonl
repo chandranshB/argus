@@ -18,7 +18,7 @@
 {"company":"SupplyOne","first_seen":"2026-08-06","id":"paycom:035AFA719B5CF23124E6D8BD4BDC6D95:207080","location":"Rockwell, NC 28138","title":"Assistant Machine Operator - Rockwell, NC"}
 {"company":"SupplyOne","employment":"full_time","first_seen":"2026-12-05","id":"paycom:035AFA719B5CF23124E6D8BD4BDC6D95:215816","location":"Rockwell, NC 28138","title":"Production Supervisor - Rockwell, NC"}
 {"company":"SupplyOne","first_seen":"2026-10-04","id":"paycom:035AFA719B5CF23124E6D8BD4BDC6D95:215824","location":"Dallas, TX 75212","title":"Production Lead - Dallas, TX"}
-{"company":"SupplyOne","first_seen":"2026-10-01","id":"paycom:035AFA719B5CF23124E6D8BD4BDC6D95:223321","location":"McCook, IL 60525","title":"Sales Manager - Chicago, IL"}
+{"closed_at":"2026-12-22","company":"SupplyOne","first_seen":"2026-10-01","id":"paycom:035AFA719B5CF23124E6D8BD4BDC6D95:223321","location":"McCook, IL 60525","title":"Sales Manager - Chicago, IL"}
 {"closed_at":"2026-11-08","company":"SupplyOne","employment":"full_time","first_seen":"2026-10-01","id":"paycom:035AFA719B5CF23124E6D8BD4BDC6D95:231792","location":"United States","posted":"2023-05-12","title":"Outside Sales Representative - Newark, NJ"}
 {"company":"SupplyOne","first_seen":"2026-10-01","id":"paycom:035AFA719B5CF23124E6D8BD4BDC6D95:234432","location":"Hialeah, FL 33013","title":"Production Shift Supervisor"}
 {"company":"SupplyOne","employment":"full_time","first_seen":"2026-10-01","id":"paycom:035AFA719B5CF23124E6D8BD4BDC6D95:235723","location":"Reading, PA 19605","title":"Process Tech"}
@@ -81,7 +81,7 @@
 {"closed_at":"2026-11-08","company":"SupplyOne","first_seen":"2026-10-01","id":"paycom:035AFA719B5CF23124E6D8BD4BDC6D95:299859","location":"United States","posted":"2023-05-12","skills":["customer_service"],"title":"Customer Service Representative - North Arlington, NJ"}
 {"closed_at":"2026-11-08","company":"SupplyOne","first_seen":"2026-10-09","id":"paycom:035AFA719B5CF23124E6D8BD4BDC6D95:301765","location":"United States","posted":"2023-05-12","skills":["customer_service"],"title":"Customer Service Representative"}
 {"closed_at":"2026-12-10","company":"SupplyOne","first_seen":"2026-10-22","id":"paycom:035AFA719B5CF23124E6D8BD4BDC6D95:302192","location":"Tualatin, OR 97062","title":"Regional Finance Director - Northwest"}
-{"company":"SupplyOne","employment":"full_time","first_seen":"2026-10-23","id":"paycom:035AFA719B5CF23124E6D8BD4BDC6D95:303442","location":"McCook, IL 60525","skills":["customer_service"],"title":"Customer Service Manager - McCook, IL"}
+{"closed_at":"2026-12-22","company":"SupplyOne","employment":"full_time","first_seen":"2026-10-23","id":"paycom:035AFA719B5CF23124E6D8BD4BDC6D95:303442","location":"McCook, IL 60525","skills":["customer_service"],"title":"Customer Service Manager - McCook, IL"}
 {"company":"SupplyOne","employment":"full_time","first_seen":"2026-10-23","id":"paycom:035AFA719B5CF23124E6D8BD4BDC6D95:303449","location":"Newtown Square, PA 19073","title":"Cost Accounting Manager - Newtown Square, PA"}
 {"closed_at":"2026-11-08","company":"SupplyOne","employment":"full_time","first_seen":"2026-10-27","id":"paycom:035AFA719B5CF23124E6D8BD4BDC6D95:303926","location":"United States","posted":"2023-05-12","title":"Senior Controller - West Bridgewater, MA"}
 {"company":"SupplyOne","employment":"full_time","first_seen":"2026-11-25","id":"paycom:035AFA719B5CF23124E6D8BD4BDC6D95:304420","location":"Oklahoma City, OK 73107","title":"Packaging Automation Specialist"}
@@ -100,4 +100,5 @@
 {"company":"SupplyOne","employment":"full_time","first_seen":"2026-12-17","id":"paycom:035AFA719B5CF23124E6D8BD4BDC6D95:310040","location":"Weyers Cave, VA 24486","title":"Production Supervisor - Weyers Cave, VA"}
 {"company":"SupplyOne","employment":"full_time","first_seen":"2026-12-17","id":"paycom:035AFA719B5CF23124E6D8BD4BDC6D95:310048","location":"Weyers Cave, VA 24486; Rockwell, NC 28138","title":"Regional Buyer - VA/NC"}
 {"company":"SupplyOne","employment":"full_time","first_seen":"2026-12-17","id":"paycom:035AFA719B5CF23124E6D8BD4BDC6D95:310082","location":"Austell, GA 30168","title":"Equipment Service & Parts Coordinator - Austell, GA"}
+{"company":"SupplyOne","employment":"full_time","first_seen":"2026-12-22","id":"paycom:035AFA719B5CF23124E6D8BD4BDC6D95:310428","location":"Bay Minette, AL 36507","title":"General Manager - Bay Minette, AL"}
 {"closed_at":"2026-11-08","company":"SupplyOne","first_seen":"2026-10-01","id":"paycom:035AFA719B5CF23124E6D8BD4BDC6D95:93733","location":"United States","posted":"2023-05-12","title":"Outside Sales Representative - Phoenix, AZ"}

@@ -13,7 +13,7 @@
 {"company":"Lava Island","employment":"part_time","first_seen":"2026-10-30","id":"bamboohr:lavaisland:230","location":"Aurora, Colorado","team":"Guest Experience Team","title":"Crew Member - Park or Cafe (Weekday)"}
 {"company":"Lava Island","employment":"part_time","first_seen":"2026-10-30","id":"bamboohr:lavaisland:231","location":"Englewood, Colorado","team":"Guest Experience Team","title":"Crew Member - Park or Cafe (Weekday)"}
 {"company":"Lava Island","employment":"full_time","first_seen":"2026-10-30","id":"bamboohr:lavaisland:233","location":"Tucson, Arizona","team":"Leadership Team","title":"Assistant Manager"}
-{"company":"Lava Island","employment":"full_time","first_seen":"2026-10-30","id":"bamboohr:lavaisland:260","location":"Aurora, Colorado","team":"Active Play Solutions (APS)","title":"Pre-Fab Operator"}
+{"closed_at":"2026-12-22","company":"Lava Island","employment":"full_time","first_seen":"2026-10-30","id":"bamboohr:lavaisland:260","location":"Aurora, Colorado","team":"Active Play Solutions (APS)","title":"Pre-Fab Operator"}
 {"closed_at":"2026-12-10","company":"Lava Island","employment":"full_time","first_seen":"2026-11-16","id":"bamboohr:lavaisland:274","remote":true,"team":"Magma Core Solutions (MCS)","title":"Low Voltage Systems Lead (Travel)"}
 {"closed_at":"2026-11-08","company":"Lava Island","employment":"full_time","first_seen":"2026-10-30","id":"bamboohr:lavaisland:277","location":"Kildeer, Illinois","team":"Leadership Team","title":"Assistant Manager"}
 {"company":"Lava Island","employment":"full_time","first_seen":"2026-10-30","id":"bamboohr:lavaisland:279","remote":true,"team":"Magma Core Solutions (MCS)","title":"Low Voltage Technician (Travel)"}
@@ -77,6 +77,7 @@
 {"closed_at":"2026-12-16","company":"Lava Island","employment":"full_time","first_seen":"2026-11-24","id":"bamboohr:lavaisland:349","remote":true,"team":"Magma Core Solutions (MCS)","title":"Low Voltage Technician (Travel)"}
 {"company":"Lava Island","employment":"full_time","first_seen":"2026-12-01","id":"bamboohr:lavaisland:350","location":"Lawrenceville, Georgia","team":"Leadership Team","title":"General Manager"}
 {"company":"Lava Island","employment":"full_time","first_seen":"2026-12-09","id":"bamboohr:lavaisland:351","remote":true,"team":"HQ Support Team","title":"Customer Relations & Event Support Specialist"}
+{"company":"Lava Island","employment":"full_time","first_seen":"2026-12-22","id":"bamboohr:lavaisland:352","location":"Denver, Colorado","team":"HQ Team","title":"Director of Marketing Strategy & Engagement"}
 {"company":"Lava Island","employment":"full_time","first_seen":"2026-10-30","id":"bamboohr:lavaisland:43","location":"Billings, Montana","team":"Facility Team","title":"Deep Clean Team Member"}
 {"company":"Lava Island","employment":"part_time","first_seen":"2026-11-08","id":"bamboohr:lavaisland:46","location":"Aurora, Colorado","team":"Guest Experience Team","title":"Crew Member (Aurora)"}
 {"company":"Lava Island","employment":"part_time","first_seen":"2026-10-30","id":"bamboohr:lavaisland:54","location":"Englewood, Colorado","team":"Guest Experience Team","title":"Crew Member"}

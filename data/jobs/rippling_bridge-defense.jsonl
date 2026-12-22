@@ -3,7 +3,7 @@
 {"company":"Bridge Defense","first_seen":"2026-10-30","id":"rippling:bridge-defense:1160ffb9-cc4c-4b72-a791-5ac0c8c2eb49","location":"Joint Base Anacostia-Bolling, MD","team":"Services","title":"Data Engineer"}
 {"closed_at":"2026-11-09","company":"Bridge Defense","first_seen":"2026-11-08","id":"rippling:bridge-defense:122292e1-6bf5-4383-86a1-12d75dccb0ef","location":"Washington, DC","team":"Corporate HQ","title":"HR Generalist"}
 {"company":"Bridge Defense","first_seen":"2026-11-09","id":"rippling:bridge-defense:16f5343f-e4ce-4c59-8a4d-4dfafe1cd73d","location":"Fort Huachuca, AZ","team":"Services","title":"Service Desk Technician"}
-{"company":"Bridge Defense","first_seen":"2026-11-08","id":"rippling:bridge-defense:22755f32-dc72-431b-8de6-1cc787b994bf","location":"Remote (Luray, Virginia, US)","remote":true,"team":"Services","title":"Service Desk Technician"}
+{"company":"Bridge Defense","first_seen":"2026-11-08","id":"rippling:bridge-defense:22755f32-dc72-431b-8de6-1cc787b994bf","location":"Remote (United States)","remote":true,"team":"Services","title":"Service Desk Technician"}
 {"closed_at":"2026-11-26","company":"Bridge Defense","first_seen":"2026-11-25","id":"rippling:bridge-defense:444ed674-48b6-4f0e-83de-9cf3927c1fc6","location":"Wright-Patterson AFB, OH","team":"Services","title":"Systems Engineer - Senior"}
 {"company":"Bridge Defense","first_seen":"2026-12-04","id":"rippling:bridge-defense:48d8744e-1a28-4fe1-ada2-6abb9455c915","location":"Bolling AFB, DC","team":"Services","title":"Statistician/Mathematician"}
 {"closed_at":"2026-12-04","company":"Bridge Defense","first_seen":"2026-11-25","id":"rippling:bridge-defense:49bed0ab-ff75-439b-8737-4f9b961df83f","location":"Honolulu, HI","team":"Technology","title":"Pacific Site Lead"}
@@ -22,6 +22,7 @@
 {"company":"Bridge Defense","first_seen":"2026-11-08","id":"rippling:bridge-defense:ac16c5be-0a72-4eb0-a589-6fa708e86879","location":"Washington, DC","team":"Services","title":"C4ISR Analyst"}
 {"company":"Bridge Defense","first_seen":"2026-11-25","id":"rippling:bridge-defense:ac5aaca0-f72a-4fc5-a1bb-5cddec27db13","location":"Washington, DC","team":"Technology","title":"Forward Deployed Strategist"}
 {"company":"Bridge Defense","first_seen":"2026-10-30","id":"rippling:bridge-defense:b926ce84-8e7c-4b79-9261-136d30bbfa07","location":"Washington, DC","team":"Services","title":"Data Engineer"}
+{"company":"Bridge Defense","first_seen":"2026-12-22","id":"rippling:bridge-defense:ba62bce2-beba-4e54-8ce3-b6eed08549ce","location":"Arlington, VA","team":"Services","title":"Technical Editor"}
 {"company":"Bridge Defense","first_seen":"2026-11-08","id":"rippling:bridge-defense:bb026fbc-5b91-4a41-b501-8bf5b8c8c28b","location":"Arlington, VA","team":"Services","title":"All Source Intelligence Analyst (J2)"}
 {"closed_at":"2026-11-26","company":"Bridge Defense","first_seen":"2026-11-08","id":"rippling:bridge-defense:c1493a19-705e-4006-acd0-49c2e9e48094","location":"Joint Base Anacostia-Bolling, MD","team":"Services","title":"All-Source Intelligence Analyst (Operations Center)"}
 {"company":"Bridge Defense","first_seen":"2026-12-04","id":"rippling:bridge-defense:c29740bf-dbc1-4ab7-bac6-83b73410283f","location":"Saint Louis, MO","team":"Services","title":"Photogrammetrist"}

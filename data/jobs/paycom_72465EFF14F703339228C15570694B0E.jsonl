@@ -27,7 +27,7 @@
 {"company":"Imperial","first_seen":"2026-10-04","id":"paycom:72465EFF14F703339228C15570694B0E:555645","location":"John Zink Cafe - Tulsa, OK 74116","title":"Tulsa - Cafe Cook"}
 {"company":"Imperial","employment":"part_time","first_seen":"2026-10-10","id":"paycom:72465EFF14F703339228C15570694B0E:565614","location":"Fort Smith - Ft Smith, AR 72916","title":"Ft. Smith Warehouse Cooler Picker Part-Time"}
 {"company":"Imperial","employment":"full_time","first_seen":"2026-10-13","id":"paycom:72465EFF14F703339228C15570694B0E:565975","location":"Rogersville  (Springfield AREA) - Rogersville, MO 65742","title":"Springfield Area - Merchandiser - No Box Truck"}
-{"company":"Imperial","employment":"full_time","first_seen":"2026-10-14","id":"paycom:72465EFF14F703339228C15570694B0E:566377","location":"Oklahoma City - Oklahoma City, OK 73149","title":"OKC Route Operations Manager"}
+{"closed_at":"2026-12-22","company":"Imperial","employment":"full_time","first_seen":"2026-10-14","id":"paycom:72465EFF14F703339228C15570694B0E:566377","location":"Oklahoma City - Oklahoma City, OK 73149","title":"OKC Route Operations Manager"}
 {"company":"Imperial","employment":"full_time","first_seen":"2026-10-14","id":"paycom:72465EFF14F703339228C15570694B0E:566383","location":"Oklahoma City - Oklahoma City, OK 73149","title":"OKC Account Manager"}
 {"closed_at":"2026-11-09","company":"Imperial","employment":"full_time","first_seen":"2026-10-16","id":"paycom:72465EFF14F703339228C15570694B0E:569640","location":"United States","posted":"2025-04-07","team":"Installation - Maint - Repair","title":"El Paso - Vending Machine Technician"}
 {"company":"Imperial","first_seen":"2026-10-18","id":"paycom:72465EFF14F703339228C15570694B0E:570842","location":"Davenport - Davenport, IA 52806","title":"Account Manager - Davenport"}
@@ -46,7 +46,7 @@
 {"company":"Imperial","employment":"full_time","first_seen":"2026-11-25","id":"paycom:72465EFF14F703339228C15570694B0E:621603","location":"Stillwater - Stillwater, OK 74074","title":"Stillwater Route Delivery Driver"}
 {"company":"Imperial","employment":"full_time","first_seen":"2026-11-25","id":"paycom:72465EFF14F703339228C15570694B0E:623644","location":"Amarillo - Amarillo, TX 79119","title":"Route Sales Delivery - Amarillo"}
 {"company":"Imperial","first_seen":"2026-11-25","id":"paycom:72465EFF14F703339228C15570694B0E:624115","location":"Norman Cafe - Norman, OK 73069","reposts":1,"title":"Norman area - Cafe Cook"}
-{"company":"Imperial","first_seen":"2026-11-25","id":"paycom:72465EFF14F703339228C15570694B0E:624146","location":"El Paso - El Paso, TX 79907","title":"El Paso Food Server"}
+{"closed_at":"2026-12-22","company":"Imperial","first_seen":"2026-11-25","id":"paycom:72465EFF14F703339228C15570694B0E:624146","location":"El Paso - El Paso, TX 79907","title":"El Paso Food Server"}
 {"company":"Imperial","employment":"full_time","first_seen":"2026-11-25","id":"paycom:72465EFF14F703339228C15570694B0E:624201","location":"Tulsa - Tulsa, OK 74116","title":"Tulsa Route Manager"}
 {"company":"Imperial","employment":"full_time","first_seen":"2026-11-25","id":"paycom:72465EFF14F703339228C15570694B0E:624205","location":"Tulsa - Tulsa, OK 74116","skills":["accounts_payable"],"title":"Imperial Accounts Payable - Tulsa"}
 {"company":"Imperial","employment":"full_time","first_seen":"2026-11-25","id":"paycom:72465EFF14F703339228C15570694B0E:624224","location":"Tulsa - Tulsa, OK 74116","skills":["accounts_receivable"],"title":"Accounts Receivable Specialist - Tulsa"}
@@ -65,5 +65,6 @@
 {"company":"Imperial","employment":"full_time","first_seen":"2026-12-10","id":"paycom:72465EFF14F703339228C15570694B0E:645752","location":"Oklahoma City - Oklahoma City, OK 73149","reposts":1,"title":"OKC Warehouse Order Picker"}
 {"company":"Imperial","employment":"full_time","first_seen":"2026-12-16","id":"paycom:72465EFF14F703339228C15570694B0E:650309","location":"Joplin - Joplin, MO 64801","reposts":1,"title":"Merchandiser - Joplin"}
 {"company":"Imperial","employment":"full_time","first_seen":"2026-12-16","id":"paycom:72465EFF14F703339228C15570694B0E:651290","location":"Amarillo - Amarillo, TX 79119","title":"Warehouse Lead -  Amarillo"}
-{"company":"Imperial","first_seen":"2026-12-17","id":"paycom:72465EFF14F703339228C15570694B0E:656927","location":"Russellville - Russellville, AR 72802","reposts":1,"title":"Russellville Warehouse Picker"}
+{"closed_at":"2026-12-22","company":"Imperial","first_seen":"2026-12-17","id":"paycom:72465EFF14F703339228C15570694B0E:656927","location":"Russellville - Russellville, AR 72802","reposts":1,"title":"Russellville Warehouse Picker"}
 {"company":"Imperial","employment":"full_time","first_seen":"2026-12-17","id":"paycom:72465EFF14F703339228C15570694B0E:658571","location":"Davenport - Davenport, IA 52806","title":"Davenport - Warehouse Order Picker"}
+{"company":"Imperial","first_seen":"2026-12-22","id":"paycom:72465EFF14F703339228C15570694B0E:680557","location":"El Paso - El Paso, TX 79907","title":"El Paso Food Server"}

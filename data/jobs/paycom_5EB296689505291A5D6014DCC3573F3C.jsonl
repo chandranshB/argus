@@ -101,7 +101,7 @@
 {"company":"Elder's Ace Hardware","first_seen":"2026-11-25","id":"paycom:5EB296689505291A5D6014DCC3573F3C:561209","location":"Knoxville - Halls - Knoxville, TN 37918","reposts":2,"title":"Cashier"}
 {"company":"Elder's Ace Hardware","first_seen":"2026-12-02","id":"paycom:5EB296689505291A5D6014DCC3573F3C:561968","location":"TN - Spring City - Spring City, TN 37381","reposts":3,"title":"Sales Associate"}
 {"company":"Elder's Ace Hardware","first_seen":"2026-12-02","id":"paycom:5EB296689505291A5D6014DCC3573F3C:561973","location":"N GA - Ringgold - Ringgold, GA 30736","reposts":5,"title":"Cashier"}
-{"company":"Elder's Ace Hardware","first_seen":"2026-12-03","id":"paycom:5EB296689505291A5D6014DCC3573F3C:562085","location":"NC - Robbinsville - Robbinsville, NC 28771","reposts":6,"title":"Cashier"}
+{"closed_at":"2026-12-22","company":"Elder's Ace Hardware","first_seen":"2026-12-03","id":"paycom:5EB296689505291A5D6014DCC3573F3C:562085","location":"NC - Robbinsville - Robbinsville, NC 28771","reposts":6,"title":"Cashier"}
 {"company":"Elder's Ace Hardware","first_seen":"2026-12-04","id":"paycom:5EB296689505291A5D6014DCC3573F3C:562362","location":"SC - Anderson Pruitt H81 - Anderson, SC 29621","reposts":6,"title":"Cashier"}
 {"company":"Elder's Ace Hardware","first_seen":"2026-12-04","id":"paycom:5EB296689505291A5D6014DCC3573F3C:562391","location":"Chattanooga - Dallas Bay - Hixson, TN 37343","reposts":2,"title":"Department Head"}
 {"company":"Elder's Ace Hardware","first_seen":"2026-12-04","id":"paycom:5EB296689505291A5D6014DCC3573F3C:562400","location":"Chattanooga - Dallas Bay - Hixson, TN 37343","reposts":3,"title":"Sales Associate"}
@@ -112,7 +112,7 @@
 {"company":"Elder's Ace Hardware","first_seen":"2026-12-08","id":"paycom:5EB296689505291A5D6014DCC3573F3C:563127","location":"N GA - Ringgold - Ringgold, GA 30736","title":"Nursery Associate"}
 {"company":"Elder's Ace Hardware","first_seen":"2026-12-08","id":"paycom:5EB296689505291A5D6014DCC3573F3C:563257","location":"Chattanooga - East Brainerd - Chattanooga, TN 37421","reposts":1,"title":"Department Head"}
 {"closed_at":"2026-12-16","company":"Elder's Ace Hardware","first_seen":"2026-12-09","id":"paycom:5EB296689505291A5D6014DCC3573F3C:563441","location":"NC - Robbinsville - Robbinsville, NC 28771","reposts":3,"title":"Team Leader"}
-{"company":"Elder's Ace Hardware","first_seen":"2026-12-09","id":"paycom:5EB296689505291A5D6014DCC3573F3C:563448","location":"NC - Robbinsville - Robbinsville, NC 28771","reposts":1,"title":"Assistant Manager"}
+{"closed_at":"2026-12-22","company":"Elder's Ace Hardware","first_seen":"2026-12-09","id":"paycom:5EB296689505291A5D6014DCC3573F3C:563448","location":"NC - Robbinsville - Robbinsville, NC 28771","reposts":1,"title":"Assistant Manager"}
 {"company":"Elder's Ace Hardware","first_seen":"2026-12-10","id":"paycom:5EB296689505291A5D6014DCC3573F3C:563611","location":"SC - Florence - Florence, SC 29501","reposts":3,"title":"Team Leader"}
 {"closed_at":"2026-12-11","company":"Elder's Ace Hardware","first_seen":"2026-12-10","id":"paycom:5EB296689505291A5D6014DCC3573F3C:563624","location":"TN - Cleveland - Cleveland, TN 37312","reposts":2,"title":"Assistant Manager"}
 {"company":"Elder's Ace Hardware","first_seen":"2026-12-11","id":"paycom:5EB296689505291A5D6014DCC3573F3C:563909","location":"GA - Rome - Rome, GA 30165","reposts":5,"title":"Cashier"}
@@ -127,3 +127,6 @@
 {"company":"Elder's Ace Hardware","first_seen":"2026-12-18","id":"paycom:5EB296689505291A5D6014DCC3573F3C:565609","location":"Chattanooga - Ooltewah - Ooltewah, TN 37363","reposts":5,"title":"Cashier"}
 {"closed_at":"2026-12-21","company":"Elder's Ace Hardware","first_seen":"2026-12-19","id":"paycom:5EB296689505291A5D6014DCC3573F3C:565701","location":"NC - Bryson City - Bryson City, NC 28713","reposts":2,"title":"Department Head"}
 {"closed_at":"2026-12-21","company":"Elder's Ace Hardware","first_seen":"2026-12-19","id":"paycom:5EB296689505291A5D6014DCC3573F3C:565705","location":"NC - Bryson City - Bryson City, NC 28713","reposts":6,"title":"Sales Associate"}
+{"company":"Elder's Ace Hardware","first_seen":"2026-12-22","id":"paycom:5EB296689505291A5D6014DCC3573F3C:565839","location":"Knoxville - Rocky Hill - Knoxville, TN 37919","reposts":4,"title":"Team Leader"}
+{"company":"Elder's Ace Hardware","first_seen":"2026-12-22","id":"paycom:5EB296689505291A5D6014DCC3573F3C:565847","location":"Knoxville - Rocky Hill - Knoxville, TN 37919","reposts":3,"title":"Department Head"}
+{"company":"Elder's Ace Hardware","first_seen":"2026-12-22","id":"paycom:5EB296689505291A5D6014DCC3573F3C:565858","location":"Nashville - Murfreesboro - Murfreesboro, TN 37129","reposts":1,"title":"Head Cashier"}

@@ -49,8 +49,8 @@
 {"company":"Helms Home Care","first_seen":"2026-11-25","id":"paycom:A36C9A48585F5FB9B8A51449D4C29513:130479","location":"Westminster, MD","title":"PRN Infusion RN MD"}
 {"company":"Helms Home Care","first_seen":"2026-11-25","id":"paycom:A36C9A48585F5FB9B8A51449D4C29513:130700","location":"Georgetown, SC","reposts":2,"title":"PRN Infusion RN SC"}
 {"company":"Helms Home Care","first_seen":"2026-11-25","id":"paycom:A36C9A48585F5FB9B8A51449D4C29513:130714","location":"Bluffton, SC","reposts":2,"title":"PRN Infusion RN SC"}
-{"company":"Helms Home Care","first_seen":"2026-11-25","id":"paycom:A36C9A48585F5FB9B8A51449D4C29513:131167","location":"Hendersonville, NC","reposts":2,"title":"PRN Infusion RN NC"}
-{"company":"Helms Home Care","first_seen":"2026-11-25","id":"paycom:A36C9A48585F5FB9B8A51449D4C29513:131200","location":"Brevard, NC","reposts":2,"title":"PRN Infusion RN NC"}
+{"closed_at":"2026-12-22","company":"Helms Home Care","first_seen":"2026-11-25","id":"paycom:A36C9A48585F5FB9B8A51449D4C29513:131167","location":"Hendersonville, NC","reposts":2,"title":"PRN Infusion RN NC"}
+{"closed_at":"2026-12-22","company":"Helms Home Care","first_seen":"2026-11-25","id":"paycom:A36C9A48585F5FB9B8A51449D4C29513:131200","location":"Brevard, NC","reposts":2,"title":"PRN Infusion RN NC"}
 {"company":"Helms Home Care","first_seen":"2026-12-02","id":"paycom:A36C9A48585F5FB9B8A51449D4C29513:133725","location":"Myrtle Beach, SC","reposts":2,"title":"PRN Infusion RN SC"}
 {"company":"Helms Home Care","first_seen":"2026-12-02","id":"paycom:A36C9A48585F5FB9B8A51449D4C29513:133742","location":"Sumter, SC","reposts":2,"title":"PRN Infusion RN SC"}
 {"company":"Helms Home Care","first_seen":"2026-12-02","id":"paycom:A36C9A48585F5FB9B8A51449D4C29513:133762","location":"Radford, VA","reposts":1,"title":"PRN Infusion RN VA"}
@@ -84,6 +84,8 @@
 {"company":"Helms Home Care","first_seen":"2026-12-21","id":"paycom:A36C9A48585F5FB9B8A51449D4C29513:138410","location":"Murphy, NC","reposts":5,"title":"PRN Infusion RN NC"}
 {"company":"Helms Home Care","first_seen":"2026-12-21","id":"paycom:A36C9A48585F5FB9B8A51449D4C29513:138471","location":"Waynesville, NC","reposts":5,"title":"PRN Infusion RN NC"}
 {"company":"Helms Home Care","first_seen":"2026-12-21","id":"paycom:A36C9A48585F5FB9B8A51449D4C29513:138532","location":"Augusta, GA","reposts":5,"title":"PRN Infusion RN NC"}
+{"company":"Helms Home Care","first_seen":"2026-12-22","id":"paycom:A36C9A48585F5FB9B8A51449D4C29513:138751","location":"Denver, NC 28037","skills":["patient_care"],"title":"After Hours Care Coordinator"}
+{"company":"Helms Home Care","first_seen":"2026-12-22","id":"paycom:A36C9A48585F5FB9B8A51449D4C29513:138755","location":"Denver, NC 28037","title":"Care Coordinator"}
 {"company":"Helms Home Care","first_seen":"2026-11-25","id":"paycom:A36C9A48585F5FB9B8A51449D4C29513:20148","location":"NC","reposts":2,"title":"PRN Infusion RN NC"}
 {"closed_at":"2026-12-04","company":"Helms Home Care","first_seen":"2026-07-02","id":"paycom:A36C9A48585F5FB9B8A51449D4C29513:90414","location":"Denver, NC 28037","title":"Private Duty Licensed Practical Nurse (LPN)"}
 {"closed_at":"2026-12-04","company":"Helms Home Care","first_seen":"2026-11-25","id":"paycom:A36C9A48585F5FB9B8A51449D4C29513:90551","location":"Matthews, NC","title":"Private Duty Licensed Practical Nurse (LPN)"}

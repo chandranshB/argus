@@ -29,7 +29,7 @@
 {"closed_at":"2026-11-09","company":"Solace","employment":"full_time","first_seen":"2026-11-08","id":"bamboohr:solace:817","location":"London, London, City of","team":"Human Resources","title":"Global Talent Partner"}
 {"company":"Solace","employment":"full_time","first_seen":"2026-11-08","id":"bamboohr:solace:818","location":"Ottawa, Ontario","team":"Legal","title":"Senior Corporate Counsel"}
 {"company":"Solace","employment":"full_time","first_seen":"2026-11-08","id":"bamboohr:solace:819","location":"Ottawa, Ontario","skills":["procurement"],"team":"Finance","title":"Procurement Analyst"}
-{"company":"Solace","employment":"full_time","first_seen":"2026-11-08","id":"bamboohr:solace:820","location":"Ottawa, Ontario","team":"R&D","title":"Senior Technical Writer"}
+{"closed_at":"2026-12-22","company":"Solace","employment":"full_time","first_seen":"2026-11-08","id":"bamboohr:solace:820","location":"Ottawa, Ontario","team":"R&D","title":"Senior Technical Writer"}
 {"closed_at":"2026-12-09","company":"Solace","employment":"full_time","first_seen":"2026-11-09","id":"bamboohr:solace:821","remote":true,"team":"R&D","title":"Senior Chaos Engineer"}
 {"closed_at":"2026-12-09","company":"Solace","employment":"full_time","first_seen":"2026-11-09","id":"bamboohr:solace:822","remote":true,"team":"R&D","title":"Senior Chaos Engineer"}
 {"company":"Solace","employment":"full_time","first_seen":"2026-11-12","id":"bamboohr:solace:823","location":"Ottawa, Ontario","team":"R&D","title":"Software Developer - Micro-Integration Platform"}
@@ -47,5 +47,7 @@
 {"company":"Solace","employment":"full_time","first_seen":"2026-12-03","id":"bamboohr:solace:836","remote":true,"skills":["kafka"],"team":"Marketing","title":"Senior Product Marketing Manager, Kafka and Data Streaming"}
 {"company":"Solace","employment":"full_time","first_seen":"2026-12-10","id":"bamboohr:solace:838","remote":true,"team":"R&D","title":"Principal Developer Advocate"}
 {"closed_at":"2026-12-16","company":"Solace","employment":"internship","first_seen":"2026-12-10","id":"bamboohr:solace:839","location":"Ottawa, Ontario","team":"Human Resources","title":"Student Program Coordinator (Co-op)"}
-{"company":"Solace","employment":"internship","first_seen":"2026-12-15","id":"bamboohr:solace:840","location":"Ottawa, Ontario","team":"R&D","title":"Software Developer in Test (Co-op Student)"}
+{"closed_at":"2026-12-22","company":"Solace","employment":"internship","first_seen":"2026-12-15","id":"bamboohr:solace:840","location":"Ottawa, Ontario","team":"R&D","title":"Software Developer in Test (Co-op Student)"}
 {"company":"Solace","employment":"full_time","first_seen":"2026-12-16","id":"bamboohr:solace:841","location":"Ottawa, Ontario","team":"R&D","title":"Junior Software Developer"}
+{"company":"Solace","employment":"full_time","first_seen":"2026-12-22","id":"bamboohr:solace:843","remote":true,"team":"R&D","title":"Principal Platform Strategist"}
+{"company":"Solace","employment":"full_time","first_seen":"2026-12-22","id":"bamboohr:solace:844","remote":true,"team":"Business Development","title":"Vice President, Partnerships - Europe"}

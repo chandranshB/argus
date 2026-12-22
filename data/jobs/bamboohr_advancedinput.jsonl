@@ -6,8 +6,8 @@
 {"company":"1HMX","first_seen":"2026-11-08","id":"bamboohr:advancedinput:241","location":"Coeur d Alene, Idaho","team":"EN00 - Engineering","title":"Project Manager"}
 {"company":"1HMX","first_seen":"2026-11-08","id":"bamboohr:advancedinput:242","location":"Coeur d Alene, Idaho","team":"MF20 - Surface Mount","title":"SMT Inspector"}
 {"company":"1HMX","first_seen":"2026-11-08","id":"bamboohr:advancedinput:243","location":"Coeur d Alene, Idaho","team":"MF20 - Surface Mount","title":"SMT Operator"}
-{"company":"1HMX","first_seen":"2026-11-08","id":"bamboohr:advancedinput:246","remote":true,"team":"SA00 - Sales","title":"Director of Sales - Industrial"}
-{"company":"1HMX","first_seen":"2026-11-08","id":"bamboohr:advancedinput:247","remote":true,"team":"SA00 - Sales","title":"Director of Sales - Medical"}
+{"closed_at":"2026-12-22","company":"1HMX","first_seen":"2026-11-08","id":"bamboohr:advancedinput:246","remote":true,"team":"SA00 - Sales","title":"Director of Sales - Industrial"}
+{"closed_at":"2026-12-22","company":"1HMX","first_seen":"2026-11-08","id":"bamboohr:advancedinput:247","remote":true,"team":"SA00 - Sales","title":"Director of Sales - Medical"}
 {"company":"1HMX","first_seen":"2026-11-08","id":"bamboohr:advancedinput:248","location":"Coeur d Alene, Idaho","team":"MF40 - Manufacturing Engineering","title":"Bench - Production Technician"}
 {"company":"1HMX","first_seen":"2026-11-08","id":"bamboohr:advancedinput:249","location":"Las Vegas, Nevada","team":"QA00 - Repair & Service","title":"Service Technician - Warehouse Associate"}
 {"company":"1HMX","first_seen":"2026-11-08","id":"bamboohr:advancedinput:250","location":"Coeur d Alene, Idaho","team":"MF40 - Manufacturing Engineering","title":"Manufacturing Engineering Manager"}
@@ -16,3 +16,4 @@
 {"company":"1HMX","first_seen":"2026-11-25","id":"bamboohr:advancedinput:254","location":"Coeur d Alene, Idaho","team":"IT00 - Information Technology","title":"AI Systems Developer"}
 {"company":"1HMX","first_seen":"2026-12-17","id":"bamboohr:advancedinput:255","location":"Coeur d Alene, Idaho","reposts":1,"team":"MF10 - Printing & Screening","title":"Machine Operator - Screen Printing"}
 {"company":"1HMX","first_seen":"2026-12-18","id":"bamboohr:advancedinput:256","location":"Coeur d Alene, Idaho","team":"MF90 - Operations Management","title":"Master Scheduler"}
+{"company":"1HMX","employment":"full_time","first_seen":"2026-12-22","id":"bamboohr:advancedinput:257","remote":true,"team":"SA00 - Sales","title":"Director of Sales"}

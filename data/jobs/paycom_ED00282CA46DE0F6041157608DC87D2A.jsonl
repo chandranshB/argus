@@ -1,7 +1,7 @@
 {"company":"Same Day Delivery","first_seen":"2026-10-01","id":"paycom:ED00282CA46DE0F6041157608DC87D2A:158433","location":"KING KULLEN ISLAND PARK NY - ISLAND PARK, NY 11558","title":"King Kullen Island Park Delivery Driver"}
 {"company":"Same Day Delivery","first_seen":"2026-10-01","id":"paycom:ED00282CA46DE0F6041157608DC87D2A:310109","location":"KING KULLEN BAYSHORE NY - BAY SHORE, NY 11706","title":"KING KULLEN BAYSHORE Delivery Driver"}
 {"company":"Same Day Delivery","first_seen":"2026-10-01","id":"paycom:ED00282CA46DE0F6041157608DC87D2A:318574","location":"ShopRite of Clark NJ - Clark, NJ 07066","title":"ShopRite of Clark NJ Delivery Driver"}
-{"company":"Same Day Delivery","first_seen":"2026-10-01","id":"paycom:ED00282CA46DE0F6041157608DC87D2A:318838","location":"SHOPRITE HOBOKEN - HOBOKEN, NJ 07030","title":"ShopRite of Hoboken Delivery Driver"}
+{"closed_at":"2026-12-22","company":"Same Day Delivery","first_seen":"2026-10-01","id":"paycom:ED00282CA46DE0F6041157608DC87D2A:318838","location":"SHOPRITE HOBOKEN - HOBOKEN, NJ 07030","title":"ShopRite of Hoboken Delivery Driver"}
 {"closed_at":"2026-12-08","company":"Same Day Delivery","first_seen":"2026-10-01","id":"paycom:ED00282CA46DE0F6041157608DC87D2A:320829","location":"SHOPRITE WALLKILL - MIDDLETOWN, NY 10940","title":"ShopRite of Wallkill Delivery Driver"}
 {"closed_at":"2026-12-08","company":"Same Day Delivery","first_seen":"2026-10-01","id":"paycom:ED00282CA46DE0F6041157608DC87D2A:320834","location":"Shoprite Middletown NY Dolson - Middletown, NY 10940","title":"ShopRite of Middletown Delivery Driver"}
 {"company":"Same Day Delivery","first_seen":"2026-10-01","id":"paycom:ED00282CA46DE0F6041157608DC87D2A:322658","location":"TRADE FAIR - QUEENS, NY 11102","title":"Independent Delivery Driver Queens NY"}
@@ -12,7 +12,7 @@
 {"company":"Same Day Delivery","first_seen":"2026-10-01","id":"paycom:ED00282CA46DE0F6041157608DC87D2A:343427","location":"SHOPRITE HAUPPAUGE - HAUPPAUGE, NY 11788","title":"ShopRite of Hauppauge Delivery Driver"}
 {"company":"Same Day Delivery","first_seen":"2026-10-01","id":"paycom:ED00282CA46DE0F6041157608DC87D2A:343551","location":"SHOPRITE NORTHVALE - NORTHVALE, NJ 07647","title":"ShopRite of Northvale Delivery Driver"}
 {"company":"Same Day Delivery","first_seen":"2026-10-01","id":"paycom:ED00282CA46DE0F6041157608DC87D2A:363391","location":"SHOPRITE LITTLE FALLS - LITTLE FALLS, NJ 07424","title":"Little Falls Area Delivery Driver"}
-{"company":"Same Day Delivery","first_seen":"2026-10-01","id":"paycom:ED00282CA46DE0F6041157608DC87D2A:363404","location":"SHOPRITE LINCOLN PARK - LINCOLN PARK, NJ 07035","title":"Lincoln Park NJ Delivery Driver"}
+{"closed_at":"2026-12-22","company":"Same Day Delivery","first_seen":"2026-10-01","id":"paycom:ED00282CA46DE0F6041157608DC87D2A:363404","location":"SHOPRITE LINCOLN PARK - LINCOLN PARK, NJ 07035","title":"Lincoln Park NJ Delivery Driver"}
 {"company":"Same Day Delivery","first_seen":"2026-10-01","id":"paycom:ED00282CA46DE0F6041157608DC87D2A:363409","location":"SHOPRITE WALLINGFORD - WALLINGFORD, CT 06492","title":"Clifton NJ Area Delivery Driver"}
 {"company":"Same Day Delivery","first_seen":"2026-10-01","id":"paycom:ED00282CA46DE0F6041157608DC87D2A:368705","location":"ShopRite West Chester PA - West Chester, PA 19380","title":"King of Prussia Area Delivery Driver"}
 {"company":"Same Day Delivery","first_seen":"2026-10-01","id":"paycom:ED00282CA46DE0F6041157608DC87D2A:371662","location":"SHOPRITE MANAHAWKIN - STAFFORD TOWNSHIP, NJ 08050","title":"ShopRite of Manahawkin Delivery Driver"}
@@ -40,3 +40,5 @@
 {"company":"Same Day Delivery","first_seen":"2026-12-08","id":"paycom:ED00282CA46DE0F6041157608DC87D2A:432205","location":"KING KULLEN GARDEN CITY NY - NEW HYDE PARK, NY 11040","title":"King Kullen Garden City Delivery Driver"}
 {"company":"Same Day Delivery","first_seen":"2026-12-08","id":"paycom:ED00282CA46DE0F6041157608DC87D2A:432214","location":"SHOPRITE WALLKILL - MIDDLETOWN, NY 10940","title":"ShopRite Wallkill Delivery Driver"}
 {"company":"Same Day Delivery","first_seen":"2026-12-08","id":"paycom:ED00282CA46DE0F6041157608DC87D2A:432218","location":"Shoprite Middletown NY Dolson - Middletown, NY 10940","title":"ShopRite of Middletown Delivery Driver"}
+{"company":"Same Day Delivery","first_seen":"2026-12-22","id":"paycom:ED00282CA46DE0F6041157608DC87D2A:433603","location":"SHOPRITE LINCOLN PARK - LINCOLN PARK, NJ 07035","title":"ShopRite of Lincoln Park Delivery Driver Positions Available"}
+{"company":"Same Day Delivery","first_seen":"2026-12-22","id":"paycom:ED00282CA46DE0F6041157608DC87D2A:433611","location":"SHOPRITE HOBOKEN - HOBOKEN, NJ 07030","title":"ShopRite Hoboken Delivery Driver Positions Available"}
