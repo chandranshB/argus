@@ -29,7 +29,7 @@
 {"company":"The Siegel Group","first_seen":"2026-06-24","id":"paycom:E138880B99A9849500400126E1C358A1:422371","location":"Las Vegas, NV 89106","title":"Maintenance 3"}
 {"company":"The Siegel Group","first_seen":"2026-11-25","id":"paycom:E138880B99A9849500400126E1C358A1:423135","location":"Dallas, TX 75238","reposts":1,"title":"Property Manager"}
 {"company":"The Siegel Group","employment":"full_time","first_seen":"2026-10-01","id":"paycom:E138880B99A9849500400126E1C358A1:423442","location":"Las Vegas, NV 89169","title":"Administrative Assistant (Commissary)"}
-{"company":"The Siegel Group","first_seen":"2026-07-02","id":"paycom:E138880B99A9849500400126E1C358A1:425075","location":"Las Vegas, NV 89109","title":"Cook"}
+{"closed_at":"2026-12-23","company":"The Siegel Group","first_seen":"2026-07-02","id":"paycom:E138880B99A9849500400126E1C358A1:425075","location":"Las Vegas, NV 89109","title":"Cook"}
 {"closed_at":"2026-12-08","company":"The Siegel Group","first_seen":"2026-11-25","id":"paycom:E138880B99A9849500400126E1C358A1:426833","location":"New Orleans, LA 70128","reposts":2,"skills":["customer_service"],"title":"Customer Service Representative"}
 {"company":"The Siegel Group","employment":"full_time","first_seen":"2026-07-08","id":"paycom:E138880B99A9849500400126E1C358A1:427024","location":"Las Vegas, NV 89145","title":"Baker - Dough/Icing Production (Doughnut Creator)"}
 {"company":"The Siegel Group","first_seen":"2026-11-25","id":"paycom:E138880B99A9849500400126E1C358A1:429925","location":"Las Vegas, NV 89101","reposts":2,"title":"Courtesy Patrol Officer"}
@@ -285,7 +285,7 @@
 {"closed_at":"2026-12-16","company":"The Siegel Group","employment":"full_time","first_seen":"2026-12-15","id":"paycom:E138880B99A9849500400126E1C358A1:479050","location":"Baton Rouge, LA 70816","reposts":3,"title":"Maintenance 1"}
 {"company":"The Siegel Group","employment":"full_time","first_seen":"2026-12-15","id":"paycom:E138880B99A9849500400126E1C358A1:479084","location":"Chattanooga, TN 37404","reposts":3,"title":"Maintenance 1"}
 {"closed_at":"2026-12-17","company":"The Siegel Group","first_seen":"2026-12-15","id":"paycom:E138880B99A9849500400126E1C358A1:479110","location":"Albuquerque, NM 87107","reposts":5,"title":"Housekeeper"}
-{"company":"The Siegel Group","first_seen":"2026-12-15","id":"paycom:E138880B99A9849500400126E1C358A1:479188","location":"Cleveland, TN 37323","reposts":5,"title":"Housekeeper"}
+{"closed_at":"2026-12-23","company":"The Siegel Group","first_seen":"2026-12-15","id":"paycom:E138880B99A9849500400126E1C358A1:479188","location":"Cleveland, TN 37323","reposts":5,"title":"Housekeeper"}
 {"company":"The Siegel Group","first_seen":"2026-12-16","id":"paycom:E138880B99A9849500400126E1C358A1:479386","location":"Baton Rouge, LA 70816","reposts":7,"title":"Housekeeper"}
 {"company":"The Siegel Group","first_seen":"2026-12-16","id":"paycom:E138880B99A9849500400126E1C358A1:479470","location":"Las Vegas, NV 89106","reposts":7,"title":"Housekeeper"}
 {"company":"The Siegel Group","employment":"full_time","first_seen":"2026-12-16","id":"paycom:E138880B99A9849500400126E1C358A1:479726","location":"Las Vegas, NV 89169","reposts":4,"title":"Maintenance 1"}
@@ -305,4 +305,5 @@
 {"company":"The Siegel Group","first_seen":"2026-12-22","id":"paycom:E138880B99A9849500400126E1C358A1:480990","location":"Oklahoma City, OK 73107","reposts":8,"skills":["customer_service"],"title":"Customer Service Representative"}
 {"company":"The Siegel Group","employment":"part_time","first_seen":"2026-12-22","id":"paycom:E138880B99A9849500400126E1C358A1:481188","location":"Culver City, CA 90230","reposts":1,"title":"Hotdogger"}
 {"company":"The Siegel Group","employment":"part_time","first_seen":"2026-12-22","id":"paycom:E138880B99A9849500400126E1C358A1:481208","location":"Santa Monica, CA 90401","title":"Assistant Head Hotdogger"}
+{"company":"The Siegel Group","employment":"full_time","first_seen":"2026-12-23","id":"paycom:E138880B99A9849500400126E1C358A1:481276","location":"Las Vegas, NV 89109","title":"Cook"}
 {"company":"The Siegel Group","first_seen":"2026-12-16","id":"paycom:E138880B99A9849500400126E1C358A1:94487","title":"Doughnut Dealer"}

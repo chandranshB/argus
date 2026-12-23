@@ -195,6 +195,7 @@
 {"company":"阶跃星辰","first_seen":"2026-11-09","id":"moka:step/94904:74b8ad36-09ec-4247-b8e7-a351b51eabdf","location":"徐汇区, 海淀区","posted":"2025-05-30","title":"Code大模型算法工程师/研究员"}
 {"company":"阶跃星辰","first_seen":"2026-11-09","id":"moka:step/94904:74d603f0-d311-4aaf-9550-3cfd8d1ba9a6","location":"海淀区, 徐汇区","posted":"2026-11-04","skills":["python","go","redis"],"title":"Agent Infra-数据平台研发"}
 {"company":"阶跃星辰","first_seen":"2026-11-09","id":"moka:step/94904:74e77cea-e6aa-4437-aa90-7f4fd598a76a","location":"海淀区, 徐汇区","posted":"2026-11-02","skills":["llm","python"],"title":"Agent 安全专家"}
+{"company":"阶跃星辰","first_seen":"2026-12-23","id":"moka:step/94904:758f2179-43ec-45e9-ab63-3f75872130b3","location":"徐汇区","posted":"2026-11-11","skills":["linux","docker","kubernetes"],"title":"技术服务专家（大模型方向）"}
 {"company":"阶跃星辰","first_seen":"2026-11-09","id":"moka:step/94904:75ec2976-47a2-4cd2-9004-4e0e2b290133","location":"南山区","posted":"2026-05-12","title":"质量体系工程师"}
 {"company":"阶跃星辰","first_seen":"2026-11-09","id":"moka:step/94904:75fb667a-7ea3-4621-b4c7-b968a8b02537","location":"徐汇区","posted":"2026-11-04","skills":["linux","python","redis"],"title":"SRE工程师"}
 {"closed_at":"2026-11-23","company":"阶跃星辰","first_seen":"2026-11-09","id":"moka:step/94904:77bfeddf-cc20-4f0c-a254-29ea6982f977","location":"徐汇区","posted":"2026-05-12","title":"GTM"}
@@ -331,7 +332,7 @@
 {"company":"阶跃星辰","first_seen":"2026-11-09","id":"moka:step/94904:c796a65e-3c96-41be-9deb-45f9ca3f4e6a","location":"南山区, 徐汇区","posted":"2026-08-28","skills":["java","kotlin","c++"],"title":"Android系统开发工程师（窗口管理/显示系统）"}
 {"company":"阶跃星辰","first_seen":"2026-11-09","id":"moka:step/94904:c872003a-62a5-4d35-8574-b49290ea3b30","location":"徐汇区","posted":"2026-08-03","title":"资深整合营销"}
 {"company":"阶跃星辰","first_seen":"2026-11-09","id":"moka:step/94904:c9b6382f-e735-46ac-8377-c40fe0441b76","location":"海淀区, 徐汇区","posted":"2026-09-20","title":"Agent Runtime开发工程师"}
-{"company":"阶跃星辰","first_seen":"2026-11-09","id":"moka:step/94904:c9d919dd-43cf-4e43-a9ef-ce35737a799e","location":"徐汇区","posted":"2026-08-14","title":"测试开发工程师-（API产品研发）"}
+{"company":"阶跃星辰","first_seen":"2026-11-09","id":"moka:step/94904:c9d919dd-43cf-4e43-a9ef-ce35737a799e","location":"徐汇区","posted":"2026-08-14","title":"测试开发工程师（API产品研发）"}
 {"company":"阶跃星辰","first_seen":"2026-11-09","id":"moka:step/94904:ca082688-517d-41e4-a79b-e138d1c3c378","location":"海淀区, 徐汇区","posted":"2026-09-03","skills":["python","llm"],"title":"多模态大模型算法工程师/研究员"}
 {"closed_at":"2026-12-15","company":"阶跃星辰","first_seen":"2026-11-09","id":"moka:step/94904:ca7bd190-2a13-422b-98d2-561caef5cf69","location":"徐汇区, 海淀区","posted":"2026-08-03","skills":["llm","python","rust","typescript"],"title":"Coding系统工程师"}
 {"company":"阶跃星辰","first_seen":"2026-11-09","id":"moka:step/94904:cae53095-fc39-45e3-a271-85eccf878b8f","location":"海淀区, 徐汇区","posted":"2026-10-14","skills":["linux","typescript","javascript","rust","c++","swift","c#"],"title":"企业工作台-客户端开发工程师"}
