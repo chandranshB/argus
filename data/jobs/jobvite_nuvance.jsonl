@@ -45,7 +45,7 @@
 {"company":"Nuvance Health","first_seen":"2026-12-10","id":"jobvite:nuvance:o256Afwx","title":"E/PC Technician - FT - Day/Eve - Danbury"}
 {"company":"Nuvance Health","first_seen":"2026-11-08","id":"jobvite:nuvance:o27lvfwJ","title":"Medical Oncologist with Sub-Specialty Interest in GI/GU – Vassar Brothers Medical Center – 75 Miles from NYC"}
 {"company":"Nuvance Health","first_seen":"2026-11-25","id":"jobvite:nuvance:o281Afwv","title":"Lactation Consultant Per Diem"}
-{"company":"Nuvance Health","first_seen":"2026-11-25","id":"jobvite:nuvance:o28RAfwl","title":"Occupational Therapist II Per Diem"}
+{"closed_at":"2026-12-23","company":"Nuvance Health","first_seen":"2026-11-25","id":"jobvite:nuvance:o28RAfwl","title":"Occupational Therapist II Per Diem"}
 {"company":"Nuvance Health","first_seen":"2026-12-01","id":"jobvite:nuvance:o2B5Afw2","title":"Medical Practice Patient Representative - Newtown Primary Care - Newtown, CT"}
 {"company":"Nuvance Health","first_seen":"2026-11-25","id":"jobvite:nuvance:o2H2yfw3","title":"Medical Assistant - NHMP Danbury Psychiatry - Danbury, CT"}
 {"closed_at":"2026-12-02","company":"Nuvance Health","first_seen":"2026-11-25","id":"jobvite:nuvance:o2IRAfwV","title":"Registered Nurse, 7N, FT Nights"}
@@ -56,6 +56,7 @@
 {"company":"Nuvance Health","first_seen":"2026-11-08","id":"jobvite:nuvance:o2Riwfwr","title":"Per Diem Physician Assistant/Nurse Practitioner Opening in Trauma Surgery"}
 {"company":"Nuvance Health","first_seen":"2026-11-25","id":"jobvite:nuvance:o2U6zfwl","title":"Paramedic I - FT - Danbury"}
 {"company":"Nuvance Health","first_seen":"2026-11-25","id":"jobvite:nuvance:o2WLAfw3","title":"Unit Secretary - FT Days"}
+{"company":"Nuvance Health","first_seen":"2026-12-23","id":"jobvite:nuvance:o2XcBfww","title":"Unit Secretary (Psych Dept) - FT, Days (Sharon)"}
 {"company":"Nuvance Health","first_seen":"2026-11-25","id":"jobvite:nuvance:o2eyAfw8","title":"Registered Nurse (RN), Float Pool DH, Evening Night"}
 {"company":"Nuvance Health","first_seen":"2026-11-25","id":"jobvite:nuvance:o2jNAfws","title":"Registered Nurse(RN), Emergency Department NMH, Per Diem"}
 {"company":"Nuvance Health","first_seen":"2026-11-18","id":"jobvite:nuvance:o2jXAfwC","title":"Diet Aide (Per Diem - Days/NDH)"}
@@ -201,6 +202,7 @@
 {"company":"Nuvance Health","first_seen":"2026-12-22","id":"jobvite:nuvance:o9vaBfw9","title":"Registered Nurse, Float Pool, FT Days"}
 {"company":"Nuvance Health","first_seen":"2026-12-16","id":"jobvite:nuvance:o9vdBfwc","title":"Per diem (as needed) Front Desk Registration - Support Services - Vassar Brothers Medical Center - Poughkeepsie, NY -"}
 {"closed_at":"2026-12-12","company":"Nuvance Health","first_seen":"2026-11-25","id":"jobvite:nuvance:oA4RAfwP","title":"First Cook - FT"}
+{"company":"Nuvance Health","first_seen":"2026-12-23","id":"jobvite:nuvance:oA6aBfwb","title":"Hospitality Associate (FT Day/Eve - VBMC)"}
 {"company":"Nuvance Health","first_seen":"2026-11-25","id":"jobvite:nuvance:oABPAfwk","title":"Child Life Specialist (Per Diem) - Norwalk Hospital Emergency Department"}
 {"closed_at":"2026-12-17","company":"Nuvance Health","first_seen":"2026-11-25","id":"jobvite:nuvance:oAD1Afwy","title":"Registered Nurse- Temp Traveler"}
 {"closed_at":"2026-12-16","company":"Nuvance Health","first_seen":"2026-11-25","id":"jobvite:nuvance:oAFDAfwc","title":"Phlebotomist"}
@@ -215,6 +217,7 @@
 {"company":"Nuvance Health","first_seen":"2026-12-03","id":"jobvite:nuvance:oAhaBfwm","title":"Physical Therapist"}
 {"closed_at":"2026-12-11","company":"Nuvance Health","first_seen":"2026-11-08","id":"jobvite:nuvance:oAnHAfwY","title":"Clinical Documentation Improvement Specialist"}
 {"company":"Nuvance Health","first_seen":"2026-11-25","id":"jobvite:nuvance:oAvHAfw6","skills":["patient_care"],"title":"Patient Care Technician 1 Gen Med EVE8 DH"}
+{"company":"Nuvance Health","first_seen":"2026-12-23","id":"jobvite:nuvance:oAxcBfwE","reposts":1,"title":"Diet Aide (PT, Day/Eve - VBMC)"}
 {"company":"Nuvance Health","first_seen":"2026-11-08","id":"jobvite:nuvance:oAyLufw7","title":"Occupational Therapist Per Visit"}
 {"company":"Nuvance Health","first_seen":"2026-12-11","id":"jobvite:nuvance:oAz8AfwB","title":"Registered Nurse, PACU Med/Mall, PD Days"}
 {"company":"Nuvance Health","first_seen":"2026-11-25","id":"jobvite:nuvance:oB04AfwZ","title":"Psychiatric Technician per diem (Eve/Nights) - Psych Dept"}
@@ -461,7 +464,7 @@
 {"closed_at":"2026-12-02","company":"Nuvance Health","first_seen":"2026-11-25","id":"jobvite:nuvance:oNPOAfwK","title":"Patient Services Transporter 1"}
 {"company":"Nuvance Health","first_seen":"2026-11-25","id":"jobvite:nuvance:oNQJzfwF","title":"Medical Assistant - New Milford CT - Women's Health"}
 {"closed_at":"2026-12-03","company":"Nuvance Health","first_seen":"2026-11-08","id":"jobvite:nuvance:oNQUAfwR","title":"Patient Access Liaison 1 - (PT, Eve)"}
-{"company":"Nuvance Health","first_seen":"2026-11-25","id":"jobvite:nuvance:oNRNyfwJ","skills":["patient_care"],"title":"Patient Care Technician PT Nights"}
+{"closed_at":"2026-12-23","company":"Nuvance Health","first_seen":"2026-11-25","id":"jobvite:nuvance:oNRNyfwJ","skills":["patient_care"],"title":"Patient Care Technician PT Nights"}
 {"company":"Nuvance Health","first_seen":"2026-11-25","id":"jobvite:nuvance:oNU6zfw6","title":"Emergency Medical Technician - FT - Danbury"}
 {"company":"Nuvance Health","first_seen":"2026-11-25","id":"jobvite:nuvance:oNUXAfwY","title":"Registered Nurse MCH"}
 {"closed_at":"2026-11-27","company":"Nuvance Health","first_seen":"2026-11-25","id":"jobvite:nuvance:oNV0Afw2","title":"Registered Nurse (RN), General Medicine 1, Evening Night"}
@@ -544,6 +547,7 @@
 {"company":"Nuvance Health","first_seen":"2026-12-11","id":"jobvite:nuvance:oRU1Afw6","reposts":1,"title":"Reg Respiratory Therapist"}
 {"company":"Nuvance Health","first_seen":"2026-11-25","id":"jobvite:nuvance:oRhnAfwP","title":"Echocardiographer-Per Diem-Day"}
 {"company":"Nuvance Health","first_seen":"2026-12-22","id":"jobvite:nuvance:oRjeBfwJ","title":"Per diem (as needed) Staffing Assistant - Nursing Staff Office - Norwalk, CT"}
+{"company":"Nuvance Health","first_seen":"2026-12-23","id":"jobvite:nuvance:oRnbBfwK","title":"Environmental Services Lead - FT Days"}
 {"company":"Nuvance Health","first_seen":"2026-11-25","id":"jobvite:nuvance:oRolAfwU","title":"Utilization Review Nurse- Care Coordination Department"}
 {"closed_at":"2026-11-25","company":"Nuvance Health","first_seen":"2026-11-25","id":"jobvite:nuvance:oRqBAfwc","title":"Unit Secretary - PT, Day/Eve (VBMC)"}
 {"company":"Nuvance Health","first_seen":"2026-11-25","id":"jobvite:nuvance:oRutAfw8","title":"Medical Physicist - Radiation Therapy at New Milford Hospital"}
@@ -568,6 +572,7 @@
 {"closed_at":"2026-12-15","company":"Nuvance Health","first_seen":"2026-11-25","id":"jobvite:nuvance:oT4SAfw9","title":"Registered Nurse - Temp Traveler"}
 {"closed_at":"2026-12-05","company":"Nuvance Health","first_seen":"2026-11-25","id":"jobvite:nuvance:oT5DAfwV","title":"Unit Secy/Monitor Tech - PT Nights (PHC)"}
 {"company":"Nuvance Health","first_seen":"2026-11-25","id":"jobvite:nuvance:oT5PAfw7","title":"Registered Nurse - Invasive Cardio lab"}
+{"company":"Nuvance Health","first_seen":"2026-12-23","id":"jobvite:nuvance:oT6aBfwu","reposts":1,"title":"Diet Aide (PT, Day/Eve - VBMC)"}
 {"company":"Nuvance Health","first_seen":"2026-11-08","id":"jobvite:nuvance:oTAnAfwa","title":"Outpatient Coder II Per Diem"}
 {"company":"Nuvance Health","first_seen":"2026-10-30","id":"jobvite:nuvance:oTBqAfwe","title":"Home Health Aide- PRN"}
 {"company":"Nuvance Health","first_seen":"2026-12-16","id":"jobvite:nuvance:oTCcBfw2","title":"Medical Practice Patient Representative - Primary Care - Millbrook, NY"}
@@ -606,7 +611,7 @@
 {"company":"Nuvance Health","first_seen":"2026-11-25","id":"jobvite:nuvance:oUxLyfwu","title":"Medical Technologist II - FT - Eve/Nights - N Dutchess"}
 {"company":"Nuvance Health","first_seen":"2026-11-25","id":"jobvite:nuvance:oV36xfwl","title":"Per Diem Medical Practice Patient Representative (Clerical Assistant) - NHMP Float Team Region C (Norwalk):"}
 {"company":"Nuvance Health","first_seen":"2026-11-25","id":"jobvite:nuvance:oV4GAfwZ","title":"Professional Development Specialist RN, Nursing Education DH, Night shift"}
-{"company":"Nuvance Health","first_seen":"2026-11-28","id":"jobvite:nuvance:oV4YAfwh","title":"ER Technician - PT - 12hr - Night - Putnam"}
+{"closed_at":"2026-12-23","company":"Nuvance Health","first_seen":"2026-11-28","id":"jobvite:nuvance:oV4YAfwh","title":"ER Technician - PT - 12hr - Night - Putnam"}
 {"company":"Nuvance Health","first_seen":"2026-11-25","id":"jobvite:nuvance:oV7RAfwd","title":"Phlebotomist - FT - Day - Vassar"}
 {"closed_at":"2026-11-19","company":"Nuvance Health","first_seen":"2026-10-30","id":"jobvite:nuvance:oVAtAfwi","title":"Cardiovascular Technologist"}
 {"company":"Nuvance Health","first_seen":"2026-11-25","id":"jobvite:nuvance:oVB7AfwX","title":"RN Case Manager - Home Health"}
@@ -707,6 +712,7 @@
 {"company":"Nuvance Health","first_seen":"2026-11-25","id":"jobvite:nuvance:oZZXAfwf","title":"Registered Nurse, Float Pool, FT Nights"}
 {"company":"Nuvance Health","first_seen":"2026-12-14","id":"jobvite:nuvance:oZcdBfwJ","title":"Centralized Business Office Educator"}
 {"company":"Nuvance Health","first_seen":"2026-11-25","id":"jobvite:nuvance:oZiMAfwn","title":"Scheduler B - Rehab Services Admin - Danbury, CT"}
+{"company":"Nuvance Health","first_seen":"2026-12-23","id":"jobvite:nuvance:oZyaBfw2","title":"Administrative Associate - FT, Days (EVS, Danbury)"}
 {"company":"Nuvance Health","first_seen":"2026-11-25","id":"jobvite:nuvance:oZz4AfwW","skills":["patient_care"],"title":"Patient Care Technician- Ambulatory Surgery Center-Per Diem-Day"}
 {"company":"Nuvance Health","first_seen":"2026-12-01","id":"jobvite:nuvance:oa08AfwC","title":"Nurse Midwife"}
 {"company":"Nuvance Health","first_seen":"2026-11-25","id":"jobvite:nuvance:oa0WAfwq","skills":["patient_care"],"title":"Patient Care Technician 1 Telemetry Night 8- PT"}
@@ -787,7 +793,7 @@
 {"company":"Nuvance Health","first_seen":"2026-11-08","id":"jobvite:nuvance:oeEDAfwP","title":"Clinical Lead RN - Primary Care Dept (Danbury CT)"}
 {"company":"Nuvance Health","first_seen":"2026-11-08","id":"jobvite:nuvance:oeKFAfwX","title":"Breast Surgery NP/ PA"}
 {"company":"Nuvance Health","first_seen":"2026-11-25","id":"jobvite:nuvance:oeKYAfwg","skills":["patient_care"],"title":"Patient Care Technician P/T (Day/Eve) - Oncology"}
-{"company":"Nuvance Health","first_seen":"2026-12-02","id":"jobvite:nuvance:oeO3Afwp","title":"Unit Secretary - FT Days (VBMC)"}
+{"closed_at":"2026-12-23","company":"Nuvance Health","first_seen":"2026-12-02","id":"jobvite:nuvance:oeO3Afwp","title":"Unit Secretary - FT Days (VBMC)"}
 {"company":"Nuvance Health","first_seen":"2026-11-25","id":"jobvite:nuvance:oeOKAfw6","title":"Medical Assistant - Full Time - Danbury & Norwalk Women's Health"}
 {"company":"Nuvance Health","first_seen":"2026-12-04","id":"jobvite:nuvance:oeP5Afws","skills":["patient_care"],"title":"Manager Patient Care - Med/Mall, Ambulatory Surgery"}
 {"closed_at":"2026-12-15","company":"Nuvance Health","first_seen":"2026-11-25","id":"jobvite:nuvance:oeR7Afww","title":"Phone Triage RN"}
@@ -808,6 +814,7 @@
 {"company":"Nuvance Health","first_seen":"2026-12-03","id":"jobvite:nuvance:ofL3Afwn","title":"Physician Assistant/Nurse Practitioner - Trauma"}
 {"company":"Nuvance Health","first_seen":"2026-11-25","id":"jobvite:nuvance:ofM0Afwl","title":"Registered Nurse (RN), ED DH, Evening Night"}
 {"closed_at":"2026-12-15","company":"Nuvance Health","first_seen":"2026-12-04","id":"jobvite:nuvance:ofW9BfwF","reposts":1,"title":"Registered Nurse"}
+{"company":"Nuvance Health","first_seen":"2026-12-23","id":"jobvite:nuvance:ofXFAfwb","title":"Security Officer - FT"}
 {"closed_at":"2026-12-03","company":"Nuvance Health","first_seen":"2026-11-25","id":"jobvite:nuvance:ofbPAfwz","title":"Radiologic Technologist 3 PRN"}
 {"closed_at":"2026-12-08","company":"Nuvance Health","first_seen":"2026-12-03","id":"jobvite:nuvance:ofgwAfwl","title":"Registered Nurse (Nights) - ICU/CCU"}
 {"closed_at":"2026-12-15","company":"Nuvance Health","first_seen":"2026-12-04","id":"jobvite:nuvance:ofl6Afw0","reposts":1,"title":"Registered Nurse- Temp Traveler"}
@@ -1011,7 +1018,7 @@
 {"company":"Nuvance Health","first_seen":"2026-11-25","id":"jobvite:nuvance:ooe6Afw2","title":"CT Technologist"}
 {"company":"Nuvance Health","first_seen":"2026-11-25","id":"jobvite:nuvance:oolWyfwX","title":"Speech Language Pathologist - PRN - DAY"}
 {"company":"Nuvance Health","first_seen":"2026-11-25","id":"jobvite:nuvance:ooqRzfwY","title":"Medical Practice RN- General Surgery Department- Westport, CT"}
-{"company":"Nuvance Health","first_seen":"2026-12-12","id":"jobvite:nuvance:oor7Afwg","title":"Phlebotomist - FT - Night - Vassar"}
+{"closed_at":"2026-12-23","company":"Nuvance Health","first_seen":"2026-12-12","id":"jobvite:nuvance:oor7Afwg","title":"Phlebotomist - FT - Night - Vassar"}
 {"company":"Nuvance Health","first_seen":"2026-11-25","id":"jobvite:nuvance:oorSAfw1","title":"Environmental Services Lead - FT Eve/Night (NDH)"}
 {"company":"Nuvance Health","first_seen":"2026-12-19","id":"jobvite:nuvance:oosbBfwm","title":"ER Technician - PRN - Eve - Vassar"}
 {"closed_at":"2026-12-16","company":"Nuvance Health","first_seen":"2026-11-25","id":"jobvite:nuvance:ootXAfw8","title":"Registered Nurse - Temp Traveler"}
@@ -1032,6 +1039,7 @@
 {"company":"Nuvance Health","first_seen":"2026-11-25","id":"jobvite:nuvance:opbWAfwQ","title":"Registered Nurse (Eve/Night) - Emergency Dept."}
 {"company":"Nuvance Health","first_seen":"2026-11-08","id":"jobvite:nuvance:opc4zfwY","title":"Live-In Caregiver"}
 {"company":"Nuvance Health","first_seen":"2026-11-25","id":"jobvite:nuvance:oph0Afw0","title":"Registered Nurse  - Temp Traveler"}
+{"company":"Nuvance Health","first_seen":"2026-12-23","id":"jobvite:nuvance:opk5Afw8","reposts":1,"title":"Environmental Services Worker - FT Days (VBMC)"}
 {"closed_at":"2026-12-15","company":"Nuvance Health","first_seen":"2026-11-25","id":"jobvite:nuvance:opm4Afw9","title":"Registered Nurse (RN), Progressive Care, Evening Night"}
 {"company":"Nuvance Health","first_seen":"2026-11-25","id":"jobvite:nuvance:opqHxfwN","title":"Medical Technologist - FT - Eve/Nights - Putnam"}
 {"closed_at":"2026-12-05","company":"Nuvance Health","first_seen":"2026-11-25","id":"jobvite:nuvance:ops0Afwb","title":"Registered Nurse - Oncology"}
@@ -1168,6 +1176,7 @@
 {"company":"Nuvance Health","first_seen":"2026-11-25","id":"jobvite:nuvance:ow5PAfwK","title":"Registered Nurse - Invasive Cardio Lab"}
 {"company":"Nuvance Health","first_seen":"2026-12-08","id":"jobvite:nuvance:ow8cBfwb","title":"Medical Technologist I"}
 {"closed_at":"2026-12-03","company":"Nuvance Health","first_seen":"2026-11-25","id":"jobvite:nuvance:ow9PAfwO","title":"Registered Nurse - Emergency Department, Per Diem Evenings"}
+{"company":"Nuvance Health","first_seen":"2026-12-23","id":"jobvite:nuvance:owBcBfwE","title":"Security Officer (Per Diem, VBMC)"}
 {"company":"Nuvance Health","first_seen":"2026-11-25","id":"jobvite:nuvance:owNvwfw4","title":"OBGYN Full-time Generalist, New Milford and Sharon Hospital, Connecticut"}
 {"company":"Nuvance Health","employment":"part_time","first_seen":"2026-11-25","id":"jobvite:nuvance:owPUzfwy","skills":["patient_care"],"title":"Patient Care Technician 1 Psych Night8 Part Time"}
 {"company":"Nuvance Health","first_seen":"2026-11-25","id":"jobvite:nuvance:owVEAfwp","title":"Registered Nurse (RN), Float Pool DH, Evening Night"}

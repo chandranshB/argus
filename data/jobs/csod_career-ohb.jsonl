@@ -511,7 +511,7 @@
 {"company":"OHB","first_seen":"2026-11-25","id":"csod:career-ohb:8874","location":"Bremen, Bremen, DE","title":"Spacecraft Data & Software Engineer (m/f/d)"}
 {"company":"OHB","first_seen":"2026-11-25","id":"csod:career-ohb:8876","location":"Bremen, Bremen, DE","title":"Simulator Software Engineer (m/f/d)"}
 {"company":"OHB","first_seen":"2026-11-25","id":"csod:career-ohb:8877","location":"Mainz, Rheinland-Pfalz, DE","title":"Technical Manager / Project Chief Engineer (m/w/d)"}
-{"company":"OHB","first_seen":"2026-11-25","id":"csod:career-ohb:8881","location":"Peißenberg, Bayern, DE","title":"Sachbearbeiter*in Entgelt und Zeitwirtschaft (m/w/d)"}
+{"closed_at":"2026-12-23","company":"OHB","first_seen":"2026-11-25","id":"csod:career-ohb:8881","location":"Peißenberg, Bayern, DE","title":"Sachbearbeiter*in Entgelt und Zeitwirtschaft (m/w/d)"}
 {"closed_at":"2026-12-18","company":"OHB","first_seen":"2026-11-25","id":"csod:career-ohb:8883","location":"Augsburg, Bayern, DE","title":"Vertragsjurist*in (m/w/d)"}
 {"company":"OHB","first_seen":"2026-11-25","id":"csod:career-ohb:8884","location":"Augsburg, Bayern, DE","title":"Techniker*in Component Testing (m/w/d)"}
 {"company":"OHB","first_seen":"2026-11-25","id":"csod:career-ohb:8886","location":"Mainz, Rheinland-Pfalz, DE","title":"Serviceingenieur:in (m/w/d)"}
@@ -628,6 +628,7 @@
 {"company":"OHB","first_seen":"2026-12-08","id":"csod:career-ohb:9118","location":"Augsburg, Bayern, DE","title":"Manufacturing Engineer (m/w/d)"}
 {"company":"OHB","first_seen":"2026-12-04","id":"csod:career-ohb:9120","location":"Bremen, Bremen, DE; Weßling bei München, Bayern, DE","title":"Recruiter:in / Active Sourcer:in (m/w/d)"}
 {"company":"OHB","first_seen":"2026-12-15","id":"csod:career-ohb:9121","location":"Augsburg, Bayern, DE","title":"Lackierer*in (m/w/d)"}
+{"company":"OHB","first_seen":"2026-12-23","id":"csod:career-ohb:9123","location":"Bremen, Bremen, DE; Weßling bei München, Bayern, DE","title":"Domain Manager:in (m/w/d)"}
 {"company":"OHB","first_seen":"2026-12-04","id":"csod:career-ohb:9134","location":"Augsburg, Bayern, DE","title":"Bachelorand*in/Materand*in (m/w/d) im Bereich Werkstoffwissenschaften und Umformtechnik"}
 {"company":"OHB","first_seen":"2026-12-09","id":"csod:career-ohb:9137","location":"Bremen, Bremen, DE; Weßling bei München, Bayern, DE","title":"Systems Engineer (m/f/d) Radiation Effects"}
 {"company":"OHB","first_seen":"2026-12-08","id":"csod:career-ohb:9142","location":"Bremen, Bremen, DE","title":"Projektleiter:in (m/w/d) Wissenschafts-, Explorations- und Weltraumsicherheitsmissionen"}
@@ -674,6 +675,9 @@
 {"company":"OHB","first_seen":"2026-12-21","id":"csod:career-ohb:9243","location":"Bremen, Bremen, DE","title":"Thermal Engineer (m/w/d)"}
 {"company":"OHB","first_seen":"2026-12-22","id":"csod:career-ohb:9249","location":"Mainz, Rheinland-Pfalz, DE","skills":["procurement"],"title":"Project Procurement Manager:in (m/w/d)"}
 {"company":"OHB","first_seen":"2026-12-22","id":"csod:career-ohb:9250","location":"Bremen, Bremen, DE","title":"Mission Analysis and Flight Dynamics Engineer (m/f/d)"}
+{"company":"OHB","first_seen":"2026-12-23","id":"csod:career-ohb:9251","location":"Bremen, Bremen, DE","reposts":1,"title":"Duales Studium - Elektrotechnik (m/w/d)"}
 {"company":"OHB","first_seen":"2026-12-21","id":"csod:career-ohb:9252","location":"Bremen, Bremen, DE","title":"Information Security Expert (m/w/d)"}
 {"company":"OHB","first_seen":"2026-12-22","id":"csod:career-ohb:9255","location":"Bremen, Bremen, DE","title":"Systemingenieur:in (m/w/d) Funkschnittstelle Space to Ground für Satellitenkommunikationssysteme"}
 {"company":"OHB","first_seen":"2026-12-22","id":"csod:career-ohb:9256","location":"Bremen, Bremen, DE","title":"Systemingenieur:in (m/w/d) Frequenzkoordination für Satellitenkommunikationssysteme"}
+{"company":"OHB","employment":"internship","first_seen":"2026-12-23","id":"csod:career-ohb:9259","location":"Augsburg, Bayern, DE","title":"Werkstudent*in Kommunikation (m/w/d)"}
+{"company":"OHB","first_seen":"2026-12-23","id":"csod:career-ohb:9260","location":"Bremen, Bremen, DE","title":"Systemingenieur:in (m/w/d) IVVQ für Satellitenkommunikationssysteme"}

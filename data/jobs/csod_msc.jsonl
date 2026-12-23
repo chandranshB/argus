@@ -395,6 +395,7 @@
 {"closed_at":"2026-12-02","company":"Mediterranean Shipping Company","first_seen":"2026-11-25","id":"csod:msc:4829","location":"Le Havre Cedex, FR","posted":"2026-10-21","title":"Dispute Assistant"}
 {"closed_at":"2026-11-25","company":"Mediterranean Shipping Company","first_seen":"2026-11-25","id":"csod:msc:4830","location":"Charleston, US","posted":"2026-10-21","title":"Export VIP BCO Specialist"}
 {"company":"Mediterranean Shipping Company","first_seen":"2026-11-25","id":"csod:msc:4831","location":"Geneva, CH","posted":"2026-10-28","title":"Sustainability Specialist - Social Impact"}
+{"company":"Mediterranean Shipping Company","first_seen":"2026-12-23","id":"csod:msc:4835","location":"Ho Chi Minh City, VN","posted":"2026-10-22","reposts":1,"title":"Sales Executive (Export)"}
 {"closed_at":"2026-11-26","company":"Mediterranean Shipping Company","first_seen":"2026-11-25","id":"csod:msc:4838","location":"Gdynia, PL","posted":"2026-10-23","skills":["customer_service"],"title":"Customer Service Export (Junior/Specialist)"}
 {"closed_at":"2026-12-10","company":"Mediterranean Shipping Company","first_seen":"2026-11-25","id":"csod:msc:4841","location":"Luanda, AO","posted":"2026-10-23","title":"Export Commercial Officer"}
 {"closed_at":"2026-12-10","company":"Mediterranean Shipping Company","first_seen":"2026-11-25","id":"csod:msc:4842","location":"Luanda, AO","posted":"2026-10-23","title":"Import Commercial Coordinator"}
@@ -406,7 +407,7 @@
 {"company":"Mediterranean Shipping Company","first_seen":"2026-11-25","id":"csod:msc:4859","location":"Charleston, US","posted":"2026-10-27","title":"Financial Analyst"}
 {"closed_at":"2026-12-01","company":"Mediterranean Shipping Company","first_seen":"2026-11-25","id":"csod:msc:4860","location":"TH","posted":"2026-11-01","skills":["customer_service"],"title":"Customer Service Executive"}
 {"company":"Mediterranean Shipping Company","first_seen":"2026-11-25","id":"csod:msc:4861","location":"ANTWERP, BE","posted":"2026-10-28","title":"Commercial Global Account Executive (Medior)"}
-{"company":"Mediterranean Shipping Company","first_seen":"2026-11-25","id":"csod:msc:4864","location":"Rotterdam, NL","posted":"2026-10-28","reposts":1,"title":"Sales Support Export Commercial"}
+{"closed_at":"2026-12-23","company":"Mediterranean Shipping Company","first_seen":"2026-11-25","id":"csod:msc:4864","location":"Rotterdam, NL","posted":"2026-10-28","reposts":1,"title":"Sales Support Export Commercial"}
 {"company":"Mediterranean Shipping Company","first_seen":"2026-11-25","id":"csod:msc:4867","location":"Rotterdam, NL","posted":"2026-10-28","title":"Reefer Sales Support"}
 {"company":"Mediterranean Shipping Company","first_seen":"2026-11-25","id":"csod:msc:4868","location":"Rotterdam, NL","posted":"2026-10-29","title":"Line Manager Reefer"}
 {"company":"Mediterranean Shipping Company","first_seen":"2026-11-25","id":"csod:msc:4869","location":"NA","posted":"2026-10-29","skills":["supply_chain"],"title":"Supply Chain Manager","url":"https://msc.csod.com/ux/ats/careersite/5/home/requisition/4869?c=msc"}
@@ -501,6 +502,7 @@
 {"company":"Mediterranean Shipping Company","employment":"internship","first_seen":"2026-12-02","id":"csod:msc:5014","location":"Baltimore, US","posted":"2026-12-01","reposts":2,"title":"Logistics Intern"}
 {"closed_at":"2026-12-16","company":"Mediterranean Shipping Company","first_seen":"2026-12-02","id":"csod:msc:5015","location":"Baltimore, US","posted":"2026-12-01","title":"Logistics Coordinator - Intermodal"}
 {"closed_at":"2026-12-17","company":"Mediterranean Shipping Company","first_seen":"2026-12-02","id":"csod:msc:5016","location":"Chicago, US","posted":"2026-12-01","title":"Export Traffic Representative"}
+{"company":"Mediterranean Shipping Company","first_seen":"2026-12-23","id":"csod:msc:5017","location":"Rotterdam, NL","posted":"2026-12-01","reposts":1,"skills":["customer_service"],"title":"Import Customer Service employee"}
 {"closed_at":"2026-12-22","company":"Mediterranean Shipping Company","employment":"internship","first_seen":"2026-12-03","id":"csod:msc:5020","location":"Riga, LV","posted":"2026-12-02","reposts":2,"title":"PAID INTERNSHIP IN FINANCE AND ACCOUNTING DEPARTMENT"}
 {"company":"Mediterranean Shipping Company","first_seen":"2026-12-18","id":"csod:msc:5021","location":"Hamburg, DE","posted":"2026-12-18","title":"Specialist Invoicing Governance​​ (m/w/d/o)"}
 {"company":"Mediterranean Shipping Company","first_seen":"2026-12-03","id":"csod:msc:5022","location":"Port Klang (Pelabuhan Klang), MY","posted":"2026-12-02","title":"Documentation - Assistant Manager"}
@@ -561,8 +563,12 @@
 {"company":"Mediterranean Shipping Company","first_seen":"2026-12-22","id":"csod:msc:5115","location":"SANTOS, BR","posted":"2026-12-21","reposts":1,"title":"ANALISTA CONTABIL"}
 {"company":"Mediterranean Shipping Company","first_seen":"2026-12-22","id":"csod:msc:5116","location":"BR","posted":"2026-12-21","title":"SUPERVISOR DE TURNO","url":"https://msc.csod.com/ux/ats/careersite/6/home/requisition/5116?c=msc"}
 {"company":"Mediterranean Shipping Company","first_seen":"2026-12-22","id":"csod:msc:5117","location":"Montreal, CA","posted":"2026-12-21","title":"Specialist, Logistics Network Planning/Spécialiste, Planification Réseau Logistique"}
+{"company":"Mediterranean Shipping Company","first_seen":"2026-12-23","id":"csod:msc:5118","location":"Ho Chi Minh City, VN","posted":"2026-12-22","title":"Import Documentation Executive (Temp)"}
+{"company":"Mediterranean Shipping Company","first_seen":"2026-12-23","id":"csod:msc:5119","location":"Hai Phong, VN","posted":"2026-12-22","title":"Maintenance and Repairs Executive (Dry Van)"}
 {"company":"Mediterranean Shipping Company","first_seen":"2026-12-22","id":"csod:msc:5122","location":"Wien, AT","posted":"2026-12-22","title":"HUMAN RESOURCES COORDINATOR"}
 {"company":"Mediterranean Shipping Company","first_seen":"2026-12-22","id":"csod:msc:5125","location":"Charleston, US","posted":"2026-12-22","title":"Import Reefer"}
 {"company":"Mediterranean Shipping Company","first_seen":"2026-12-22","id":"csod:msc:5126","location":"Charleston, US","posted":"2026-12-22","reposts":2,"title":"Export Documentation"}
+{"company":"Mediterranean Shipping Company","first_seen":"2026-12-23","id":"csod:msc:5127","location":"Ho Chi Minh City, VN","posted":"2026-12-23","reposts":2,"title":"- copy"}
+{"company":"Mediterranean Shipping Company","first_seen":"2026-12-23","id":"csod:msc:5129","location":"Navegantes, BR","posted":"2026-12-23","title":"ALMOXARIFE","url":"https://msc.csod.com/ux/ats/careersite/6/home/requisition/5129?c=msc"}
 {"company":"Mediterranean Shipping Company","first_seen":"2026-11-25","id":"csod:msc:755","location":"Piraeus, GR","posted":"2024-02-16","title":"Global Business Support Associate"}
 {"company":"Mediterranean Shipping Company","first_seen":"2026-11-25","id":"csod:msc:888","location":"Piraeus, GR","posted":"2024-06-25","title":"Global Service Desk Agent"}
