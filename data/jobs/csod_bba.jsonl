@@ -50,7 +50,7 @@
 {"company":"BBA","first_seen":"2026-11-25","id":"csod:bba:2873","location":"Montreal, QC, CA","posted":"2026-12-18","title":"Materials Management Professional"}
 {"company":"BBA","first_seen":"2026-11-25","id":"csod:bba:2905","location":"CA","posted":"2026-12-08","title":"Electrical Technologist Testing and Commissioning Prince George, BC"}
 {"company":"BBA","first_seen":"2026-11-25","id":"csod:bba:2909","location":"CA","posted":"2026-12-08","title":"Electrical Technologist Prince George, BC"}
-{"company":"BBA","first_seen":"2026-11-25","id":"csod:bba:2910","location":"Trail, BC, CA","posted":"2026-12-08","title":"Electrical Technologist Testing and Commissioning Trail, BC"}
+{"closed_at":"2026-12-22","company":"BBA","first_seen":"2026-11-25","id":"csod:bba:2910","location":"Trail, BC, CA","posted":"2026-12-08","title":"Electrical Technologist Testing and Commissioning Trail, BC"}
 {"company":"BBA","first_seen":"2026-11-25","id":"csod:bba:2931","location":"Trail, BC, CA","posted":"2026-04-28","title":"Senior Structural Designer Trail, BC"}
 {"closed_at":"2026-12-08","company":"BBA","first_seen":"2026-11-25","id":"csod:bba:2933","location":"Calgary, AB, CA","posted":"2026-05-04","skills":["talent_acquisition"],"title":"Senior Advisor, Talent Acquisition - Engineering"}
 {"company":"BBA","first_seen":"2026-11-25","id":"csod:bba:2940","location":"Winnipeg, MB, CA","posted":"2026-05-04","title":"Senior Structural Engineer Hydropower Winnipeg, MB"}
@@ -315,6 +315,9 @@
 {"company":"BBA","employment":"internship","first_seen":"2026-12-18","id":"csod:bba:3427","location":"Concord, ON, CA","posted":"2026-12-18","title":"Civil & Structural Co-Op - Summer 2027"}
 {"company":"BBA","first_seen":"2026-12-22","id":"csod:bba:3428","location":"Mont-Saint-Hilaire, QC, CA; Quebec City, QC, CA; Montreal, QC, CA; Mont-Tremblant, QC, CA; Val d'Or, QC, CA; Rouyn-Noranda, QC, CA; Sept-îles, QC, CA; Boisbriand, QC, CA; Jonquiere, QC, CA","posted":"2026-12-21","reposts":1,"title":"CAD Coordinator"}
 {"company":"BBA","first_seen":"2026-12-22","id":"csod:bba:3429","location":"Mont-Saint-Hilaire, QC, CA","posted":"2026-12-21","title":"Junior Structural Engineer - Industrial"}
+{"company":"BBA","first_seen":"2026-12-22","id":"csod:bba:3432","location":"Thunder Bay, ON, CA","posted":"2026-12-22","title":"New Graduate Electrical Designer / Engineer"}
+{"company":"BBA","first_seen":"2026-12-22","id":"csod:bba:3433","location":"Thunder Bay, ON, CA","posted":"2026-12-22","title":"New Graduate Process Control Designer / Engineer"}
+{"company":"BBA","first_seen":"2026-12-22","id":"csod:bba:3434","location":"Mont-Saint-Hilaire, QC, CA; Quebec City, QC, CA; Montreal, QC, CA","posted":"2026-12-22","title":"Regional Sales Coordinator - East Canada Operations"}
 {"closed_at":"2026-11-25","company":"BBA","employment":"full_time","first_seen":"2026-10-04","id":"csod:bba:4/2194","location":"United States","posted":"2026-10-29","title":"Connect with us (spontaneous application)","url":"https://bba.csod.com/ux/ats/careersite/4/home/requisition/2194?c=bba"}
 {"closed_at":"2026-11-25","company":"BBA","employment":"full_time","first_seen":"2026-10-04","id":"csod:bba:4/2214","location":"United States","posted":"2026-10-30","title":"Tailings and Mine Waste Principal Engineer","url":"https://bba.csod.com/ux/ats/careersite/4/home/requisition/2214?c=bba"}
 {"closed_at":"2026-11-25","company":"BBA","employment":"full_time","first_seen":"2026-10-04","id":"csod:bba:4/2227","location":"United States","posted":"2026-10-29","title":"Project Manager and Senior Electrical Engineer","url":"https://bba.csod.com/ux/ats/careersite/4/home/requisition/2227?c=bba"}

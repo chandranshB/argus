@@ -27,10 +27,10 @@
 {"company":"BL Companies","first_seen":"2026-11-25","id":"paycom:cf51da4bc569ce6b2c8f1e54f8e523da:525328","location":"Norwood Office - Norwood, MA 02026","title":"MEP Engineering - Project Manager"}
 {"company":"BL Companies","first_seen":"2026-11-25","id":"paycom:cf51da4bc569ce6b2c8f1e54f8e523da:525343","location":"Meriden Office - Meriden, CT 06450","title":"MEP Engineering - Project Manager"}
 {"company":"BL Companies","first_seen":"2026-10-01","id":"paycom:cf51da4bc569ce6b2c8f1e54f8e523da:525929","location":"Meriden Office - Meriden, CT 06450","title":"Senior Project Scientist - Environmental Due Diligence"}
-{"company":"BL Companies","first_seen":"2026-10-01","id":"paycom:cf51da4bc569ce6b2c8f1e54f8e523da:527777","location":"Hartford Office - Hartford, CT 06103","title":"Bridge Inspector - Team Leader"}
+{"closed_at":"2026-12-22","company":"BL Companies","first_seen":"2026-10-01","id":"paycom:cf51da4bc569ce6b2c8f1e54f8e523da:527777","location":"Hartford Office - Hartford, CT 06103","title":"Bridge Inspector - Team Leader"}
 {"closed_at":"2026-12-02","company":"BL Companies","first_seen":"2026-10-01","id":"paycom:cf51da4bc569ce6b2c8f1e54f8e523da:527802","location":"Orlando Office - Orlando, FL 32839","title":"Project Manager - Environmental Due Diligence/ Site Assessment"}
-{"company":"BL Companies","first_seen":"2026-11-25","id":"paycom:cf51da4bc569ce6b2c8f1e54f8e523da:528727","location":"Warwick Office - Warwick, RI 02888","title":"Bridge Inspector - Team Leader"}
-{"company":"BL Companies","first_seen":"2026-11-25","id":"paycom:cf51da4bc569ce6b2c8f1e54f8e523da:528740","location":"Meriden Office - Meriden, CT 06450","title":"Bridge Inspector - Team Leader"}
+{"closed_at":"2026-12-22","company":"BL Companies","first_seen":"2026-11-25","id":"paycom:cf51da4bc569ce6b2c8f1e54f8e523da:528727","location":"Warwick Office - Warwick, RI 02888","title":"Bridge Inspector - Team Leader"}
+{"closed_at":"2026-12-22","company":"BL Companies","first_seen":"2026-11-25","id":"paycom:cf51da4bc569ce6b2c8f1e54f8e523da:528740","location":"Meriden Office - Meriden, CT 06450","title":"Bridge Inspector - Team Leader"}
 {"company":"BL Companies","first_seen":"2026-10-01","id":"paycom:cf51da4bc569ce6b2c8f1e54f8e523da:530401","location":"Warwick Office - Warwick, RI 02888","title":"Project Manager / Senior Environmental Scientist"}
 {"company":"BL Companies","first_seen":"2026-11-25","id":"paycom:cf51da4bc569ce6b2c8f1e54f8e523da:530969","location":"Canton Office - Uniontown, OH 44685","reposts":2,"title":"Civil Engineer (Entry-Mid-level) Land Development"}
 {"company":"BL Companies","first_seen":"2026-10-01","id":"paycom:cf51da4bc569ce6b2c8f1e54f8e523da:531034","location":"Canton Office - Uniontown, OH 44685","title":"Civil Engineering - Project Manager"}
@@ -153,3 +153,7 @@
 {"company":"BL Companies","first_seen":"2026-12-17","id":"paycom:cf51da4bc569ce6b2c8f1e54f8e523da:624582","location":"Pittsburgh Office - Cranberry Township, PA 16066","reposts":2,"title":"Electrical Engineer - Senior Technical"}
 {"company":"BL Companies","first_seen":"2026-12-17","id":"paycom:cf51da4bc569ce6b2c8f1e54f8e523da:624590","location":"Pittsburgh Office - Cranberry Township, PA 16066","title":"Mechanical Engineer - Senior Technical"}
 {"company":"BL Companies","first_seen":"2026-12-22","id":"paycom:cf51da4bc569ce6b2c8f1e54f8e523da:625101","location":"Norwood Office - Norwood, MA 02026","title":"Senior Licensed Land Surveyor"}
+{"company":"BL Companies","first_seen":"2026-12-22","id":"paycom:cf51da4bc569ce6b2c8f1e54f8e523da:625408","location":"Meriden Office - Meriden, CT 06450","title":"Bridge Inspector - Team Leader/Senior Team Leader"}
+{"company":"BL Companies","first_seen":"2026-12-22","id":"paycom:cf51da4bc569ce6b2c8f1e54f8e523da:625414","location":"Warwick Office - Warwick, RI 02888","title":"Bridge Inspector - Team Leader/Senior Team Leader"}
+{"company":"BL Companies","first_seen":"2026-12-22","id":"paycom:cf51da4bc569ce6b2c8f1e54f8e523da:625435","location":"Norwood Office - Norwood, MA 02026","title":"Bridge Inspector - Team Leader/Senior Team Leader"}
+{"company":"BL Companies","first_seen":"2026-12-22","id":"paycom:cf51da4bc569ce6b2c8f1e54f8e523da:625455","location":"Hartford Office - Hartford, CT 06103","title":"Bridge Inspector - Team Leader/Senior Team Leader"}

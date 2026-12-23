@@ -75,7 +75,7 @@
 {"company":"CFC","first_seen":"2026-11-25","id":"pinpoint:cfc:b55bc7de-7a47-48cb-88b4-6d8e72ed0833","location":"AU - Gold Coast","skills":["python"],"title":"Senior Digital Forensic Investigator"}
 {"company":"CFC","first_seen":"2026-10-19","id":"pinpoint:cfc:b782d60c-a34a-4402-b8a7-0a103e3d424f","location":"US - New York","pay":[130000,165000,"USD"],"skills":["customer_service"],"title":"Claims Specialist, Cyber/Tech"}
 {"company":"CFC","first_seen":"2026-11-24","id":"pinpoint:cfc:b81807b1-21e6-4b17-9201-836b3502cc50","location":"AU - Brisbane","skills":["ms_office"],"title":"Underwriter","years":1}
-{"company":"CFC","first_seen":"2026-12-15","id":"pinpoint:cfc:b8810354-e9d1-458d-9072-71502932e671","location":"US - Texas","skills":["linux"],"title":"Associate Forensic Investigator","years":1}
+{"closed_at":"2026-12-22","company":"CFC","first_seen":"2026-12-15","id":"pinpoint:cfc:b8810354-e9d1-458d-9072-71502932e671","location":"US - Texas","skills":["linux"],"title":"Associate Forensic Investigator","years":1}
 {"company":"CFC","first_seen":"2026-11-08","id":"pinpoint:cfc:b8f67d29-d795-473c-929e-c73444749ea5","location":"US - New York","pay":[120000,160000,"USD"],"skills":["customer_service"],"title":"Claims Specialist, Medical Malpractice/Negligence"}
 {"closed_at":"2026-11-18","company":"CFC","first_seen":"2026-11-08","id":"pinpoint:cfc:bb2b2f14-98d5-4d98-b6fa-2ae70800409a","location":"UK - London","skills":["customer_service"],"title":"Claims Adjuster, Emerging Risks"}
 {"company":"CFC","first_seen":"2026-10-30","id":"pinpoint:cfc:bb44d077-a58c-4850-9b2c-ac49605688f7","location":"US - New York","pay":[90000,105000,"USD"],"title":"Cyber & Tech Underwriter"}

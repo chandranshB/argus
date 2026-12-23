@@ -538,7 +538,7 @@
 {"company":"Mediterranean Shipping Company","first_seen":"2026-12-14","id":"csod:msc:5069","location":"Rotterdam, NL","posted":"2026-12-14","reposts":2,"skills":["customer_service"],"title":"Export Customer Service - Back Office Employee"}
 {"company":"Mediterranean Shipping Company","first_seen":"2026-12-14","id":"csod:msc:5071","location":"Charleston, US","posted":"2026-12-14","reposts":1,"title":"Export Traffic Reefer Specialist"}
 {"company":"Mediterranean Shipping Company","first_seen":"2026-12-14","id":"csod:msc:5075","location":"Koungou, FR","posted":"2026-12-14","title":"Exploitation Assistant"}
-{"company":"Mediterranean Shipping Company","first_seen":"2026-12-15","id":"csod:msc:5076","location":"Montreal, CA","posted":"2026-12-14","skills":["customer_service"],"title":"Representative, Customer Service - Bookings/Représentant, service client - Réservations"}
+{"closed_at":"2026-12-22","company":"Mediterranean Shipping Company","first_seen":"2026-12-15","id":"csod:msc:5076","location":"Montreal, CA","posted":"2026-12-14","skills":["customer_service"],"title":"Representative, Customer Service - Bookings/Représentant, service client - Réservations"}
 {"company":"Mediterranean Shipping Company","first_seen":"2026-12-15","id":"csod:msc:5077","location":"Toronto, CA","posted":"2026-12-14","title":"Coordinator, Administration"}
 {"company":"Mediterranean Shipping Company","first_seen":"2026-12-15","id":"csod:msc:5078","location":"New York, US","posted":"2026-12-14","title":"Marketing Analyst"}
 {"company":"Mediterranean Shipping Company","first_seen":"2026-12-15","id":"csod:msc:5079","location":"Charleston, US","posted":"2026-12-14","reposts":1,"title":"Accounting Reconciliation Accountant"}
@@ -562,5 +562,7 @@
 {"company":"Mediterranean Shipping Company","first_seen":"2026-12-22","id":"csod:msc:5116","location":"BR","posted":"2026-12-21","title":"SUPERVISOR DE TURNO","url":"https://msc.csod.com/ux/ats/careersite/6/home/requisition/5116?c=msc"}
 {"company":"Mediterranean Shipping Company","first_seen":"2026-12-22","id":"csod:msc:5117","location":"Montreal, CA","posted":"2026-12-21","title":"Specialist, Logistics Network Planning/Spécialiste, Planification Réseau Logistique"}
 {"company":"Mediterranean Shipping Company","first_seen":"2026-12-22","id":"csod:msc:5122","location":"Wien, AT","posted":"2026-12-22","title":"HUMAN RESOURCES COORDINATOR"}
+{"company":"Mediterranean Shipping Company","first_seen":"2026-12-22","id":"csod:msc:5125","location":"Charleston, US","posted":"2026-12-22","title":"Import Reefer"}
+{"company":"Mediterranean Shipping Company","first_seen":"2026-12-22","id":"csod:msc:5126","location":"Charleston, US","posted":"2026-12-22","reposts":2,"title":"Export Documentation"}
 {"company":"Mediterranean Shipping Company","first_seen":"2026-11-25","id":"csod:msc:755","location":"Piraeus, GR","posted":"2024-02-16","title":"Global Business Support Associate"}
 {"company":"Mediterranean Shipping Company","first_seen":"2026-11-25","id":"csod:msc:888","location":"Piraeus, GR","posted":"2024-06-25","title":"Global Service Desk Agent"}

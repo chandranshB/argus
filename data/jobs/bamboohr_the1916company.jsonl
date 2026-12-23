@@ -9,7 +9,7 @@
 {"company":"The 1916 Company","employment":"full_time","first_seen":"2026-11-08","id":"bamboohr:the1916company:419","location":"Newport Beach, California","team":"Watchmaker/Craftsman","title":"Bench Jeweler"}
 {"company":"The 1916 Company","employment":"full_time","first_seen":"2026-11-08","id":"bamboohr:the1916company:421","location":"Manhattan Beach, California","team":"Sales","title":"Rolex Concierge"}
 {"closed_at":"2026-12-10","company":"The 1916 Company","employment":"full_time","first_seen":"2026-10-30","id":"bamboohr:the1916company:425","location":"Newark, Delaware","team":"Retail","title":"Sales Support Associate"}
-{"company":"The 1916 Company","employment":"part_time","first_seen":"2026-11-08","id":"bamboohr:the1916company:426","location":"Bala Cynwyd, Pennsylvania","team":"Accounting","title":"Accounting Intern"}
+{"closed_at":"2026-12-22","company":"The 1916 Company","employment":"part_time","first_seen":"2026-11-08","id":"bamboohr:the1916company:426","location":"Bala Cynwyd, Pennsylvania","team":"Accounting","title":"Accounting Intern"}
 {"closed_at":"2026-12-15","company":"The 1916 Company","employment":"part_time","first_seen":"2026-11-08","id":"bamboohr:the1916company:429","location":"Newark, Delaware","team":"Retail","title":"Part-Time Rolex Concierge"}
 {"closed_at":"2026-12-10","company":"The 1916 Company","employment":"full_time","first_seen":"2026-11-08","id":"bamboohr:the1916company:435","location":"Denver, Colorado","team":"Retail","title":"Boutique Director, West"}
 {"company":"The 1916 Company","employment":"full_time","first_seen":"2026-11-10","id":"bamboohr:the1916company:440","location":"Newark, Delaware","team":"After Sales Service","title":"Service Experience Liaison"}
@@ -18,3 +18,5 @@
 {"company":"The 1916 Company","employment":"full_time","first_seen":"2026-12-15","id":"bamboohr:the1916company:448","location":"Ardmore, Pennsylvania","title":"Senior Bench Jeweler"}
 {"company":"The 1916 Company","employment":"full_time","first_seen":"2026-12-16","id":"bamboohr:the1916company:450","location":"New York, New York","team":"Sales","title":"Client Advisor"}
 {"company":"The 1916 Company","employment":"full_time","first_seen":"2026-12-22","id":"bamboohr:the1916company:451","location":"New York, New York","team":"Sales","title":"Senior Client Advisor"}
+{"company":"The 1916 Company","employment":"full_time","first_seen":"2026-12-22","id":"bamboohr:the1916company:452","remote":true,"team":"Finance","title":"Global Director, Policy & Procedure"}
+{"company":"The 1916 Company","employment":"full_time","first_seen":"2026-12-22","id":"bamboohr:the1916company:453","location":"Bala Cynwyd, Pennsylvania","team":"Finance","title":"Manager of Financial Reporting"}

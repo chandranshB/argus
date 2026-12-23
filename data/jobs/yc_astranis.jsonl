@@ -65,9 +65,9 @@
 {"company":"Astranis","employment":"full_time","first_seen":"2026-11-24","id":"yc:astranis:111578","location":"San Francisco, California, United States","title":"Flight Software Intern (Summer 2027)"}
 {"company":"Astranis","employment":"full_time","first_seen":"2026-11-24","id":"yc:astranis:111579","location":"San Francisco, California, United States","title":"Flight Software Intern (Winter 2027)"}
 {"company":"Astranis","employment":"full_time","first_seen":"2026-11-24","id":"yc:astranis:111582","location":"San Francisco, California, United States","title":"Hardware Test Intern (Winter 2027)"}
-{"company":"Astranis","employment":"full_time","first_seen":"2026-11-24","id":"yc:astranis:111585","location":"San Francisco, California, United States","title":"Propulsion Test Intern (Summer 2027)"}
+{"closed_at":"2026-12-22","company":"Astranis","employment":"full_time","first_seen":"2026-11-24","id":"yc:astranis:111585","location":"San Francisco, California, United States","title":"Propulsion Test Intern (Summer 2027)"}
 {"company":"Astranis","employment":"full_time","first_seen":"2026-11-24","id":"yc:astranis:111588","location":"San Francisco, California, United States","title":"Software Engineer Backend Intern (Summer 2027)"}
-{"company":"Astranis","employment":"full_time","first_seen":"2026-11-24","id":"yc:astranis:111589","location":"San Francisco, California, United States","title":"Software Engineer - Enterprise Systems Intern (Summer 2027)"}
+{"closed_at":"2026-12-22","company":"Astranis","employment":"full_time","first_seen":"2026-11-24","id":"yc:astranis:111589","location":"San Francisco, California, United States","title":"Software Engineer - Enterprise Systems Intern (Summer 2027)"}
 {"closed_at":"2026-12-19","company":"Astranis","employment":"full_time","first_seen":"2026-11-24","id":"yc:astranis:111956","location":"San Francisco, California, United States","title":"Assembly, Integration, and Test Technician"}
 {"company":"Astranis","employment":"full_time","first_seen":"2026-11-24","id":"yc:astranis:111957","location":"San Francisco, California, United States","title":"Avionics Integration Engineer"}
 {"closed_at":"2026-12-04","company":"Astranis","employment":"full_time","first_seen":"2026-11-24","id":"yc:astranis:111958","location":"San Francisco, California, United States","title":"Business Development Associate"}
@@ -175,6 +175,7 @@
 {"company":"Astranis","employment":"full_time","first_seen":"2026-12-19","id":"yc:astranis:131927","location":"San Francisco, California, United States","title":"IT Support Technician Associate (Summer 2027)"}
 {"company":"Astranis","employment":"full_time","first_seen":"2026-12-19","id":"yc:astranis:131928","location":"San Francisco, California, United States","title":"RF/Communication Systems Engineer"}
 {"company":"Astranis","employment":"full_time","first_seen":"2026-12-19","id":"yc:astranis:131929","location":"San Francisco, California, United States","title":"Senior IT Systems Administrator"}
+{"company":"Astranis","employment":"full_time","first_seen":"2026-12-22","id":"yc:astranis:132494","location":"Remote / Remote (US)","remote":true,"title":"Spectrum Engineer"}
 {"company":"Astranis","employment":"full_time","first_seen":"2026-11-24","id":"yc:astranis:55894","location":"San Francisco, CA","pay":[200000,280000,"USD"],"title":"Senior Flight Software Engineer"}
 {"company":"Astranis","employment":"full_time","first_seen":"2026-11-24","id":"yc:astranis:55896","location":"San Francisco, CA","pay":[130000,175000,"USD"],"title":"Flight Software Engineer"}
 {"company":"Astranis","employment":"full_time","first_seen":"2026-11-24","id":"yc:astranis:56104","location":"San Francisco, CA","pay":[110000,140000,"USD"],"title":"Mechanical Engineer"}

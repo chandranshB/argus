@@ -1,5 +1,5 @@
 {"closed_at":"2026-12-04","company":"Foxconn","first_seen":"2026-10-30","id":"jazzhr:foxconnassemblyllc:05kouAGWDx","title":"Human Resources Generalist (IB3)"}
-{"company":"Foxconn","first_seen":"2026-12-10","id":"jazzhr:foxconnassemblyllc:0f15fAwm8K","title":"Buyer"}
+{"company":"Foxconn","first_seen":"2026-12-10","id":"jazzhr:foxconnassemblyllc:0f15fAwm8K","skills":["bilingual"],"title":"Buyer (Bilingual English/Mandarin Preferred)"}
 {"company":"Foxconn","first_seen":"2026-10-30","id":"jazzhr:foxconnassemblyllc:1R8guqLQJm","title":"Automation Technician (IB4)"}
 {"company":"Foxconn","first_seen":"2026-10-30","id":"jazzhr:foxconnassemblyllc:1SoqUBNQXz","title":"IT Helpdesk Technician"}
 {"company":"Foxconn","first_seen":"2026-10-30","id":"jazzhr:foxconnassemblyllc:1XfkxmL3IC","skills":["supply_chain"],"title":"Global Supply Chain Manager (Austin Site)"}
@@ -46,21 +46,22 @@
 {"company":"Foxconn","first_seen":"2026-10-30","id":"jazzhr:foxconnassemblyllc:CvbY4Nc783","title":"Senior HR Generalist / HR Manager"}
 {"company":"Foxconn","first_seen":"2026-10-30","id":"jazzhr:foxconnassemblyllc:DSKujLtgMB","title":"Production Planner"}
 {"company":"Foxconn","first_seen":"2026-12-03","id":"jazzhr:foxconnassemblyllc:DTi53Njd0Y","title":"Quality Inspector (In Progress)"}
-{"company":"Foxconn","first_seen":"2026-10-30","id":"jazzhr:foxconnassemblyllc:Di2uG7mgqD","title":"Service Operator (Houston/Austin)"}
+{"closed_at":"2026-12-22","company":"Foxconn","first_seen":"2026-10-30","id":"jazzhr:foxconnassemblyllc:Di2uG7mgqD","title":"Service Operator (Houston/Austin)"}
 {"company":"Foxconn","first_seen":"2026-11-08","id":"jazzhr:foxconnassemblyllc:DntWqIGfCa","title":"Production Planning and Fulfillment (EPD II)"}
 {"company":"Foxconn","first_seen":"2026-10-30","id":"jazzhr:foxconnassemblyllc:DtIxfseL5v","title":"Engineering and Quality Manager (HPE-SVC)"}
 {"company":"Foxconn","first_seen":"2026-10-30","id":"jazzhr:foxconnassemblyllc:E0O1xyL5jx","title":"Site Reliability Engineer"}
 {"company":"Foxconn","first_seen":"2026-10-30","id":"jazzhr:foxconnassemblyllc:E3EZAVFRVo","title":"Product Engineer Assistant"}
 {"closed_at":"2026-12-03","company":"Foxconn","first_seen":"2026-10-30","id":"jazzhr:foxconnassemblyllc:EJmSsTG09Q","title":"Inventory Analyst (EPDII) - Swing/Graveyard"}
 {"company":"Foxconn","first_seen":"2026-10-30","id":"jazzhr:foxconnassemblyllc:ETWPtUgzHk","title":"Income Tax Senior Analyst"}
-{"company":"Foxconn","first_seen":"2026-10-30","id":"jazzhr:foxconnassemblyllc:FKoqC9AQfh","title":"System Engineer (Houston/Austin)"}
+{"closed_at":"2026-12-22","company":"Foxconn","first_seen":"2026-10-30","id":"jazzhr:foxconnassemblyllc:FKoqC9AQfh","title":"System Engineer (Houston/Austin)"}
 {"company":"Foxconn","first_seen":"2026-11-10","id":"jazzhr:foxconnassemblyllc:FL4uSYzNPF","title":"IT Support - IB4"}
+{"company":"Foxconn","first_seen":"2026-12-22","id":"jazzhr:foxconnassemblyllc:FUFgzLcYYP","title":"Supplier Quality Engineer (NVD)"}
 {"company":"Foxconn","first_seen":"2026-11-08","id":"jazzhr:foxconnassemblyllc:FhlZCIykvj","title":"Test Engineering Manager"}
 {"closed_at":"2026-12-03","company":"Foxconn","first_seen":"2026-10-30","id":"jazzhr:foxconnassemblyllc:GW0r9mHgk0","title":"Warehouse Assistant -Accountant"}
 {"company":"Foxconn","first_seen":"2026-10-30","id":"jazzhr:foxconnassemblyllc:Ggq8AjvTUN","title":"Test Technician - Day/Swing shift (NVD)"}
 {"company":"Foxconn","first_seen":"2026-10-30","id":"jazzhr:foxconnassemblyllc:I3bdGgsdkx","title":"Manufacturing Engineer (Swing Shift)"}
 {"company":"Foxconn","first_seen":"2026-10-30","id":"jazzhr:foxconnassemblyllc:IWymepiwsw","title":"SMT Manufacturing Engineer - IB4"}
-{"company":"Foxconn","first_seen":"2026-11-24","id":"jazzhr:foxconnassemblyllc:IaW1wOtkNd","title":"Data Analyst"}
+{"closed_at":"2026-12-22","company":"Foxconn","first_seen":"2026-11-24","id":"jazzhr:foxconnassemblyllc:IaW1wOtkNd","title":"Data Analyst"}
 {"company":"Foxconn","first_seen":"2026-10-30","id":"jazzhr:foxconnassemblyllc:IyxSNvnjPk","title":"Data Scientist (DMS Project)"}
 {"company":"Foxconn","first_seen":"2026-10-30","id":"jazzhr:foxconnassemblyllc:J18Zq4SGcc","title":"Materials Manager"}
 {"company":"Foxconn","first_seen":"2026-10-30","id":"jazzhr:foxconnassemblyllc:JF44qZANuy","title":"Business Program Manager (Hou Site)"}
@@ -121,6 +122,7 @@
 {"company":"Foxconn","first_seen":"2026-10-30","id":"jazzhr:foxconnassemblyllc:YSsL5cdmow","title":"IT Infrastructure Administrator"}
 {"company":"Foxconn","first_seen":"2026-12-15","id":"jazzhr:foxconnassemblyllc:YXKveCcmV3","title":"Product Engineer II (PE II) - NPI Manufacturing"}
 {"closed_at":"2026-11-11","company":"Foxconn","first_seen":"2026-10-30","id":"jazzhr:foxconnassemblyllc:YZpZ4CA92U","title":"Mechanical Design Engineer – Server Chassis (Creo Required)"}
+{"company":"Foxconn","first_seen":"2026-12-22","id":"jazzhr:foxconnassemblyllc:ZA9F4bKOeq","title":"Service Operator"}
 {"company":"Foxconn","first_seen":"2026-12-03","id":"jazzhr:foxconnassemblyllc:ZBs8snJ9Bh","title":"L10 Assembly Operator"}
 {"company":"Foxconn","first_seen":"2026-11-08","id":"jazzhr:foxconnassemblyllc:ZCaQupNDpu","title":"Manufacturing Engineer – IB4"}
 {"company":"Foxconn","first_seen":"2026-10-30","id":"jazzhr:foxconnassemblyllc:ZNTL2DzCpx","title":"Full Stack Web Developer"}
@@ -199,6 +201,7 @@
 {"company":"Foxconn","first_seen":"2026-10-30","id":"jazzhr:foxconnassemblyllc:roa6KJT0mI","title":"Failure Analysis Engineer - Day/Swing Shift - NVD"}
 {"closed_at":"2026-11-17","company":"Foxconn","first_seen":"2026-10-30","id":"jazzhr:foxconnassemblyllc:sLopHFlJQh","title":"Mechanical Technician (EPDII)"}
 {"closed_at":"2026-12-01","company":"Foxconn","first_seen":"2026-10-30","id":"jazzhr:foxconnassemblyllc:sNaIL03Sd8","title":"Warehouse Manager - IB4"}
+{"company":"Foxconn","first_seen":"2026-12-22","id":"jazzhr:foxconnassemblyllc:se4KfxGZ5D","title":"IT PMO Analyst"}
 {"company":"Foxconn","first_seen":"2026-10-30","id":"jazzhr:foxconnassemblyllc:seADYBM7fJ","title":"Business Program Manager (Austin Site)"}
 {"company":"Foxconn","first_seen":"2026-11-08","id":"jazzhr:foxconnassemblyllc:sf1GfeB5aR","title":"Manufacturing Engineer (EPDII)"}
 {"company":"Foxconn","first_seen":"2026-10-30","id":"jazzhr:foxconnassemblyllc:siGdhKEf34","title":"Test Engineer"}
@@ -210,6 +213,7 @@
 {"company":"Foxconn","first_seen":"2026-10-30","id":"jazzhr:foxconnassemblyllc:vYxVajsVrh","title":"System/Network Engineer (Houston/Austin)"}
 {"company":"Foxconn","first_seen":"2026-11-08","id":"jazzhr:foxconnassemblyllc:vazLpp8t9U","title":"Repair Technician – RMA Repair Center"}
 {"company":"Foxconn","first_seen":"2026-10-30","id":"jazzhr:foxconnassemblyllc:vjAc8GA8kM","title":"PCB Final Quality Control (NVD)"}
+{"company":"Foxconn","first_seen":"2026-12-22","id":"jazzhr:foxconnassemblyllc:w5GSItG0x5","title":"System Engineer"}
 {"company":"Foxconn","first_seen":"2026-10-30","id":"jazzhr:foxconnassemblyllc:w92pZZyS4E","title":"HR Specialist (Employee Training)"}
 {"company":"Foxconn","first_seen":"2026-10-30","id":"jazzhr:foxconnassemblyllc:wzGSZzwCgO","title":"Debug Technician"}
 {"company":"Foxconn","first_seen":"2026-12-22","id":"jazzhr:foxconnassemblyllc:xMOhlGCJ8v","title":"IT Cybersecurity Analyst"}

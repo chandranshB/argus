@@ -24,7 +24,7 @@
 {"closed_at":"2026-10-08","company":"Vanguard Truck Centers","first_seen":"2026-09-15","id":"paycom:B7AD35847C7E8A1218E38A023A538364:484799","location":"United States","posted":"2025-05-12","title":"HR Generalist"}
 {"closed_at":"2026-10-14","company":"Vanguard Truck Centers","employment":"full_time","first_seen":"2026-10-13","id":"paycom:B7AD35847C7E8A1218E38A023A538364:486086","location":"United States","posted":"2025-05-12","team":"Warehouse","title":"Warehouse Associate"}
 {"company":"Vanguard Truck Centers","first_seen":"2026-09-22","id":"paycom:B7AD35847C7E8A1218E38A023A538364:486945","location":"Harrisonburg - Harrisonburg, VA 22802","title":"HR Generalist"}
-{"company":"Vanguard Truck Centers","employment":"full_time","first_seen":"2026-09-22","id":"paycom:B7AD35847C7E8A1218E38A023A538364:486964","location":"Adairsville - Adairsville, GA 30103","title":"Warehouse Associate"}
+{"closed_at":"2026-12-22","company":"Vanguard Truck Centers","employment":"full_time","first_seen":"2026-09-22","id":"paycom:B7AD35847C7E8A1218E38A023A538364:486964","location":"Adairsville - Adairsville, GA 30103","title":"Warehouse Associate"}
 {"closed_at":"2026-11-25","company":"Vanguard Truck Centers","first_seen":"2026-10-01","id":"paycom:B7AD35847C7E8A1218E38A023A538364:488584","location":"United States","posted":"2025-05-12","title":"Diesel Truck Technician"}
 {"company":"Vanguard Truck Centers","first_seen":"2026-11-25","id":"paycom:B7AD35847C7E8A1218E38A023A538364:490265","location":"Forest Park  - Atlanta, GA 30297","reposts":1,"title":"New Truck Sales Representative"}
 {"company":"Vanguard Truck Centers","first_seen":"2026-11-25","id":"paycom:B7AD35847C7E8A1218E38A023A538364:490483","location":"Commerce - Commerce, GA 30529","title":"Diesel Truck Technician"}
@@ -66,7 +66,7 @@
 {"company":"Vanguard Truck Centers","first_seen":"2026-11-25","id":"paycom:B7AD35847C7E8A1218E38A023A538364:498849","location":"Atlanta West - Atlanta, GA 30336","title":"Leasing Sales Representative"}
 {"company":"Vanguard Truck Centers","first_seen":"2026-11-25","id":"paycom:B7AD35847C7E8A1218E38A023A538364:498856","location":"Savannah - Garden City, GA 31408","title":"Leasing Sales Representative"}
 {"company":"Vanguard Truck Centers","first_seen":"2026-11-25","id":"paycom:B7AD35847C7E8A1218E38A023A538364:499118","location":"Franklin - Franklin, KY 42134","title":"Diesel Truck Technician"}
-{"company":"Vanguard Truck Centers","first_seen":"2026-11-25","id":"paycom:B7AD35847C7E8A1218E38A023A538364:499130","location":"Clarksville - Clarksville, TN 37040","title":"Diesel Truck Technician"}
+{"closed_at":"2026-12-22","company":"Vanguard Truck Centers","first_seen":"2026-11-25","id":"paycom:B7AD35847C7E8A1218E38A023A538364:499130","location":"Clarksville - Clarksville, TN 37040","title":"Diesel Truck Technician"}
 {"company":"Vanguard Truck Centers","first_seen":"2026-11-25","id":"paycom:B7AD35847C7E8A1218E38A023A538364:499139","location":"Highway 90 - Houston, TX 77049","reposts":1,"title":"New Truck Sales Representative"}
 {"closed_at":"2026-12-01","company":"Vanguard Truck Centers","first_seen":"2026-11-25","id":"paycom:B7AD35847C7E8A1218E38A023A538364:499214","location":"Forest Park  - Atlanta, GA 30297","title":"Dealership Service Advisor"}
 {"closed_at":"2026-12-03","company":"Vanguard Truck Centers","first_seen":"2026-11-25","id":"paycom:B7AD35847C7E8A1218E38A023A538364:499539","location":"Katy - Katy, TX 77494","skills":["cdl"],"title":"Dealership Service Driver - CDL"}
@@ -105,3 +105,7 @@
 {"company":"Vanguard Truck Centers","first_seen":"2026-12-16","id":"paycom:B7AD35847C7E8A1218E38A023A538364:505826","location":"Phoenix - Phoenix, AZ 85009","skills":["cdl"],"title":"Dealership Maintenace Porter"}
 {"company":"Vanguard Truck Centers","first_seen":"2026-12-22","id":"paycom:B7AD35847C7E8A1218E38A023A538364:506522","location":"Forest Park  - Atlanta, GA 30297","reposts":1,"title":"Diesel Shop Service Foreman"}
 {"company":"Vanguard Truck Centers","first_seen":"2026-12-22","id":"paycom:B7AD35847C7E8A1218E38A023A538364:506532","location":"Flagstaff - Bellemont, AZ 86015","title":"Experienced Diesel Technician"}
+{"company":"Vanguard Truck Centers","first_seen":"2026-12-22","id":"paycom:B7AD35847C7E8A1218E38A023A538364:506766","location":"La Vergne - La Vergne, TN 37086","title":"Truck Sales Representative"}
+{"company":"Vanguard Truck Centers","employment":"full_time","first_seen":"2026-12-22","id":"paycom:B7AD35847C7E8A1218E38A023A538364:506772","location":"Adairsville - Adairsville, GA 30103","reposts":1,"title":"Warehouse Associate"}
+{"company":"Vanguard Truck Centers","first_seen":"2026-12-22","id":"paycom:B7AD35847C7E8A1218E38A023A538364:506777","location":"Franklin - Franklin, KY 42134","reposts":1,"title":"Service Advisor"}
+{"company":"Vanguard Truck Centers","first_seen":"2026-12-22","id":"paycom:B7AD35847C7E8A1218E38A023A538364:506809","location":"Georgetown - Georgetown, TX 78626","reposts":1,"title":"Diesel Truck Technician"}

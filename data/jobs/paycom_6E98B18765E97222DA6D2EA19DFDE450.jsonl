@@ -37,7 +37,7 @@
 {"company":"American Advanced Management","first_seen":"2026-10-01","id":"paycom:6E98B18765E97222DA6D2EA19DFDE450:204941","location":"Amarillo, TX 79106","title":"ASST - OCCUP THER (COTA)PRN"}
 {"company":"American Advanced Management","first_seen":"2026-11-25","id":"paycom:6E98B18765E97222DA6D2EA19DFDE450:204947","location":"Amarillo, TX 79106","skills":["patient_care"],"title":"Occupational Therapist PRN"}
 {"company":"American Advanced Management","first_seen":"2026-10-01","id":"paycom:6E98B18765E97222DA6D2EA19DFDE450:205020","location":"Amarillo, TX 79106","title":"ASST - PHYSICAL THERAPY PRN"}
-{"company":"American Advanced Management","employment":"full_time","first_seen":"2026-10-01","id":"paycom:6E98B18765E97222DA6D2EA19DFDE450:205035","location":"Amarillo, TX 79106","title":"Speech Therapist"}
+{"closed_at":"2026-12-22","company":"American Advanced Management","employment":"full_time","first_seen":"2026-10-01","id":"paycom:6E98B18765E97222DA6D2EA19DFDE450:205035","location":"Amarillo, TX 79106","title":"Speech Therapist"}
 {"company":"American Advanced Management","employment":"full_time","first_seen":"2026-10-01","id":"paycom:6E98B18765E97222DA6D2EA19DFDE450:208442","location":"Stockton, CA 95203","title":"CARDIAC CATH TECH"}
 {"company":"American Advanced Management","employment":"full_time","first_seen":"2026-10-01","id":"paycom:6E98B18765E97222DA6D2EA19DFDE450:208510","location":"Stockton, CA 95203","title":"IR TECHNOLOGIST"}
 {"company":"American Advanced Management","first_seen":"2026-10-01","id":"paycom:6E98B18765E97222DA6D2EA19DFDE450:208571","location":"Stockton, CA 95203","title":"RN STAFF 3 (ER) PD - VARIABLE"}
@@ -53,7 +53,7 @@
 {"company":"American Advanced Management","employment":"full_time","first_seen":"2026-10-01","id":"paycom:6E98B18765E97222DA6D2EA19DFDE450:237978","location":"Stockton, CA 95203","title":"ACCOUNTANT (90 - Day Temp)"}
 {"company":"American Advanced Management","first_seen":"2026-11-25","id":"paycom:6E98B18765E97222DA6D2EA19DFDE450:239659","location":"Baton Rouge, LA 70809","title":"Respiratory Therapist RRT/CRT (PRN)"}
 {"company":"American Advanced Management","employment":"full_time","first_seen":"2026-10-01","id":"paycom:6E98B18765E97222DA6D2EA19DFDE450:240259","location":"Baton Rouge, LA 70809","title":"Clinical  Liaison"}
-{"company":"American Advanced Management","employment":"full_time","first_seen":"2026-10-01","id":"paycom:6E98B18765E97222DA6D2EA19DFDE450:248511","location":"Amarillo, TX 79106","skills":["patient_care"],"title":"Occupational Therapist, Full Time"}
+{"closed_at":"2026-12-22","company":"American Advanced Management","employment":"full_time","first_seen":"2026-10-01","id":"paycom:6E98B18765E97222DA6D2EA19DFDE450:248511","location":"Amarillo, TX 79106","skills":["patient_care"],"title":"Occupational Therapist, Full Time"}
 {"company":"American Advanced Management","employment":"full_time","first_seen":"2026-11-25","id":"paycom:6E98B18765E97222DA6D2EA19DFDE450:251019","location":"Stockton, CA 95203","title":"RN STAFF 3 (FT - DAYS)"}
 {"company":"American Advanced Management","employment":"full_time","first_seen":"2026-10-01","id":"paycom:6E98B18765E97222DA6D2EA19DFDE450:251090","location":"Stockton, CA 95203","title":"RN STAFF 3 (FT - DAYS)"}
 {"company":"American Advanced Management","employment":"full_time","first_seen":"2026-10-01","id":"paycom:6E98B18765E97222DA6D2EA19DFDE450:253208","location":"Stockton, CA 95203","title":"RN STAFF 3 (ER) DAYS - FT"}
@@ -143,7 +143,7 @@
 {"company":"American Advanced Management","employment":"full_time","first_seen":"2026-07-29","id":"paycom:6E98B18765E97222DA6D2EA19DFDE450:327887","location":"Kentfield, CA 94904-1418","title":"Materials Management Tech"}
 {"company":"American Advanced Management","first_seen":"2026-07-31","id":"paycom:6E98B18765E97222DA6D2EA19DFDE450:328906","location":"Murray, UT 84107","skills":["patient_care"],"title":"THERAPIST - OCCUPATIONAL"}
 {"company":"American Advanced Management","first_seen":"2026-12-10","id":"paycom:6E98B18765E97222DA6D2EA19DFDE450:329408","location":"San Francisco, CA 94117-1019","title":"Phlebotomist (Per Diem) - San Francisco"}
-{"company":"American Advanced Management","employment":"full_time","first_seen":"2026-08-04","id":"paycom:6E98B18765E97222DA6D2EA19DFDE450:330811","location":"Kentfield, CA 94904-1418","title":"Professional Development Coordinator"}
+{"closed_at":"2026-12-22","company":"American Advanced Management","employment":"full_time","first_seen":"2026-08-04","id":"paycom:6E98B18765E97222DA6D2EA19DFDE450:330811","location":"Kentfield, CA 94904-1418","title":"Professional Development Coordinator"}
 {"company":"American Advanced Management","first_seen":"2026-08-06","id":"paycom:6E98B18765E97222DA6D2EA19DFDE450:331835","location":"San Francisco, CA 94117-1019","title":"NOC Clinical House Supervisor - Per Diem"}
 {"company":"American Advanced Management","employment":"full_time","first_seen":"2026-08-07","id":"paycom:6E98B18765E97222DA6D2EA19DFDE450:332162","location":"Stockton, CA 95203","title":"CATH LAB MANAGER"}
 {"company":"American Advanced Management","employment":"full_time","first_seen":"2026-08-07","id":"paycom:6E98B18765E97222DA6D2EA19DFDE450:332298","location":"Stockton, CA 95203","title":"CHARGE DESCRIPTION MASTER"}

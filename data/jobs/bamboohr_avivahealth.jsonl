@@ -69,9 +69,9 @@
 {"company":"Aviva Health","employment":"full_time","first_seen":"2026-12-10","id":"bamboohr:avivahealth:450","location":"Roseburg, Oregon","team":"Medical","title":"Medical Assistant"}
 {"company":"Aviva Health","employment":"part_time","first_seen":"2026-12-10","id":"bamboohr:avivahealth:451","location":"Roseburg, Oregon","reposts":1,"team":"Medical","title":"Medical Assistant - Part-Time"}
 {"company":"Aviva Health","employment":"full_time","first_seen":"2026-12-10","id":"bamboohr:avivahealth:452","location":"Roseburg, Oregon","reposts":2,"team":"Call Center","title":"Patient Services Representative I"}
-{"company":"Aviva Health","employment":"full_time","first_seen":"2026-12-12","id":"bamboohr:avivahealth:454","location":"Sutherlin, Oregon","team":"Primary Care Behavioral Health","title":"Primary Care Behavioral Health Provider"}
-{"company":"Aviva Health","employment":"full_time","first_seen":"2026-12-12","id":"bamboohr:avivahealth:455","location":"Roseburg, Oregon","team":"Primary Care Behavioral Health","title":"Primary Care Behavioral Health Provider"}
-{"company":"Aviva Health","employment":"full_time","first_seen":"2026-12-12","id":"bamboohr:avivahealth:456","location":"Roseburg, Oregon","team":"Behavioral Health","title":"Outpatient Behavioral Health Therapist"}
+{"closed_at":"2026-12-22","company":"Aviva Health","employment":"full_time","first_seen":"2026-12-12","id":"bamboohr:avivahealth:454","location":"Sutherlin, Oregon","team":"Primary Care Behavioral Health","title":"Primary Care Behavioral Health Provider"}
+{"closed_at":"2026-12-22","company":"Aviva Health","employment":"full_time","first_seen":"2026-12-12","id":"bamboohr:avivahealth:455","location":"Roseburg, Oregon","team":"Primary Care Behavioral Health","title":"Primary Care Behavioral Health Provider"}
+{"closed_at":"2026-12-22","company":"Aviva Health","employment":"full_time","first_seen":"2026-12-12","id":"bamboohr:avivahealth:456","location":"Roseburg, Oregon","team":"Behavioral Health","title":"Outpatient Behavioral Health Therapist"}
 {"company":"Aviva Health","employment":"full_time","first_seen":"2026-12-12","id":"bamboohr:avivahealth:457","location":"Roseburg, Oregon","team":"Womens Health","title":"Family Medicine Physician With Obstetrics"}
 {"company":"Aviva Health","employment":"full_time","first_seen":"2026-12-12","id":"bamboohr:avivahealth:458","location":"Roseburg, Oregon","team":"Nutrition & Patient Services","title":"Registered Dietitian"}
 {"company":"Aviva Health","employment":"full_time","first_seen":"2026-12-12","id":"bamboohr:avivahealth:460","location":"Roseburg, Oregon","team":"Behavioral Health","title":"Child & Family Therapist"}
@@ -81,4 +81,6 @@
 {"closed_at":"2026-12-17","company":"Aviva Health","employment":"full_time","first_seen":"2026-12-15","id":"bamboohr:avivahealth:464","location":"Roseburg, Oregon","skills":["payroll"],"team":"Finance","title":"Payroll Specialist"}
 {"company":"Aviva Health","employment":"full_time","first_seen":"2026-12-18","id":"bamboohr:avivahealth:465","location":"Myrtle Creek, Oregon","reposts":1,"team":"Dental","title":"Dental Assistant - EFDA"}
 {"company":"Aviva Health","employment":"full_time","first_seen":"2026-12-19","id":"bamboohr:avivahealth:467","location":"Roseburg, Oregon","team":"Human Resources","title":"HR Generalist I"}
+{"company":"Aviva Health","employment":"full_time","first_seen":"2026-12-22","id":"bamboohr:avivahealth:468","location":"Sutherlin, Oregon","team":"Primary Care Behavioral Health","title":"Primary Care Behavioral Health Provider"}
+{"company":"Aviva Health","employment":"full_time","first_seen":"2026-12-22","id":"bamboohr:avivahealth:470","location":"Roseburg, Oregon","team":"Behavioral Health","title":"Outpatient Behavioral Health Therapist"}
 {"closed_at":"2026-12-01","company":"Aviva Health","employment":"full_time","first_seen":"2026-11-08","id":"bamboohr:avivahealth:65","location":"Roseburg, Oregon","team":"Dental","title":"Dentist"}

@@ -24,7 +24,7 @@
 {"company":"Servexo","employment":"full_time","first_seen":"2026-12-03","id":"paycom:AF78B640394EFD7C78F995603B86CC7E:513512","location":"VA Alaska Muldoon Clinic - Anchorage, AK 99504","title":"Clinic Facility Security Officer - PT"}
 {"company":"Servexo","employment":"part_time","first_seen":"2026-12-03","id":"paycom:AF78B640394EFD7C78F995603B86CC7E:513518","location":"DLA Distribution - NAS Jacksonville - Jacksonville, FL 32212","title":"On Call Unarmed Security Officer"}
 {"company":"Servexo","first_seen":"2026-12-04","id":"paycom:AF78B640394EFD7C78F995603B86CC7E:513629","location":"Portland Community Resource and Referral Center - Portland, OR 97204","title":"Security Supervisor"}
-{"company":"Servexo","employment":"full_time","first_seen":"2026-12-08","id":"paycom:AF78B640394EFD7C78F995603B86CC7E:514247","location":"Texas - TX","remote":true,"title":"Proposal & Contract Manager"}
+{"closed_at":"2026-12-22","company":"Servexo","employment":"full_time","first_seen":"2026-12-08","id":"paycom:AF78B640394EFD7C78F995603B86CC7E:514247","location":"Texas - TX","remote":true,"title":"Proposal & Contract Manager"}
 {"closed_at":"2026-12-17","company":"Servexo","employment":"full_time","first_seen":"2026-12-08","id":"paycom:AF78B640394EFD7C78F995603B86CC7E:514294","location":"DC - WA","remote":true,"title":"Vice President of Operations"}
 {"company":"Servexo","employment":"full_time","first_seen":"2026-12-08","id":"paycom:AF78B640394EFD7C78F995603B86CC7E:514334","location":"DC - WA","remote":true,"title":"Vice President of Federal Business Development"}
 {"closed_at":"2026-12-22","company":"Servexo","first_seen":"2026-12-08","id":"paycom:AF78B640394EFD7C78F995603B86CC7E:514352","location":"VA CBOC YUMA AZ - Yuma, AZ 85364","title":"On Call Security Officer"}
@@ -47,5 +47,6 @@
 {"company":"Servexo","first_seen":"2026-12-15","id":"paycom:AF78B640394EFD7C78F995603B86CC7E:515482","location":"MD - ATF National Laboratory - Beltsville, MD 20705","title":"Armed Supervisor - ATF MD"}
 {"company":"Servexo","employment":"part_time","first_seen":"2026-12-15","id":"paycom:AF78B640394EFD7C78F995603B86CC7E:515602","location":"VA - Matsu CBOC - Wasilla Alaska - Wasilla, AK 996547241","title":"Unarmed Security Officer PT"}
 {"company":"Servexo","employment":"full_time","first_seen":"2026-12-16","id":"paycom:AF78B640394EFD7C78F995603B86CC7E:517993","location":"Texas - TX","remote":true,"skills":["accounts_receivable"],"title":"Accounts Receivables Collection Specialist"}
-{"company":"Servexo","first_seen":"2026-12-22","id":"paycom:AF78B640394EFD7C78F995603B86CC7E:518769","location":"Norfolk VA - confidential, VA 23505","title":"Administrative Access Receptionist"}
-{"company":"Servexo","first_seen":"2026-12-22","id":"paycom:AF78B640394EFD7C78F995603B86CC7E:518773","location":"Norfolk VA - confidential, VA 23505","title":"Facility Inspector"}
+{"company":"Servexo","first_seen":"2026-12-22","id":"paycom:AF78B640394EFD7C78F995603B86CC7E:518769","location":"Norfolk VA - confidential, VA 23505","title":"Security Officer - Access Control"}
+{"company":"Servexo","first_seen":"2026-12-22","id":"paycom:AF78B640394EFD7C78F995603B86CC7E:518773","location":"Norfolk VA - confidential, VA 23505","title":"Security Officer - Facility Inspector"}
+{"company":"Servexo","employment":"full_time","first_seen":"2026-12-22","id":"paycom:AF78B640394EFD7C78F995603B86CC7E:518836","location":"Norfolk VA - confidential, VA 23505","title":"Security Officer -Facility Inspector Supervisor"}

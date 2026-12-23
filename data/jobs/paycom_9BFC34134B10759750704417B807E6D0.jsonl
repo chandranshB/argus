@@ -30,7 +30,7 @@
 {"closed_at":"2026-11-29","company":"Aegis Chemical Solutions","first_seen":"2026-10-29","id":"paycom:9BFC34134B10759750704417B807E6D0:159344","location":"Midland - Midland, TX 79706","title":"ACCOUNT REPRESENTATIVE (7018)"}
 {"closed_at":"2026-12-02","company":"Aegis Chemical Solutions","employment":"full_time","first_seen":"2026-11-25","id":"paycom:9BFC34134B10759750704417B807E6D0:159707","location":"Midland - Midland, TX 79706","title":"ACCOUNTING MANAGER (7037)"}
 {"company":"Aegis Chemical Solutions","employment":"full_time","first_seen":"2026-11-25","id":"paycom:9BFC34134B10759750704417B807E6D0:161530","location":"Ratliff City - Ratliff City, OK 73481","title":"ADMINISTRATIVE ASSISTANT (7150)"}
-{"company":"Aegis Chemical Solutions","employment":"full_time","first_seen":"2026-11-25","id":"paycom:9BFC34134B10759750704417B807E6D0:162320","location":"Baker - Baker, MT 59313","title":"ACCOUNT REPRESENTATIVE (7191)"}
+{"closed_at":"2026-12-22","company":"Aegis Chemical Solutions","employment":"full_time","first_seen":"2026-11-25","id":"paycom:9BFC34134B10759750704417B807E6D0:162320","location":"Baker - Baker, MT 59313","title":"ACCOUNT REPRESENTATIVE (7191)"}
 {"closed_at":"2026-12-18","company":"Aegis Chemical Solutions","employment":"full_time","first_seen":"2026-11-25","id":"paycom:9BFC34134B10759750704417B807E6D0:163143","location":"Monahans - Monahans, TX 79756","title":"ACCOUNT REPRESENTATIVE (7229)"}
 {"company":"Aegis Chemical Solutions","employment":"full_time","first_seen":"2026-11-25","id":"paycom:9BFC34134B10759750704417B807E6D0:163154","location":"Geary. OK - Geary, OK 73040","title":"ACCOUNT REPRESENTATIVE (7230)"}
 {"closed_at":"2026-12-11","company":"Aegis Chemical Solutions","employment":"full_time","first_seen":"2026-11-25","id":"paycom:9BFC34134B10759750704417B807E6D0:163818","location":"Midland - Midland, TX 79706","title":"DELIVERY DRIVER (7263)"}
@@ -41,9 +41,11 @@
 {"company":"Aegis Chemical Solutions","employment":"full_time","first_seen":"2026-12-11","id":"paycom:9BFC34134B10759750704417B807E6D0:166643","location":"Midland - Midland, TX 79706","title":"DELIVERY DRIVER (7412)"}
 {"company":"Aegis Chemical Solutions","first_seen":"2026-12-15","id":"paycom:9BFC34134B10759750704417B807E6D0:166970","location":"Midland - Midland, TX 79706","skills":["cdl"],"title":"DELIVERY DRIVER (7425)"}
 {"closed_at":"2026-12-19","company":"Aegis Chemical Solutions","first_seen":"2026-12-16","id":"paycom:9BFC34134B10759750704417B807E6D0:167170","location":"Monahans - Monahans, TX 79756","title":"YARD HELP (7443)"}
-{"company":"Aegis Chemical Solutions","first_seen":"2026-12-16","id":"paycom:9BFC34134B10759750704417B807E6D0:167243","title":"GENERAL APPLICATION (7448)"}
+{"closed_at":"2026-12-22","company":"Aegis Chemical Solutions","first_seen":"2026-12-16","id":"paycom:9BFC34134B10759750704417B807E6D0:167243","title":"GENERAL APPLICATION (7448)"}
 {"company":"Aegis Chemical Solutions","first_seen":"2026-12-17","id":"paycom:9BFC34134B10759750704417B807E6D0:167595","location":"Teague - Teague, TX 75860","title":"ACCOUNT MANAGER (7479)"}
 {"company":"Aegis Chemical Solutions","first_seen":"2026-12-18","id":"paycom:9BFC34134B10759750704417B807E6D0:167898","location":"Midland - Midland, TX 79706","skills":["cdl"],"title":"TREATER DRIVER (7490)"}
 {"company":"Aegis Chemical Solutions","first_seen":"2026-12-18","id":"paycom:9BFC34134B10759750704417B807E6D0:167912","location":"Zapata - Zapata, TX 78076","title":"DELIVERY DRIVER (7491)"}
+{"company":"Aegis Chemical Solutions","first_seen":"2026-12-22","id":"paycom:9BFC34134B10759750704417B807E6D0:168425","location":"S. Louisiana - Elizabeth, LA 70638","skills":["cdl"],"title":"DELIVERY DRIVER - Elizabeth, LA (7513)"}
+{"company":"Aegis Chemical Solutions","first_seen":"2026-12-22","id":"paycom:9BFC34134B10759750704417B807E6D0:168438","title":"GENERAL APPLICATION (7515)"}
 {"closed_at":"2026-12-16","company":"Aegis Chemical Solutions","first_seen":"2026-10-01","id":"paycom:9BFC34134B10759750704417B807E6D0:65","location":"Corporate Office  Houston - HOUSTON, TX 77032","title":"GENERAL APPLICATION (14)"}
 {"company":"Aegis Chemical Solutions","employment":"full_time","first_seen":"2026-10-01","id":"paycom:9BFC34134B10759750704417B807E6D0:99076","location":"Monahans - Monahans, TX 79756","title":"DELIVERY DRIVER (4662)"}

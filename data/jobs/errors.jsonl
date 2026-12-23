@@ -1,2 +1,1 @@
-{"elapsed": 0.9, "scope": "themuse", "strikes": 1, "ts": "2026-12-22", "why": "empty answer"}
-{"elapsed": 376.71, "scope": "mycareersfuture", "strikes": 0, "ts": "2026-12-22", "why": "error: 429 Client Error:  for url: https://api.mycareersfuture.gov.sg/v2/search?limit=100&page=1"}
+{"elapsed": 122.9, "scope": "jobbankca", "strikes": 0, "ts": "2026-12-22", "why": "error: HTTPSConnectionPool(host='www.jobbank.gc.ca', port=443): Max retries exceeded with url: /jobsearch/jobsearch?searchstring=&sort=D&page=1 (Caused by ResponseError('too many 500 error responses'))"}
