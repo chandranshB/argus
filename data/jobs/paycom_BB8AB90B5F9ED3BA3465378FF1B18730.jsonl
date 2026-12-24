@@ -119,7 +119,7 @@
 {"closed_at":"2026-10-14","company":"Campbell Street","first_seen":"2026-10-01","id":"paycom:BB8AB90B5F9ED3BA3465378FF1B18730:77985","location":"United States","posted":"2024-12-23","title":"Maintenance Assistant"}
 {"company":"Campbell Street","employment":"full_time","first_seen":"2026-11-25","id":"paycom:BB8AB90B5F9ED3BA3465378FF1B18730:78455","location":"Jefferson, IA 50129","reposts":1,"title":"Certified Nurses Aide"}
 {"closed_at":"2026-10-08","company":"Campbell Street","first_seen":"2026-09-15","id":"paycom:BB8AB90B5F9ED3BA3465378FF1B18730:78893","location":"United States","posted":"2024-12-23","title":"Activities Director"}
-{"closed_at":"2026-12-11","company":"Campbell Street","first_seen":"2026-11-25","id":"paycom:BB8AB90B5F9ED3BA3465378FF1B18730:78902","location":"Iowa City, IA 52245","reposts":2,"title":"Dietary Aide"}
+{"company":"Campbell Street","first_seen":"2026-11-25","id":"paycom:BB8AB90B5F9ED3BA3465378FF1B18730:78902","location":"Iowa City, IA 52245","reposts":2,"title":"Dietary Aide"}
 {"closed_at":"2026-12-12","company":"Campbell Street","employment":"part_time","first_seen":"2026-09-15","id":"paycom:BB8AB90B5F9ED3BA3465378FF1B18730:78909","location":"Wellman, IA 52356","title":"Dietary Aide"}
 {"closed_at":"2026-10-09","company":"Campbell Street","first_seen":"2026-09-15","id":"paycom:BB8AB90B5F9ED3BA3465378FF1B18730:78915","location":"United States","posted":"2024-12-23","title":"Environmental (Housekeeping/Laundry)"}
 {"closed_at":"2026-10-09","company":"Campbell Street","first_seen":"2026-10-01","id":"paycom:BB8AB90B5F9ED3BA3465378FF1B18730:79008","location":"United States","posted":"2024-12-23","title":"Medical Records/Central Supply"}
@@ -176,7 +176,7 @@
 {"company":"Campbell Street","first_seen":"2026-11-25","id":"paycom:BB8AB90B5F9ED3BA3465378FF1B18730:82074","location":"Jefferson, IA 50129","title":"Registered Nurse"}
 {"company":"Campbell Street","first_seen":"2026-11-25","id":"paycom:BB8AB90B5F9ED3BA3465378FF1B18730:82087","location":"Jefferson, IA 50129","reposts":2,"title":"Licensed Practical Nurse"}
 {"company":"Campbell Street","first_seen":"2026-10-23","id":"paycom:BB8AB90B5F9ED3BA3465378FF1B18730:82096","location":"Grundy Center, IA 50638","title":"PRN RN/LPN 6p-6a"}
-{"company":"Campbell Street","first_seen":"2026-12-03","id":"paycom:BB8AB90B5F9ED3BA3465378FF1B18730:82182","location":"Adel, IA 50003","title":"Certified Nurses Aide"}
+{"closed_at":"2026-12-23","company":"Campbell Street","first_seen":"2026-12-03","id":"paycom:BB8AB90B5F9ED3BA3465378FF1B18730:82182","location":"Adel, IA 50003","title":"Certified Nurses Aide"}
 {"closed_at":"2026-12-10","company":"Campbell Street","employment":"full_time","first_seen":"2026-10-24","id":"paycom:BB8AB90B5F9ED3BA3465378FF1B18730:82197","location":"Iowa City, IA 52245","title":"Dietary Director"}
 {"company":"Campbell Street","first_seen":"2026-11-25","id":"paycom:BB8AB90B5F9ED3BA3465378FF1B18730:82254","location":"Dayton, IA 50530","title":"Night Shift, 6p-6a RN/LPN"}
 {"company":"Campbell Street","first_seen":"2026-11-25","id":"paycom:BB8AB90B5F9ED3BA3465378FF1B18730:82269","location":"Shenandoah, IA 51601","title":"Registered Nurse"}
@@ -249,7 +249,7 @@
 {"company":"Campbell Street","employment":"full_time","first_seen":"2026-12-08","id":"paycom:BB8AB90B5F9ED3BA3465378FF1B18730:85455","location":"Columbus, OH 43235","skills":["payroll"],"title":"Payroll, Benefits & Front Desk Coordinator"}
 {"closed_at":"2026-12-22","company":"Campbell Street","employment":"full_time","first_seen":"2026-12-08","id":"paycom:BB8AB90B5F9ED3BA3465378FF1B18730:85462","location":"Columbus, OH 43235","reposts":1,"title":"Director of Nursing"}
 {"company":"Campbell Street","first_seen":"2026-12-09","id":"paycom:BB8AB90B5F9ED3BA3465378FF1B18730:85479","location":"Ankeny, IA 50023","reposts":1,"title":"Social Services Director"}
-{"company":"Campbell Street","employment":"full_time","first_seen":"2026-12-10","id":"paycom:BB8AB90B5F9ED3BA3465378FF1B18730:85557","location":"Norwalk, IA 50211","title":"Scheduler/Medical Records"}
+{"closed_at":"2026-12-23","company":"Campbell Street","employment":"full_time","first_seen":"2026-12-10","id":"paycom:BB8AB90B5F9ED3BA3465378FF1B18730:85557","location":"Norwalk, IA 50211","title":"Scheduler/Medical Records"}
 {"company":"Campbell Street","first_seen":"2026-12-10","id":"paycom:BB8AB90B5F9ED3BA3465378FF1B18730:85564","location":"Norwalk, IA 50211","title":"Weekend Housekeeping Aide"}
 {"closed_at":"2026-12-17","company":"Campbell Street","first_seen":"2026-12-11","id":"paycom:BB8AB90B5F9ED3BA3465378FF1B18730:85625","location":"Oakland, IA 51560","reposts":1,"title":"Housekeeping Aide"}
 {"closed_at":"2026-12-16","company":"Campbell Street","first_seen":"2026-12-12","id":"paycom:BB8AB90B5F9ED3BA3465378FF1B18730:85654","location":"Granger, IA 50109","reposts":2,"title":"Assistant Director of Nursing"}

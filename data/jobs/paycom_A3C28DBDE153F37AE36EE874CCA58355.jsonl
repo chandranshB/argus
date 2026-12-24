@@ -100,9 +100,9 @@
 {"company":"Flowco","first_seen":"2026-12-04","id":"paycom:A3C28DBDE153F37AE36EE874CCA58355:557015","location":"ALTEC Midland - Midland , TX 79706","title":"ALTEC Field Service Technician"}
 {"company":"Flowco","first_seen":"2026-12-08","id":"paycom:A3C28DBDE153F37AE36EE874CCA58355:557372","location":"SPM Completion Systems Legal Address - Broussard, LA 70518","title":"Quality Control Inspector"}
 {"closed_at":"2026-12-15","company":"Flowco","employment":"full_time","first_seen":"2026-12-10","id":"paycom:A3C28DBDE153F37AE36EE874CCA58355:557947","location":"El Reno Manufacturing - El Reno, OK 73036","title":"Finish Technician"}
-{"company":"Flowco","first_seen":"2026-12-10","id":"paycom:A3C28DBDE153F37AE36EE874CCA58355:558110","location":"ENM-C & NWNM - Carlsbad, NM 88220","title":"I & E Technician"}
-{"company":"Flowco","first_seen":"2026-12-10","id":"paycom:A3C28DBDE153F37AE36EE874CCA58355:558189","location":"ENM-J - Carlsbad, NM 88220","title":"I & E Technician"}
-{"company":"Flowco","first_seen":"2026-12-10","id":"paycom:A3C28DBDE153F37AE36EE874CCA58355:558193","location":"WTXW-Pecos - Midland, TX 79707","title":"I & E Technician"}
+{"closed_at":"2026-12-23","company":"Flowco","first_seen":"2026-12-10","id":"paycom:A3C28DBDE153F37AE36EE874CCA58355:558110","location":"ENM-C & NWNM - Carlsbad, NM 88220","title":"I & E Technician"}
+{"closed_at":"2026-12-23","company":"Flowco","first_seen":"2026-12-10","id":"paycom:A3C28DBDE153F37AE36EE874CCA58355:558189","location":"ENM-J - Carlsbad, NM 88220","title":"I & E Technician"}
+{"closed_at":"2026-12-23","company":"Flowco","first_seen":"2026-12-10","id":"paycom:A3C28DBDE153F37AE36EE874CCA58355:558193","location":"WTXW-Pecos - Midland, TX 79707","title":"I & E Technician"}
 {"company":"Flowco","first_seen":"2026-12-10","id":"paycom:A3C28DBDE153F37AE36EE874CCA58355:558332","location":"UT-VERNAL - Vernal, UT 84078","title":"Field Service Tech CO/UT"}
 {"company":"Flowco","employment":"full_time","first_seen":"2026-12-10","id":"paycom:A3C28DBDE153F37AE36EE874CCA58355:558360","location":"ENM-C & NWNM - Carlsbad, NM 88220","title":"Field Service Tech 1320"}
 {"company":"Flowco","employment":"full_time","first_seen":"2026-12-11","id":"paycom:A3C28DBDE153F37AE36EE874CCA58355:558423","location":"WTXE-Big Spring - Midland, TX 79707","reposts":3,"title":"Field Service Tech 1321"}
@@ -115,3 +115,4 @@
 {"company":"Flowco","first_seen":"2026-12-21","id":"paycom:A3C28DBDE153F37AE36EE874CCA58355:560312","location":"Manufacturing WY - Gillette, WY 82716","reposts":1,"title":"Field Service Tech WY"}
 {"company":"Flowco","employment":"full_time","first_seen":"2026-12-21","id":"paycom:A3C28DBDE153F37AE36EE874CCA58355:560325","location":"TX-CLEBMFG - Ft Worth, TX 76134","title":"FPS- Iron Assembler"}
 {"company":"Flowco","employment":"full_time","first_seen":"2026-12-22","id":"paycom:A3C28DBDE153F37AE36EE874CCA58355:560411","location":"MADV - Madisonville, TX 77864","reposts":4,"title":"Field Service Tech 1321"}
+{"company":"Flowco","first_seen":"2026-12-23","id":"paycom:A3C28DBDE153F37AE36EE874CCA58355:560868","location":"Estis Midland Shop- PRO - Midland, TX 79707","title":"I & E Technician"}

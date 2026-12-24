@@ -82,7 +82,7 @@
 {"company":"OpenRoad Auto","first_seen":"2026-11-08","id":"bamboohr:orag:5037","location":"Burnaby, British Columbia","team":"Sales","title":"Sales Manager - OpenRoad Audi Boundary"}
 {"closed_at":"2026-12-03","company":"OpenRoad Auto","employment":"part_time","first_seen":"2026-11-08","id":"bamboohr:orag:5039","location":"Langley, British Columbia","team":"Sales","title":"Part-Time Reception Associate - Jaguar Land Rover Langley"}
 {"closed_at":"2026-12-18","company":"OpenRoad Auto","first_seen":"2026-11-08","id":"bamboohr:orag:5040","location":"Richmond, British Columbia","team":"Finance","title":"Corporate Paralegal - OpenRoad Auto"}
-{"company":"OpenRoad Auto","employment":"part_time","first_seen":"2026-11-08","id":"bamboohr:orag:5042","location":"London, Ontario","team":"Service","title":"Part Time Shuttle Driver - Toyota Town"}
+{"closed_at":"2026-12-23","company":"OpenRoad Auto","employment":"part_time","first_seen":"2026-11-08","id":"bamboohr:orag:5042","location":"London, Ontario","team":"Service","title":"Part Time Shuttle Driver - Toyota Town"}
 {"company":"OpenRoad Auto","first_seen":"2026-11-08","id":"bamboohr:orag:5043","location":"Brampton, Ontario","team":"Sales","title":"Product Advisor - OpenRoad Honda"}
 {"company":"OpenRoad Auto","employment":"part_time","first_seen":"2026-11-08","id":"bamboohr:orag:5044","location":"Brampton, Ontario","skills":["customer_service"],"title":"Part Time - Customer Service Associate - Tommy's Express Car Wash"}
 {"company":"OpenRoad Auto","first_seen":"2026-11-08","id":"bamboohr:orag:5046","location":"Burnaby, British Columbia","team":"Sales","title":"Sales Manager - OpenRoad Auto"}
@@ -167,3 +167,6 @@
 {"company":"OpenRoad Auto","first_seen":"2026-12-22","id":"bamboohr:orag:5147","location":"Burnaby, British Columbia","team":"Client Contact Centre","title":"Call Centre Associate-Head Office"}
 {"company":"OpenRoad Auto","first_seen":"2026-12-22","id":"bamboohr:orag:5148","location":"Burnaby, British Columbia","team":"Sales","title":"Lot Associate- OpenRoad Volkswagen Burnaby"}
 {"company":"OpenRoad Auto","first_seen":"2026-12-22","id":"bamboohr:orag:5149","location":"Burnaby, British Columbia","team":"Sales","title":"Delivery Specialist - OpenRoad Subaru Boundary"}
+{"company":"OpenRoad Auto","first_seen":"2026-12-23","id":"bamboohr:orag:5150","location":"Port Moody, British Columbia","team":"Sales","title":"Lot Associate- OpenRoad Toyota Port Moody"}
+{"company":"OpenRoad Auto","first_seen":"2026-12-23","id":"bamboohr:orag:5151","location":"Langley, British Columbia","team":"Service","title":"Lot Associate - Jaguar Land Rover Langley"}
+{"company":"OpenRoad Auto","first_seen":"2026-12-23","id":"bamboohr:orag:5152","location":"Langley, British Columbia","team":"Service","title":"Lot Associate - BMW/MINI Langley"}

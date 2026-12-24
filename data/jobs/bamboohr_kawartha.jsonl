@@ -10,9 +10,9 @@
 {"closed_at":"2026-12-15","company":"Kawartha Dairy","employment":"full_time","first_seen":"2026-11-26","id":"bamboohr:kawartha:678","location":"Bobcaygeon, Ontario","title":"Financial Analyst"}
 {"company":"Kawartha Dairy","employment":"full_time","first_seen":"2026-11-24","id":"bamboohr:kawartha:679","location":"Bobcaygeon, Ontario","team":"Marketing and Consumer Care","title":"Retail Marketing Manager"}
 {"company":"Kawartha Dairy","employment":"part_time","first_seen":"2026-11-25","id":"bamboohr:kawartha:680","location":"Ottawa, Ontario","reposts":1,"team":"Retail","title":"Part Time Retail Store Shift Supervisor"}
-{"company":"Kawartha Dairy","first_seen":"2026-12-04","id":"bamboohr:kawartha:681","location":"Bobcaygeon, Ontario","team":"Warehouse","title":"Inventory Control and Deployment Summer Student"}
+{"company":"Kawartha Dairy","first_seen":"2026-12-04","id":"bamboohr:kawartha:681","location":"Bobcaygeon, Ontario","skills":["supply_chain"],"team":"Warehouse","title":"Supply Chain (Inventory) Summer Student"}
 {"company":"Kawartha Dairy","first_seen":"2026-12-04","id":"bamboohr:kawartha:682","location":"Bobcaygeon, Ontario","team":"People And Culture","title":"Health and Safety Summer Student"}
-{"company":"Kawartha Dairy","first_seen":"2026-12-04","id":"bamboohr:kawartha:683","location":"Bobcaygeon, Ontario","team":"Supply Chain","title":"Materials Replenishment Analyst Summer Student"}
+{"company":"Kawartha Dairy","first_seen":"2026-12-04","id":"bamboohr:kawartha:683","location":"Bobcaygeon, Ontario","skills":["supply_chain","procurement"],"team":"Supply Chain","title":"Supply Chain (Procurement) Summer Student"}
 {"company":"Kawartha Dairy","first_seen":"2026-12-04","id":"bamboohr:kawartha:684","location":"Bobcaygeon, Ontario","team":"Finance","title":"Finance Summer Student"}
 {"closed_at":"2026-12-02","company":"Kawartha Dairy","employment":"full_time","first_seen":"2026-11-28","id":"bamboohr:kawartha:685","location":"Bobcaygeon, Ontario","team":"Supply Chain","title":"Demand Planning Analyst"}
 {"company":"Kawartha Dairy","employment":"full_time","first_seen":"2026-11-28","id":"bamboohr:kawartha:686","location":"Bobcaygeon, Ontario","team":"Supply Chain","title":"Demand Planning Analyst"}
@@ -23,5 +23,5 @@
 {"company":"Kawartha Dairy","first_seen":"2026-12-04","id":"bamboohr:kawartha:692","location":"Bobcaygeon, Ontario","team":"Marketing and Consumer Care","title":"Marketing Summer Student"}
 {"company":"Kawartha Dairy","employment":"full_time","first_seen":"2026-12-04","id":"bamboohr:kawartha:693","location":"Bobcaygeon, Ontario","skills":["social_media"],"team":"Marketing and Consumer Care","title":"Social Media Coordinator"}
 {"company":"Kawartha Dairy","first_seen":"2026-12-04","id":"bamboohr:kawartha:694","location":"Bobcaygeon, Ontario","team":"Sales","title":"Sales Analytics Summer Student"}
-{"company":"Kawartha Dairy","employment":"part_time","first_seen":"2026-12-12","id":"bamboohr:kawartha:695","location":"Southampton, Ontario","reposts":3,"team":"Retail","title":"Part-Time Retail Store Shift Supervisor"}
+{"closed_at":"2026-12-23","company":"Kawartha Dairy","employment":"part_time","first_seen":"2026-12-12","id":"bamboohr:kawartha:695","location":"Southampton, Ontario","reposts":3,"team":"Retail","title":"Part-Time Retail Store Shift Supervisor"}
 {"company":"Kawartha Dairy","employment":"full_time","first_seen":"2026-12-22","id":"bamboohr:kawartha:696","location":"Bobcaygeon, Ontario","team":"Processing","title":"Fluid Pasteurizing Associate"}

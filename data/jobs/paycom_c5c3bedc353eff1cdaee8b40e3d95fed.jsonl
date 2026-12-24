@@ -59,7 +59,7 @@
 {"company":"Lone Star National Bank","first_seen":"2026-11-25","id":"paycom:c5c3bedc353eff1cdaee8b40e3d95fed:524942","location":"Pharr South - Pharr, TX 78577","reposts":1,"title":"Teller I"}
 {"closed_at":"2026-12-11","company":"Lone Star National Bank","first_seen":"2026-11-25","id":"paycom:c5c3bedc353eff1cdaee8b40e3d95fed:525125","location":"Mission - Mission, TX 78572","reposts":1,"title":"Personal Banker I"}
 {"closed_at":"2026-12-19","company":"Lone Star National Bank","first_seen":"2026-11-25","id":"paycom:c5c3bedc353eff1cdaee8b40e3d95fed:525134","location":"Palmview - Palmview, TX 78574","reposts":1,"title":"Teller I"}
-{"company":"Lone Star National Bank","employment":"part_time","first_seen":"2026-11-25","id":"paycom:c5c3bedc353eff1cdaee8b40e3d95fed:525914","location":"La Placita - McAllen, TX 78503","reposts":2,"skills":["customer_service"],"title":"Teller I (PT)"}
+{"closed_at":"2026-12-23","company":"Lone Star National Bank","employment":"part_time","first_seen":"2026-11-25","id":"paycom:c5c3bedc353eff1cdaee8b40e3d95fed:525914","location":"La Placita - McAllen, TX 78503","reposts":2,"skills":["customer_service"],"title":"Teller I (PT)"}
 {"company":"Lone Star National Bank","first_seen":"2026-11-25","id":"paycom:c5c3bedc353eff1cdaee8b40e3d95fed:525924","location":"Med Point - McAllen, TX 78501","reposts":1,"title":"Teller Floater (PT)"}
 {"company":"Lone Star National Bank","first_seen":"2026-11-25","id":"paycom:c5c3bedc353eff1cdaee8b40e3d95fed:525938","location":"South Padre Island - South Padre Island, TX 78597","reposts":1,"title":"Teller I"}
 {"company":"Lone Star National Bank","employment":"part_time","first_seen":"2026-11-25","id":"paycom:c5c3bedc353eff1cdaee8b40e3d95fed:525946","location":"Boca Chica - Brownsville, TX 78520","reposts":2,"skills":["customer_service"],"title":"Teller I (PT)"}
@@ -81,3 +81,5 @@
 {"company":"Lone Star National Bank","first_seen":"2026-12-16","id":"paycom:c5c3bedc353eff1cdaee8b40e3d95fed:531151","location":"Rio Grande City West - Rio Grande City, TX 78582","reposts":4,"title":"Teller I"}
 {"company":"Lone Star National Bank","employment":"part_time","first_seen":"2026-12-16","id":"paycom:c5c3bedc353eff1cdaee8b40e3d95fed:531348","location":"Lone Star Plaza - Edinburg, TX 78539","reposts":4,"skills":["customer_service"],"title":"Teller I (PT)"}
 {"company":"Lone Star National Bank","first_seen":"2026-12-17","id":"paycom:c5c3bedc353eff1cdaee8b40e3d95fed:531366","location":"Pharr - 2nd Floor - Pharr, TX 78577","reposts":1,"title":"Treasury Management Services Specialist I"}
+{"company":"Lone Star National Bank","first_seen":"2026-12-23","id":"paycom:c5c3bedc353eff1cdaee8b40e3d95fed:532712","location":"Data Center - McAllen - McAllen, TX 78504","title":"Cloud Engineer"}
+{"company":"Lone Star National Bank","first_seen":"2026-12-23","id":"paycom:c5c3bedc353eff1cdaee8b40e3d95fed:532733","title":"Senior Banking Data & Customer Insights Analyst"}

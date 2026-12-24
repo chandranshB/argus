@@ -87,7 +87,7 @@
 {"company":"RailPros","employment":"full_time","first_seen":"2026-11-25","id":"paycom:0E35BF4CDCD4FEE99D33D853E535BD83:534265","location":"KY","title":"Railroad Safety Flagger Canadian National"}
 {"company":"RailPros","employment":"full_time","first_seen":"2026-11-25","id":"paycom:0E35BF4CDCD4FEE99D33D853E535BD83:534290","location":"TN","title":"Railroad Safety Flagger Canadian National"}
 {"company":"RailPros","employment":"full_time","first_seen":"2026-11-25","id":"paycom:0E35BF4CDCD4FEE99D33D853E535BD83:534319","location":"MS","title":"Railroad Safety Flagger Canadian National"}
-{"company":"RailPros","employment":"full_time","first_seen":"2026-11-25","id":"paycom:0E35BF4CDCD4FEE99D33D853E535BD83:534353","location":"LA","title":"Railroad Safety Flagger Canadian National"}
+{"closed_at":"2026-12-23","company":"RailPros","employment":"full_time","first_seen":"2026-11-25","id":"paycom:0E35BF4CDCD4FEE99D33D853E535BD83:534353","location":"LA","title":"Railroad Safety Flagger Canadian National"}
 {"closed_at":"2026-12-16","company":"RailPros","employment":"full_time","first_seen":"2026-11-25","id":"paycom:0E35BF4CDCD4FEE99D33D853E535BD83:535023","location":"Chicago, IL 60606","title":"Engineer VII - Senior Project Manager"}
 {"company":"RailPros","employment":"full_time","first_seen":"2026-11-25","id":"paycom:0E35BF4CDCD4FEE99D33D853E535BD83:535028","location":"Somerset, WI 54025","title":"Rail Systems Engineer I"}
 {"company":"RailPros","employment":"full_time","first_seen":"2026-11-25","id":"paycom:0E35BF4CDCD4FEE99D33D853E535BD83:535847","location":"Philadelphia, PA 19103","remote":true,"title":"Associate Vice President - Strategic Relations East Agency"}
@@ -159,4 +159,5 @@
 {"company":"RailPros","employment":"full_time","first_seen":"2026-12-17","id":"paycom:0E35BF4CDCD4FEE99D33D853E535BD83:544659","location":"Omaha, NE 68154","remote":true,"title":"Structural Group Lead"}
 {"company":"RailPros","employment":"full_time","first_seen":"2026-12-18","id":"paycom:0E35BF4CDCD4FEE99D33D853E535BD83:544895","location":"Jacksonville, FL 32256","reposts":1,"title":"Rail Systems Engineer III"}
 {"company":"RailPros","employment":"full_time","first_seen":"2026-12-22","id":"paycom:0E35BF4CDCD4FEE99D33D853E535BD83:545259","location":"Nuevo León, Mexico 66267","title":"Project Controls Specialist I"}
-{"company":"RailPros","employment":"contract","first_seen":"2026-12-22","id":"paycom:0E35BF4CDCD4FEE99D33D853E535BD83:545307","location":"Jacksonville, FL 32256","remote":true,"title":"Contract Instructional Designer"}
+{"closed_at":"2026-12-23","company":"RailPros","employment":"contract","first_seen":"2026-12-22","id":"paycom:0E35BF4CDCD4FEE99D33D853E535BD83:545307","location":"Jacksonville, FL 32256","remote":true,"title":"Contract Instructional Designer"}
+{"company":"RailPros","employment":"full_time","first_seen":"2026-12-23","id":"paycom:0E35BF4CDCD4FEE99D33D853E535BD83:545581","location":"Irving, TX 75038","title":"Senior Marketing Coordinator"}

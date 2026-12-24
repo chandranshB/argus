@@ -428,6 +428,7 @@
 {"company":"Apple","first_seen":"2026-12-16","id":"apple:apple:200638453","location":"United States of America","posted":"2026-12-16","team":"Apple Retail","title":"US-Genius"}
 {"company":"Apple","first_seen":"2026-11-08","id":"apple:apple:200638494","location":"United States of America","posted":"2026-01-06","team":"Hardware","title":"GPU Electrical Analysis Engineer"}
 {"company":"Apple","first_seen":"2026-11-08","id":"apple:apple:200638495","location":"United States of America","posted":"2026-01-06","team":"Hardware","title":"GPU Electrical Analysis Engineer"}
+{"company":"Apple","first_seen":"2026-12-23","id":"apple:apple:200638649","location":"Canada","posted":"2026-12-23","team":"Apple Retail","title":"CA-Manager"}
 {"company":"Apple","first_seen":"2026-11-08","id":"apple:apple:200638701","location":"United States of America","posted":"2025-12-22","team":"Hardware","title":"RTL Design Engineer"}
 {"company":"Apple","first_seen":"2026-11-08","id":"apple:apple:200638749","location":"United States of America","posted":"2025-12-22","team":"Hardware","title":"DDR Design Engineer"}
 {"company":"Apple","first_seen":"2026-11-08","id":"apple:apple:200638819","location":"United States of America","posted":"2025-12-23","team":"Machine Learning and AI","title":"AIML - Sr Engineering Program Manager, Search and Answer Relevance"}
@@ -908,7 +909,6 @@
 {"company":"Apple","first_seen":"2026-10-15","id":"apple:apple:200658703","location":"Japan","posted":"2026-10-09","team":"Software and Services","title":"Security Software Engineer - Platform and Frameworks"}
 {"company":"Apple","first_seen":"2026-11-08","id":"apple:apple:200658755","location":"Australia","posted":"2026-04-21","team":"Sales and Business Development","title":"Sales - National Retail Channel Account Manager - New Accounts"}
 {"company":"Apple","employment":"contract","first_seen":"2026-10-15","id":"apple:apple:200658765","location":"Singapore","posted":"2026-11-17","skills":["supply_chain","project_management"],"team":"Operations and Supply Chain","title":"Business System and Process Manager (12-Month Contract)"}
-{"company":"Apple","employment":"part_time","first_seen":"2026-11-08","id":"apple:apple:200658785","location":"Austria","posted":"2026-11-02","team":"Sales and Business Development","title":"Apple Channel Store Advisor (Part-time), Innsbruck"}
 {"company":"Apple","first_seen":"2026-11-08","id":"apple:apple:200658796","location":"United States of America","posted":"2026-04-20","team":"Apple Retail","title":"US-Genius"}
 {"company":"Apple","first_seen":"2026-11-08","id":"apple:apple:200658806","location":"United States of America","posted":"2026-04-20","team":"Hardware","title":"PLL Design Engineer"}
 {"company":"Apple","first_seen":"2026-11-08","id":"apple:apple:200658810","location":"United States of America","posted":"2026-04-20","team":"Hardware","title":"Mixed-Signal Behavioral Modeling Engineer"}
@@ -1465,7 +1465,6 @@
 {"company":"Apple","first_seen":"2026-11-08","id":"apple:apple:200673136","location":"United States of America","posted":"2026-07-28","team":"Corporate Functions","title":"Compensation Business Partner"}
 {"company":"Apple","first_seen":"2026-11-11","id":"apple:apple:200673178","location":"United States of America","posted":"2026-11-11","team":"Operations and Supply Chain","title":"Global Supply Manager (GSM) - Mechanical Enclosures - Brittles"}
 {"company":"Apple","first_seen":"2026-11-08","id":"apple:apple:200673180","location":"United States of America","posted":"2026-07-31","team":"Operations and Supply Chain","title":"Technical Program Manager - Core Technologies"}
-{"company":"Apple","first_seen":"2026-11-08","id":"apple:apple:200673242","location":"United States of America","posted":"2026-07-21","skills":["ml"],"team":"Hardware","title":"ML Data Operations Engineer - SCV"}
 {"company":"Apple","first_seen":"2026-11-08","id":"apple:apple:200673251","location":"Japan","posted":"2026-07-21","team":"Corporate Functions","title":"Senior Financial Analyst, Japan Carrier RTM Finance"}
 {"company":"Apple","first_seen":"2026-11-08","id":"apple:apple:200673338","location":"United States of America","posted":"2026-07-31","team":"Operations and Supply Chain","title":"AI Data Platform Engineer"}
 {"company":"Apple","first_seen":"2026-11-08","id":"apple:apple:200673343","location":"United States of America","posted":"2026-07-31","skills":["ml"],"team":"Operations and Supply Chain","title":"Engineering Manager, AI Data Platforms & Quality"}
@@ -1800,7 +1799,6 @@
 {"company":"Apple","first_seen":"2026-10-21","id":"apple:apple:200677976","location":"United States of America","posted":"2026-10-20","team":"Software and Services","title":"Product Data Analyst, Employee Experience & Productivity, IS&T"}
 {"company":"Apple","first_seen":"2026-11-08","id":"apple:apple:200677986","location":"United States of America","posted":"2026-09-28","team":"Software and Services","title":"Product Manager, Employee Experience & Productivity"}
 {"company":"Apple","first_seen":"2026-11-08","id":"apple:apple:200677993","location":"United States of America","posted":"2026-08-21","skills":["ml"],"team":"Machine Learning and AI","title":"Software Engineer (Data Analytics), AI & Data Platforms (AiDP)"}
-{"company":"Apple","first_seen":"2026-11-08","id":"apple:apple:200677996","location":"United States of America","posted":"2026-08-13","team":"Hardware","title":"GPU RTL Design Engineer"}
 {"company":"Apple","first_seen":"2026-11-08","id":"apple:apple:200678014","location":"United States of America","posted":"2026-08-14","team":"Hardware","title":"Lab Systems Engineer, Silicon Bring-Up & Automation Platforms"}
 {"company":"Apple","first_seen":"2026-11-08","id":"apple:apple:200678021","location":"United States of America","posted":"2026-08-14","team":"Hardware","title":"Silicon Validation Engineer"}
 {"company":"Apple","first_seen":"2026-11-08","id":"apple:apple:200678050","location":"India","posted":"2026-08-14","team":"Software and Services","title":"Database Engineer - Ads"}
@@ -1808,7 +1806,6 @@
 {"company":"Apple","first_seen":"2026-11-08","id":"apple:apple:200678056","location":"United States of America","posted":"2026-08-20","team":"Software and Services","title":"Software Development Engineer: Screen Sharing Experiences"}
 {"company":"Apple","first_seen":"2026-11-08","id":"apple:apple:200678061","location":"Malaysia","posted":"2026-08-14","team":"Apple Retail","title":"MY-Operations Expert"}
 {"company":"Apple","first_seen":"2026-11-08","id":"apple:apple:200678066","location":"China","posted":"2026-08-15","team":"Corporate Functions","title":"Contact Center Infrastructure Engineer"}
-{"company":"Apple","first_seen":"2026-11-08","id":"apple:apple:200678094","location":"Canada","posted":"2026-08-18","team":"Apple Retail","title":"CA-Senior Manager"}
 {"company":"Apple","first_seen":"2026-11-08","id":"apple:apple:200678103","location":"China","posted":"2026-08-15","team":"Corporate Functions","title":"Senior Product Manager - Apple Store Online, Customer Support Shopping Applications"}
 {"company":"Apple","first_seen":"2026-11-08","id":"apple:apple:200678128","location":"United States of America","posted":"2026-08-14","team":"Operations and Supply Chain","title":"Program Manager (Strategic Programs Privacy Liaison ), Worldwide Sales & Operations Support"}
 {"company":"Apple","first_seen":"2026-11-08","id":"apple:apple:200678129","location":"United States of America","posted":"2026-08-17","team":"Apple Retail","title":"US-Genius"}
@@ -1965,7 +1962,6 @@
 {"company":"Apple","first_seen":"2026-11-08","id":"apple:apple:200679895","location":"United States of America","posted":"2026-08-28","team":"Corporate Functions","title":"Environment, Health and Safety (EHS) Engineer"}
 {"company":"Apple","first_seen":"2026-11-10","id":"apple:apple:200679913","location":"China","posted":"2026-08-26","team":"Hardware","title":"Softgoods Magnetics Product Design Engineer"}
 {"company":"Apple","first_seen":"2026-11-08","id":"apple:apple:200679916","location":"United States of America","posted":"2026-08-27","skills":["ml"],"team":"Corporate Functions","title":"Software Engineer, Platform Reliability Engineering, AiDP"}
-{"company":"Apple","first_seen":"2026-11-08","id":"apple:apple:200679927","location":"United States of America","posted":"2026-08-25","team":"Marketing","title":"Senior PR Manager"}
 {"company":"Apple","first_seen":"2026-11-08","id":"apple:apple:200679935","location":"United States of America","posted":"2026-08-25","team":"Hardware","title":"Motion Sensing System Architect"}
 {"company":"Apple","first_seen":"2026-10-20","id":"apple:apple:200679943","location":"United States of America","posted":"2026-10-20","team":"Apple Retail","title":"US-Business Pro"}
 {"company":"Apple","first_seen":"2026-11-08","id":"apple:apple:200679948","location":"United States of America","posted":"2026-08-26","skills":["llm"],"team":"Machine Learning and AI","title":"Sr. Applied Scientist, AI Evaluation & Quality Systems"}
@@ -1991,7 +1987,6 @@
 {"company":"Apple","first_seen":"2026-11-08","id":"apple:apple:200680227","location":"United States of America","posted":"2026-08-27","team":"Software and Services","title":"Senior Software Engineer, Apple Ads"}
 {"company":"Apple","first_seen":"2026-10-15","id":"apple:apple:200680237","location":"United States of America","posted":"2026-10-07","team":"Software and Services","title":"Solutions Architect, AppleCare Technologies"}
 {"company":"Apple","first_seen":"2026-11-08","id":"apple:apple:200680239","location":"United States of America","posted":"2026-08-26","team":"Apple Retail","title":"US-Operations Expert"}
-{"company":"Apple","first_seen":"2026-11-08","id":"apple:apple:200680252","location":"United States of America","posted":"2026-09-02","team":"Corporate Functions","title":"Engineering Project Manager, Retail & Marcom Engineering"}
 {"company":"Apple","first_seen":"2026-10-22","id":"apple:apple:200680257","location":"United States of America","posted":"2026-10-22","team":"Hardware","title":"Tools and Automation Engineer"}
 {"company":"Apple","first_seen":"2026-11-08","id":"apple:apple:200680263","location":"United States of America","posted":"2026-08-27","team":"Software and Services","title":"Tools & Automation Engineer, AppleCare"}
 {"company":"Apple","first_seen":"2026-10-15","id":"apple:apple:200680267","location":"United States of America","posted":"2026-10-05","team":"Software and Services","title":"Bluetooth Firmware Engineer, Wireless Technologies & Ecosystems"}
@@ -2015,7 +2010,6 @@
 {"company":"Apple","first_seen":"2026-11-08","id":"apple:apple:200680446","location":"United States of America","posted":"2026-08-29","skills":["ml"],"team":"Software and Services","title":"Software Engineer Simulation Infrastructure"}
 {"company":"Apple","first_seen":"2026-11-08","id":"apple:apple:200680464","location":"United States of America","posted":"2026-08-27","team":"Hardware","title":"DevOps / Infrastructure Engineer — Firmware Validation"}
 {"company":"Apple","first_seen":"2026-12-10","id":"apple:apple:200680470","location":"United States of America","posted":"2026-12-10","skills":["swift"],"team":"Software and Services","title":"ISE, System Experience - Senior Software Engineer, macOS System Experience"}
-{"company":"Apple","first_seen":"2026-11-08","id":"apple:apple:200680505","location":"United States of America","posted":"2026-09-18","team":"Software and Services","title":"Software Engineer - UI Rendering"}
 {"company":"Apple","first_seen":"2026-11-08","id":"apple:apple:200680513","location":"United States of America","posted":"2026-09-22","team":"Corporate Functions","title":"Development Services Manager"}
 {"company":"Apple","first_seen":"2026-11-08","id":"apple:apple:200680514","location":"United States of America","posted":"2026-11-17","team":"Machine Learning and AI","title":"AppleCare Data Privacy Project Manager"}
 {"company":"Apple","first_seen":"2026-11-08","id":"apple:apple:200680541","location":"United States of America","posted":"2026-08-27","team":"Software and Services","title":"Senior Business Development Manager, Merchant & PSP (Payment Service Providers) Partnerships–Apple Pay"}
@@ -2473,6 +2467,7 @@
 {"company":"Apple","first_seen":"2026-10-21","id":"apple:apple:200684956","location":"United States of America","posted":"2026-10-21","team":"Corporate Functions","title":"Senior People Business Partner"}
 {"company":"Apple","first_seen":"2026-10-15","id":"apple:apple:200684981","location":"United States of America","posted":"2026-10-01","team":"Corporate Functions","title":"Audio Engineer"}
 {"company":"Apple","first_seen":"2026-11-08","id":"apple:apple:200684989","location":"China","posted":"2026-09-29","team":"Operations and Supply Chain","title":"NPI OPM Manager"}
+{"company":"Apple","first_seen":"2026-12-23","id":"apple:apple:200684994","location":"Canada","posted":"2026-12-23","team":"Apple Retail","title":"CA-Senior Manager"}
 {"company":"Apple","first_seen":"2026-11-17","id":"apple:apple:200685008","location":"United States of America","posted":"2026-11-17","team":"Software and Services","title":"Senior Distributed Systems Engineer - Services Special Projects"}
 {"company":"Apple","first_seen":"2026-11-08","id":"apple:apple:200685011","location":"United States of America","posted":"2026-09-22","team":"Hardware","title":"Product Design Engineering Lead - Applied Research and Characterization"}
 {"company":"Apple","first_seen":"2026-11-08","id":"apple:apple:200685012","location":"China","posted":"2026-09-22","team":"Hardware","title":"iPhone System Electrical Engineer"}
@@ -2725,7 +2720,6 @@
 {"company":"Apple","first_seen":"2026-10-15","id":"apple:apple:200686940","location":"United States of America","posted":"2026-10-02","team":"Software and Services","title":"Senior Site Reliability Engineer - Compute"}
 {"company":"Apple","first_seen":"2026-10-15","id":"apple:apple:200686948","location":"Singapore","posted":"2026-10-02","team":"Hardware","title":"Process Development Engineer, Laser Process"}
 {"company":"Apple","first_seen":"2026-10-15","id":"apple:apple:200686976","location":"Italy","posted":"2026-10-13","team":"Sales and Business Development","title":"Field Marketing Manager"}
-{"company":"Apple","first_seen":"2026-11-08","id":"apple:apple:200686985","location":"United States of America","posted":"2026-11-03","team":"Apple Retail","title":"US-Lead Genius"}
 {"company":"Apple","first_seen":"2026-10-21","id":"apple:apple:200686989","location":"Romania","posted":"2026-10-21","skills":["customer_service"],"team":"Sales and Business Development","title":"Apple Channel Store Advisor, Brasov"}
 {"company":"Apple","first_seen":"2026-10-15","id":"apple:apple:200687002","location":"United States of America","posted":"2026-10-02","team":"Hardware","title":"Design Verification Engineer"}
 {"company":"Apple","first_seen":"2026-10-15","id":"apple:apple:200687005","location":"United States of America","posted":"2026-10-02","team":"Design","title":"Sr. Content Features Producer (Apple Services: Product, Design & Marketing)"}
@@ -2791,7 +2785,6 @@
 {"company":"Apple","first_seen":"2026-10-15","id":"apple:apple:200687477","location":"United States of America","posted":"2026-10-07","skills":["ml","llm"],"team":"Hardware","title":"Gate-level IR/EM CAD/NLP Engineer"}
 {"company":"Apple","first_seen":"2026-11-08","id":"apple:apple:200687478","location":"United States of America","posted":"2026-10-07","skills":["ml","llm"],"team":"Hardware","title":"Gate-level IR/EM CAD/NLP Engineer"}
 {"company":"Apple","first_seen":"2026-10-15","id":"apple:apple:200687484","location":"United States of America","posted":"2026-10-09","team":"Software and Services","title":"Sr Application Engineer — IT Inventory Platform, IS&T"}
-{"company":"Apple","first_seen":"2026-10-15","id":"apple:apple:200687486","location":"United States of America","posted":"2026-10-08","team":"Software and Services","title":"Senior Network Engineer"}
 {"company":"Apple","first_seen":"2026-11-08","id":"apple:apple:200687487","location":"United States of America","posted":"2026-10-07","team":"Hardware","title":"Module Process Engineer"}
 {"company":"Apple","first_seen":"2026-11-08","id":"apple:apple:200687510","location":"United States of America","posted":"2026-10-27","team":"Hardware","title":"Design Verification Engineer"}
 {"company":"Apple","first_seen":"2026-10-15","id":"apple:apple:200687514","location":"United States of America","posted":"2026-10-06","skills":["ml"],"team":"Machine Learning and AI","title":"Distinguished Engineer, AI Infrastructure"}
@@ -2861,7 +2854,6 @@
 {"company":"Apple","first_seen":"2026-10-15","id":"apple:apple:200687970","location":"United States of America","posted":"2026-10-08","team":"Software and Services","title":"CDN Capacity & Infrastructure Manager, Infrastructure Services"}
 {"company":"Apple","first_seen":"2026-10-15","id":"apple:apple:200687976","location":"United States of America","posted":"2026-10-08","team":"Hardware","title":"Display Metrology Engineer"}
 {"company":"Apple","first_seen":"2026-10-15","id":"apple:apple:200687990","location":"United States of America","posted":"2026-10-12","team":"Corporate Functions","title":"Engineering Manager — Foundations, Finance Data & Technology"}
-{"company":"Apple","first_seen":"2026-10-16","id":"apple:apple:200687991","location":"United States of America","posted":"2026-10-16","team":"Corporate Functions","title":"Environment, Health and Safety Engineer"}
 {"company":"Apple","first_seen":"2026-10-15","id":"apple:apple:200687992","location":"United States of America","posted":"2026-10-08","team":"Hardware","title":"Digital ASIC Architect"}
 {"company":"Apple","first_seen":"2026-10-15","id":"apple:apple:200687993","location":"United States of America","posted":"2026-10-08","team":"Hardware","title":"Display System Architect, Platform Architecture"}
 {"company":"Apple","first_seen":"2026-10-15","id":"apple:apple:200687994","location":"United States of America","posted":"2026-10-08","team":"Software and Services","title":"Language Expert - Japanese"}
@@ -2884,6 +2876,7 @@
 {"company":"Apple","employment":"internship","first_seen":"2026-11-09","id":"apple:apple:200688129","location":"China","posted":"2026-11-09","team":"Students","title":"Global Navigation Satellite System Evaluation & Field Test Intern - Shanghai"}
 {"company":"Apple","first_seen":"2026-10-15","id":"apple:apple:200688133","location":"China","posted":"2026-12-14","team":"Software and Services","title":"Software Performance Engineer, Wallet Payments & Commerce"}
 {"company":"Apple","employment":"internship","first_seen":"2026-12-08","id":"apple:apple:200688136","location":"Germany","posted":"2026-12-07","team":"Software and Services","title":"Internship - Modem Functional Test - Wireless Technologies & Ecosystems"}
+{"company":"Apple","first_seen":"2026-12-23","id":"apple:apple:200688142","location":"United States of America","posted":"2026-12-23","team":"Apple Retail","title":"US-Expert"}
 {"company":"Apple","first_seen":"2026-10-15","id":"apple:apple:200688145","location":"United Kingdom","posted":"2026-10-09","team":"Hardware","title":"Front-End Implementation (Synthesis) Engineer"}
 {"company":"Apple","first_seen":"2026-10-15","id":"apple:apple:200688150","location":"China","posted":"2026-10-14","team":"Corporate Functions","title":"Engineering Program Manager, Retail Fraud - Strategic Data Solutions"}
 {"company":"Apple","first_seen":"2026-10-15","id":"apple:apple:200688157","location":"United States of America","posted":"2026-10-13","skills":["sap","supply_chain"],"team":"Machine Learning and AI","title":"Engineering Project Manager (SAP MM/LE Functional Analyst),  IS&T Enterprise Systems"}
@@ -2904,7 +2897,6 @@
 {"company":"Apple","first_seen":"2026-10-15","id":"apple:apple:200688296","location":"United States of America","posted":"2026-10-14","team":"Hardware","title":"RF/Analog Mixed Signal Design Engineer"}
 {"company":"Apple","first_seen":"2026-11-08","id":"apple:apple:200688297","location":"United States of America","posted":"2026-10-14","team":"Hardware","title":"RF/Analog Mixed Signal Design Engineer"}
 {"company":"Apple","first_seen":"2026-10-15","id":"apple:apple:200688299","location":"United States of America","posted":"2026-10-12","team":"Hardware","title":"Hardware Reliability Engineer - Display/Touch Modules"}
-{"company":"Apple","first_seen":"2026-10-15","id":"apple:apple:200688300","location":"United States of America","posted":"2026-10-12","skills":["kafka"],"team":"Software and Services","title":"Senior Software Engineer, Security Enablement Team ASE"}
 {"company":"Apple","first_seen":"2026-10-15","id":"apple:apple:200688303","location":"United States of America","posted":"2026-10-09","team":"Hardware","title":"Graphics Software Engineer"}
 {"company":"Apple","first_seen":"2026-10-15","id":"apple:apple:200688304","location":"United States of America","posted":"2026-10-12","team":"Hardware","title":"ASIC Design Engineer – Fabric/Interconnect"}
 {"company":"Apple","first_seen":"2026-11-08","id":"apple:apple:200688305","location":"United States of America","posted":"2026-10-27","team":"Hardware","title":"Graphics Software Engineer"}
@@ -2996,7 +2988,6 @@
 {"company":"Apple","first_seen":"2026-10-16","id":"apple:apple:200688862","location":"United States of America","posted":"2026-10-16","team":"Hardware","title":"Battery Thermal Engineer"}
 {"company":"Apple","first_seen":"2026-10-15","id":"apple:apple:200688868","location":"United States of America","posted":"2026-10-14","skills":["procurement","supply_chain"],"team":"Operations and Supply Chain","title":"Materials Program Manager"}
 {"company":"Apple","first_seen":"2026-10-15","id":"apple:apple:200688890","location":"United States of America","posted":"2026-10-15","skills":["ml"],"team":"Machine Learning and AI","title":"Sr. Staff / Distinguished Engineer, Data Acquisition Platform"}
-{"company":"Apple","first_seen":"2026-10-15","id":"apple:apple:200688902","location":"United States of America","posted":"2026-10-14","team":"Software and Services","title":"Software Engineer, ASE Commerce Engineering"}
 {"company":"Apple","first_seen":"2026-10-17","id":"apple:apple:200688912","location":"Japan","posted":"2026-10-17","team":"Hardware","title":"Input/Output (I/O) Systems Quality Engineering Manager"}
 {"company":"Apple","first_seen":"2026-10-15","id":"apple:apple:200688919","location":"United States of America","posted":"2026-10-14","team":"Software and Services","title":"Technical Product Manager, WPC – Issuer Products"}
 {"company":"Apple","first_seen":"2026-10-15","id":"apple:apple:200688925","location":"China","posted":"2026-10-15","team":"Operations and Supply Chain","title":"Technical Program Manager, Mac"}
@@ -3124,7 +3115,6 @@
 {"company":"Apple","first_seen":"2026-11-08","id":"apple:apple:200689785","location":"United States of America","posted":"2026-10-21","team":"Apple Retail","title":"US-Senior Manager"}
 {"company":"Apple","first_seen":"2026-10-19","id":"apple:apple:200689788","location":"United Kingdom","posted":"2026-10-19","team":"Hardware","title":"Research Engineer - Video Tone Mapping"}
 {"company":"Apple","first_seen":"2026-10-19","id":"apple:apple:200689792","location":"United States of America","posted":"2026-10-19","skills":["kubernetes"],"team":"Software and Services","title":"Senior/Staff Software Engineer, Apple Services Engineering"}
-{"company":"Apple","first_seen":"2026-10-20","id":"apple:apple:200689826","location":"United States of America","posted":"2026-10-20","team":"Corporate Functions","title":"Program Manager, Finance Transformation"}
 {"company":"Apple","first_seen":"2026-10-21","id":"apple:apple:200689830","location":"United States of America","posted":"2026-10-21","skills":["ml"],"team":"Machine Learning and AI","title":"Computer Vision/Deep Learning Engineer"}
 {"company":"Apple","first_seen":"2026-10-17","id":"apple:apple:200689831","location":"United States of America","posted":"2026-10-16","skills":["ml"],"team":"Software and Services","title":"Engineering Leader, AI Safety Engineering & Evaluation, Apple Services Engineering"}
 {"company":"Apple","first_seen":"2026-10-21","id":"apple:apple:200689844","location":"United States of America","posted":"2026-10-21","team":"Hardware","title":"Video Codec Algorithm Engineer"}
@@ -3257,7 +3247,6 @@
 {"company":"Apple","first_seen":"2026-10-23","id":"apple:apple:200690601","location":"United States of America","posted":"2026-10-23","team":"Software and Services","title":"AI Security Engineer - Red Team"}
 {"company":"Apple","first_seen":"2026-12-17","id":"apple:apple:200690603","location":"United States of America","posted":"2026-12-17","team":"Software and Services","title":"AI Security Engineer - Red Team"}
 {"company":"Apple","first_seen":"2026-11-08","id":"apple:apple:200690606","location":"United States of America","posted":"2026-11-06","team":"Software and Services","title":"Technical Enablement Engineer"}
-{"company":"Apple","first_seen":"2026-11-08","id":"apple:apple:200690607","location":"United States of America","posted":"2026-10-21","team":"Software and Services","title":"Senior Software Engineer, SRE - Compute"}
 {"company":"Apple","first_seen":"2026-11-08","id":"apple:apple:200690608","location":"United States of America","posted":"2026-11-06","team":"Software and Services","title":"Security Engineer - Developer Experience"}
 {"company":"Apple","first_seen":"2026-11-08","id":"apple:apple:200690609","location":"United States of America","posted":"2026-11-03","team":"Software and Services","title":"Senior Software Engineer, Security Authorization"}
 {"company":"Apple","first_seen":"2026-11-17","id":"apple:apple:200690623","location":"Japan","posted":"2026-11-17","skills":["supply_chain"],"team":"Software and Services","title":"Software Engineer - Backend Systems"}
@@ -3513,7 +3502,6 @@
 {"company":"Apple","first_seen":"2026-10-28","id":"apple:apple:200692214","location":"United States of America","posted":"2026-10-28","team":"Software and Services","title":"Senior Manager, Business Operations & Planning — AI Organization"}
 {"company":"Apple","first_seen":"2026-10-28","id":"apple:apple:200692223","location":"United States of America","posted":"2026-10-28","team":"Hardware","title":"CAD Extraction Engineer"}
 {"company":"Apple","first_seen":"2026-11-10","id":"apple:apple:200692246","location":"United States of America","posted":"2026-12-19","team":"Hardware","title":"Software Development Engineer - Cellular (Instrument Engineering)"}
-{"company":"Apple","first_seen":"2026-10-29","id":"apple:apple:200692248","location":"United States of America","posted":"2026-10-29","team":"Hardware","title":"Graphics (GPU) RTL Design Engineer"}
 {"company":"Apple","first_seen":"2026-10-28","id":"apple:apple:200692255","location":"United States of America","posted":"2026-10-28","team":"Marketing","title":"Program Lead, Retail & Channel Growth, Apple Music"}
 {"company":"Apple","first_seen":"2026-10-28","id":"apple:apple:200692260","location":"United States of America","posted":"2026-10-28","team":"Software and Services","title":"Sr. Site Reliability Engineer, Enterprise Technology Services"}
 {"company":"Apple","first_seen":"2026-10-28","id":"apple:apple:200692262","location":"United States of America","posted":"2026-10-28","skills":["procurement"],"team":"Marketing","title":"Senior AI Governance Manager,  Marcom"}
@@ -3685,7 +3673,6 @@
 {"company":"Apple","first_seen":"2026-11-08","id":"apple:apple:200693046","location":"United States of America","posted":"2026-11-04","team":"Hardware","title":"Camera Optical System Engineer"}
 {"company":"Apple","first_seen":"2026-11-08","id":"apple:apple:200693049","location":"United States of America","posted":"2026-11-03","team":"Software and Services","title":"iOS Engineer - Apple, Inc."}
 {"company":"Apple","first_seen":"2026-11-08","id":"apple:apple:200693053","location":"United States of America","posted":"2026-11-03","team":"Software and Services","title":"iOS Application Developer - Health Software"}
-{"company":"Apple","first_seen":"2026-11-08","id":"apple:apple:200693060","location":"United States of America","posted":"2026-11-03","team":"Hardware","title":"BSR Noise & Vibration Engineer"}
 {"company":"Apple","first_seen":"2026-11-08","id":"apple:apple:200693063","location":"United States of America","posted":"2026-11-04","team":"Hardware","title":"Product Design Engineering Program Manager"}
 {"company":"Apple","first_seen":"2026-11-08","id":"apple:apple:200693064","location":"United States of America","posted":"2026-11-03","skills":["ml"],"team":"Software and Services","title":"Machine Learning Engineer, Siri Speech"}
 {"company":"Apple","first_seen":"2026-11-08","id":"apple:apple:200693066","location":"United States of America","posted":"2026-11-04","skills":["ml"],"team":"Machine Learning and AI","title":"CV/ML Generalist Engineer"}
@@ -3725,7 +3712,6 @@
 {"company":"Apple","first_seen":"2026-11-08","id":"apple:apple:200693185","location":"United States of America","posted":"2026-11-03","skills":["ml"],"team":"Hardware","title":"Camera Algorithms Engineer"}
 {"company":"Apple","first_seen":"2026-11-08","id":"apple:apple:200693191","location":"United States of America","posted":"2026-11-04","team":"Software and Services","title":"Embedded SOC Drivers Engineer"}
 {"company":"Apple","first_seen":"2026-11-08","id":"apple:apple:200693198","location":"United States of America","posted":"2026-11-04","skills":["ml"],"team":"Hardware","title":"ML Data Operations Engineer, AI-Assisted Annotation"}
-{"company":"Apple","first_seen":"2026-11-08","id":"apple:apple:200693200","location":"United States of America","posted":"2026-11-03","team":"Hardware","title":"GPU Design Engineer – Memory Hierarchy"}
 {"company":"Apple","first_seen":"2026-11-08","id":"apple:apple:200693205","location":"United States of America","posted":"2026-11-05","team":"Software and Services","title":"Release Engineer,  Infrastructure Services"}
 {"company":"Apple","first_seen":"2026-11-08","id":"apple:apple:200693208","location":"United States of America","posted":"2026-11-03","team":"Hardware","title":"Health Sensing HW – Sensor EE Architect"}
 {"company":"Apple","first_seen":"2026-12-16","id":"apple:apple:200693209","location":"United States of America","posted":"2026-12-16","team":"Operations and Supply Chain","title":"Manager, Advanced Manufacturing - iPhone"}
@@ -4381,7 +4367,6 @@
 {"company":"Apple","first_seen":"2026-11-20","id":"apple:apple:200696161","location":"United Kingdom","posted":"2026-11-20","skills":["ml"],"team":"Machine Learning and AI","title":"EMEIA Consulting Engineer – AI/ML"}
 {"company":"Apple","first_seen":"2026-12-14","id":"apple:apple:200696164","location":"United Kingdom","posted":"2026-12-14","team":"Corporate Functions","title":"Head of International Music Publishing Legal - Apple Media Services"}
 {"company":"Apple","first_seen":"2026-11-24","id":"apple:apple:200696170","location":"China","posted":"2026-11-23","team":"Hardware","title":"Greater China Polymer Engineer"}
-{"company":"Apple","first_seen":"2026-12-01","id":"apple:apple:200696172","location":"United States of America","posted":"2026-11-30","team":"Apple Retail","title":"US-Manager"}
 {"company":"Apple","first_seen":"2026-11-26","id":"apple:apple:200696173","location":"India","posted":"2026-11-26","team":"Operations and Supply Chain","title":"Manufacturing Design Engineer - Chennai"}
 {"company":"Apple","employment":"internship","first_seen":"2026-11-20","id":"apple:apple:200696199","location":"United Kingdom","posted":"2026-11-20","team":"Students","title":"Software Engineering Intern, App Intelligence Experience"}
 {"company":"Apple","first_seen":"2026-11-20","id":"apple:apple:200696200","location":"United States of America","posted":"2026-11-20","team":"Apple Retail","title":"US-Technical Specialist"}
@@ -4406,7 +4391,6 @@
 {"company":"Apple","first_seen":"2026-11-21","id":"apple:apple:200696260","location":"United States of America","posted":"2026-11-21","team":"Hardware","title":"Camera Module Design Engineer"}
 {"company":"Apple","first_seen":"2026-12-01","id":"apple:apple:200696261","location":"United States of America","posted":"2026-12-01","team":"Software and Services","title":"Core Services Media API Engineer - Apple Services Engineering"}
 {"company":"Apple","first_seen":"2026-12-02","id":"apple:apple:200696262","location":"United States of America","posted":"2026-12-01","team":"Corporate Functions","title":"Legal Counsel, Online Safety"}
-{"company":"Apple","first_seen":"2026-12-01","id":"apple:apple:200696263","location":"United States of America","posted":"2026-11-30","team":"Sales and Business Development","title":"Community Specialist, Channel Retail"}
 {"company":"Apple","first_seen":"2026-12-01","id":"apple:apple:200696281","location":"United States of America","posted":"2026-11-30","skills":["ml"],"team":"Machine Learning and AI","title":"Staff Machine Learning Engineer – Ads Signals Intelligence & Information Retrieval"}
 {"company":"Apple","first_seen":"2026-12-01","id":"apple:apple:200696282","location":"United States of America","posted":"2026-11-30","skills":["ml"],"team":"Machine Learning and AI","title":"Senior Machine Learning Engineer – Ads Signals Intelligence & Information Retrieval"}
 {"company":"Apple","first_seen":"2026-12-02","id":"apple:apple:200696294","location":"United States of America","posted":"2026-12-01","team":"Corporate Functions","title":"Sr Administrative Assistant, ASE Cloud, Systems and Platforms (CSP)"}
@@ -4426,7 +4410,6 @@
 {"company":"Apple","first_seen":"2026-11-21","id":"apple:apple:200696363","location":"United States of America","posted":"2026-11-20","team":"Software and Services","title":"Software Quality Engineer, Sensing & Connectivity"}
 {"company":"Apple","first_seen":"2026-11-21","id":"apple:apple:200696365","location":"United States of America","posted":"2026-11-20","team":"Software and Services","title":"Software Engineer, Photos QA Tools"}
 {"company":"Apple","first_seen":"2026-12-01","id":"apple:apple:200696371","location":"United States of America","posted":"2026-11-30","team":"Hardware","title":"Manager, Engineering Program Management (Safety Engineering)"}
-{"company":"Apple","first_seen":"2026-11-26","id":"apple:apple:200696379","location":"Brazil","posted":"2026-11-26","team":"Apple Retail","title":"BR-Genius"}
 {"company":"Apple","first_seen":"2026-11-24","id":"apple:apple:200696384","location":"United States of America","posted":"2026-11-24","team":"Machine Learning and AI","title":"AR/VR Software Engineer, Siri and Visual Intelligence - Vision Products Software"}
 {"company":"Apple","first_seen":"2026-11-21","id":"apple:apple:200696388","location":"United States of America","posted":"2026-11-21","team":"Hardware","title":"iPhone Analog Design Engineer"}
 {"company":"Apple","first_seen":"2026-11-28","id":"apple:apple:200696392","location":"United States of America","posted":"2026-11-28","team":"Corporate Functions","title":"Retail Facilities Leader, Central"}
@@ -4483,6 +4466,7 @@
 {"company":"Apple","first_seen":"2026-11-26","id":"apple:apple:200696837","location":"Japan","posted":"2026-11-26","team":"Sales and Business Development","title":"Account Executive – Consumer Reseller Channel"}
 {"company":"Apple","first_seen":"2026-11-26","id":"apple:apple:200696846","location":"Philippines","posted":"2026-11-26","team":"Operations and Supply Chain","title":"Advanced Manufacturing Engineer, Core Tech"}
 {"company":"Apple","first_seen":"2026-11-26","id":"apple:apple:200696858","location":"India","posted":"2026-11-26","team":"Software and Services","title":"Software Engineer - Experimentation Platform"}
+{"company":"Apple","first_seen":"2026-12-23","id":"apple:apple:200696860","location":"Mexico","posted":"2026-12-23","team":"Marketing","title":"Apple TV Scripted Creative Executive, Mexico"}
 {"company":"Apple","first_seen":"2026-12-01","id":"apple:apple:200696861","location":"United States of America","posted":"2026-11-30","team":"Hardware","title":"Sensing Systems Engineer"}
 {"company":"Apple","employment":"contract","first_seen":"2026-12-04","id":"apple:apple:200696894","location":"Hungary","posted":"2026-12-03","team":"Sales and Business Development","title":"Consumer Channel Communications Executive [fixed term - parental cover]"}
 {"company":"Apple","employment":"internship","first_seen":"2026-12-08","id":"apple:apple:200696895","location":"China","posted":"2026-12-08","team":"Students","title":"Apple Legal Intern - Shanghai"}
@@ -4735,6 +4719,7 @@
 {"company":"Apple","first_seen":"2026-12-05","id":"apple:apple:200698029","location":"United States of America","posted":"2026-12-05","team":"Hardware","title":"Graphics (GPU) Driver Development Engineer"}
 {"company":"Apple","first_seen":"2026-12-05","id":"apple:apple:200698030","location":"United States of America","posted":"2026-12-05","team":"Hardware","title":"Graphics (GPU) Driver Development Engineer"}
 {"company":"Apple","first_seen":"2026-12-05","id":"apple:apple:200698032","location":"United States of America","posted":"2026-12-05","team":"Corporate Functions","title":"Administrative Assistant, Hardware Technology"}
+{"company":"Apple","first_seen":"2026-12-23","id":"apple:apple:200698034","location":"United States of America","posted":"2026-12-23","team":"Hardware","title":"Battery Management Systems IC Engineer"}
 {"company":"Apple","first_seen":"2026-12-09","id":"apple:apple:200698042","location":"United States of America","posted":"2026-12-08","team":"Software and Services","title":"Senior Security Engineer"}
 {"company":"Apple","first_seen":"2026-12-07","id":"apple:apple:200698070","location":"Singapore","posted":"2026-12-07","team":"Sales and Business Development","title":"Revenue Strategy Lead, Apple Ads"}
 {"company":"Apple","employment":"internship","first_seen":"2026-12-07","id":"apple:apple:200698078","location":"United Kingdom","posted":"2026-12-07","skills":["ml","llm"],"team":"Software and Services","title":"Internship - Applied Machine Learning - Developer Publications Intelligence"}
@@ -4876,6 +4861,7 @@
 {"company":"Apple","first_seen":"2026-12-10","id":"apple:apple:200698817","location":"United States of America","posted":"2026-12-10","team":"Software and Services","title":"Senior Software Engineer, Apple Ads"}
 {"company":"Apple","first_seen":"2026-12-10","id":"apple:apple:200698818","location":"Canada","posted":"2026-12-09","skills":["swift"],"team":"Software and Services","title":"Swift Software Engineer - Productivity Apps"}
 {"company":"Apple","first_seen":"2026-12-10","id":"apple:apple:200698820","location":"United States of America","posted":"2026-12-10","team":"Marketing","title":"Senior Designer"}
+{"company":"Apple","first_seen":"2026-12-23","id":"apple:apple:200698822","location":"United States of America","posted":"2026-12-23","team":"Sales and Business Development","title":"AMR Channel Marketing Lead - Worldwide Beats Channel Sales"}
 {"company":"Apple","first_seen":"2026-12-10","id":"apple:apple:200698824","location":"United States of America","posted":"2026-12-09","team":"Software and Services","title":"Technical Product Manager, eCommerce"}
 {"company":"Apple","first_seen":"2026-12-10","id":"apple:apple:200698828","location":"United States of America","posted":"2026-12-09","team":"Apple Retail","title":"US-Technical Specialist"}
 {"company":"Apple","first_seen":"2026-12-10","id":"apple:apple:200698830","location":"United States of America","posted":"2026-12-10","team":"Hardware","title":"IC Packaging Engineer, FEA and Material Characterization"}
@@ -5016,6 +5002,7 @@
 {"company":"Apple","first_seen":"2026-12-22","id":"apple:apple:200699602","location":"United States of America","posted":"2026-12-21","skills":["ml"],"team":"Software and Services","title":"Staff Machine Learning Engineer - Ads Relevance & Quality"}
 {"company":"Apple","first_seen":"2026-12-22","id":"apple:apple:200699604","location":"United States of America","posted":"2026-12-21","skills":["ml"],"team":"Software and Services","title":"Senior Machine Learning Engineer - Ads Relevance & Quality"}
 {"company":"Apple","first_seen":"2026-12-16","id":"apple:apple:200699605","location":"United States of America","posted":"2026-12-15","team":"Software and Services","title":"Analytics Quality, Tools & Automation Engineer"}
+{"company":"Apple","first_seen":"2026-12-23","id":"apple:apple:200699607","location":"United States of America","posted":"2026-12-18","team":"Corporate Functions","title":"Shipping Specialist"}
 {"company":"Apple","first_seen":"2026-12-15","id":"apple:apple:200699609","location":"United States of America","posted":"2026-12-14","team":"Apple Retail","title":"US-Technical Specialist"}
 {"company":"Apple","first_seen":"2026-12-15","id":"apple:apple:200699620","location":"United States of America","posted":"2026-12-14","team":"Software and Services","title":"System Software Performance Engineer,  Home Platforms Software"}
 {"company":"Apple","first_seen":"2026-12-15","id":"apple:apple:200699623","location":"United States of America","posted":"2026-12-15","team":"Corporate Functions","title":"Administrative Assistant, Hardware Technology"}
@@ -5122,6 +5109,7 @@
 {"company":"Apple","first_seen":"2026-12-17","id":"apple:apple:200700106","location":"Singapore","posted":"2026-12-17","team":"Corporate Functions","title":"Digital Experience Strategist"}
 {"company":"Apple","first_seen":"2026-12-17","id":"apple:apple:200700114","location":"Singapore","posted":"2026-12-17","team":"Corporate Functions","title":"Digital Merchandising Specialist"}
 {"company":"Apple","first_seen":"2026-12-21","id":"apple:apple:200700131","location":"Singapore","posted":"2026-12-21","team":"Hardware","title":"Process Development Engineer (Camera Module)"}
+{"company":"Apple","first_seen":"2026-12-23","id":"apple:apple:200700141","location":"United States of America","posted":"2026-12-23","team":"Apple Retail","title":"US-Manager"}
 {"company":"Apple","first_seen":"2026-12-16","id":"apple:apple:200700175","location":"United States of America","posted":"2026-12-16","team":"Sales and Business Development","title":"Product Manager, Apple Store Online"}
 {"company":"Apple","first_seen":"2026-12-17","id":"apple:apple:200700190","location":"United States of America","posted":"2026-12-17","team":"Hardware","title":"Power Integrity Engineer - Mac and Data Center"}
 {"company":"Apple","first_seen":"2026-12-17","id":"apple:apple:200700212","location":"South Africa","posted":"2026-12-17","team":"Sales and Business Development","title":"Retail Account Executive - South Africa"}
@@ -5140,6 +5128,7 @@
 {"company":"Apple","first_seen":"2026-12-22","id":"apple:apple:200700399","location":"United States of America","posted":"2026-12-22","skills":["sap","supply_chain"],"team":"Software and Services","title":"Engineering Project Manager (Solution Architect), IS&T - SAP Global Systems"}
 {"company":"Apple","first_seen":"2026-12-16","id":"apple:apple:200700404","location":"United States of America","posted":"2026-12-16","skills":["ml"],"team":"Machine Learning and AI","title":"AIML Resident - Audio Algorithms"}
 {"company":"Apple","first_seen":"2026-12-16","id":"apple:apple:200700410","location":"United States of America","posted":"2026-12-16","skills":["ml"],"team":"Machine Learning and AI","title":"AIML Resident - Machine Learning Research"}
+{"company":"Apple","first_seen":"2026-12-23","id":"apple:apple:200700411","location":"United States of America","posted":"2026-12-23","team":"Apple Retail","title":"US-Store Leader"}
 {"company":"Apple","first_seen":"2026-12-16","id":"apple:apple:200700419","location":"United States of America","posted":"2026-12-16","skills":["ml"],"team":"Machine Learning and AI","title":"AIML Resident - Applied Sensing & Health"}
 {"company":"Apple","first_seen":"2026-12-17","id":"apple:apple:200700422","location":"United States of America","posted":"2026-12-16","team":"Marketing","title":"Senior Growth Marketing Manager, Apple Ads"}
 {"company":"Apple","first_seen":"2026-12-16","id":"apple:apple:200700423","location":"United States of America","posted":"2026-12-16","skills":["ml"],"team":"Machine Learning and AI","title":"AIML Resident - Proactive AI"}
@@ -5154,6 +5143,7 @@
 {"company":"Apple","first_seen":"2026-12-17","id":"apple:apple:200700479","location":"United States of America","posted":"2026-12-16","team":"Sales and Business Development","title":"Senior AI Shopping Strategist, Conversational Experiences"}
 {"company":"Apple","first_seen":"2026-12-17","id":"apple:apple:200700486","location":"Switzerland","posted":"2026-12-16","skills":["ml"],"team":"Machine Learning and AI","title":"AIML Resident - Personal Intelligence & Experiences"}
 {"company":"Apple","first_seen":"2026-12-17","id":"apple:apple:200700490","location":"Switzerland","posted":"2026-12-16","skills":["ml"],"team":"Machine Learning and AI","title":"AIML Resident - Apple Foundation Model (AFM)"}
+{"company":"Apple","first_seen":"2026-12-23","id":"apple:apple:200700494","location":"United States of America","posted":"2026-12-23","team":"Operations and Supply Chain","title":"Manufacturing Process Engineering - Display"}
 {"company":"Apple","first_seen":"2026-12-19","id":"apple:apple:200700499","location":"United States of America","posted":"2026-12-18","team":"Hardware","title":"Systems Software Engineer"}
 {"company":"Apple","first_seen":"2026-12-17","id":"apple:apple:200700501","location":"United States of America","posted":"2026-12-16","team":"Sales and Business Development","title":"Solutions Manager, Apple Store Online Operations"}
 {"company":"Apple","first_seen":"2026-12-17","id":"apple:apple:200700503","location":"United States of America","posted":"2026-12-16","skills":["ml"],"team":"Software and Services","title":"Software Development Engineer in Test, Full Stack, Creativity Apps"}
@@ -5210,7 +5200,6 @@
 {"company":"Apple","employment":"contract","first_seen":"2026-12-18","id":"apple:apple:200701438","location":"Singapore","posted":"2026-12-18","skills":["agile"],"team":"Corporate Functions","title":"Recruiter - Thai (12 Months Contract)"}
 {"company":"Apple","first_seen":"2026-12-18","id":"apple:apple:200701439","location":"Singapore","posted":"2026-12-18","team":"Corporate Functions","title":"Manager, Livestream Program, APAC"}
 {"company":"Apple","first_seen":"2026-12-19","id":"apple:apple:200701446","location":"Canada","posted":"2026-12-19","skills":["ml"],"team":"Machine Learning and AI","title":"Senior Machine Learning Engineer - Wallet, Payments and Commerce"}
-{"company":"Apple","first_seen":"2026-12-19","id":"apple:apple:200701447","location":"United States of America","posted":"2026-12-18","team":"Corporate Functions","title":"Chief Of Staff To The Office Of The CIO"}
 {"company":"Apple","first_seen":"2026-12-19","id":"apple:apple:200701448","location":"United States of America","posted":"2026-12-19","team":"Machine Learning and AI","title":"Data Scientist,  Apple Wallet  Analytics"}
 {"company":"Apple","first_seen":"2026-12-18","id":"apple:apple:200701450","location":"Singapore","posted":"2026-12-18","team":"Corporate Functions","title":"Project Manager, Automation - Apple Store Online User Acceptance Testing (UAT)"}
 {"company":"Apple","first_seen":"2026-12-18","id":"apple:apple:200701471","location":"United States of America","posted":"2026-12-18","team":"Apple Retail","title":"US-Business Pro"}
@@ -5272,6 +5261,7 @@
 {"company":"Apple","first_seen":"2026-12-22","id":"apple:apple:200702186","location":"Spain","posted":"2026-12-21","team":"Corporate Functions","title":"Administrative Assistant"}
 {"company":"Apple","first_seen":"2026-12-23","id":"apple:apple:200702187","location":"China","posted":"2026-12-23","team":"Operations and Supply Chain","title":"Environmental Aﬀairs Program Manager"}
 {"company":"Apple","first_seen":"2026-12-22","id":"apple:apple:200702207","location":"Brazil","posted":"2026-12-22","team":"Corporate Functions","title":"Executive Assistant"}
+{"company":"Apple","first_seen":"2026-12-23","id":"apple:apple:200702246","location":"United States of America","posted":"2026-12-23","team":"Apple Retail","title":"US-Manager"}
 {"company":"Apple","first_seen":"2026-12-22","id":"apple:apple:200702253","location":"United States of America","posted":"2026-12-21","team":"Apple Retail","title":"US-Operations Specialist"}
 {"company":"Apple","first_seen":"2026-12-22","id":"apple:apple:200702264","location":"United States of America","posted":"2026-12-21","team":"Hardware","title":"Power System Design and Integration Engineer"}
 {"company":"Apple","first_seen":"2026-12-22","id":"apple:apple:200702270","location":"United States of America","posted":"2026-12-22","team":"Hardware","title":"Analog IC Design Engineer"}
@@ -5285,25 +5275,36 @@
 {"company":"Apple","first_seen":"2026-12-22","id":"apple:apple:200702345","location":"United States of America","posted":"2026-12-21","skills":["agile"],"team":"Sales and Business Development","title":"Manager, ASO Ops Optimization, Solution Management"}
 {"company":"Apple","first_seen":"2026-12-22","id":"apple:apple:200702352","location":"United States of America","posted":"2026-12-22","skills":["negotiation"],"team":"Sales and Business Development","title":"Business Development Partner Manager - Retail Channel"}
 {"company":"Apple","first_seen":"2026-12-22","id":"apple:apple:200702355","location":"United States of America","posted":"2026-12-22","team":"Marketing","title":"Sales Events Program Manager- Apple Ads"}
+{"company":"Apple","first_seen":"2026-12-23","id":"apple:apple:200702365","location":"United States of America","posted":"2026-12-23","team":"Marketing","title":"Director, Financial Products"}
 {"company":"Apple","first_seen":"2026-12-23","id":"apple:apple:200702370","location":"Singapore","posted":"2026-12-23","team":"Marketing","title":"Marketing Manager, Apple Services (SEA)"}
 {"company":"Apple","first_seen":"2026-12-22","id":"apple:apple:200702391","location":"United States of America","posted":"2026-12-22","team":"Software and Services","title":"App Intents Framework Engineer"}
 {"company":"Apple","first_seen":"2026-12-22","id":"apple:apple:200702392","location":"China","posted":"2026-12-22","team":"Software and Services","title":"Revenue Strategy Lead, Apple Ads"}
 {"company":"Apple","first_seen":"2026-12-22","id":"apple:apple:200702418","location":"United States of America","posted":"2026-12-22","skills":["linux"],"team":"Software and Services","title":"Compute Runtime Software Engineer"}
 {"company":"Apple","first_seen":"2026-12-22","id":"apple:apple:200702422","location":"India","posted":"2026-12-22","skills":["ml"],"team":"Operations and Supply Chain","title":"ML System Software Engineer"}
 {"company":"Apple","employment":"internship","first_seen":"2026-12-23","id":"apple:apple:200702468","location":"China","posted":"2026-12-23","team":"Software and Services","title":"Software Development/iOS Accessibility QA Engineer Intern"}
+{"company":"Apple","first_seen":"2026-12-23","id":"apple:apple:200702510","location":"United States of America","posted":"2026-12-23","team":"Apple Retail","title":"US-Lead Genius"}
 {"company":"Apple","first_seen":"2026-12-23","id":"apple:apple:200702516","location":"United States of America","posted":"2026-12-22","team":"Apple Retail","title":"US-Store Leader"}
 {"company":"Apple","first_seen":"2026-12-22","id":"apple:apple:200702523","location":"United States of America","posted":"2026-12-22","team":"Marketing","title":"Product Launch Manager, WW Marketing"}
+{"company":"Apple","first_seen":"2026-12-23","id":"apple:apple:200702526","location":"United States of America","posted":"2026-12-23","team":"Apple Retail","title":"US-Genius"}
+{"company":"Apple","first_seen":"2026-12-23","id":"apple:apple:200702527","location":"United States of America","posted":"2026-12-23","skills":["swift"],"team":"Software and Services","title":"RealityKit Framework Engineer, Vision Products Software"}
 {"company":"Apple","first_seen":"2026-12-22","id":"apple:apple:200702531","location":"United States of America","posted":"2026-12-22","team":"Marketing","title":"Product Launch Manager, WW Marketing"}
 {"company":"Apple","first_seen":"2026-12-22","id":"apple:apple:200702536","location":"United States of America","posted":"2026-12-22","skills":["supply_chain"],"team":"Sales and Business Development","title":"ASO Readiness Program Manager"}
 {"company":"Apple","first_seen":"2026-12-22","id":"apple:apple:200702563","location":"United States of America","posted":"2026-12-22","team":"Sales and Business Development","title":"Regional Manager, Channel Retail"}
+{"company":"Apple","first_seen":"2026-12-23","id":"apple:apple:200702566","location":"United States of America","posted":"2026-12-23","team":"Apple Retail","title":"US-Technical Specialist"}
+{"company":"Apple","first_seen":"2026-12-23","id":"apple:apple:200702567","location":"United States of America","posted":"2026-12-23","team":"Apple Retail","title":"US-Technical Specialist"}
+{"company":"Apple","first_seen":"2026-12-23","id":"apple:apple:200702568","location":"United States of America","posted":"2026-12-23","team":"Apple Retail","title":"US-Technical Specialist"}
 {"company":"Apple","first_seen":"2026-12-22","id":"apple:apple:200702572","location":"United States of America","posted":"2026-12-22","skills":["ml"],"team":"Software and Services","title":"Computational Photography/Computer Vision Machine Learning Engineer"}
 {"company":"Apple","first_seen":"2026-12-22","id":"apple:apple:200702574","location":"United States of America","posted":"2026-12-22","skills":["ml"],"team":"Software and Services","title":"Machine Learning Research Engineer, Graphics & Compute Accel"}
 {"company":"Apple","first_seen":"2026-12-22","id":"apple:apple:200702578","location":"United States of America","posted":"2026-12-22","team":"Software and Services","title":"Software Development Engineer in Test"}
 {"company":"Apple","first_seen":"2026-12-22","id":"apple:apple:200702580","location":"United States of America","posted":"2026-12-22","team":"Software and Services","title":"Software Engineer - Device Management & Partners, CoreOS"}
+{"company":"Apple","first_seen":"2026-12-23","id":"apple:apple:200702581","location":"United States of America","posted":"2026-12-23","skills":["ml"],"team":"Hardware","title":"ML Data Operations - Lead  (SCV)"}
 {"company":"Apple","first_seen":"2026-12-22","id":"apple:apple:200702583","location":"United States of America","posted":"2026-12-22","team":"Software and Services","title":"Job Title Software Development Engineer in Test - Charging & Inductive Power"}
 {"company":"Apple","first_seen":"2026-12-23","id":"apple:apple:200702588","location":"United States of America","posted":"2026-12-22","team":"Software and Services","title":"Business Operations Project Manager, Marketplace Platforms & Technologies"}
+{"company":"Apple","first_seen":"2026-12-23","id":"apple:apple:200702595","location":"United States of America","posted":"2026-12-23","team":"Apple Retail","title":"US-Manager"}
+{"company":"Apple","first_seen":"2026-12-23","id":"apple:apple:200702600","location":"United States of America","posted":"2026-12-23","team":"Apple Retail","title":"US-Manager"}
 {"company":"Apple","first_seen":"2026-12-22","id":"apple:apple:200702641","location":"United States of America","posted":"2026-12-22","team":"Marketing","title":"Growth Accounts - Client Strategist"}
 {"company":"Apple","first_seen":"2026-12-23","id":"apple:apple:200702654","location":"United States of America","posted":"2026-12-23","team":"Apple Retail","title":"US-Manager"}
+{"company":"Apple","first_seen":"2026-12-23","id":"apple:apple:200702655","location":"United States of America","posted":"2026-12-23","team":"Apple Retail","title":"US-Senior Manager"}
 {"company":"Apple","first_seen":"2026-12-23","id":"apple:apple:200702659","location":"United States of America","posted":"2026-12-22","team":"Machine Learning and AI","title":"Sr. Engineering Program Manager, Apple Information Security"}
 {"company":"Apple","first_seen":"2026-12-23","id":"apple:apple:200702661","location":"United States of America","posted":"2026-12-22","team":"Machine Learning and AI","title":"Engineering Program Manager, Apple Information Security"}
 {"company":"Apple","first_seen":"2026-12-23","id":"apple:apple:200702662","location":"United States of America","posted":"2026-12-23","team":"Hardware","title":" Noise & Vibration Engineer"}
@@ -5312,3 +5313,23 @@
 {"company":"Apple","first_seen":"2026-12-23","id":"apple:apple:200702696","location":"Taiwan","posted":"2026-12-23","team":"Hardware","title":"Senior Process Integration Engineer"}
 {"company":"Apple","employment":"contract","first_seen":"2026-12-23","id":"apple:apple:200702697","location":"Singapore","posted":"2026-12-23","skills":["payroll"],"team":"Corporate Functions","title":"Talent Specialist, 12 months contract"}
 {"company":"Apple","first_seen":"2026-12-23","id":"apple:apple:200702730","location":"China","posted":"2026-12-23","skills":["supply_chain"],"team":"Support and Service","title":"ASO Readiness Program Manager"}
+{"company":"Apple","first_seen":"2026-12-23","id":"apple:apple:200702747","location":"China","posted":"2026-12-23","skills":["ml","llm"],"team":"Machine Learning and AI","title":"Machine Learning Engineer - NLP/LLM (2027 New Grad)"}
+{"company":"Apple","first_seen":"2026-12-23","id":"apple:apple:200702759","location":"United States of America","posted":"2026-12-23","team":"Apple Retail","title":"US-Technical Specialist"}
+{"company":"Apple","first_seen":"2026-12-23","id":"apple:apple:200702780","location":"United States of America","posted":"2026-12-23","team":"Hardware","title":"FE Engineer"}
+{"company":"Apple","first_seen":"2026-12-23","id":"apple:apple:200702782","location":"United States of America","posted":"2026-12-23","team":"Apple Retail","title":"US-Manager"}
+{"company":"Apple","first_seen":"2026-12-23","id":"apple:apple:200702794","location":"United States of America","posted":"2026-12-23","team":"Hardware","title":"Cellular System Performance Characterization Engineer"}
+{"company":"Apple","first_seen":"2026-12-23","id":"apple:apple:200702796","location":"United States of America","posted":"2026-12-23","team":"Hardware","title":"Cellular System Performance Characterization Engineer"}
+{"company":"Apple","first_seen":"2026-12-23","id":"apple:apple:200702797","location":"United States of America","posted":"2026-12-23","team":"Software and Services","title":"Software Engineer, Commerce Engineering"}
+{"company":"Apple","first_seen":"2026-12-23","id":"apple:apple:200702798","location":"United States of America","posted":"2026-12-23","skills":["ml"],"team":"Hardware","title":"ML Data Operations - Lead (Philadelphia)"}
+{"company":"Apple","first_seen":"2026-12-23","id":"apple:apple:200702799","location":"United States of America","posted":"2026-12-23","remote":true,"team":"Corporate Functions","title":"Retail People Business Partner"}
+{"company":"Apple","first_seen":"2026-12-23","id":"apple:apple:200702805","location":"United States of America","posted":"2026-12-23","skills":["ml"],"team":"Hardware","title":"ML Data Operations - Lead (New York)"}
+{"company":"Apple","first_seen":"2026-12-23","id":"apple:apple:200702820","location":"United States of America","posted":"2026-12-23","skills":["ml"],"team":"Hardware","title":"AI Application Engineer"}
+{"company":"Apple","first_seen":"2026-12-23","id":"apple:apple:200702823","location":"United States of America","posted":"2026-12-23","skills":["ml"],"team":"Hardware","title":"ML Data Operations - Lead (Atlanta)"}
+{"company":"Apple","first_seen":"2026-12-23","id":"apple:apple:200702825","location":"United States of America","posted":"2026-12-23","skills":["ml"],"team":"Hardware","title":"ML Data Operations - Lead (Atlanta)"}
+{"company":"Apple","first_seen":"2026-12-23","id":"apple:apple:200702827","location":"United States of America","posted":"2026-12-23","skills":["ml"],"team":"Hardware","title":"ML Data Operations - Lead  (SCV)"}
+{"company":"Apple","first_seen":"2026-12-23","id":"apple:apple:200702829","location":"United States of America","posted":"2026-12-23","skills":["ml"],"team":"Hardware","title":"ML Data Operations - Lead  (Tempe)"}
+{"company":"Apple","first_seen":"2026-12-23","id":"apple:apple:200702830","location":"United States of America","posted":"2026-12-23","skills":["ml"],"team":"Hardware","title":"ML Data Operations - Lead  (Tempe)"}
+{"company":"Apple","first_seen":"2026-12-23","id":"apple:apple:200702834","location":"United States of America","posted":"2026-12-23","team":"Software and Services","title":"Software Development Engineer - Wireless Technologies & Ecosystems"}
+{"company":"Apple","first_seen":"2026-12-23","id":"apple:apple:200702839","location":"United States of America","posted":"2026-12-23","team":"Software and Services","title":"Senior Wireless Standard Engineer - Wireless Technologies & Ecosystems"}
+{"company":"Apple","first_seen":"2026-12-23","id":"apple:apple:200702844","location":"United States of America","posted":"2026-12-23","team":"Software and Services","title":"Wireless Software Development Engineer, Wireless Technologies & Ecosystems"}
+{"company":"Apple","first_seen":"2026-12-23","id":"apple:apple:200702849","location":"United States of America","posted":"2026-12-23","team":"Software and Services","title":"Junior 3D Production Artist, Vision Products Software"}

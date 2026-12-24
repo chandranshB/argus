@@ -39,8 +39,8 @@
 {"closed_at":"2026-11-09","company":"Max Hospitality","first_seen":"2026-10-24","id":"paycom:1BE0B741A3A2F40DEEAA0CAC55527FE0:172473","location":"United States","posted":"2025-02-07","team":"Restaurant - Food Service","title":"Busser/Support"}
 {"closed_at":"2026-12-16","company":"Max Hospitality","first_seen":"2026-10-26","id":"paycom:1BE0B741A3A2F40DEEAA0CAC55527FE0:172581","location":"HARTFORD, CT 06103; Hartford , CT 06103","title":"Barback"}
 {"company":"Max Hospitality","first_seen":"2026-10-26","id":"paycom:1BE0B741A3A2F40DEEAA0CAC55527FE0:172612","location":"WEST HARTFORD, CT 06107","title":"Pizza Cook"}
-{"company":"Max Hospitality","first_seen":"2026-10-28","id":"paycom:1BE0B741A3A2F40DEEAA0CAC55527FE0:172678","location":"LONGMEADOW, MA 01106","title":"Dishwasher"}
-{"company":"Max Hospitality","first_seen":"2026-11-25","id":"paycom:1BE0B741A3A2F40DEEAA0CAC55527FE0:172691","location":"LONGMEADOW, MA 01106","reposts":3,"title":"Line Cook"}
+{"closed_at":"2026-12-23","company":"Max Hospitality","first_seen":"2026-10-28","id":"paycom:1BE0B741A3A2F40DEEAA0CAC55527FE0:172678","location":"LONGMEADOW, MA 01106","title":"Dishwasher"}
+{"closed_at":"2026-12-23","company":"Max Hospitality","first_seen":"2026-11-25","id":"paycom:1BE0B741A3A2F40DEEAA0CAC55527FE0:172691","location":"LONGMEADOW, MA 01106","reposts":3,"title":"Line Cook"}
 {"company":"Max Hospitality","first_seen":"2026-11-25","id":"paycom:1BE0B741A3A2F40DEEAA0CAC55527FE0:172849","location":"GLASTONBURY, CT 06033","reposts":2,"title":"Pantry Cook"}
 {"closed_at":"2026-12-02","company":"Max Hospitality","first_seen":"2026-11-25","id":"paycom:1BE0B741A3A2F40DEEAA0CAC55527FE0:173125","location":"AVON, CT 06001","title":"Server - Open Availability"}
 {"closed_at":"2026-12-03","company":"Max Hospitality","first_seen":"2026-11-25","id":"paycom:1BE0B741A3A2F40DEEAA0CAC55527FE0:173212","location":"WEST HARTFORD, CT 06107","title":"Server - Lunch Shift"}
@@ -70,3 +70,7 @@
 {"company":"Max Hospitality","first_seen":"2026-12-18","id":"paycom:1BE0B741A3A2F40DEEAA0CAC55527FE0:175583","location":"Springfield, MA 01105","title":"Lead Line Cook"}
 {"company":"Max Hospitality","first_seen":"2026-12-21","id":"paycom:1BE0B741A3A2F40DEEAA0CAC55527FE0:175684","location":"AVON, CT 06001","reposts":3,"title":"Busser"}
 {"company":"Max Hospitality","employment":"full_time","first_seen":"2026-12-21","id":"paycom:1BE0B741A3A2F40DEEAA0CAC55527FE0:175738","location":"AVON, CT 06001","title":"Host (Manager)"}
+{"company":"Max Hospitality","first_seen":"2026-12-23","id":"paycom:1BE0B741A3A2F40DEEAA0CAC55527FE0:175930","location":"HARTFORD, CT 06103","reposts":1,"title":"Dining Room Manager"}
+{"company":"Max Hospitality","first_seen":"2026-12-23","id":"paycom:1BE0B741A3A2F40DEEAA0CAC55527FE0:175934","location":"LONGMEADOW, MA 01106","reposts":3,"title":"Line Cook"}
+{"company":"Max Hospitality","first_seen":"2026-12-23","id":"paycom:1BE0B741A3A2F40DEEAA0CAC55527FE0:175948","location":"LONGMEADOW, MA 01106","reposts":2,"title":"Dishwasher"}
+{"company":"Max Hospitality","first_seen":"2026-12-23","id":"paycom:1BE0B741A3A2F40DEEAA0CAC55527FE0:175964","location":"GLASTONBURY, CT 06033","title":"Experienced Line Cook"}

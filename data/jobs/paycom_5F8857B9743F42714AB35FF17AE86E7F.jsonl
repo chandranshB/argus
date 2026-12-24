@@ -35,7 +35,7 @@
 {"company":"The Loren Group","first_seen":"2026-11-25","id":"paycom:5F8857B9743F42714AB35FF17AE86E7F:253804","location":"San Antonio, TX 78205","reposts":1,"title":"Night Auditor"}
 {"closed_at":"2026-12-01","company":"The Loren Group","first_seen":"2026-11-25","id":"paycom:5F8857B9743F42714AB35FF17AE86E7F:253986","location":"San Antonio, TX 78205","title":"PM Engineer II"}
 {"company":"The Loren Group","first_seen":"2026-11-25","id":"paycom:5F8857B9743F42714AB35FF17AE86E7F:254321","location":"San Antonio, TX 78205","reposts":2,"title":"Dishwasher"}
-{"company":"The Loren Group","first_seen":"2026-11-25","id":"paycom:5F8857B9743F42714AB35FF17AE86E7F:254484","location":"AUSTIN, TX 78704","title":"Hotel Head Chef"}
+{"closed_at":"2026-12-23","company":"The Loren Group","first_seen":"2026-11-25","id":"paycom:5F8857B9743F42714AB35FF17AE86E7F:254484","location":"AUSTIN, TX 78704","title":"Hotel Head Chef"}
 {"company":"The Loren Group","first_seen":"2026-11-25","id":"paycom:5F8857B9743F42714AB35FF17AE86E7F:254542","location":"San Antonio, TX 78205","title":"Restaurant Host"}
 {"company":"The Loren Group","first_seen":"2026-11-25","id":"paycom:5F8857B9743F42714AB35FF17AE86E7F:254550","location":"San Antonio, TX 78205","reposts":2,"title":"Server AM"}
 {"company":"The Loren Group","first_seen":"2026-11-25","id":"paycom:5F8857B9743F42714AB35FF17AE86E7F:254557","location":"San Antonio, TX 78205","reposts":2,"title":"Bartender PM"}
@@ -43,11 +43,11 @@
 {"company":"The Loren Group","first_seen":"2026-11-25","id":"paycom:5F8857B9743F42714AB35FF17AE86E7F:254689","location":"AUSTIN, TX 78704","title":"Area Director of Sales and Marketing"}
 {"company":"The Loren Group","first_seen":"2026-11-26","id":"paycom:5F8857B9743F42714AB35FF17AE86E7F:255191","location":"San Antonio, TX 78205","title":"Barista"}
 {"company":"The Loren Group","first_seen":"2026-12-01","id":"paycom:5F8857B9743F42714AB35FF17AE86E7F:255656","location":"San Antonio, TX 78205","reposts":2,"title":"Cook"}
-{"company":"The Loren Group","employment":"part_time","first_seen":"2026-12-03","id":"paycom:5F8857B9743F42714AB35FF17AE86E7F:256169","location":"San Antonio, TX 78205","title":"Part-Time PM Engineer II"}
+{"closed_at":"2026-12-23","company":"The Loren Group","employment":"part_time","first_seen":"2026-12-03","id":"paycom:5F8857B9743F42714AB35FF17AE86E7F:256169","location":"San Antonio, TX 78205","title":"Part-Time PM Engineer II"}
 {"company":"The Loren Group","first_seen":"2026-12-04","id":"paycom:5F8857B9743F42714AB35FF17AE86E7F:256499","location":"San Antonio, TX 78205","title":"Conference Services Manager"}
-{"company":"The Loren Group","first_seen":"2026-12-08","id":"paycom:5F8857B9743F42714AB35FF17AE86E7F:256782","location":"San Antonio, TX 78205","reposts":1,"title":"On-Call Security Officer"}
+{"closed_at":"2026-12-23","company":"The Loren Group","first_seen":"2026-12-08","id":"paycom:5F8857B9743F42714AB35FF17AE86E7F:256782","location":"San Antonio, TX 78205","reposts":1,"title":"On-Call Security Officer"}
 {"company":"The Loren Group","first_seen":"2026-12-08","id":"paycom:5F8857B9743F42714AB35FF17AE86E7F:256803","location":"AUSTIN, TX 78704","reposts":1,"title":"Night Auditor"}
-{"company":"The Loren Group","first_seen":"2026-12-08","id":"paycom:5F8857B9743F42714AB35FF17AE86E7F:256947","location":"San Antonio, TX 78205","reposts":1,"title":"Server Assistant"}
+{"closed_at":"2026-12-23","company":"The Loren Group","first_seen":"2026-12-08","id":"paycom:5F8857B9743F42714AB35FF17AE86E7F:256947","location":"San Antonio, TX 78205","reposts":1,"title":"Server Assistant"}
 {"closed_at":"2026-12-22","company":"The Loren Group","first_seen":"2026-12-11","id":"paycom:5F8857B9743F42714AB35FF17AE86E7F:257411","location":"San Antonio, TX 78205","title":"MiniBar Attendant"}
 {"company":"The Loren Group","first_seen":"2026-12-11","id":"paycom:5F8857B9743F42714AB35FF17AE86E7F:257426","location":"San Antonio, TX 78205","reposts":1,"title":"In Room Dining Server"}
 {"company":"The Loren Group","employment":"full_time","first_seen":"2026-12-15","id":"paycom:5F8857B9743F42714AB35FF17AE86E7F:258084","location":"San Antonio, TX 78205","title":"Senior Group Sales Manager"}
@@ -55,3 +55,4 @@
 {"company":"The Loren Group","employment":"full_time","first_seen":"2026-12-20","id":"paycom:5F8857B9743F42714AB35FF17AE86E7F:258980","location":"AUSTIN, TX 78704","title":"Senior Marketing Manager"}
 {"company":"The Loren Group","first_seen":"2026-12-21","id":"paycom:5F8857B9743F42714AB35FF17AE86E7F:259097","location":"San Antonio, TX 78205","title":"Room Attendant"}
 {"company":"The Loren Group","first_seen":"2026-12-22","id":"paycom:5F8857B9743F42714AB35FF17AE86E7F:259219","location":"San Antonio, TX 78205","reposts":1,"title":"Minibar Attendant"}
+{"company":"The Loren Group","first_seen":"2026-12-23","id":"paycom:5F8857B9743F42714AB35FF17AE86E7F:259489","location":"San Antonio, TX 78205","title":"Overnight Security/Engineer"}

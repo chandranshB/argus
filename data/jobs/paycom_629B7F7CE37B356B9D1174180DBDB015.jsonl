@@ -75,7 +75,7 @@
 {"closed_at":"2026-10-15","company":"Mercy House","employment":"full_time","first_seen":"2026-10-04","id":"paycom:629B7F7CE37B356B9D1174180DBDB015:149122","location":"United States","posted":"2024-08-08","title":"Housing Navigator (7052)"}
 {"company":"Mercy House","employment":"part_time","first_seen":"2026-10-04","id":"paycom:629B7F7CE37B356B9D1174180DBDB015:149141","location":"Huntington Beach, CA 92647","title":"Shuttle Driver (7053)"}
 {"closed_at":"2026-12-11","company":"Mercy House","employment":"part_time","first_seen":"2026-10-04","id":"paycom:629B7F7CE37B356B9D1174180DBDB015:149154","location":"Huntington Beach, CA 92647","title":"Shelter Specialist (7054)"}
-{"company":"Mercy House","employment":"full_time","first_seen":"2026-10-05","id":"paycom:629B7F7CE37B356B9D1174180DBDB015:149320","location":"Santa Ana, CA 92705","title":"ECM Care Coordinator (7055)"}
+{"closed_at":"2026-12-23","company":"Mercy House","employment":"full_time","first_seen":"2026-10-05","id":"paycom:629B7F7CE37B356B9D1174180DBDB015:149320","location":"Santa Ana, CA 92705","title":"ECM Care Coordinator (7055)"}
 {"company":"Mercy House","employment":"full_time","first_seen":"2026-10-08","id":"paycom:629B7F7CE37B356B9D1174180DBDB015:149548","location":"Buena Park, CA 90620","title":"Shuttle Driver (7076)"}
 {"closed_at":"2026-11-25","company":"Mercy House","employment":"full_time","first_seen":"2026-10-08","id":"paycom:629B7F7CE37B356B9D1174180DBDB015:149662","location":"United States","posted":"2024-08-08","team":"Case Management","title":"Case Manager - Rapid Rehousing (7075)"}
 {"company":"Mercy House","employment":"full_time","first_seen":"2026-10-08","id":"paycom:629B7F7CE37B356B9D1174180DBDB015:149903","location":"Buena Park, CA 90620","title":"Shelter Specialist (7103)"}
@@ -149,6 +149,8 @@
 {"company":"Mercy House","employment":"part_time","first_seen":"2026-12-19","id":"paycom:629B7F7CE37B356B9D1174180DBDB015:161008","location":"Santa Ana, CA 92705","title":"Leasing Specialist (Part-Time) (7727)"}
 {"company":"Mercy House","employment":"full_time","first_seen":"2026-12-20","id":"paycom:629B7F7CE37B356B9D1174180DBDB015:161220","location":"Oxnard, CA 93030","title":"Outreach Specialist (7751)"}
 {"company":"Mercy House","employment":"full_time","first_seen":"2026-12-22","id":"paycom:629B7F7CE37B356B9D1174180DBDB015:162185","location":"Santa Ana, CA 92705","skills":["employee_relations"],"title":"Employee Relations Specialist (7774)"}
+{"company":"Mercy House","employment":"part_time","first_seen":"2026-12-23","id":"paycom:629B7F7CE37B356B9D1174180DBDB015:162436","location":"Phoenix, AZ 85008","title":"Site Lead (Weekend PM Shift)  (7792)"}
+{"company":"Mercy House","employment":"full_time","first_seen":"2026-12-23","id":"paycom:629B7F7CE37B356B9D1174180DBDB015:162455","location":"Santa Ana, CA 92705","title":"HR Recruiter - Entry-Level (7793)"}
 {"company":"Mercy House","first_seen":"2026-10-01","id":"paycom:629B7F7CE37B356B9D1174180DBDB015:58931","location":"Ventura, CA 93003; Oxnard , CA 93030","title":"Homeless Shelter Site Attendant - ON CALL (3116)"}
 {"company":"Mercy House","first_seen":"2026-10-01","id":"paycom:629B7F7CE37B356B9D1174180DBDB015:88903","location":"Phoenix, AZ 85008","title":"Shelter Specialist (4239)"}
 {"company":"Mercy House","employment":"full_time","first_seen":"2026-10-01","id":"paycom:629B7F7CE37B356B9D1174180DBDB015:97174","location":"Phoenix, AZ 85040","title":"Housing Solutions Case Manager, H2O (4576)"}
