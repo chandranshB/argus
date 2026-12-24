@@ -8,7 +8,7 @@
 {"company":"Astroscale","first_seen":"2026-11-08","id":"bamboohr:astroscale:548","location":"Tokyo, Sumida-ku","team":"Astroscale Japan / Engineering","title":"Eng9_サテライトシステムエンジニア /Satellite System Engineer"}
 {"company":"Astroscale","first_seen":"2026-11-08","id":"bamboohr:astroscale:552","location":"Tokyo, Sumida-ku","team":"Astroscale Japan / Engineering","title":"Eng12_電気エンジニア / Electrical Engineer"}
 {"company":"Astroscale","first_seen":"2026-11-08","id":"bamboohr:astroscale:598","location":"Tokyo, Sumida-ku","team":"Astroscale Japan / Engineering","title":"Eng21_GNCハードウェアエンジニア/ GNC Hardware Engineer"}
-{"company":"Astroscale","first_seen":"2026-11-08","id":"bamboohr:astroscale:599","location":"Tokyo, Sumida-ku","team":"Astroscale Japan / Programs","title":"ProG1_プログラムマネージャー / Program Manager"}
+{"closed_at":"2026-12-24","company":"Astroscale","first_seen":"2026-11-08","id":"bamboohr:astroscale:599","location":"Tokyo, Sumida-ku","team":"Astroscale Japan / Programs","title":"ProG1_プログラムマネージャー / Program Manager"}
 {"company":"Astroscale","first_seen":"2026-11-08","id":"bamboohr:astroscale:608","location":"Tokyo, Sumida-ku","team":"Astroscale Japan / Engineering","title":"Eng209_衛星運用エンジニア/ Satellite Operation Engineer"}
 {"company":"Astroscale","first_seen":"2026-11-08","id":"bamboohr:astroscale:621","location":"Tokyo, Sumida-ku","team":"Astroscale Japan / Engineering","title":"Eng16_シニアロボティクスエンジニア / Senior Robotics Engineer"}
 {"company":"Astroscale","first_seen":"2026-11-08","id":"bamboohr:astroscale:626","location":"Tokyo, Sumida-ku","team":"Astroscale Japan / Engineering","title":"Eng28_シニアコンピュータービジョンエンジニア / Senior Computer Vision Engineer"}
@@ -23,7 +23,7 @@
 {"company":"Astroscale","first_seen":"2026-11-08","id":"bamboohr:astroscale:672","location":"France, Toulouse","team":"Flight Software","title":"Flight Software Engineer (M/F)"}
 {"company":"Astroscale","first_seen":"2026-11-08","id":"bamboohr:astroscale:680","location":"Oxfordshire UK, Didcot","team":"Algorithms","title":"Defence Flight Dynamics Engineer"}
 {"company":"Astroscale","first_seen":"2026-11-08","id":"bamboohr:astroscale:681","location":"Tokyo, Sumida-ku","team":"Astroscale Japan / Engineering","title":"ProD1_AIVプロダクションエンジニア/ AIV Production Engineer/"}
-{"company":"Astroscale","first_seen":"2026-12-10","id":"bamboohr:astroscale:687","location":"Oxfordshire UK, Didcot","team":"Avionics","title":"Communications Engineer"}
+{"closed_at":"2026-12-24","company":"Astroscale","first_seen":"2026-12-10","id":"bamboohr:astroscale:687","location":"Oxfordshire UK, Didcot","team":"Avionics","title":"Communications Engineer"}
 {"closed_at":"2026-11-21","company":"Astroscale","first_seen":"2026-11-08","id":"bamboohr:astroscale:688","location":"Tokyo, Sumida-ku","team":"Office of CFO","title":"Accounting Manager/Senior Accountant"}
 {"closed_at":"2026-12-14","company":"Astroscale","first_seen":"2026-11-08","id":"bamboohr:astroscale:689","location":"Oxfordshire UK, Didcot","team":"CV & Robotics","title":"Senior Computer Vision Engineer"}
 {"company":"Astroscale","first_seen":"2026-11-08","id":"bamboohr:astroscale:690","location":"Oxfordshire UK, Didcot","team":"Mission Operations","title":"Senior Mission Operations Engineer"}
@@ -42,7 +42,7 @@
 {"company":"Astroscale","first_seen":"2026-11-08","id":"bamboohr:astroscale:717","location":"Tokyo, Sumida-ku","team":"Global IT & Security","title":"Security Risk & Governance (Sr.) Manager"}
 {"closed_at":"2026-12-08","company":"Astroscale","first_seen":"2026-11-08","id":"bamboohr:astroscale:720","location":"Tokyo, Sumida-ku","team":"Astroscale Japan / IT","title":"IT1_ITインフラストラクチャー　スペシャリスト/IT Infrastructure Specialist"}
 {"closed_at":"2026-12-07","company":"Astroscale","first_seen":"2026-11-08","id":"bamboohr:astroscale:721","location":"Tokyo, Sumida-ku","team":"Astroscale Japan / IT","title":"IT2_ジュニアクラウドアーキテクト/Junior Cloud Architect"}
-{"company":"Astroscale","first_seen":"2026-11-08","id":"bamboohr:astroscale:722","location":"Tokyo, Sumida-ku","team":"Astroscale Japan / IT","title":"IT3_IT プラットフォームエンジニア/IT Platform Engineer"}
+{"closed_at":"2026-12-24","company":"Astroscale","first_seen":"2026-11-08","id":"bamboohr:astroscale:722","location":"Tokyo, Sumida-ku","team":"Astroscale Japan / IT","title":"IT3_IT プラットフォームエンジニア/IT Platform Engineer"}
 {"company":"Astroscale","first_seen":"2026-11-08","id":"bamboohr:astroscale:727","location":"Oxfordshire UK, Didcot","team":"Programmes","title":"Senior Project Manager"}
 {"company":"Astroscale","first_seen":"2026-11-08","id":"bamboohr:astroscale:728","location":"Oxfordshire UK, Didcot","team":"Algorithms","title":"Flight Dynamics Engineer"}
 {"company":"Astroscale","first_seen":"2026-11-26","id":"bamboohr:astroscale:729","location":"Oxfordshire UK, Didcot","skills":["procurement"],"team":"Procurement","title":"Project Procurement Manager"}
@@ -73,3 +73,5 @@
 {"company":"Astroscale","first_seen":"2026-12-16","id":"bamboohr:astroscale:764","location":"Oxfordshire UK, Didcot","team":"Legal Policy & Regulation","title":"Legal Officer - Civil"}
 {"company":"Astroscale","first_seen":"2026-12-17","id":"bamboohr:astroscale:766","location":"Oxfordshire UK, Didcot","team":"Business Development","title":"Business Development Manager"}
 {"company":"Astroscale","first_seen":"2026-12-21","id":"bamboohr:astroscale:767","location":"France, Toulouse","team":"Software","title":"DevSecOps Engineer (M/F)"}
+{"company":"Astroscale","first_seen":"2026-12-24","id":"bamboohr:astroscale:769","location":"Oxfordshire UK, Didcot","team":"Commercial","title":"Senior Mission Concepts Engineer"}
+{"company":"Astroscale","first_seen":"2026-12-24","id":"bamboohr:astroscale:770","location":"Oxfordshire UK, Didcot","team":"Mission & Systems","title":"Standard or Senior Ground Systems Engineer"}

@@ -9,22 +9,24 @@
 {"closed_at":"2026-12-03","company":"The Crane Resort","first_seen":"2026-11-12","id":"bamboohr:thecrane:144","location":"St. Philip, St. Philip","team":"Laundry","title":"Laundry Attendant"}
 {"closed_at":"2026-12-03","company":"The Crane Resort","first_seen":"2026-11-08","id":"bamboohr:thecrane:145","location":"Crane, St. Philip","team":"Property Operating Maintenance","title":"Appliance Technician"}
 {"closed_at":"2026-11-25","company":"The Crane Resort","first_seen":"2026-11-18","id":"bamboohr:thecrane:148","location":"Crane, St. Philip","team":"Housekeeping - Supervisors","title":"Residence Manager"}
-{"company":"The Crane Resort","first_seen":"2026-12-16","id":"bamboohr:thecrane:149","location":"St. Philip, St. Philip","team":"Laundry","title":"Laundry Supervisor"}
+{"closed_at":"2026-12-24","company":"The Crane Resort","first_seen":"2026-12-16","id":"bamboohr:thecrane:149","location":"St. Philip, St. Philip","team":"Laundry","title":"Laundry Supervisor"}
 {"company":"The Crane Resort","first_seen":"2026-12-11","id":"bamboohr:thecrane:153","location":"Crane, St. Philip","team":"Azure","title":"Restaurant Runner"}
 {"company":"The Crane Resort","first_seen":"2026-11-08","id":"bamboohr:thecrane:154","location":"Crane, St. Philip","team":"Bars","title":"Bartender"}
 {"company":"The Crane Resort","first_seen":"2026-11-08","id":"bamboohr:thecrane:156","location":"Crane, St. Philip","title":"Hostess"}
+{"company":"The Crane Resort","first_seen":"2026-12-24","id":"bamboohr:thecrane:159","location":"Crane, St. Philip","team":"Stewarding","title":"Kitchen Steward"}
 {"closed_at":"2026-12-23","company":"The Crane Resort","first_seen":"2026-11-08","id":"bamboohr:thecrane:160","location":"Crane, St. Philip","team":"Azure Kitchen","title":"1st Cook"}
 {"company":"The Crane Resort","first_seen":"2026-12-04","id":"bamboohr:thecrane:161","location":"Crane, St. Philip","team":"Bars","title":"Bar Porter"}
 {"company":"The Crane Resort","first_seen":"2026-11-08","id":"bamboohr:thecrane:169","location":"Crane, St. Philip","team":"Azure Kitchen","title":"Pantry Chef–Garde Manger & Cold Kitchen"}
 {"company":"The Crane Resort","first_seen":"2026-11-08","id":"bamboohr:thecrane:176","location":"Crane, St. Philip","team":"Azure Kitchen","title":"Pastry Cook"}
 {"company":"The Crane Resort","first_seen":"2026-11-17","id":"bamboohr:thecrane:177","location":"Crane, St. Philip","team":"Village Café","title":"Café Barista\\Retail Assistant"}
-{"company":"The Crane Resort","first_seen":"2026-12-04","id":"bamboohr:thecrane:180","location":"Crane, St. Philip","team":"Property Operating Maintenance","title":"Pool Technician"}
+{"closed_at":"2026-12-24","company":"The Crane Resort","first_seen":"2026-12-04","id":"bamboohr:thecrane:180","location":"Crane, St. Philip","team":"Property Operating Maintenance","title":"Pool Technician"}
 {"closed_at":"2026-12-04","company":"The Crane Resort","first_seen":"2026-11-11","id":"bamboohr:thecrane:181","location":"Crane, St. Philip","team":"Housekeeping - Others","title":"Room Care Attendant"}
 {"closed_at":"2026-11-19","company":"The Crane Resort","first_seen":"2026-11-08","id":"bamboohr:thecrane:182","location":"Crane, St. Philip","team":"Property Operating Maintenance","title":"Preventative Maintenance Technician"}
 {"company":"The Crane Resort","first_seen":"2026-11-08","id":"bamboohr:thecrane:186","location":"Crane, St. Philip","team":"Azure Kitchen","title":"Junior Sous Chef"}
 {"closed_at":"2026-12-03","company":"The Crane Resort","employment":"contract","first_seen":"2026-11-28","id":"bamboohr:thecrane:191","location":"Crane, St. Philip","team":"Housekeeping - Room Attendants","title":"Room Attendant (Contractor)"}
 {"company":"The Crane Resort","first_seen":"2026-12-23","id":"bamboohr:thecrane:192","location":"Crane, St. Philip","team":"Zen Kitchen","title":"Sushi Chef"}
 {"company":"The Crane Resort","first_seen":"2026-12-16","id":"bamboohr:thecrane:193","location":"Crane, St. Philip","team":"Housekeeping - Supervisors","title":"Public Area Supervisor"}
+{"company":"The Crane Resort","first_seen":"2026-12-24","id":"bamboohr:thecrane:195","location":"Crane, St. Philip","team":"Front Office","title":"Duty Manager"}
 {"company":"The Crane Resort","first_seen":"2026-12-04","id":"bamboohr:thecrane:204","location":"Crane, St. Philip","team":"Sales & Marketing","title":"Commercial Marketing Lead"}
 {"company":"The Crane Resort","first_seen":"2026-12-03","id":"bamboohr:thecrane:205","location":"Crane, St. Philip","team":"Sales & Marketing","title":"Marketing Coordinator"}
 {"closed_at":"2026-11-09","company":"The Crane Resort","first_seen":"2026-11-08","id":"bamboohr:thecrane:206","location":"Crane, St. Philip","team":"Front Office","title":"Front Office Agent"}
@@ -38,5 +40,7 @@
 {"closed_at":"2026-12-16","company":"The Crane Resort","first_seen":"2026-12-04","id":"bamboohr:thecrane:223","location":"Crane, St. Philip","team":"Property Operating Maintenance","title":"General Maintenance Worker"}
 {"closed_at":"2026-12-23","company":"The Crane Resort","first_seen":"2026-12-16","id":"bamboohr:thecrane:224","location":"Crane, St. Philip","team":"Front Office","title":"Front Office Supervisor"}
 {"company":"The Crane Resort","first_seen":"2026-12-23","id":"bamboohr:thecrane:225","location":"Crane, St. Philip","title":"Cook I, II & III"}
+{"company":"The Crane Resort","first_seen":"2026-12-24","id":"bamboohr:thecrane:226","location":"Crane, St. Philip","team":"Security","title":"Security Supervisor"}
+{"company":"The Crane Resort","first_seen":"2026-12-24","id":"bamboohr:thecrane:35","location":"Crane, St. Philip","team":"Security","title":"Security Officer"}
 {"closed_at":"2026-12-03","company":"The Crane Resort","first_seen":"2026-11-08","id":"bamboohr:thecrane:79","location":"Crane, St. Philip","team":"Landscaping","title":"Landscaper"}
 {"closed_at":"2026-12-09","company":"The Crane Resort","first_seen":"2026-11-09","id":"bamboohr:thecrane:80","location":"St. Philip","team":"East Resort","title":"Villa Attendant"}
