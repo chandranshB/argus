@@ -82,7 +82,7 @@
 {"company":"京东方","first_seen":"2026-11-09","id":"beisen:boe:880090216","location":"重庆市·沙坪坝区","posted":"2024-10-21","title":"厂务工程师(J47351)"}
 {"company":"京东方","first_seen":"2026-11-09","id":"beisen:boe:880090437","location":"重庆市·沙坪坝区","posted":"2024-11-07","title":"工艺开发岗（玻璃盖板/车载）(J47429)"}
 {"company":"京东方","first_seen":"2026-11-09","id":"beisen:boe:880090440","location":"重庆市·沙坪坝区","posted":"2024-11-07","title":"设备与工艺岗(J47428)"}
-{"company":"京东方","first_seen":"2026-11-09","id":"beisen:boe:880090724","location":"北京市","posted":"2024-11-21","title":"胸外科学科带头人(J44216)"}
+{"closed_at":"2026-12-25","company":"京东方","first_seen":"2026-11-09","id":"beisen:boe:880090724","location":"北京市","posted":"2024-11-21","title":"胸外科学科带头人(J44216)"}
 {"company":"京东方","first_seen":"2026-11-09","id":"beisen:boe:880090738","location":"北京市","posted":"2024-11-21","title":"皮肤科学科带头人/科主任-北京(J45150)"}
 {"company":"京东方","first_seen":"2026-11-09","id":"beisen:boe:880090972","location":"安徽省·合肥市·新站综合开发试验区","posted":"2024-12-09","title":"品质技术岗(J47594)"}
 {"company":"京东方","first_seen":"2026-11-09","id":"beisen:boe:880091352","location":"四川省·成都市·郫都区","posted":"2025-01-09","title":"结构设计岗(J47796)"}
@@ -150,7 +150,7 @@
 {"company":"京东方","first_seen":"2026-11-09","id":"beisen:boe:880099448","location":"北京市·房山区","posted":"2026-01-15","title":"高压氧医师岗(J51883)"}
 {"company":"京东方","first_seen":"2026-11-09","id":"beisen:boe:880099506","location":"北京市·朝阳区","posted":"2026-01-22","title":"医院市场客服经理(J51899)"}
 {"company":"京东方","first_seen":"2026-11-09","id":"beisen:boe:880099511","location":"北京市·大兴区","posted":"2026-01-22","title":"数字电路设计岗(J51923)"}
-{"company":"京东方","first_seen":"2026-11-09","id":"beisen:boe:880099545","location":"北京市·房山区","posted":"2026-01-26","title":"主诊医师岗(J51900)"}
+{"closed_at":"2026-12-25","company":"京东方","first_seen":"2026-11-09","id":"beisen:boe:880099545","location":"北京市·房山区","posted":"2026-01-26","title":"主诊医师岗(J51900)"}
 {"company":"京东方","first_seen":"2026-11-09","id":"beisen:boe:880099576","location":"北京市·朝阳区","posted":"2026-01-27","title":"妇产科主诊医师岗(J51947)"}
 {"company":"京东方","first_seen":"2026-11-09","id":"beisen:boe:880099591","location":"江苏省·苏州市·吴江区","posted":"2026-01-30","title":"专科推广岗(J51535)"}
 {"company":"京东方","first_seen":"2026-11-09","id":"beisen:boe:880099609","location":"北京市·大兴区","posted":"2026-02-05","title":"系统架构岗(J51964)"}
@@ -198,9 +198,9 @@
 {"company":"京东方","first_seen":"2026-11-09","id":"beisen:boe:880100391","location":"北京市","posted":"2026-05-12","title":"健康管理中心总检医师(J51968)"}
 {"company":"京东方","first_seen":"2026-11-09","id":"beisen:boe:880100392","location":"北京市·房山区","posted":"2026-05-12","title":"泌尿外科碎石技师(J52468)"}
 {"company":"京东方","first_seen":"2026-11-09","id":"beisen:boe:880100394","location":"北京市·房山区","posted":"2026-05-12","title":"脑电肌电技师岗(J52427)"}
-{"company":"京东方","first_seen":"2026-11-09","id":"beisen:boe:880100398","location":"北京市·房山区","posted":"2026-05-12","title":"高压氧技师(J52469)"}
+{"closed_at":"2026-12-25","company":"京东方","first_seen":"2026-11-09","id":"beisen:boe:880100398","location":"北京市·房山区","posted":"2026-05-12","title":"高压氧技师(J52469)"}
 {"company":"京东方","first_seen":"2026-11-09","id":"beisen:boe:880100400","location":"北京市·房山区","posted":"2026-05-12","title":"眼科技师(J52470)"}
-{"company":"京东方","first_seen":"2026-11-09","id":"beisen:boe:880100414","location":"北京市·房山区","posted":"2026-05-13","title":"耳鼻喉科技师岗(J52474)"}
+{"closed_at":"2026-12-25","company":"京东方","first_seen":"2026-11-09","id":"beisen:boe:880100414","location":"北京市·房山区","posted":"2026-05-13","title":"耳鼻喉科技师岗(J52474)"}
 {"company":"京东方","first_seen":"2026-11-09","id":"beisen:boe:880100424","location":"北京市·房山区","posted":"2026-05-13","title":"院感管理岗(J52451)"}
 {"company":"京东方","first_seen":"2026-11-09","id":"beisen:boe:880100432","location":"北京市·大兴区","posted":"2026-05-14","title":"器件集成设计岗（CAD）(J52418)"}
 {"company":"京东方","first_seen":"2026-11-09","id":"beisen:boe:880100434","location":"北京市·大兴区","posted":"2026-05-14","title":"数字电路验证岗位(J52416)"}
@@ -357,3 +357,7 @@
 {"company":"京东方","first_seen":"2026-12-23","id":"beisen:boe:880103892","location":"北京市·房山区","posted":"2026-12-23","title":"综合内科医师岗(J54934)"}
 {"company":"京东方","first_seen":"2026-12-23","id":"beisen:boe:880103895","location":"江苏省·苏州市·吴江区","posted":"2026-12-23","title":"英语内科/全科医师岗(J54935)"}
 {"company":"京东方","first_seen":"2026-12-24","id":"beisen:boe:880103915","location":"北京市·房山区","posted":"2026-12-24","title":"神经内科医师(J51859)"}
+{"company":"京东方","first_seen":"2026-12-25","id":"beisen:boe:880103928","location":"北京市·房山区","posted":"2026-12-25","title":"心内科医师（电生理）(J54968)"}
+{"company":"京东方","first_seen":"2026-12-25","id":"beisen:boe:880103931","location":"北京市·房山区","posted":"2026-12-25","title":"心外科医师（血管外）(J54962)"}
+{"company":"京东方","first_seen":"2026-12-25","id":"beisen:boe:880103933","location":"北京市·房山区","posted":"2026-12-25","title":"心内科医师（冠脉）(J54961)"}
+{"company":"京东方","first_seen":"2026-12-25","id":"beisen:boe:880103936","location":"北京市·房山区","posted":"2026-12-25","title":"放射科技师（初/中级）(J54959)"}

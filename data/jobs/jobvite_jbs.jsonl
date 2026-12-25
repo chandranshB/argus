@@ -461,7 +461,7 @@
 {"closed_at":"2026-12-16","company":"JBS","first_seen":"2026-12-09","id":"jobvite:jbs:oI9cBfwo","title":"GENERAL PRODUCTION - 1st SHIFT"}
 {"company":"JBS","first_seen":"2026-12-16","id":"jobvite:jbs:oI9eBfwq","title":"LIVE HAUL DRIVER"}
 {"company":"JBS","first_seen":"2026-12-16","id":"jobvite:jbs:oIAEAfwg","title":"Complex Environmental Manager"}
-{"company":"JBS","first_seen":"2026-12-17","id":"jobvite:jbs:oIAeBfwR","title":"LOIN BONING PRODUCTION SUPERVISOR"}
+{"closed_at":"2026-12-25","company":"JBS","first_seen":"2026-12-17","id":"jobvite:jbs:oIAeBfwR","title":"LOIN BONING PRODUCTION SUPERVISOR"}
 {"company":"JBS","first_seen":"2026-11-25","id":"jobvite:jbs:oIAjAfwV","title":"Truck Shop Mechanic"}
 {"company":"JBS","first_seen":"2026-12-15","id":"jobvite:jbs:oIEdBfwU","title":"Food Scientist I - Research & Optimization"}
 {"closed_at":"2026-12-08","company":"JBS","first_seen":"2026-12-03","id":"jobvite:jbs:oIGaBfwT","title":"COLD SCALE OPERATOR"}
@@ -1252,7 +1252,7 @@
 {"closed_at":"2026-11-16","company":"JBS","first_seen":"2026-11-08","id":"jobvite:jbs:ola3AfwS","title":"Occupational Health Specialist"}
 {"company":"JBS","first_seen":"2026-11-18","id":"jobvite:jbs:ole7Afw0","reposts":1,"title":"SANITATION 3RD SHIFT"}
 {"closed_at":"2026-12-01","company":"JBS","first_seen":"2026-11-25","id":"jobvite:jbs:ole9Bfw3","title":"Transfer Laborer- Commerce"}
-{"company":"JBS","first_seen":"2026-12-24","id":"jobvite:jbs:olfgBfwb","title":"Learning & Dev Manager"}
+{"company":"JBS","first_seen":"2026-12-24","id":"jobvite:jbs:olfgBfwb","title":"Learning & Development Manager"}
 {"closed_at":"2026-12-01","company":"JBS","first_seen":"2026-11-18","id":"jobvite:jbs:oln7Afw9","title":"Refrigeration Maintenance"}
 {"company":"JBS","first_seen":"2026-11-08","id":"jobvite:jbs:olrMAfwS","title":"IT SUPERVISOR"}
 {"company":"JBS","first_seen":"2026-12-21","id":"jobvite:jbs:olrfBfwm","title":"RECEIVING CLERK 1ST SHIFT $21 PER HOUR"}
@@ -1450,6 +1450,7 @@
 {"company":"JBS","first_seen":"2026-11-25","id":"jobvite:jbs:otDzAfwZ","title":"ELECTRICAL JOURNEYMAN"}
 {"company":"JBS","first_seen":"2026-12-22","id":"jobvite:jbs:otFfBfwI","reposts":1,"skills":["payroll"],"title":"Corporate Payroll Tax Coordinator"}
 {"closed_at":"2026-11-19","company":"JBS","first_seen":"2026-11-16","id":"jobvite:jbs:otG6Afwz","title":"Quality Assurance Technician"}
+{"company":"JBS","first_seen":"2026-12-25","id":"jobvite:jbs:otLfBfwO","reposts":1,"title":"ASSISTANT CONTROLLER"}
 {"company":"JBS","first_seen":"2026-12-15","id":"jobvite:jbs:otRdBfwS","reposts":1,"title":"Operario Temporero"}
 {"closed_at":"2026-12-02","company":"JBS","first_seen":"2026-11-17","id":"jobvite:jbs:otX7AfwR","title":"Production Hourly 3rd Shift"}
 {"company":"JBS","first_seen":"2026-11-08","id":"jobvite:jbs:otXZAfwJ","title":"Real Estate Manager"}

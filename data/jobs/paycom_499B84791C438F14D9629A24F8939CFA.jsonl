@@ -14,7 +14,7 @@
 {"closed_at":"2026-11-25","company":"Tireco","first_seen":"2026-10-19","id":"paycom:499B84791C438F14D9629A24F8939CFA:642064","location":"United States","posted":"2023-07-20","title":"Driver (70568)"}
 {"company":"Tireco","first_seen":"2026-10-19","id":"paycom:499B84791C438F14D9629A24F8939CFA:642430","location":"Sacramento - Sacramento, CA 95834","title":"Outside Sales Representative (70578)"}
 {"closed_at":"2026-11-25","company":"Tireco","first_seen":"2026-10-19","id":"paycom:499B84791C438F14D9629A24F8939CFA:642919","location":"United States","posted":"2023-07-20","title":"Warehouse/Driver (70606)"}
-{"company":"Tireco","first_seen":"2026-10-19","id":"paycom:499B84791C438F14D9629A24F8939CFA:643199","location":"Colorado TDX - Remote, CO 90248; Denver - Denver, CO 80239","remote":true,"title":"Outside Sales Representative (70576)"}
+{"closed_at":"2026-12-25","company":"Tireco","first_seen":"2026-10-19","id":"paycom:499B84791C438F14D9629A24F8939CFA:643199","location":"Colorado TDX - Remote, CO 90248; Denver - Denver, CO 80239","remote":true,"title":"Outside Sales Representative (70576)"}
 {"closed_at":"2026-11-25","company":"Tireco","first_seen":"2026-10-19","id":"paycom:499B84791C438F14D9629A24F8939CFA:645578","location":"United States","posted":"2023-07-20","title":"Warehouse/Driver - Jessup (70684)"}
 {"closed_at":"2026-12-02","company":"Tireco","first_seen":"2026-07-23","id":"paycom:499B84791C438F14D9629A24F8939CFA:650018","location":"Lafayette - Lafayette, LA 70506","title":"Distribution Center Lead (70861)"}
 {"closed_at":"2026-11-25","company":"Tireco","first_seen":"2026-08-06","id":"paycom:499B84791C438F14D9629A24F8939CFA:664004","location":"United States","posted":"2023-07-20","title":"Driver (71344)"}
@@ -139,3 +139,4 @@
 {"company":"Tireco","first_seen":"2026-12-22","id":"paycom:499B84791C438F14D9629A24F8939CFA:759479","location":"Denver - Denver, CO 80239","title":"Warehouse/Driver (75888)"}
 {"company":"Tireco","first_seen":"2026-12-22","id":"paycom:499B84791C438F14D9629A24F8939CFA:759576","location":"Tampa - Tampa, FL 33619","title":"Driver (75898)"}
 {"company":"Tireco","first_seen":"2026-12-24","id":"paycom:499B84791C438F14D9629A24F8939CFA:760793","location":"Compton - Compton, CA 90220","title":"Warehouse/Driver (75913)"}
+{"company":"Tireco","first_seen":"2026-12-25","id":"paycom:499B84791C438F14D9629A24F8939CFA:760905","location":"Colorado TDX - Remote, CO 90248","remote":true,"skills":["spanish"],"title":"Outside Sales Representative (75933)"}
