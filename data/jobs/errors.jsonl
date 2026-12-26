@@ -1,2 +1,1 @@
-{"elapsed": 32.84, "scope": "aidevboard", "strikes": 1, "ts": "2026-12-26", "why": "dropped from 2350 to 700"}
-{"elapsed": 90.18, "scope": "jobbankca", "strikes": 0, "ts": "2026-12-26", "why": "error: HTTPSConnectionPool(host='www.jobbank.gc.ca', port=443): Max retries exceeded with url: /jobsearch/jobsearch?searchstring=&sort=D&page=1 (Caused by ResponseError('too many 500 error responses'))"}
+{"elapsed": 23.57, "scope": "builtin", "strikes": 0, "ts": "2026-12-26", "why": "error: Failed to perform, curl: (28) Connection timed out after 10002 milliseconds. See https://curl.se/libcurl/c/libcurl-errors.html first for more details."}

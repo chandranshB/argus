@@ -2369,7 +2369,6 @@
 {"company":"Apple","first_seen":"2026-11-08","id":"apple:apple:200684255","location":"United States of America","posted":"2026-09-17","team":"Hardware","title":"Camera SIPI Engineer"}
 {"company":"Apple","first_seen":"2026-11-08","id":"apple:apple:200684258","location":"United States of America","posted":"2026-09-17","team":"Hardware","title":"Engineering Program Manager, Acoustics"}
 {"company":"Apple","first_seen":"2026-11-08","id":"apple:apple:200684260","location":"United States of America","posted":"2026-09-24","team":"Marketing","title":"Associate Creative Director, Art"}
-{"company":"Apple","first_seen":"2026-11-08","id":"apple:apple:200684265","location":"United States of America","posted":"2026-09-18","skills":["java"],"team":"Software and Services","title":"Software Engineer (Java Developer), IS&T - Finance Engineering"}
 {"company":"Apple","first_seen":"2026-11-08","id":"apple:apple:200684282","location":"United States of America","posted":"2026-09-17","team":"Hardware","title":"Motion Sensing System Integration Engineer"}
 {"company":"Apple","first_seen":"2026-11-08","id":"apple:apple:200684286","location":"United States of America","posted":"2026-09-17","team":"Hardware","title":"Sensing Product Design Architecture Engineer"}
 {"company":"Apple","first_seen":"2026-11-08","id":"apple:apple:200684287","location":"United States of America","posted":"2026-09-17","team":"Hardware","title":"Sensing HW - Algorithm Systems Engineer"}
@@ -5292,6 +5291,7 @@
 {"company":"Apple","first_seen":"2026-12-23","id":"apple:apple:200702691","location":"Japan","posted":"2026-12-23","team":"Sales and Business Development","title":"Apple Media Services Payments Lead, Japan and South Korea"}
 {"company":"Apple","first_seen":"2026-12-23","id":"apple:apple:200702696","location":"Taiwan","posted":"2026-12-23","team":"Hardware","title":"Senior Process Integration Engineer"}
 {"company":"Apple","employment":"contract","first_seen":"2026-12-23","id":"apple:apple:200702697","location":"Singapore","posted":"2026-12-23","skills":["payroll"],"team":"Corporate Functions","title":"Talent Specialist, 12 months contract"}
+{"company":"Apple","first_seen":"2026-12-26","id":"apple:apple:200702716","location":"Taiwan","posted":"2026-12-26","remote":true,"skills":["supply_chain"],"team":"Operations and Supply Chain","title":"Global Sourcing and Supply Manager"}
 {"company":"Apple","first_seen":"2026-12-23","id":"apple:apple:200702730","location":"China","posted":"2026-12-23","skills":["supply_chain"],"team":"Support and Service","title":"ASO Readiness Program Manager"}
 {"company":"Apple","first_seen":"2026-12-23","id":"apple:apple:200702747","location":"China","posted":"2026-12-23","skills":["ml","llm"],"team":"Machine Learning and AI","title":"Machine Learning Engineer - LLM/Agentic AI (2027 New Grad)"}
 {"company":"Apple","first_seen":"2026-12-23","id":"apple:apple:200702759","location":"United States of America","posted":"2026-12-23","team":"Apple Retail","title":"US-Technical Specialist"}
