@@ -1,3 +1,1 @@
-{"elapsed": 0.64, "scope": "themuse", "strikes": 2, "ts": "2026-12-27", "why": "empty answer"}
-{"elapsed": 368.55, "scope": "mycareersfuture", "strikes": 0, "ts": "2026-12-27", "why": "error: 429 Client Error:  for url: https://api.mycareersfuture.gov.sg/v2/search?limit=100&page=14"}
-{"elapsed": 1.99, "scope": "hellowork", "strikes": 1, "ts": "2026-12-27", "why": "empty answer"}
+{"elapsed": 11.02, "scope": "aidevboard", "strikes": 1, "ts": "2026-12-27", "why": "dropped from 5519 to 50"}
