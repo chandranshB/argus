@@ -1,1 +1,2 @@
-{"elapsed": 23.57, "scope": "builtin", "strikes": 0, "ts": "2026-12-26", "why": "error: Failed to perform, curl: (28) Connection timed out after 10002 milliseconds. See https://curl.se/libcurl/c/libcurl-errors.html first for more details."}
+{"elapsed": 0.55, "scope": "themuse", "strikes": 1, "ts": "2026-12-27", "why": "empty answer"}
+{"elapsed": 290.32, "scope": "mycareersfuture", "strikes": 0, "ts": "2026-12-27", "why": "error: 429 Client Error:  for url: https://api.mycareersfuture.gov.sg/v2/search?limit=100&page=25"}
