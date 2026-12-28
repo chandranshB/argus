@@ -66,7 +66,7 @@
 {"closed_at":"2026-12-10","company":"Nutanix","first_seen":"2026-11-25","id":"jobvite:nutanix:o8sWAfwQ","title":"Senior Systems Engineer - Service Provider"}
 {"company":"Nutanix","first_seen":"2026-11-19","id":"jobvite:nutanix:o9M6Afwl","reposts":2,"title":"Sr. Systems Sales Engineer"}
 {"closed_at":"2026-12-18","company":"Nutanix","first_seen":"2026-11-24","id":"jobvite:nutanix:o9T0Afwm","skills":["c++","linux"],"title":"Software Engineer 2 (C++, Linux)"}
-{"company":"Nutanix","first_seen":"2026-11-25","id":"jobvite:nutanix:o9gIAfwr","title":"Sales Lead - Nutanix Database Service"}
+{"closed_at":"2026-12-28","company":"Nutanix","first_seen":"2026-11-25","id":"jobvite:nutanix:o9gIAfwr","title":"Sales Lead - Nutanix Database Service"}
 {"company":"Nutanix","first_seen":"2026-11-25","id":"jobvite:nutanix:o9sXAfwS","reposts":5,"title":"Sr. Systems Sales Engineer"}
 {"company":"Nutanix","first_seen":"2026-12-08","id":"jobvite:nutanix:o9uRAfwO","reposts":1,"title":"Inside Account Executive"}
 {"closed_at":"2026-11-08","company":"Nutanix","first_seen":"2026-10-30","id":"jobvite:nutanix:oA0DAfwx","title":"Member of Technical Staff 4 - DevEx (NKP)"}
@@ -119,7 +119,7 @@
 {"company":"Nutanix","first_seen":"2026-12-28","id":"jobvite:nutanix:oFzeBfwN","title":"Director, Channel Sales"}
 {"company":"Nutanix","first_seen":"2026-12-15","id":"jobvite:nutanix:oG54Afw9","title":"DevOps Engineer - AI Gateway"}
 {"company":"Nutanix","first_seen":"2026-12-04","id":"jobvite:nutanix:oGK8AfwS","reposts":1,"title":"Systems Reliability Engineer"}
-{"company":"Nutanix","first_seen":"2026-11-25","id":"jobvite:nutanix:oGNMAfwz","reposts":3,"title":"Senior Enterprise Account Manager"}
+{"closed_at":"2026-12-28","company":"Nutanix","first_seen":"2026-11-25","id":"jobvite:nutanix:oGNMAfwz","reposts":3,"title":"Senior Enterprise Account Manager"}
 {"closed_at":"2026-11-18","company":"Nutanix","first_seen":"2026-10-30","id":"jobvite:nutanix:oGQNAfwD","title":"Partner Revenue Enablement Manager"}
 {"company":"Nutanix","first_seen":"2026-11-26","id":"jobvite:nutanix:oGZ6Afw5","title":"Commercial Account Manager - Central Valley"}
 {"closed_at":"2026-12-22","company":"Nutanix","first_seen":"2026-11-25","id":"jobvite:nutanix:oGfQAfw5","title":"Regional Sales Director"}
@@ -352,17 +352,17 @@
 {"closed_at":"2026-11-09","company":"Nutanix","first_seen":"2026-11-08","id":"jobvite:nutanix:onT0AfwA","title":"Principal Talent Advisor"}
 {"closed_at":"2026-12-11","company":"Nutanix","first_seen":"2026-11-18","id":"jobvite:nutanix:onW6AfwJ","title":"Sr. Commercial Account Manager"}
 {"closed_at":"2026-11-13","company":"Nutanix","first_seen":"2026-11-08","id":"jobvite:nutanix:ona2AfwT","title":"Director, Systems Engineering - EMEA South"}
-{"closed_at":"2026-11-27","company":"Nutanix","first_seen":"2026-11-08","id":"jobvite:nutanix:oncCAfwv","title":"Senior Enterprise Account Manager - Public Sector, Saudi Arabia"}
+{"company":"Nutanix","first_seen":"2026-11-08","id":"jobvite:nutanix:oncCAfwv","title":"Senior Enterprise Account Manager - Public Sector, Saudi Arabia"}
 {"closed_at":"2026-12-21","company":"Nutanix","first_seen":"2026-11-25","id":"jobvite:nutanix:onwwAfwJ","title":"Global Account Manager (m/f/d)"}
 {"closed_at":"2026-11-08","company":"Nutanix","first_seen":"2026-10-30","id":"jobvite:nutanix:onxRAfw5","title":"Commission Analyst"}
 {"company":"Nutanix","first_seen":"2026-11-25","id":"jobvite:nutanix:ooFByfwW","skills":["linux"],"title":"Staff Engineer - Linux kernel Developer"}
 {"closed_at":"2026-12-01","company":"Nutanix","first_seen":"2026-11-25","id":"jobvite:nutanix:ooHRAfwg","title":"Manager, Inside Sales"}
 {"closed_at":"2026-11-18","company":"Nutanix","first_seen":"2026-10-30","id":"jobvite:nutanix:ooeNAfwJ","title":"Sr. Customer Experience Manager"}
-{"company":"Nutanix","first_seen":"2026-10-30","id":"jobvite:nutanix:op8YAfwP","title":"Business Intelligence Analyst"}
+{"closed_at":"2026-12-28","company":"Nutanix","first_seen":"2026-10-30","id":"jobvite:nutanix:op8YAfwP","title":"Business Intelligence Analyst"}
 {"company":"Nutanix","first_seen":"2026-10-30","id":"jobvite:nutanix:op9ZAfwR","title":"Staff Consultant - Cloud Automation"}
 {"closed_at":"2026-11-08","company":"Nutanix","first_seen":"2026-10-30","id":"jobvite:nutanix:opP4zfwB","title":"Inside Account Executive - Spain"}
 {"closed_at":"2026-12-08","company":"Nutanix","first_seen":"2026-10-30","id":"jobvite:nutanix:opQOAfwn","title":"Member of Technical Staff 2"}
-{"company":"Nutanix","first_seen":"2026-10-30","id":"jobvite:nutanix:opgLAfwK","title":"Revenue Enablement - Sales Trainer"}
+{"closed_at":"2026-12-28","company":"Nutanix","first_seen":"2026-10-30","id":"jobvite:nutanix:opgLAfwK","title":"Revenue Enablement - Sales Trainer"}
 {"closed_at":"2026-11-18","company":"Nutanix","first_seen":"2026-11-08","id":"jobvite:nutanix:opqNAfwW","title":"Advisory Enterprise Account Manager"}
 {"company":"Nutanix","first_seen":"2026-12-09","id":"jobvite:nutanix:opvaBfwp","title":"Senior Product Manager, Sales AI & Agentic Workflows"}
 {"company":"Nutanix","first_seen":"2026-12-02","id":"jobvite:nutanix:oq59BfwZ","title":"Channel Sales Manager"}
@@ -406,6 +406,7 @@
 {"company":"Nutanix","first_seen":"2026-12-01","id":"jobvite:nutanix:ovjNAfwV","reposts":1,"title":"Senior Engineering Manager"}
 {"company":"Nutanix","first_seen":"2026-11-08","id":"jobvite:nutanix:ovkHAfwQ","title":"People Services Advisor / Senior People Services Advisor"}
 {"closed_at":"2026-12-24","company":"Nutanix","first_seen":"2026-12-02","id":"jobvite:nutanix:ovm9Bfwl","title":"Services Sales Manager, Services Sales Desk"}
+{"company":"Nutanix","first_seen":"2026-12-28","id":"jobvite:nutanix:ow2gBfw9","title":"Regional Sales Director, New York Enterprise"}
 {"company":"Nutanix","first_seen":"2026-11-25","id":"jobvite:nutanix:owFEAfw9","title":"Staff Engineer (Backend Golang+Kubernetes-14-18yrs)Pune"}
 {"company":"Nutanix","first_seen":"2026-12-23","id":"jobvite:nutanix:owhfBfwn","title":"Senior Business Systems Analyst"}
 {"company":"Nutanix","first_seen":"2026-11-08","id":"jobvite:nutanix:oxL3AfwF","title":"Staff Customer Experience Manager"}

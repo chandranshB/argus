@@ -13,7 +13,7 @@
 {"company":"Excel","first_seen":"2026-12-04","id":"greenhouse:excel:8016725003","location":"Morehead City, NC","posted":"2026-10-12","team":"Lead Teacher","title":"Lead Teacher - Early Childhood Education","years":1}
 {"company":"Excel","first_seen":"2026-12-04","id":"greenhouse:excel:8027603003","location":"New Bern, NC","posted":"2026-10-12","team":"Assistant Teacher","title":"Assistant Teacher - Early Childhood","years":1}
 {"company":"Excel","first_seen":"2026-12-04","id":"greenhouse:excel:8034161003","location":"Burgaw, NC","posted":"2026-10-15","team":"Assistant Teacher","title":"Assistant Childcare Teacher","years":1}
-{"company":"Excel","first_seen":"2026-12-04","id":"greenhouse:excel:8035844003","location":"Jacksonville, NC","posted":"2026-10-16","team":"EHS Teacher NC","title":"EHS Lead Teacher"}
+{"company":"Excel","first_seen":"2026-12-04","id":"greenhouse:excel:8035844003","location":"Jacksonville, NC","posted":"2026-10-16","skills":["cpr"],"team":"EHS Teacher NC","title":"Early Head Start (EHS) Lead Teacher"}
 {"company":"Excel","first_seen":"2026-12-04","id":"greenhouse:excel:8046145003","location":"Onslow County, NC","pay":[45000,60000,"USD"],"posted":"2026-10-27","team":"Center Director","title":"Childcare Center Director"}
 {"company":"Excel","first_seen":"2026-12-04","id":"greenhouse:excel:8046392003","location":"Leland, NC","posted":"2026-10-27","team":"Assistant Teacher","title":"Assistant Childcare Teacher","years":1}
 {"closed_at":"2026-12-17","company":"Excel","first_seen":"2026-12-08","id":"greenhouse:excel:8047235003","location":"Burgaw, NC","posted":"2026-10-28","team":"Lead Teacher","title":"Lead Childcare Teacher","years":1}
@@ -43,6 +43,6 @@
 {"closed_at":"2026-12-15","company":"Excel","first_seen":"2026-12-12","id":"greenhouse:excel:8232600003","location":"Wilmington, NC","posted":"2026-12-11","team":"Aide","title":"Childcare Aide"}
 {"company":"Excel","first_seen":"2026-12-12","id":"greenhouse:excel:8232838003","location":"Jacksonville, NC","posted":"2026-12-11","team":"EHS Teacher NC","title":"EHS Lead Teacher - Excel"}
 {"company":"Excel","first_seen":"2026-12-15","id":"greenhouse:excel:8234403003","location":"Wilmington, NC","posted":"2026-12-14","team":"Lead Teacher","title":"Lead Toddler Teacher","years":1}
-{"company":"Excel","first_seen":"2026-12-15","id":"greenhouse:excel:8235006003","location":"New Bern, NC","posted":"2026-12-14","team":"Lead Teacher","title":"Infant Lead Teacher","years":2}
+{"closed_at":"2026-12-28","company":"Excel","first_seen":"2026-12-15","id":"greenhouse:excel:8235006003","location":"New Bern, NC","posted":"2026-12-14","team":"Lead Teacher","title":"Infant Lead Teacher","years":2}
 {"company":"Excel","first_seen":"2026-12-16","id":"greenhouse:excel:8237020003","location":"Leland, NC","posted":"2026-12-16","team":"Lead Teacher","title":"Lead Childcare Teacher","years":3}
 {"company":"Excel","first_seen":"2026-12-19","id":"greenhouse:excel:8239264003","location":"Jacksonville, NC","posted":"2026-12-18","team":"Driver","title":"Part - Time Childcare Facility Driver"}

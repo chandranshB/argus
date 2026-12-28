@@ -57,7 +57,7 @@
 {"closed_at":"2026-11-27","company":"Mr. Greens","first_seen":"2026-11-25","id":"paycom:328E96438ACC67E2AF344FC2C2E07CD0:364750","location":"ATX - Austin, TX 78758","reposts":1,"title":"Day Crew Selector"}
 {"closed_at":"2026-11-27","company":"Mr. Greens","first_seen":"2026-11-25","id":"paycom:328E96438ACC67E2AF344FC2C2E07CD0:364862","location":"Dallas - Arlington, TX 76011","title":"Router"}
 {"company":"Mr. Greens","employment":"full_time","first_seen":"2026-11-25","id":"paycom:328E96438ACC67E2AF344FC2C2E07CD0:364946","location":"ATX - Austin, TX 78758","reposts":1,"title":"Driver"}
-{"company":"Mr. Greens","employment":"full_time","first_seen":"2026-11-25","id":"paycom:328E96438ACC67E2AF344FC2C2E07CD0:364964","location":"ATX - Austin, TX 78758","title":"Warehouse Supervisor"}
+{"closed_at":"2026-12-28","company":"Mr. Greens","employment":"full_time","first_seen":"2026-11-25","id":"paycom:328E96438ACC67E2AF344FC2C2E07CD0:364964","location":"ATX - Austin, TX 78758","title":"Warehouse Supervisor"}
 {"closed_at":"2026-12-03","company":"Mr. Greens","first_seen":"2026-11-25","id":"paycom:328E96438ACC67E2AF344FC2C2E07CD0:365084","location":"Dallas - Arlington, TX 76011","reposts":2,"title":"Night Crew Selector"}
 {"closed_at":"2026-12-15","company":"Mr. Greens","first_seen":"2026-11-25","id":"paycom:328E96438ACC67E2AF344FC2C2E07CD0:365181","location":"Houston - Houston, TX 77007","reposts":2,"title":"Night Crew Selector"}
 {"closed_at":"2026-12-11","company":"Mr. Greens","employment":"full_time","first_seen":"2026-11-25","id":"paycom:328E96438ACC67E2AF344FC2C2E07CD0:365253","location":"Dallas - Arlington, TX 76011","reposts":1,"title":"Driver"}
@@ -69,7 +69,7 @@
 {"company":"Mr. Greens","first_seen":"2026-12-02","id":"paycom:328E96438ACC67E2AF344FC2C2E07CD0:366069","location":"Houston - Houston, TX 77007","title":"Outside Sales Representative"}
 {"company":"Mr. Greens","employment":"full_time","first_seen":"2026-12-02","id":"paycom:328E96438ACC67E2AF344FC2C2E07CD0:366276","location":"MRG Georgia - AUSTELL, GA 30168","reposts":3,"title":"Driver"}
 {"closed_at":"2026-12-10","company":"Mr. Greens","first_seen":"2026-12-03","id":"paycom:328E96438ACC67E2AF344FC2C2E07CD0:366581","location":"MRG Georgia - AUSTELL, GA 30168","title":"Outside Sales Representative"}
-{"company":"Mr. Greens","employment":"full_time","first_seen":"2026-12-04","id":"paycom:328E96438ACC67E2AF344FC2C2E07CD0:366685","location":"SNA - San Antonio, TX 78223","reposts":1,"title":"Night Warehouse Manager"}
+{"closed_at":"2026-12-28","company":"Mr. Greens","employment":"full_time","first_seen":"2026-12-04","id":"paycom:328E96438ACC67E2AF344FC2C2E07CD0:366685","location":"SNA - San Antonio, TX 78223","reposts":1,"title":"Night Warehouse Manager"}
 {"closed_at":"2026-12-16","company":"Mr. Greens","first_seen":"2026-12-04","id":"paycom:328E96438ACC67E2AF344FC2C2E07CD0:367004","location":"Houston - Houston, TX 77007","title":"Transportation Supervisor"}
 {"company":"Mr. Greens","first_seen":"2026-12-05","id":"paycom:328E96438ACC67E2AF344FC2C2E07CD0:367025","location":"Central Florida - Plant City, FL 33566","reposts":1,"title":"Quality Control"}
 {"closed_at":"2026-12-23","company":"Mr. Greens","first_seen":"2026-12-05","id":"paycom:328E96438ACC67E2AF344FC2C2E07CD0:367030","location":"Central Florida - Plant City, FL 33566","reposts":2,"title":"Custodian"}
@@ -96,3 +96,4 @@
 {"company":"Mr. Greens","first_seen":"2026-12-23","id":"paycom:328E96438ACC67E2AF344FC2C2E07CD0:370327","location":"ATX - Austin, TX 78758","reposts":2,"skills":["customer_service"],"title":"Customer Service Representative"}
 {"company":"Mr. Greens","first_seen":"2026-12-23","id":"paycom:328E96438ACC67E2AF344FC2C2E07CD0:370334","location":"Houston - Houston, TX 77007","title":"Billing Clerk"}
 {"company":"Mr. Greens","first_seen":"2026-12-24","id":"paycom:328E96438ACC67E2AF344FC2C2E07CD0:370425","location":"SNA - San Antonio, TX 78223","title":"Warehouse Selector (Night Shift)"}
+{"company":"Mr. Greens","employment":"full_time","first_seen":"2026-12-28","id":"paycom:328E96438ACC67E2AF344FC2C2E07CD0:370578","location":"Jax - Jacksonville, FL 32257","reposts":6,"title":"Driver"}

@@ -47,7 +47,7 @@
 {"company":"Prime Group","employment":"full_time","first_seen":"2026-11-25","id":"paycom:EE3695D28F10D6258429C079C3779330:250511","location":"Marathon, FL 33050","title":"Houseperson"}
 {"company":"Prime Group","employment":"full_time","first_seen":"2026-11-25","id":"paycom:EE3695D28F10D6258429C079C3779330:250519","location":"Marathon, FL 33050","title":"Guest Room Attendant"}
 {"company":"Prime Group","employment":"full_time","first_seen":"2026-11-25","id":"paycom:EE3695D28F10D6258429C079C3779330:250526","location":"Marathon, FL 33050","title":"Laundry Attendant"}
-{"company":"Prime Group","employment":"full_time","first_seen":"2026-11-25","id":"paycom:EE3695D28F10D6258429C079C3779330:250823","location":"Hollywood","remote":true,"title":"Staff Accountant / Remote"}
+{"closed_at":"2026-12-28","company":"Prime Group","employment":"full_time","first_seen":"2026-11-25","id":"paycom:EE3695D28F10D6258429C079C3779330:250823","location":"Hollywood","remote":true,"title":"Staff Accountant / Remote"}
 {"company":"Prime Group","employment":"full_time","first_seen":"2026-11-25","id":"paycom:EE3695D28F10D6258429C079C3779330:250849","location":"Hollywood, FL 33021","title":"Training & Development Manager"}
 {"company":"Prime Group","employment":"full_time","first_seen":"2026-11-25","id":"paycom:EE3695D28F10D6258429C079C3779330:250871","location":"Marathon, FL 33050","title":"Complex Sales & Catering Director"}
 {"closed_at":"2026-12-04","company":"Prime Group","employment":"full_time","first_seen":"2026-11-25","id":"paycom:EE3695D28F10D6258429C079C3779330:251102","location":"Marathon, FL 33050","title":"Restaurant Manager"}
@@ -81,12 +81,12 @@
 {"company":"Prime Group","employment":"full_time","first_seen":"2026-12-04","id":"paycom:EE3695D28F10D6258429C079C3779330:255393","location":"Marathon, FL 33050","title":"Public Area Attendant"}
 {"closed_at":"2026-12-15","company":"Prime Group","employment":"full_time","first_seen":"2026-12-08","id":"paycom:EE3695D28F10D6258429C079C3779330:255756","location":"Hollywood, FL 33021","reposts":1,"title":"Director of Property Management"}
 {"company":"Prime Group","employment":"full_time","first_seen":"2026-12-15","id":"paycom:EE3695D28F10D6258429C079C3779330:256730","location":"Fort Myers, FL 33912","title":"Housekeeping-Room attendant"}
-{"company":"Prime Group","employment":"part_time","first_seen":"2026-12-15","id":"paycom:EE3695D28F10D6258429C079C3779330:256779","location":"Fort Myers, FL 33912","title":"Front Desk Agent -Part Time"}
+{"company":"Prime Group","employment":"part_time","first_seen":"2026-12-15","id":"paycom:EE3695D28F10D6258429C079C3779330:256779","location":"Fort Myers, FL 33912","title":"Front Desk Agent - 3pm - 11pm Part Time"}
 {"company":"Prime Group","employment":"full_time","first_seen":"2026-12-16","id":"paycom:EE3695D28F10D6258429C079C3779330:256988","location":"Fort Myers, FL 33913","reposts":1,"title":"Front Desk Supervisor"}
 {"company":"Prime Group","employment":"full_time","first_seen":"2026-12-16","id":"paycom:EE3695D28F10D6258429C079C3779330:257112","location":"Marathon, FL 33050","title":"Engineer"}
 {"company":"Prime Group","employment":"full_time","first_seen":"2026-12-17","id":"paycom:EE3695D28F10D6258429C079C3779330:257286","location":"Fort Myers, FL 33913","reposts":1,"title":"Housekeeping-Room attendant"}
 {"company":"Prime Group","employment":"full_time","first_seen":"2026-12-17","id":"paycom:EE3695D28F10D6258429C079C3779330:257322","location":"Naples, FL 34119","reposts":1,"title":"Maintenance Technician"}
-{"company":"Prime Group","employment":"full_time","first_seen":"2026-12-21","id":"paycom:EE3695D28F10D6258429C079C3779330:257595","location":"Marathon, FL 33050","title":"Bistro Server"}
+{"closed_at":"2026-12-28","company":"Prime Group","employment":"full_time","first_seen":"2026-12-21","id":"paycom:EE3695D28F10D6258429C079C3779330:257595","location":"Marathon, FL 33050","title":"Bistro Server"}
 {"company":"Prime Group","employment":"full_time","first_seen":"2026-12-21","id":"paycom:EE3695D28F10D6258429C079C3779330:257610","location":"Marathon, FL 33050","title":"Bartender"}
 {"company":"Prime Group","employment":"full_time","first_seen":"2026-12-22","id":"paycom:EE3695D28F10D6258429C079C3779330:257820","location":"Daytona Beach, FL 32114","title":"Maintenance Supervisor"}
 {"company":"Prime Group","employment":"part_time","first_seen":"2026-12-23","id":"paycom:EE3695D28F10D6258429C079C3779330:257892","location":"Marathon, FL 33050","title":"Banquet Server - Part Time"}
@@ -97,3 +97,4 @@
 {"company":"Prime Group","employment":"part_time","first_seen":"2026-12-23","id":"paycom:EE3695D28F10D6258429C079C3779330:257944","location":"Marathon, FL 33050","title":"Bartender - Seasonal"}
 {"company":"Prime Group","employment":"full_time","first_seen":"2026-12-23","id":"paycom:EE3695D28F10D6258429C079C3779330:257957","location":"Marathon, FL 33050","reposts":1,"title":"Front Desk Agent"}
 {"company":"Prime Group","employment":"full_time","first_seen":"2026-12-23","id":"paycom:EE3695D28F10D6258429C079C3779330:257964","location":"Marathon, FL 33050","reposts":1,"title":"Front Desk Supervisor"}
+{"company":"Prime Group","employment":"full_time","first_seen":"2026-12-28","id":"paycom:EE3695D28F10D6258429C079C3779330:258295","location":"Marathon, FL 33050; Marathon, FL 33050","title":"Complex Housekeeping Director"}

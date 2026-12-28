@@ -531,10 +531,10 @@
 {"company":"Joya","first_seen":"2026-11-24","id":"greenhouse:joya:8215179003","location":"Paris","posted":"2026-11-24","reposts":127,"skills":["sap"],"team":"Joya - ADV","title":"Auxiliaire de vie - H/F"}
 {"closed_at":"2026-12-08","company":"Joya","first_seen":"2026-11-24","id":"greenhouse:joya:8215289003","location":"Douai","posted":"2026-11-24","team":"Joya - ADV","title":"ADV H/F"}
 {"closed_at":"2026-12-08","company":"Joya","first_seen":"2026-11-24","id":"greenhouse:joya:8215290003","location":"Flines-lez-râches","posted":"2026-11-24","reposts":83,"team":"Joya - ADV","title":"Aide à domicile H/F"}
-{"company":"Joya","first_seen":"2026-11-25","id":"greenhouse:joya:8216932003","location":"Noé","posted":"2026-11-25","reposts":14,"skills":["sap"],"team":"Joya - ADV","title":"Aide a domicile H/F"}
-{"company":"Joya","first_seen":"2026-11-25","id":"greenhouse:joya:8216934003","location":"Carbonne","posted":"2026-11-25","reposts":128,"skills":["sap"],"team":"Joya - ADV","title":"Auxiliaire de vie H/F"}
-{"company":"Joya","first_seen":"2026-11-25","id":"greenhouse:joya:8216935003","location":"Saint - Elix-le Château","posted":"2026-11-25","reposts":128,"skills":["sap"],"team":"Joya - ADV","title":"Auxiliaire de vie H/F"}
-{"company":"Joya","first_seen":"2026-11-25","id":"greenhouse:joya:8216936003","location":"Cazères","posted":"2026-11-25","reposts":128,"skills":["sap"],"team":"Joya - ADV","title":"Auxiliaire de vie H/F"}
+{"closed_at":"2026-12-28","company":"Joya","first_seen":"2026-11-25","id":"greenhouse:joya:8216932003","location":"Noé","posted":"2026-11-25","reposts":14,"skills":["sap"],"team":"Joya - ADV","title":"Aide a domicile H/F"}
+{"closed_at":"2026-12-28","company":"Joya","first_seen":"2026-11-25","id":"greenhouse:joya:8216934003","location":"Carbonne","posted":"2026-11-25","reposts":128,"skills":["sap"],"team":"Joya - ADV","title":"Auxiliaire de vie H/F"}
+{"closed_at":"2026-12-28","company":"Joya","first_seen":"2026-11-25","id":"greenhouse:joya:8216935003","location":"Saint - Elix-le Château","posted":"2026-11-25","reposts":128,"skills":["sap"],"team":"Joya - ADV","title":"Auxiliaire de vie H/F"}
+{"closed_at":"2026-12-28","company":"Joya","first_seen":"2026-11-25","id":"greenhouse:joya:8216936003","location":"Cazères","posted":"2026-11-25","reposts":128,"skills":["sap"],"team":"Joya - ADV","title":"Auxiliaire de vie H/F"}
 {"closed_at":"2026-12-23","company":"Joya","first_seen":"2026-11-25","id":"greenhouse:joya:8216945003","location":"Grenoble","posted":"2026-11-25","reposts":84,"team":"Joya - ADV","title":"Aide à domicile H/F"}
 {"closed_at":"2026-12-23","company":"Joya","first_seen":"2026-11-25","id":"greenhouse:joya:8216946003","location":"Grenoble","posted":"2026-11-25","reposts":13,"team":"Joya - ADV","title":"Aide aux personnes âgées H/F"}
 {"closed_at":"2026-12-23","company":"Joya","first_seen":"2026-11-25","id":"greenhouse:joya:8216947003","location":"Grenoble","posted":"2026-11-25","reposts":40,"team":"Joya - ADV","title":"Assistant(e) de Vie H/F"}
@@ -678,3 +678,7 @@
 {"company":"Joya","first_seen":"2026-12-27","id":"greenhouse:joya:8243575003","location":"Nanterre","posted":"2026-12-26","reposts":144,"skills":["sap"],"team":"Joya - ADV","title":"Auxiliaire de vie H/F"}
 {"company":"Joya","first_seen":"2026-12-27","id":"greenhouse:joya:8243576003","location":"Neuilly Sur Seine","posted":"2026-12-26","reposts":144,"skills":["sap"],"team":"Joya - ADV","title":"Auxiliaire de vie H/F"}
 {"company":"Joya","first_seen":"2026-12-27","id":"greenhouse:joya:8243577003","location":"Boulogne-Billancourt","posted":"2026-12-26","reposts":1,"skills":["sap"],"team":"Joya - ADV","title":"Auxiliaire de vie week-end H/F"}
+{"company":"Joya","first_seen":"2026-12-28","id":"greenhouse:joya:8243652003","location":"Cazères","posted":"2026-12-28","reposts":146,"skills":["sap"],"team":"Joya - ADV","title":"Auxiliaire de vie H/F"}
+{"company":"Joya","first_seen":"2026-12-28","id":"greenhouse:joya:8243653003","location":"Saint - Elix-le Château","posted":"2026-12-28","reposts":146,"skills":["sap"],"team":"Joya - ADV","title":"Auxiliaire de vie H/F"}
+{"company":"Joya","first_seen":"2026-12-28","id":"greenhouse:joya:8243654003","location":"Carbonne","posted":"2026-12-28","reposts":146,"skills":["sap"],"team":"Joya - ADV","title":"Auxiliaire de vie H/F"}
+{"company":"Joya","first_seen":"2026-12-28","id":"greenhouse:joya:8243656003","location":"Noé","posted":"2026-12-28","reposts":15,"skills":["sap"],"team":"Joya - ADV","title":"Aide a domicile H/F"}

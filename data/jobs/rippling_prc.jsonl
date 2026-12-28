@@ -7,7 +7,7 @@
 {"company":"Primrose Retirement Communities","first_seen":"2026-11-25","id":"rippling:prc:060bad5e-c62a-4bb6-9deb-b3491368c81c","location":"Lancaster, OH","team":"Clinical","title":"Licensed Practical Nurse"}
 {"company":"Primrose Retirement Communities","first_seen":"2026-11-25","id":"rippling:prc:06ae93c2-49db-418c-9512-579b9fcc9fab","location":"Mount Pleasant, WI","team":"Culinary","title":"Dietary Aide"}
 {"company":"Primrose Retirement Communities","first_seen":"2026-11-25","id":"rippling:prc:07bc68e3-9c7c-46fa-81eb-a8b203aa9ea4","location":"Mansfield, OH","team":"Clinical","title":"Licensed Practical Nurse"}
-{"closed_at":"2026-12-17","company":"Primrose Retirement Communities","first_seen":"2026-11-25","id":"rippling:prc:08a661c2-a928-4231-b565-19237e7d275f","location":"Mount Pleasant, WI","team":"Clinical","title":"Resident Assistant"}
+{"company":"Primrose Retirement Communities","first_seen":"2026-11-25","id":"rippling:prc:08a661c2-a928-4231-b565-19237e7d275f","location":"Mount Pleasant, WI","team":"Clinical","title":"Resident Assistant-Mt. Pleasant"}
 {"company":"Primrose Retirement Communities","first_seen":"2026-11-25","id":"rippling:prc:08bb4458-9adf-4436-9685-ad7c2d3e557a","location":"Sedalia, MO","team":"Clinical","title":"Resident Assistant"}
 {"closed_at":"2026-12-24","company":"Primrose Retirement Communities","first_seen":"2026-11-19","id":"rippling:prc:09771cc4-92ea-436a-945a-130fed30a592","location":"Lima, OH","team":"Life Enrichment","title":"Life Enrichment Coordinator-Lima"}
 {"closed_at":"2026-12-09","company":"Primrose Retirement Communities","first_seen":"2026-11-25","id":"rippling:prc:0a104a74-53a5-4358-b051-ca0d3588c770","location":"Norman, OK","team":"Sales","title":"Sales Director-Norman"}
@@ -16,6 +16,7 @@
 {"company":"Primrose Retirement Communities","first_seen":"2026-11-25","id":"rippling:prc:1231d7eb-64e5-47df-a3dc-6a705b7c9411","location":"Decatur, IL","team":"Clinical","title":"Certified Nursing Assistant"}
 {"company":"Primrose Retirement Communities","first_seen":"2026-11-25","id":"rippling:prc:137dd271-80e3-4dca-89be-5b689e0db85a","location":"Lubbock, TX","team":"Clinical","title":"Certified Medication Aide-Lubbock"}
 {"company":"Primrose Retirement Communities","first_seen":"2026-10-19","id":"rippling:prc:148a0512-6f8a-4359-bbae-9750cc00721f","location":"Lima, OH","team":"Life Enrichment","title":"Life Enrichment Assistant-Lima"}
+{"company":"Primrose Retirement Communities","first_seen":"2026-12-28","id":"rippling:prc:1509ca3f-cb00-4fbd-b78e-294bda4bf99f","location":"Norman, OK","team":"Life Enrichment","title":"Life Enrichment Coordinator-Norman"}
 {"closed_at":"2026-12-16","company":"Primrose Retirement Communities","first_seen":"2026-11-08","id":"rippling:prc:187fe44b-db85-40a4-8eda-11a2d9590caa","location":"Anderson, IN","team":"Administrative","title":"Executive Director"}
 {"company":"Primrose Retirement Communities","first_seen":"2026-11-25","id":"rippling:prc:1a585f1d-eefb-432b-9d4c-95999ec7f673","location":"Midland, MI","team":"Clinical","title":"Resident Assistant"}
 {"closed_at":"2026-12-11","company":"Primrose Retirement Communities","first_seen":"2026-11-25","id":"rippling:prc:1c7bfb9d-7ecf-4c0a-8406-99614bd1da32","location":"Appleton, WI","team":"Clinical","title":"Certified Nursing Assistant"}
@@ -27,6 +28,7 @@
 {"company":"Primrose Retirement Communities","first_seen":"2026-11-25","id":"rippling:prc:244c7f39-afa5-4d4b-9b48-122962233680","location":"Tyler, TX","team":"Culinary","title":"Cook-Tyler"}
 {"company":"Primrose Retirement Communities","first_seen":"2026-11-25","id":"rippling:prc:24aa201a-e7d9-4e26-9c18-0b2728de367b","location":"Findlay, OH","team":"Culinary","title":"Dietary Aide"}
 {"closed_at":"2026-11-08","company":"Primrose Retirement Communities","first_seen":"2026-10-19","id":"rippling:prc:24ac7c72-c1be-4ca3-a202-48240675f9a1","location":"Wausau, WI","team":"Administrative","title":"Executive Director"}
+{"company":"Primrose Retirement Communities","first_seen":"2026-12-28","id":"rippling:prc:260837a6-da93-42d7-a13e-15cfc7f163e2","location":"Rogers, AR","team":"Life Enrichment","title":"Life Enrichment Assistant-Rogers"}
 {"closed_at":"2026-12-22","company":"Primrose Retirement Communities","first_seen":"2026-11-08","id":"rippling:prc:261bfc19-5064-4b08-b74a-7918a2034205","location":"Anderson, IN","reposts":1,"team":"Housekeeping","title":"Housekeeper"}
 {"closed_at":"2026-12-15","company":"Primrose Retirement Communities","first_seen":"2026-11-25","id":"rippling:prc:269df966-22c8-443a-aff8-082e6bfa9132","location":"Anderson, IN","team":"Memory Care","title":"Director of Memory Care"}
 {"company":"Primrose Retirement Communities","first_seen":"2026-11-25","id":"rippling:prc:2b2a5718-797e-4101-9cf7-75bf02c7e671","location":"Lubbock, TX","team":"Clinical","title":"Resident Assistant"}
@@ -151,7 +153,7 @@
 {"company":"Primrose Retirement Communities","first_seen":"2026-12-22","id":"rippling:prc:bcd41a92-9fd3-4f75-9adb-628448b2e54a","location":"Newburgh, IN","team":"Clinical","title":"Clinical Support Specialist-Newburgh"}
 {"company":"Primrose Retirement Communities","first_seen":"2026-12-11","id":"rippling:prc:bd8b18b3-333a-45aa-8471-14c6eb335a14","location":"Appleton, WI","team":"Clinical","title":"Resident Assistant-Appleton"}
 {"company":"Primrose Retirement Communities","first_seen":"2026-11-25","id":"rippling:prc:c08ba01f-0bf2-4271-bc33-79a04bcf4d25","location":"Gillette, WY","team":"Clinical","title":"Certified Nursing Assistant"}
-{"company":"Primrose Retirement Communities","first_seen":"2026-11-25","id":"rippling:prc:c1cf4fe1-2d5e-45c5-ad63-71c812ca6111","location":"Cheyenne, WY","team":"Clinical","title":"Certified Nursing Assistant-Cheyenne"}
+{"closed_at":"2026-12-28","company":"Primrose Retirement Communities","first_seen":"2026-11-25","id":"rippling:prc:c1cf4fe1-2d5e-45c5-ad63-71c812ca6111","location":"Cheyenne, WY","team":"Clinical","title":"Certified Nursing Assistant-Cheyenne"}
 {"company":"Primrose Retirement Communities","first_seen":"2026-11-25","id":"rippling:prc:c62168e8-6668-49e9-b9f1-054a19b3493f","location":"Grand Island, NE","team":"Clinical","title":"Certified Medication Aide-Grand Island"}
 {"closed_at":"2026-12-24","company":"Primrose Retirement Communities","first_seen":"2026-12-08","id":"rippling:prc:c69629ad-f75f-4d9d-a230-e303b03352ff","location":"Lubbock, TX","team":"Clinical","title":"Assistant Director of Nursing-Lubbock"}
 {"company":"Primrose Retirement Communities","first_seen":"2026-12-15","id":"rippling:prc:c81de41d-e147-48e2-9f3f-57131ccdc64a","location":"Gillette, WY","team":"Life Enrichment","title":"Life Enrichment Assistant-Gillette"}

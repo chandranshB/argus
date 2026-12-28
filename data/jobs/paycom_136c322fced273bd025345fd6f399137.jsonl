@@ -5,7 +5,7 @@
 {"company":"Allied Cooperative","employment":"part_time","first_seen":"2026-10-01","id":"paycom:136c322fced273bd025345fd6f399137:196435","location":"West Salem, WI 54669","title":"Part Time Hardware Store Associate (West Salem Ace)"}
 {"company":"Allied Cooperative","employment":"full_time","first_seen":"2026-10-01","id":"paycom:136c322fced273bd025345fd6f399137:211983","location":"Colby, WI 54421","title":"Shop Supervisor - Colby"}
 {"company":"Allied Cooperative","first_seen":"2026-10-01","id":"paycom:136c322fced273bd025345fd6f399137:214627","location":"Adams, WI 53910","title":"Fleet Mechanic - Adams"}
-{"company":"Allied Cooperative","first_seen":"2026-10-10","id":"paycom:136c322fced273bd025345fd6f399137:219030","location":"Black Creek, WI 54106","title":"Cashier & Food Prep - PT (Black Creek Cenex)"}
+{"closed_at":"2026-12-28","company":"Allied Cooperative","first_seen":"2026-10-10","id":"paycom:136c322fced273bd025345fd6f399137:219030","location":"Black Creek, WI 54106","title":"Cashier & Food Prep - PT (Black Creek Cenex)"}
 {"closed_at":"2026-11-08","company":"Allied Cooperative","first_seen":"2026-10-16","id":"paycom:136c322fced273bd025345fd6f399137:226105","location":"United States","posted":"2025-04-07","title":"Cashier PT (Auburndale Cenex)"}
 {"closed_at":"2026-11-08","company":"Allied Cooperative","first_seen":"2026-10-01","id":"paycom:136c322fced273bd025345fd6f399137:227624","location":"United States","posted":"2025-04-07","title":"Cashier/Food Prep - PT (Granton Cenex)"}
 {"closed_at":"2026-11-08","company":"Allied Cooperative","first_seen":"2026-05-28","id":"paycom:136c322fced273bd025345fd6f399137:227971","location":"United States","posted":"2023-09-19","title":"Cashier/Food Prep - PT (Colby Cenex)"}
@@ -30,8 +30,9 @@
 {"closed_at":"2026-12-24","company":"Allied Cooperative","first_seen":"2026-12-08","id":"paycom:136c322fced273bd025345fd6f399137:255800","location":"West Salem, WI 54669","title":"Administrative Assistant-Agronomy"}
 {"company":"Allied Cooperative","first_seen":"2026-12-08","id":"paycom:136c322fced273bd025345fd6f399137:255970","location":"West Salem, WI 54669","title":"LP-Agronomy Driver"}
 {"company":"Allied Cooperative","first_seen":"2026-12-09","id":"paycom:136c322fced273bd025345fd6f399137:256018","location":"Auburndale, WI 54412","reposts":2,"skills":["customer_service"],"title":"Cashier/Food Prep"}
-{"company":"Allied Cooperative","first_seen":"2026-12-10","id":"paycom:136c322fced273bd025345fd6f399137:256305","location":"Arcadia, WI 54612","title":"Agriculture Retail Feed Manager"}
+{"company":"Allied Cooperative","first_seen":"2026-12-10","id":"paycom:136c322fced273bd025345fd6f399137:256305","location":"Arcadia, WI 54612","title":"Retail Location Manager"}
 {"company":"Allied Cooperative","first_seen":"2026-12-16","id":"paycom:136c322fced273bd025345fd6f399137:257185","location":"Adams, WI 53910","reposts":1,"title":"Cashier PT"}
 {"company":"Allied Cooperative","first_seen":"2026-12-22","id":"paycom:136c322fced273bd025345fd6f399137:257804","location":"Tomah, WI 54660","title":"Transportation Truck Driver-Tanker"}
+{"company":"Allied Cooperative","first_seen":"2026-12-28","id":"paycom:136c322fced273bd025345fd6f399137:258288","location":"Black Creek, WI 54106","skills":["customer_service"],"title":"Cashier/Food Prep PT"}
 {"company":"Allied Cooperative","employment":"part_time","first_seen":"2026-08-29","id":"paycom:136c322fced273bd025345fd6f399137:77427","location":"Mindoro, WI 54644","title":"Convenience Store Cashier (Part-Time) - Mindoro"}
 {"closed_at":"2026-11-08","company":"Allied Cooperative","first_seen":"2026-08-25","id":"paycom:136c322fced273bd025345fd6f399137:87794","location":"United States","posted":"2023-09-19","title":"Agronomy Equipment Operator - Plover"}

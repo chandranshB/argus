@@ -3,7 +3,7 @@
 {"company":"Sand Point Services","first_seen":"2026-11-08","id":"bamboohr:tdxcorp:1597","location":"Adak, Alaska","team":"TDX Adak Generating, LLC","title":"Power Plant Operator (P)"}
 {"company":"Sand Point Services","first_seen":"2026-11-08","id":"bamboohr:tdxcorp:1600","location":"Ft. Stewart, Georgia","team":"Sand Point Services, LLC","title":"Site Safety & Health Officer (C)"}
 {"company":"Sand Point Services","first_seen":"2026-11-08","id":"bamboohr:tdxcorp:1616","location":"St. Paul, Alaska","team":"St. Paul Fuel, LLC","title":"Fueler Technician/Ramp Services Agent (G)"}
-{"company":"Sand Point Services","first_seen":"2026-11-08","id":"bamboohr:tdxcorp:1650","location":"Anchorage, Alaska","team":"Alaska Park, LLC","title":"Lot Attendant (H)"}
+{"closed_at":"2026-12-28","company":"Sand Point Services","first_seen":"2026-11-08","id":"bamboohr:tdxcorp:1650","location":"Anchorage, Alaska","team":"Alaska Park, LLC","title":"Lot Attendant (H)"}
 {"company":"Sand Point Services","first_seen":"2026-11-08","id":"bamboohr:tdxcorp:1677","location":"Anchorage, Alaska","team":"TDX Power, LLC","title":"Utility Operations Manager"}
 {"closed_at":"2026-12-18","company":"Sand Point Services","first_seen":"2026-11-08","id":"bamboohr:tdxcorp:1678","location":"Anchorage, Alaska","team":"TDX Power, LLC","title":"Journeyman Lineman"}
 {"company":"Sand Point Services","first_seen":"2026-10-30","id":"bamboohr:tdxcorp:1679","location":"Manley Hot Springs, Alaska","team":"TDX Manley Generating, LLC","title":"Power Plant Operator (P)"}
@@ -41,8 +41,8 @@
 {"company":"Sand Point Services","first_seen":"2026-11-14","id":"bamboohr:tdxcorp:1729","location":"Prudhoe Bay, Alaska","team":"TDX North Slope Generating, Inc.","title":"Power Systems Operator"}
 {"closed_at":"2026-11-24","company":"Sand Point Services","first_seen":"2026-11-16","id":"bamboohr:tdxcorp:1730","location":"Shariki, Aomori","team":"Bering Sea Environmental, LLC","title":"Site Manager (G)"}
 {"company":"Sand Point Services","first_seen":"2026-11-17","id":"bamboohr:tdxcorp:1731","location":"St. Paul, Alaska","team":"TDX Corporation","title":"Laborer (On-Call)"}
-{"company":"Sand Point Services","first_seen":"2026-11-19","id":"bamboohr:tdxcorp:1732","location":"Swedesboro, New Jersey","team":"TDX Global Solutions, LLC","title":"Control Systems Technician I (Entry-level)"}
-{"company":"Sand Point Services","first_seen":"2026-11-19","id":"bamboohr:tdxcorp:1733","location":"Swedesboro, New Jersey","team":"TDX Global Solutions, LLC","title":"Control Systems Technician"}
+{"closed_at":"2026-12-28","company":"Sand Point Services","first_seen":"2026-11-19","id":"bamboohr:tdxcorp:1732","location":"Swedesboro, New Jersey","team":"TDX Global Solutions, LLC","title":"Control Systems Technician I (Entry-level)"}
+{"closed_at":"2026-12-28","company":"Sand Point Services","first_seen":"2026-11-19","id":"bamboohr:tdxcorp:1733","location":"Swedesboro, New Jersey","team":"TDX Global Solutions, LLC","title":"Control Systems Technician"}
 {"closed_at":"2026-12-22","company":"Sand Point Services","first_seen":"2026-11-20","id":"bamboohr:tdxcorp:1734","location":"Kapolei, Hawaii","team":"BSET, LLC","title":"Telecommunications Project Manager & Estimator (G)"}
 {"closed_at":"2026-12-03","company":"Sand Point Services","first_seen":"2026-11-24","id":"bamboohr:tdxcorp:1735","location":"Volk Field, Wisconsin","reposts":1,"team":"BSET, LLC","title":"Electronic Technician, Maintenance II (G)"}
 {"closed_at":"2026-12-18","company":"Sand Point Services","first_seen":"2026-11-24","id":"bamboohr:tdxcorp:1736","location":"Aviano, Pordenone","team":"Bering Sea Environmental, LLC","title":"Range Training Officer (RTO) (G)"}

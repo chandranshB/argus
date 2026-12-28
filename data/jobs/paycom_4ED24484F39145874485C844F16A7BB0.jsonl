@@ -130,8 +130,8 @@
 {"company":"Juniper","first_seen":"2026-09-04","id":"paycom:4ED24484F39145874485C844F16A7BB0:213991","location":"San Antonio, FL 33576","title":"Crew Member - Install (50670)"}
 {"company":"Juniper","first_seen":"2026-09-04","id":"paycom:4ED24484F39145874485C844F16A7BB0:214026","location":"Raleigh, NC 27603","title":"Crew Member - Maintenance (50671)"}
 {"closed_at":"2026-11-09","company":"Juniper","first_seen":"2026-09-04","id":"paycom:4ED24484F39145874485C844F16A7BB0:214112","location":"United States","posted":"2024-04-03","team":"General Labor","title":"Crew Member - Maintenance (50673)"}
-{"company":"Juniper","first_seen":"2026-09-04","id":"paycom:4ED24484F39145874485C844F16A7BB0:214130","location":"Panama City Beach, FL 32413","title":"Crew Leader - Maintenance (50674)"}
-{"company":"Juniper","first_seen":"2026-09-04","id":"paycom:4ED24484F39145874485C844F16A7BB0:214143","location":"Panama City Beach, FL 32413","title":"Driver Irrigation Technician - Maintenance (50675)"}
+{"closed_at":"2026-12-28","company":"Juniper","first_seen":"2026-09-04","id":"paycom:4ED24484F39145874485C844F16A7BB0:214130","location":"Panama City Beach, FL 32413","title":"Crew Leader - Maintenance (50674)"}
+{"closed_at":"2026-12-28","company":"Juniper","first_seen":"2026-09-04","id":"paycom:4ED24484F39145874485C844F16A7BB0:214143","location":"Panama City Beach, FL 32413","title":"Driver Irrigation Technician - Maintenance (50675)"}
 {"company":"Juniper","first_seen":"2026-09-04","id":"paycom:4ED24484F39145874485C844F16A7BB0:214158","location":"Panama City Beach, FL 32413","title":"Crew Member - Maintenance (50676)"}
 {"company":"Juniper","first_seen":"2026-09-04","id":"paycom:4ED24484F39145874485C844F16A7BB0:214186","location":"Panama City Beach, FL 32413","title":"Driver Irrigation Technician - Maintenance (50677)"}
 {"company":"Juniper","first_seen":"2026-09-04","id":"paycom:4ED24484F39145874485C844F16A7BB0:214211","location":"Panama City Beach, FL 32413","title":"Driver Agronomy Tech (50678)"}
@@ -280,7 +280,7 @@
 {"company":"Juniper","first_seen":"2026-11-25","id":"paycom:4ED24484F39145874485C844F16A7BB0:228361","location":"Riviera Beach, FL 33404","title":"Driver Irrigation Technician - Maintenance (51098)"}
 {"company":"Juniper","first_seen":"2026-11-25","id":"paycom:4ED24484F39145874485C844F16A7BB0:228374","location":"Riviera Beach, FL 33404","title":"Agronomy Tech (51099)"}
 {"company":"Juniper","first_seen":"2026-11-25","id":"paycom:4ED24484F39145874485C844F16A7BB0:228410","location":"Bonita Springs, FL 34135","title":"Crew Member - Enhancements (51096)"}
-{"company":"Juniper","first_seen":"2026-11-25","id":"paycom:4ED24484F39145874485C844F16A7BB0:228449","location":"Bonita Springs, FL 34135","title":"Agronomy Manager (51103)"}
+{"closed_at":"2026-12-28","company":"Juniper","first_seen":"2026-11-25","id":"paycom:4ED24484F39145874485C844F16A7BB0:228449","location":"Bonita Springs, FL 34135","title":"Agronomy Manager (51103)"}
 {"closed_at":"2026-12-16","company":"Juniper","first_seen":"2026-11-25","id":"paycom:4ED24484F39145874485C844F16A7BB0:228514","location":"Fort Myers, FL 33905","title":"Driver Crew Leader - Maintenance (51107)"}
 {"company":"Juniper","first_seen":"2026-11-25","id":"paycom:4ED24484F39145874485C844F16A7BB0:228546","location":"Fort Myers, FL 33908","title":"Crew Member - Enhancements (51108)"}
 {"closed_at":"2026-12-18","company":"Juniper","first_seen":"2026-11-25","id":"paycom:4ED24484F39145874485C844F16A7BB0:228623","location":"Davie, FL 33314","title":"Crew Member - Maintenance (51109)"}
@@ -311,7 +311,7 @@
 {"company":"Juniper","first_seen":"2026-12-03","id":"paycom:4ED24484F39145874485C844F16A7BB0:229780","location":"Panama City, FL 32404","title":"Driver Crew Member - Install (51165)"}
 {"company":"Juniper","first_seen":"2026-12-03","id":"paycom:4ED24484F39145874485C844F16A7BB0:229817","location":"Winter Garden, FL 34787","title":"Driver Agronomy Tech (51167)"}
 {"closed_at":"2026-12-14","company":"Juniper","first_seen":"2026-12-04","id":"paycom:4ED24484F39145874485C844F16A7BB0:229878","location":"San Antonio, FL 33576","title":"Driver Agronomy Tech (51176)"}
-{"company":"Juniper","first_seen":"2026-12-04","id":"paycom:4ED24484F39145874485C844F16A7BB0:229906","location":"Raleigh, NC 27603","title":"Production Manager - Maintenance (51177)"}
+{"closed_at":"2026-12-28","company":"Juniper","first_seen":"2026-12-04","id":"paycom:4ED24484F39145874485C844F16A7BB0:229906","location":"Raleigh, NC 27603","title":"Production Manager - Maintenance (51177)"}
 {"company":"Juniper","first_seen":"2026-12-04","id":"paycom:4ED24484F39145874485C844F16A7BB0:229925","location":"Davie, FL 33314","title":"Client Relations Manager - Maintenance (51178)"}
 {"company":"Juniper","first_seen":"2026-12-04","id":"paycom:4ED24484F39145874485C844F16A7BB0:229975","location":"San Antonio, FL 33576","title":"Crew Member - Install (51181)"}
 {"company":"Juniper","first_seen":"2026-12-04","id":"paycom:4ED24484F39145874485C844F16A7BB0:230000","location":"San Antonio, FL 33576","title":"Driver Crew Member - Install (51182)"}
@@ -335,3 +335,7 @@
 {"company":"Juniper","first_seen":"2026-12-16","id":"paycom:4ED24484F39145874485C844F16A7BB0:230671","location":"Fort Myers, FL 33905","title":"Driver Crew Member - Maintenance (51225)"}
 {"company":"Juniper","first_seen":"2026-12-17","id":"paycom:4ED24484F39145874485C844F16A7BB0:230742","location":"Fort Myers, FL 33916; Englewood, FL 34223; Bradenton, FL 34208; Winter Garden, FL 34787; Fort Myers, FL 33905","skills":["procurement"],"title":"Inventory Manager (Multi-Branch) (51233)"}
 {"company":"Juniper","first_seen":"2026-12-22","id":"paycom:4ED24484F39145874485C844F16A7BB0:230873","location":"Bradenton, FL 34208","title":"Driver Agronomy Tech (51236)"}
+{"company":"Juniper","first_seen":"2026-12-28","id":"paycom:4ED24484F39145874485C844F16A7BB0:231046","location":"Fort Pierce, FL 34946","title":"Account Manager (51251)"}
+{"company":"Juniper","first_seen":"2026-12-28","id":"paycom:4ED24484F39145874485C844F16A7BB0:231061","location":"Fort Myers, FL 33905","title":"Driver Agronomy Tech (51252)"}
+{"company":"Juniper","first_seen":"2026-12-28","id":"paycom:4ED24484F39145874485C844F16A7BB0:231087","location":"Naples, FL 34113","title":"Account Manager (51244)"}
+{"company":"Juniper","first_seen":"2026-12-28","id":"paycom:4ED24484F39145874485C844F16A7BB0:231099","location":"Dover, FL 33527","title":"Branch Manager - Maintenance (51253)"}

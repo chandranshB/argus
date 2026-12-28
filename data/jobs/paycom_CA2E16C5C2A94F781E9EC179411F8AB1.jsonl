@@ -3,7 +3,7 @@
 {"company":"Kobussen Buses","employment":"part_time","first_seen":"2026-11-25","id":"paycom:CA2E16C5C2A94F781E9EC179411F8AB1:226905","title":"General School Bus Driver"}
 {"company":"Kobussen Buses","first_seen":"2026-10-01","id":"paycom:CA2E16C5C2A94F781E9EC179411F8AB1:228528","title":"Motor Coach Driver"}
 {"company":"Kobussen Buses","employment":"full_time","first_seen":"2026-06-26","id":"paycom:CA2E16C5C2A94F781E9EC179411F8AB1:239688","location":"Cadott - Cadott, WI 54727","title":"Auto / Diesel Technician"}
-{"company":"Kobussen Buses","first_seen":"2026-12-17","id":"paycom:CA2E16C5C2A94F781E9EC179411F8AB1:240301","location":"Deforest - Deforest, WI 53532","reposts":1,"title":"School Bus Aide/Monitor"}
+{"company":"Kobussen Buses","first_seen":"2026-12-17","id":"paycom:CA2E16C5C2A94F781E9EC179411F8AB1:240301","location":"Deforest - Deforest, WI 53532","reposts":1,"title":"School Bus Monitor / Aide"}
 {"company":"Kobussen Buses","first_seen":"2026-11-25","id":"paycom:CA2E16C5C2A94F781E9EC179411F8AB1:241176","location":"Adams - Adams, WI 53910","title":"School Bus Monitor / Aide"}
 {"company":"Kobussen Buses","first_seen":"2026-11-25","id":"paycom:CA2E16C5C2A94F781E9EC179411F8AB1:241183","location":"Shawano - Shawano, WI 54166","title":"School Bus Monitor / Aide"}
 {"company":"Kobussen Buses","first_seen":"2026-11-25","id":"paycom:CA2E16C5C2A94F781E9EC179411F8AB1:241216","location":"Richland Center - Richland Center, WI 53581","title":"School Bus Monitor / Aide"}
@@ -22,7 +22,7 @@
 {"closed_at":"2026-10-18","company":"Kobussen Buses","employment":"full_time","first_seen":"2026-10-10","id":"paycom:CA2E16C5C2A94F781E9EC179411F8AB1:260355","location":"United States","posted":"2025-04-28","skills":["payroll"],"team":"Admin - Clerical","title":"Payroll Administrator"}
 {"closed_at":"2026-12-16","company":"Kobussen Buses","employment":"full_time","first_seen":"2026-10-15","id":"paycom:CA2E16C5C2A94F781E9EC179411F8AB1:261106","location":"Oshkosh - Oshkosh, WI 54904","title":"Dispatcher, School Bus"}
 {"company":"Kobussen Buses","employment":"full_time","first_seen":"2026-10-16","id":"paycom:CA2E16C5C2A94F781E9EC179411F8AB1:261177","location":"Oshkosh - Oshkosh, WI 54904","title":"Auto / Diesel Technician"}
-{"company":"Kobussen Buses","first_seen":"2026-10-21","id":"paycom:CA2E16C5C2A94F781E9EC179411F8AB1:261480","location":"Little Chute-Corporate Offices - Little Chute, WI 54140","skills":["accounts_payable"],"title":"Accounts Payable Professional"}
+{"closed_at":"2026-12-28","company":"Kobussen Buses","first_seen":"2026-10-21","id":"paycom:CA2E16C5C2A94F781E9EC179411F8AB1:261480","location":"Little Chute-Corporate Offices - Little Chute, WI 54140","skills":["accounts_payable"],"title":"Accounts Payable Professional"}
 {"company":"Kobussen Buses","employment":"full_time","first_seen":"2026-11-25","id":"paycom:CA2E16C5C2A94F781E9EC179411F8AB1:262942","location":"Merrill - Merrill, WI 54452","title":"Dispatcher, School Bus"}
 {"company":"Kobussen Buses","first_seen":"2026-11-25","id":"paycom:CA2E16C5C2A94F781E9EC179411F8AB1:263837","location":"Neenah - Neenah, WI 54956","reposts":2,"skills":["cdl"],"title":"Van Driver-Non CDL"}
 {"company":"Kobussen Buses","employment":"part_time","first_seen":"2026-11-25","id":"paycom:CA2E16C5C2A94F781E9EC179411F8AB1:265849","location":"Bruce - Bruce, WI 54819","title":"School Bus Driver, Bruce"}
@@ -52,4 +52,6 @@
 {"company":"Kobussen Buses","employment":"full_time","first_seen":"2026-12-02","id":"paycom:CA2E16C5C2A94F781E9EC179411F8AB1:266824","location":"Deforest - Deforest, WI 53532","title":"Auto / Diesel Technician"}
 {"company":"Kobussen Buses","employment":"full_time","first_seen":"2026-12-02","id":"paycom:CA2E16C5C2A94F781E9EC179411F8AB1:266837","location":"Deforest - Deforest, WI 53532","title":"Terminal Manager"}
 {"company":"Kobussen Buses","employment":"part_time","first_seen":"2026-12-12","id":"paycom:CA2E16C5C2A94F781E9EC179411F8AB1:268295","location":"Bloomer - Bloomer, WI 54724","title":"Cleaners"}
+{"company":"Kobussen Buses","employment":"full_time","first_seen":"2026-12-28","id":"paycom:CA2E16C5C2A94F781E9EC179411F8AB1:269634","location":"Seymour - Seymour, WI 54165","title":"Auto / Diesel Technician"}
+{"company":"Kobussen Buses","employment":"full_time","first_seen":"2026-12-28","id":"paycom:CA2E16C5C2A94F781E9EC179411F8AB1:269648","location":"Kaukauna - Kaukauna, WI 54130","title":"Auto / Diesel Technician"}
 {"company":"Kobussen Buses","first_seen":"2026-11-25","id":"paycom:CA2E16C5C2A94F781E9EC179411F8AB1:64095","location":"Sun Prairie - Sun Prairie, WI 53590","title":"School Bus Monitor / Aide"}

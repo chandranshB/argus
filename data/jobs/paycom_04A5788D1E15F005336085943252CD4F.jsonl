@@ -69,7 +69,7 @@
 {"closed_at":"2026-12-10","company":"The Care Team","first_seen":"2026-11-25","id":"paycom:04A5788D1E15F005336085943252CD4F:361473","location":"Dover Hospice (Homestead) - New Philadelphia, OH 44663","title":"Registered Nurse Case Manager - Hospice (41824)"}
 {"company":"The Care Team","first_seen":"2026-11-25","id":"paycom:04A5788D1E15F005336085943252CD4F:361486","location":"Decatur Forsyth Hospice - Decatur, IL 62526","title":"Chaplain/Bereavement- Hospice  (41826)"}
 {"closed_at":"2026-11-25","company":"The Care Team","first_seen":"2026-11-25","id":"paycom:04A5788D1E15F005336085943252CD4F:361532","location":"Genesee County - MI","title":"On Call RN - Weekend Warrior (41831)"}
-{"company":"The Care Team","first_seen":"2026-11-25","id":"paycom:04A5788D1E15F005336085943252CD4F:361538","location":"Flint Hospice - Flint, MI 48507","title":"RN Case Manager (41833)"}
+{"closed_at":"2026-12-28","company":"The Care Team","first_seen":"2026-11-25","id":"paycom:04A5788D1E15F005336085943252CD4F:361538","location":"Flint Hospice - Flint, MI 48507","title":"RN Case Manager (41833)"}
 {"closed_at":"2026-12-25","company":"The Care Team","employment":"full_time","first_seen":"2026-11-25","id":"paycom:04A5788D1E15F005336085943252CD4F:361593","location":"Youngstown Hospice - Youngstown, OH 44505","title":"Community Care Liaison - Hospice  (41823)"}
 {"company":"The Care Team","first_seen":"2026-11-25","id":"paycom:04A5788D1E15F005336085943252CD4F:361860","location":"Peoria Hospice - Peoria, IL 61615","title":"Registered Nurse Case Manager - Hospice (41868)"}
 {"closed_at":"2026-12-08","company":"The Care Team","first_seen":"2026-11-25","id":"paycom:04A5788D1E15F005336085943252CD4F:362618","location":"Saginaw Hospice - Saginaw, MI 48603","title":"Certified Nursing Assistant (41978)"}
@@ -100,7 +100,7 @@
 {"closed_at":"2026-12-10","company":"The Care Team","first_seen":"2026-12-08","id":"paycom:04A5788D1E15F005336085943252CD4F:367483","location":"Corporate - Farmington Hills, MI 48331","title":"Recruiter (42558)"}
 {"company":"The Care Team","first_seen":"2026-12-10","id":"paycom:04A5788D1E15F005336085943252CD4F:367825","location":"Corporate - Farmington Hills, MI 48331","title":"Pre-Billing & Credentialing Coordinator (42602)"}
 {"company":"The Care Team","first_seen":"2026-12-10","id":"paycom:04A5788D1E15F005336085943252CD4F:367831","location":"Corporate - Farmington Hills, MI 48331","title":"Billing & AR Coordinator (42601)"}
-{"company":"The Care Team","first_seen":"2026-12-10","id":"paycom:04A5788D1E15F005336085943252CD4F:367837","location":"Corporate - Farmington Hills, MI 48331","title":"Room and Board Invoicing Coordinator (42600)"}
+{"closed_at":"2026-12-28","company":"The Care Team","first_seen":"2026-12-10","id":"paycom:04A5788D1E15F005336085943252CD4F:367837","location":"Corporate - Farmington Hills, MI 48331","title":"Room and Board Invoicing Coordinator (42600)"}
 {"closed_at":"2026-12-18","company":"The Care Team","first_seen":"2026-12-10","id":"paycom:04A5788D1E15F005336085943252CD4F:367843","location":"Corporate - Farmington Hills, MI 48331","title":"Eligibility & Pre-Billing Coordinator (42599)"}
 {"closed_at":"2026-12-15","company":"The Care Team","first_seen":"2026-12-11","id":"paycom:04A5788D1E15F005336085943252CD4F:368064","location":"Corporate - Farmington Hills, MI 48331","title":"Eligibility & Pre-Billing Coordinator - Hospice  (42625)"}
 {"closed_at":"2026-12-16","company":"The Care Team","first_seen":"2026-12-12","id":"paycom:04A5788D1E15F005336085943252CD4F:368358","location":"Carmel Hospice - Carmel, IN 46032","title":"Master Medical Social Worker (42662)"}
@@ -122,4 +122,5 @@
 {"company":"The Care Team","first_seen":"2026-12-22","id":"paycom:04A5788D1E15F005336085943252CD4F:370234","location":"Brunswick, OH - Brunswick, OH 44212","title":"Registered Nurse Case Manager - Hospice (42833)"}
 {"company":"The Care Team","first_seen":"2026-12-23","id":"paycom:04A5788D1E15F005336085943252CD4F:370360","location":"Dover Hospice (Homestead) - New Philadelphia, OH 44663","title":"Registered Nurse Case Manager - Hospice (42893)"}
 {"company":"The Care Team","first_seen":"2026-12-23","id":"paycom:04A5788D1E15F005336085943252CD4F:370386","location":"Tawas, MI - Tawas, MI 48763","title":"RN Case Manager (42899)"}
-{"company":"The Care Team","first_seen":"2026-12-24","id":"paycom:04A5788D1E15F005336085943252CD4F:370431","location":"Corporate - Farmington Hills, MI 48331","title":"Quality Outcomes Specialist - Hospice (42904)"}
+{"closed_at":"2026-12-28","company":"The Care Team","first_seen":"2026-12-24","id":"paycom:04A5788D1E15F005336085943252CD4F:370431","location":"Corporate - Farmington Hills, MI 48331","title":"Quality Outcomes Specialist - Hospice (42904)"}
+{"company":"The Care Team","first_seen":"2026-12-28","id":"paycom:04A5788D1E15F005336085943252CD4F:370565","location":"Standish Hospice - Standish, MI 48658","title":"Registered Nurse (42916)"}

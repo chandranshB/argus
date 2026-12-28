@@ -36,7 +36,7 @@
 {"closed_at":"2026-12-04","company":"Maine Oxy","first_seen":"2026-11-25","id":"paycom:1CA2B457F0C850A1C265FC15BB54CFF3:87244","location":"Maine - Auburn - Auburn, ME 04210","title":"PM Filler"}
 {"closed_at":"2026-12-24","company":"Maine Oxy","employment":"full_time","first_seen":"2026-12-05","id":"paycom:1CA2B457F0C850A1C265FC15BB54CFF3:88969","location":"Connecticut - Naugatuck - Naugatuck, CT 06770","reposts":3,"title":"HazMat Class A Driver"}
 {"company":"Maine Oxy","first_seen":"2026-12-10","id":"paycom:1CA2B457F0C850A1C265FC15BB54CFF3:89392","location":"Connecticut - South Windsor - Southwindsor, CT 06074","reposts":2,"title":"Class B Route Driver"}
-{"company":"Maine Oxy","first_seen":"2026-12-11","id":"paycom:1CA2B457F0C850A1C265FC15BB54CFF3:89634","location":"Georgia - Waycross - Waycross, GA 31501","title":"Operations Manager"}
+{"closed_at":"2026-12-28","company":"Maine Oxy","first_seen":"2026-12-11","id":"paycom:1CA2B457F0C850A1C265FC15BB54CFF3:89634","location":"Georgia - Waycross - Waycross, GA 31501","title":"Operations Manager"}
 {"company":"Maine Oxy","first_seen":"2026-12-12","id":"paycom:1CA2B457F0C850A1C265FC15BB54CFF3:89742","location":"Maine - South Portland - South Portland, ME 04106","reposts":1,"title":"HazMat Class B Route Driver"}
 {"closed_at":"2026-12-16","company":"Maine Oxy","first_seen":"2026-12-15","id":"paycom:1CA2B457F0C850A1C265FC15BB54CFF3:89882","location":"Georgia - Jesup - Jesup, GA 31546","title":"Store Manager"}
 {"company":"Maine Oxy","employment":"full_time","first_seen":"2026-12-15","id":"paycom:1CA2B457F0C850A1C265FC15BB54CFF3:89908","location":"New Jersey - Manalapan - Manalapan Township, NJ 07726","reposts":4,"title":"HazMat Class A Driver"}
@@ -49,6 +49,7 @@
 {"company":"Maine Oxy","first_seen":"2026-12-16","id":"paycom:1CA2B457F0C850A1C265FC15BB54CFF3:90140","location":"Maine - Auburn - Auburn, ME 04210","reposts":1,"title":"Inside Sales"}
 {"company":"Maine Oxy","first_seen":"2026-12-16","id":"paycom:1CA2B457F0C850A1C265FC15BB54CFF3:90147","location":"Massachusetts - Milford - Milford, MA 01757","reposts":2,"title":"HazMat Class B Route Driver"}
 {"company":"Maine Oxy","first_seen":"2026-12-22","id":"paycom:1CA2B457F0C850A1C265FC15BB54CFF3:90756","location":"Maine - Auburn - Auburn, ME 04210","pay":[60000,80000,"USD"],"reposts":1,"title":"Store Manager"}
-{"company":"Maine Oxy","first_seen":"2026-12-22","id":"paycom:1CA2B457F0C850A1C265FC15BB54CFF3:90764","location":"Maine - Auburn - Auburn, ME 04210","reposts":1,"title":"Safety Manager"}
+{"company":"Maine Oxy","first_seen":"2026-12-22","id":"paycom:1CA2B457F0C850A1C265FC15BB54CFF3:90764","location":"Maine - Auburn - Auburn, ME 04210","pay":[70000,110000,"USD"],"reposts":1,"title":"Safety Manager"}
 {"company":"Maine Oxy","first_seen":"2026-12-23","id":"paycom:1CA2B457F0C850A1C265FC15BB54CFF3:90799","location":"Florida - Jacksonville - Jacksonville, FL 32254","reposts":5,"skills":["cdl"],"title":"HazMat Class B Route Driver"}
 {"company":"Maine Oxy","employment":"full_time","first_seen":"2026-12-24","id":"paycom:1CA2B457F0C850A1C265FC15BB54CFF3:90863","location":"Connecticut - Naugatuck - Naugatuck, CT 06770","reposts":10,"title":"HazMat Class A Driver"}
+{"company":"Maine Oxy","first_seen":"2026-12-28","id":"paycom:1CA2B457F0C850A1C265FC15BB54CFF3:91066","location":"Florida - Jacksonville - Jacksonville, FL 32254","title":"Operations Manager"}

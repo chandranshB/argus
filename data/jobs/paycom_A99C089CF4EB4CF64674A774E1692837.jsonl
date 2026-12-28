@@ -18,12 +18,12 @@
 {"closed_at":"2026-11-25","company":"CenterPointe","first_seen":"2026-08-20","id":"paycom:A99C089CF4EB4CF64674A774E1692837:77731","location":"United States","posted":"2026-03-23","title":"Maintenance Specialist (3380)"}
 {"company":"CenterPointe","first_seen":"2026-08-22","id":"paycom:A99C089CF4EB4CF64674A774E1692837:77966","location":"Lincoln, NE 68502","title":"Outpatient Counselor (3387)"}
 {"closed_at":"2026-11-25","company":"CenterPointe","first_seen":"2026-09-02","id":"paycom:A99C089CF4EB4CF64674A774E1692837:78767","location":"United States","posted":"2026-03-23","title":"Residential Treatment Therapist-LMHP or PLMHP (3444)"}
-{"company":"CenterPointe","first_seen":"2026-09-03","id":"paycom:A99C089CF4EB4CF64674A774E1692837:78850","location":"Lincoln, NE 68502","title":"Youth Wellbeing Navigator - Overnight (3454)"}
+{"closed_at":"2026-12-28","company":"CenterPointe","first_seen":"2026-09-03","id":"paycom:A99C089CF4EB4CF64674A774E1692837:78850","location":"Lincoln, NE 68502","title":"Youth Wellbeing Navigator - Overnight (3454)"}
 {"closed_at":"2026-12-03","company":"CenterPointe","first_seen":"2026-09-04","id":"paycom:A99C089CF4EB4CF64674A774E1692837:79078","location":"Lincoln, NE 68502","title":"Care Coordinator (3462)"}
 {"closed_at":"2026-11-25","company":"CenterPointe","first_seen":"2026-09-17","id":"paycom:A99C089CF4EB4CF64674A774E1692837:79899","location":"United States","posted":"2026-03-23","title":"Cook (3510)"}
 {"company":"CenterPointe","first_seen":"2026-09-17","id":"paycom:A99C089CF4EB4CF64674A774E1692837:79906","location":"Lincoln, NE 68502","title":"Rehab Recovery Facilitator (3511)"}
 {"closed_at":"2026-11-25","company":"CenterPointe","first_seen":"2026-09-17","id":"paycom:A99C089CF4EB4CF64674A774E1692837:79917","location":"United States","posted":"2026-03-23","title":"Residential Treatment Therapist-LMHP or PLMHP (3512)"}
-{"company":"CenterPointe","employment":"part_time","first_seen":"2026-09-17","id":"paycom:A99C089CF4EB4CF64674A774E1692837:79942","location":"Lincoln, NE 68502","title":"Part Time or Contracted Residential Treatment Therapist (3513)"}
+{"closed_at":"2026-12-28","company":"CenterPointe","employment":"part_time","first_seen":"2026-09-17","id":"paycom:A99C089CF4EB4CF64674A774E1692837:79942","location":"Lincoln, NE 68502","title":"Part Time or Contracted Residential Treatment Therapist (3513)"}
 {"company":"CenterPointe","employment":"full_time","first_seen":"2026-11-25","id":"paycom:A99C089CF4EB4CF64674A774E1692837:80714","location":"Lincoln, NE 68502","title":"Veterans Care Coordinator (3559)"}
 {"company":"CenterPointe","first_seen":"2026-11-25","id":"paycom:A99C089CF4EB4CF64674A774E1692837:81314","location":"Lincoln, NE 68502","title":"Peer Support Specialist (3591)"}
 {"closed_at":"2026-12-10","company":"CenterPointe","first_seen":"2026-11-25","id":"paycom:A99C089CF4EB4CF64674A774E1692837:81329","location":"Lincoln, NE 68502","title":"Maintenance Specialist (3593)"}
@@ -39,8 +39,8 @@
 {"company":"CenterPointe","first_seen":"2026-11-25","id":"paycom:A99C089CF4EB4CF64674A774E1692837:84026","location":"Omaha, NE 68102","title":"Residential Treatment Nurse - LPN or RN (3750)"}
 {"company":"CenterPointe","first_seen":"2026-11-25","id":"paycom:A99C089CF4EB4CF64674A774E1692837:84063","location":"Omaha, NE 68102","title":"Peer Support Specialist (3753)"}
 {"company":"CenterPointe","first_seen":"2026-12-10","id":"paycom:A99C089CF4EB4CF64674A774E1692837:84857","location":"Lincoln, NE 68502","title":"Primary Care Nurse Practitioner (APRN) (3786)"}
-{"company":"CenterPointe","first_seen":"2026-12-10","id":"paycom:A99C089CF4EB4CF64674A774E1692837:84867","location":"Lincoln, NE 68508; Lincoln, NE 68502","title":"Housing Care Manager (3792)"}
-{"company":"CenterPointe","employment":"part_time","first_seen":"2026-12-10","id":"paycom:A99C089CF4EB4CF64674A774E1692837:84891","location":"Lincoln, NE 68502","title":"Wellbeing Navigator - Full and Part Time (3794)"}
-{"company":"CenterPointe","first_seen":"2026-12-10","id":"paycom:A99C089CF4EB4CF64674A774E1692837:84908","location":"Lincoln, NE 68502","title":"Wellbeing Navigator - Weekends & Overnights (3795)"}
+{"company":"CenterPointe","first_seen":"2026-12-10","id":"paycom:A99C089CF4EB4CF64674A774E1692837:84867","location":"Lincoln, NE 68502","title":"Housing Care Manager (3792)"}
+{"closed_at":"2026-12-28","company":"CenterPointe","employment":"part_time","first_seen":"2026-12-10","id":"paycom:A99C089CF4EB4CF64674A774E1692837:84891","location":"Lincoln, NE 68502","title":"Wellbeing Navigator - Full and Part Time (3794)"}
+{"company":"CenterPointe","first_seen":"2026-12-10","id":"paycom:A99C089CF4EB4CF64674A774E1692837:84908","location":"Lincoln, NE 68502","title":"Wellbeing Navigator (3795)"}
 {"company":"CenterPointe","employment":"full_time","first_seen":"2026-12-12","id":"paycom:A99C089CF4EB4CF64674A774E1692837:85043","location":"Lincoln, NE 68502","skills":["ehr"],"title":"Electronic Health Record & Data Systems Specialist (3803)"}
 {"company":"CenterPointe","employment":"full_time","first_seen":"2026-12-17","id":"paycom:A99C089CF4EB4CF64674A774E1692837:85296","location":"Omaha, NE 68102","title":"Admissions Team Lead (3819)"}
