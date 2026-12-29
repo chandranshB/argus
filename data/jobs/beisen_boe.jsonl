@@ -182,7 +182,7 @@
 {"closed_at":"2026-12-03","company":"京东方","first_seen":"2026-11-09","id":"beisen:boe:880100312","location":"山东省·烟台市","posted":"2026-05-08","title":"新材料研究岗（液晶染料）(J52293)"}
 {"company":"京东方","first_seen":"2026-11-09","id":"beisen:boe:880100319","location":"山东省·烟台市","posted":"2026-05-08","title":"新材料研究岗（液晶取向剂）(J52425)"}
 {"closed_at":"2026-12-23","company":"京东方","first_seen":"2026-11-09","id":"beisen:boe:880100330","location":"北京市·房山区","posted":"2026-05-09","title":"硬件产品专家(J52294)"}
-{"company":"京东方","first_seen":"2026-11-09","id":"beisen:boe:880100340","location":"江苏省·苏州市·吴江区","posted":"2026-05-11","title":"消化内科室主任岗(J52403)"}
+{"closed_at":"2026-12-29","company":"京东方","first_seen":"2026-11-09","id":"beisen:boe:880100340","location":"江苏省·苏州市·吴江区","posted":"2026-05-11","title":"消化内科室主任岗(J52403)"}
 {"company":"京东方","first_seen":"2026-11-09","id":"beisen:boe:880100350","location":"北京市·房山区","posted":"2026-05-11","title":"医院客服主管(J52161)"}
 {"company":"京东方","first_seen":"2026-11-09","id":"beisen:boe:880100355","location":"四川省·成都市·双流区","posted":"2026-05-12","title":"心血管内科住院医师岗(J52453)"}
 {"closed_at":"2026-12-25","company":"京东方","first_seen":"2026-11-09","id":"beisen:boe:880100373","location":"北京市·房山区","posted":"2026-05-12","title":"胸外科主诊医师岗(J51655)"}
@@ -203,7 +203,7 @@
 {"closed_at":"2026-12-25","company":"京东方","first_seen":"2026-11-09","id":"beisen:boe:880100414","location":"北京市·房山区","posted":"2026-05-13","title":"耳鼻喉科技师岗(J52474)"}
 {"company":"京东方","first_seen":"2026-11-09","id":"beisen:boe:880100424","location":"北京市·房山区","posted":"2026-05-13","title":"院感管理岗(J52451)"}
 {"company":"京东方","first_seen":"2026-11-09","id":"beisen:boe:880100432","location":"北京市·大兴区","posted":"2026-05-14","title":"器件集成设计岗（CAD）(J52418)"}
-{"company":"京东方","first_seen":"2026-11-09","id":"beisen:boe:880100434","location":"北京市·大兴区","posted":"2026-05-14","title":"数字电路验证岗位(J52416)"}
+{"closed_at":"2026-12-29","company":"京东方","first_seen":"2026-11-09","id":"beisen:boe:880100434","location":"北京市·大兴区","posted":"2026-05-14","title":"数字电路验证岗位(J52416)"}
 {"company":"京东方","first_seen":"2026-11-09","id":"beisen:boe:880100466","location":"北京市·朝阳区","posted":"2026-05-18","title":"医学撰写和监查岗(J52491)"}
 {"closed_at":"2026-11-26","company":"京东方","first_seen":"2026-11-09","id":"beisen:boe:880100473","location":"江苏省·苏州市·太仓市","posted":"2026-05-18","title":"电路开发岗(J52494)"}
 {"company":"京东方","first_seen":"2026-11-09","id":"beisen:boe:880100491","location":"江苏省·苏州市·吴江区","posted":"2026-05-21","title":"烧伤科室主任(J52507)"}
@@ -212,7 +212,7 @@
 {"closed_at":"2026-12-25","company":"京东方","first_seen":"2026-11-09","id":"beisen:boe:880100545","location":"北京市·房山区","posted":"2026-05-25","title":"放射科主管技师岗(J52527)"}
 {"closed_at":"2026-12-11","company":"京东方","first_seen":"2026-11-09","id":"beisen:boe:880100572","location":"北京市·房山区","posted":"2026-05-27","title":"护士岗(J52540)"}
 {"company":"京东方","first_seen":"2026-11-09","id":"beisen:boe:880100596","location":"北京市·房山区","posted":"2026-05-27","title":"市场品牌传播推广主管岗(J52542)"}
-{"company":"京东方","first_seen":"2026-11-09","id":"beisen:boe:880100600","location":"北京市·房山区","posted":"2026-05-27","title":"体检大客户经理岗(J52541)"}
+{"closed_at":"2026-12-29","company":"京东方","first_seen":"2026-11-09","id":"beisen:boe:880100600","location":"北京市·房山区","posted":"2026-05-27","title":"体检大客户经理岗(J52541)"}
 {"closed_at":"2026-11-26","company":"京东方","first_seen":"2026-11-09","id":"beisen:boe:880100629","location":"江苏省·苏州市·太仓市","posted":"2026-06-01","title":"嵌入式开发岗（苏州传感）(J52558)"}
 {"company":"京东方","first_seen":"2026-11-09","id":"beisen:boe:880100634","location":"四川省·成都市·双流区","posted":"2026-06-01","title":"神经内科住院医师岗(J52560)"}
 {"company":"京东方","first_seen":"2026-11-09","id":"beisen:boe:880100700","location":"江苏省·苏州市·吴江区","posted":"2026-06-09","title":"心血管内科主诊医师岗(J52591)"}
@@ -361,3 +361,5 @@
 {"company":"京东方","first_seen":"2026-12-25","id":"beisen:boe:880103931","location":"北京市·房山区","posted":"2026-12-25","title":"心外科医师（血管外）(J54962)"}
 {"company":"京东方","first_seen":"2026-12-25","id":"beisen:boe:880103933","location":"北京市·房山区","posted":"2026-12-25","title":"心内科医师（冠脉）(J54961)"}
 {"company":"京东方","first_seen":"2026-12-25","id":"beisen:boe:880103936","location":"北京市·房山区","posted":"2026-12-25","title":"放射科技师（初/中级）(J54959)"}
+{"company":"京东方","first_seen":"2026-12-29","id":"beisen:boe:880103944","location":"江苏省·苏州市·吴江区","posted":"2026-12-29","title":"内科综合护士岗(J54837)"}
+{"company":"京东方","first_seen":"2026-12-29","id":"beisen:boe:880103953","location":"江苏省·苏州市·吴江区","posted":"2026-12-29","title":"口腔科主治医师岗(J54971)"}
