@@ -97,7 +97,7 @@
 {"company":"The Siegel Group","first_seen":"2026-09-13","id":"paycom:E138880B99A9849500400126E1C358A1:452135","location":"Las Vegas, NV 89169","title":"Renovations Project Manager - Eastern US"}
 {"closed_at":"2026-10-09","company":"The Siegel Group","first_seen":"2026-09-19","id":"paycom:E138880B99A9849500400126E1C358A1:453526","location":"United States","posted":"2026-01-07","title":"Maintenance 3"}
 {"company":"The Siegel Group","employment":"full_time","first_seen":"2026-09-19","id":"paycom:E138880B99A9849500400126E1C358A1:453839","location":"Las Vegas, NV 89109","title":"Host"}
-{"company":"The Siegel Group","employment":"part_time","first_seen":"2026-09-22","id":"paycom:E138880B99A9849500400126E1C358A1:454146","location":"Walnut, CA 91789","title":"Catering Driver"}
+{"closed_at":"2026-12-29","company":"The Siegel Group","employment":"part_time","first_seen":"2026-09-22","id":"paycom:E138880B99A9849500400126E1C358A1:454146","location":"Walnut, CA 91789","title":"Catering Driver"}
 {"closed_at":"2026-10-08","company":"The Siegel Group","first_seen":"2026-09-22","id":"paycom:E138880B99A9849500400126E1C358A1:454269","location":"United States","posted":"2026-01-07","title":"Property Manager - Siegel Select Columbia"}
 {"company":"The Siegel Group","employment":"full_time","first_seen":"2026-09-24","id":"paycom:E138880B99A9849500400126E1C358A1:454730","location":"Baton Rouge, LA 70816","title":"Property Manager - Siegel Select Baton Rouge"}
 {"closed_at":"2026-12-02","company":"The Siegel Group","first_seen":"2026-09-24","id":"paycom:E138880B99A9849500400126E1C358A1:454736","location":"Las Vegas, NV 89169","title":"Property Manager - Siegel Suites Las Vegas"}
@@ -217,7 +217,7 @@
 {"company":"The Siegel Group","first_seen":"2026-11-25","id":"paycom:E138880B99A9849500400126E1C358A1:471480","location":"Casa Grande, AZ 85122","reposts":1,"title":"Maintenance 3"}
 {"company":"The Siegel Group","employment":"full_time","first_seen":"2026-11-25","id":"paycom:E138880B99A9849500400126E1C358A1:471485","location":"Casa Grande, AZ 85122","reposts":2,"title":"Maintenance 2"}
 {"company":"The Siegel Group","first_seen":"2026-11-25","id":"paycom:E138880B99A9849500400126E1C358A1:471489","location":"Casa Grande, AZ 85122","reposts":2,"skills":["customer_service"],"title":"Customer Service Representative"}
-{"company":"The Siegel Group","first_seen":"2026-11-25","id":"paycom:E138880B99A9849500400126E1C358A1:471706","location":"Albuquerque, NM 87107","reposts":2,"title":"Courtesy Patrol Officer"}
+{"closed_at":"2026-12-29","company":"The Siegel Group","first_seen":"2026-11-25","id":"paycom:E138880B99A9849500400126E1C358A1:471706","location":"Albuquerque, NM 87107","reposts":2,"title":"Courtesy Patrol Officer"}
 {"company":"The Siegel Group","employment":"full_time","first_seen":"2026-11-25","id":"paycom:E138880B99A9849500400126E1C358A1:472506","location":"Las Vegas, NV 89109","reposts":1,"title":"Dishwasher"}
 {"closed_at":"2026-12-23","company":"The Siegel Group","employment":"full_time","first_seen":"2026-11-25","id":"paycom:E138880B99A9849500400126E1C358A1:472666","location":"Birmingham, AL 35242","title":"Maintenance 1"}
 {"closed_at":"2026-12-10","company":"The Siegel Group","employment":"full_time","first_seen":"2026-11-25","id":"paycom:E138880B99A9849500400126E1C358A1:472694","location":"Birmingham, AL 35244","reposts":2,"title":"Maintenance 2"}
@@ -229,7 +229,7 @@
 {"closed_at":"2026-12-01","company":"The Siegel Group","first_seen":"2026-11-25","id":"paycom:E138880B99A9849500400126E1C358A1:473891","location":"New Orleans, LA 70128","reposts":2,"title":"Courtesy Patrol Officer"}
 {"closed_at":"2026-12-03","company":"The Siegel Group","first_seen":"2026-11-25","id":"paycom:E138880B99A9849500400126E1C358A1:473897","location":"New Orleans, LA 70128","reposts":2,"skills":["customer_service"],"title":"Customer Service Representative"}
 {"company":"The Siegel Group","first_seen":"2026-11-25","id":"paycom:E138880B99A9849500400126E1C358A1:473908","location":"Albuquerque, NM 87107","reposts":2,"skills":["customer_service"],"title":"Customer Service Representative"}
-{"company":"The Siegel Group","first_seen":"2026-11-25","id":"paycom:E138880B99A9849500400126E1C358A1:473922","location":"Las Vegas, NV 89119","reposts":1,"title":"Housekeeper"}
+{"closed_at":"2026-12-29","company":"The Siegel Group","first_seen":"2026-11-25","id":"paycom:E138880B99A9849500400126E1C358A1:473922","location":"Las Vegas, NV 89119","reposts":1,"title":"Housekeeper"}
 {"company":"The Siegel Group","first_seen":"2026-11-25","id":"paycom:E138880B99A9849500400126E1C358A1:473929","location":"Las Vegas, NV 89169","reposts":1,"title":"Maintenance 3"}
 {"company":"The Siegel Group","first_seen":"2026-11-25","id":"paycom:E138880B99A9849500400126E1C358A1:473941","location":"Las Vegas, NV 89119","title":"Assistant Property Manager"}
 {"closed_at":"2026-12-10","company":"The Siegel Group","first_seen":"2026-11-25","id":"paycom:E138880B99A9849500400126E1C358A1:473982","location":"Las Vegas, NV 89119","title":"Property Manager - Siegel Suites Swenson"}
@@ -318,4 +318,6 @@
 {"company":"The Siegel Group","first_seen":"2026-12-28","id":"paycom:E138880B99A9849500400126E1C358A1:482071","location":"Bossier City, LA 71111","reposts":9,"skills":["customer_service"],"title":"Customer Service Representative"}
 {"company":"The Siegel Group","first_seen":"2026-12-28","id":"paycom:E138880B99A9849500400126E1C358A1:482075","location":"Florence, KY 41042","reposts":9,"title":"Courtesy Patrol Officer"}
 {"company":"The Siegel Group","employment":"full_time","first_seen":"2026-12-28","id":"paycom:E138880B99A9849500400126E1C358A1:482151","location":"Baton Rouge, LA 70816","reposts":5,"title":"Maintenance 1"}
+{"company":"The Siegel Group","first_seen":"2026-12-29","id":"paycom:E138880B99A9849500400126E1C358A1:482257","location":"Las Vegas, NV 89169","reposts":10,"title":"Courtesy Patrol Officer"}
+{"company":"The Siegel Group","employment":"part_time","first_seen":"2026-12-29","id":"paycom:E138880B99A9849500400126E1C358A1:482298","location":"Walnut, CA 91789","title":"Catering Driver"}
 {"company":"The Siegel Group","first_seen":"2026-12-16","id":"paycom:E138880B99A9849500400126E1C358A1:94487","title":"Doughnut Dealer"}

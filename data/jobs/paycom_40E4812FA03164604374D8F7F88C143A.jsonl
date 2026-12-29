@@ -72,7 +72,7 @@
 {"closed_at":"2026-11-25","company":"Texas Pipe and Supply","first_seen":"2026-10-01","id":"paycom:40E4812FA03164604374D8F7F88C143A:223124","location":"United States","posted":"2023-08-07","title":"Receiving Clerk"}
 {"company":"Texas Pipe and Supply","employment":"full_time","first_seen":"2026-09-13","id":"paycom:40E4812FA03164604374D8F7F88C143A:223259","location":"Houston, TX 77051","skills":["linux"],"title":"Linux Administrator"}
 {"closed_at":"2026-10-16","company":"Texas Pipe and Supply","first_seen":"2026-09-13","id":"paycom:40E4812FA03164604374D8F7F88C143A:223268","location":"United States","posted":"2023-08-07","title":"Warehouse Packer"}
-{"company":"Texas Pipe and Supply","employment":"full_time","first_seen":"2026-11-25","id":"paycom:40E4812FA03164604374D8F7F88C143A:223286","location":"Houston, TX 77051","reposts":2,"title":"Order Puller"}
+{"closed_at":"2026-12-29","company":"Texas Pipe and Supply","employment":"full_time","first_seen":"2026-11-25","id":"paycom:40E4812FA03164604374D8F7F88C143A:223286","location":"Houston, TX 77051","reposts":2,"title":"Order Puller"}
 {"closed_at":"2026-11-25","company":"Texas Pipe and Supply","employment":"full_time","first_seen":"2026-09-13","id":"paycom:40E4812FA03164604374D8F7F88C143A:223357","location":"United States","posted":"2023-08-07","team":"Engineering","title":"Engineer - MFG"}
 {"closed_at":"2026-11-25","company":"Texas Pipe and Supply","employment":"full_time","first_seen":"2026-09-15","id":"paycom:40E4812FA03164604374D8F7F88C143A:223510","location":"United States","posted":"2025-05-05","title":"Valve Service Technician"}
 {"company":"Texas Pipe and Supply","first_seen":"2026-09-17","id":"paycom:40E4812FA03164604374D8F7F88C143A:223572","location":"Houston, TX 77051","title":"Tax Manager"}
@@ -133,7 +133,7 @@
 {"closed_at":"2026-11-25","company":"Texas Pipe and Supply","first_seen":"2026-10-21","id":"paycom:40E4812FA03164604374D8F7F88C143A:227681","location":"United States","posted":"2023-08-07","title":"HR Coordinator"}
 {"closed_at":"2026-12-10","company":"Texas Pipe and Supply","employment":"full_time","first_seen":"2026-11-25","id":"paycom:40E4812FA03164604374D8F7F88C143A:227692","location":"Houston, TX 77051","reposts":1,"skills":["forklift"],"title":"Receiving"}
 {"closed_at":"2026-11-25","company":"Texas Pipe and Supply","first_seen":"2026-10-21","id":"paycom:40E4812FA03164604374D8F7F88C143A:227708","location":"United States","posted":"2023-08-07","title":"Maintenance Lead - MFG"}
-{"closed_at":"2026-12-11","company":"Texas Pipe and Supply","first_seen":"2026-11-25","id":"paycom:40E4812FA03164604374D8F7F88C143A:227828","location":"Houston, TX 77051","title":"Desktop Support Specialist"}
+{"company":"Texas Pipe and Supply","first_seen":"2026-11-25","id":"paycom:40E4812FA03164604374D8F7F88C143A:227828","location":"Houston, TX 77051","title":"Desktop Support Specialist"}
 {"company":"Texas Pipe and Supply","employment":"full_time","first_seen":"2026-11-25","id":"paycom:40E4812FA03164604374D8F7F88C143A:227846","location":"Shreveport, LA 71107; Houston, TX 77051","title":"Desktop Support Specialist"}
 {"company":"Texas Pipe and Supply","employment":"full_time","first_seen":"2026-11-25","id":"paycom:40E4812FA03164604374D8F7F88C143A:228342","location":"Houston, TX 77051","reposts":2,"title":"Helper Pipeyard"}
 {"company":"Texas Pipe and Supply","first_seen":"2026-11-25","id":"paycom:40E4812FA03164604374D8F7F88C143A:228604","reposts":2,"title":"Helper Pipeyard"}
@@ -255,3 +255,4 @@
 {"company":"Texas Pipe and Supply","first_seen":"2026-12-22","id":"paycom:40E4812FA03164604374D8F7F88C143A:233966","reposts":1,"skills":["forklift"],"title":"Receiving Clerk"}
 {"company":"Texas Pipe and Supply","first_seen":"2026-12-23","id":"paycom:40E4812FA03164604374D8F7F88C143A:234027","location":"Houston, TX 77051","reposts":2,"title":"QC Inspector 1 Final - MFG"}
 {"company":"Texas Pipe and Supply","first_seen":"2026-12-23","id":"paycom:40E4812FA03164604374D8F7F88C143A:234042","location":"Hammond, IN 46320","reposts":2,"title":"Helper Pipeyard"}
+{"company":"Texas Pipe and Supply","employment":"full_time","first_seen":"2026-12-29","id":"paycom:40E4812FA03164604374D8F7F88C143A:234304","location":"Shreveport, LA 71107","reposts":2,"title":"Desktop Support Specialist"}

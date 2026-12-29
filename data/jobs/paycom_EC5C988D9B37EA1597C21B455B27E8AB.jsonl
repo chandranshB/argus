@@ -62,12 +62,12 @@
 {"company":"UCP Long Island","employment":"full_time","first_seen":"2026-11-25","id":"paycom:EC5C988D9B37EA1597C21B455B27E8AB:331379","location":"Commack, NY 11725","posted":"1 month ag","title":"Assistant Director of Nursing"}
 {"closed_at":"2026-12-04","company":"UCP Long Island","first_seen":"2026-11-25","id":"paycom:EC5C988D9B37EA1597C21B455B27E8AB:331391","location":"Hauppauge, NY 11788","posted":"14 days ag","title":"FILE CLERK"}
 {"closed_at":"2026-12-04","company":"UCP Long Island","first_seen":"2026-11-25","id":"paycom:EC5C988D9B37EA1597C21B455B27E8AB:331396","location":"Hauppauge, NY 11788","posted":"14 days ag","reposts":1,"title":"HR RECRUITER"}
-{"company":"UCP Long Island","first_seen":"2026-12-02","id":"paycom:EC5C988D9B37EA1597C21B455B27E8AB:332605","location":"Commack, NY 11725","reposts":2,"title":"MID LEVEL / SHIFT SUPERVISOR"}
-{"company":"UCP Long Island","first_seen":"2026-12-03","id":"paycom:EC5C988D9B37EA1597C21B455B27E8AB:332783","location":"Commack, NY 11725","reposts":1,"title":"PROGRAM SUPERVISOR"}
-{"company":"UCP Long Island","first_seen":"2026-12-04","id":"paycom:EC5C988D9B37EA1597C21B455B27E8AB:333094","location":"East Northport, NY 11731","title":"DIRECT SUPPT PROFESSIONAL - Elwood"}
-{"company":"UCP Long Island","first_seen":"2026-12-04","id":"paycom:EC5C988D9B37EA1597C21B455B27E8AB:333128","location":"Lake Grove, NY 11755","reposts":1,"title":"DIRECT SUPPT PROFESSIONAL - Lakeside"}
+{"closed_at":"2026-12-29","company":"UCP Long Island","first_seen":"2026-12-02","id":"paycom:EC5C988D9B37EA1597C21B455B27E8AB:332605","location":"Commack, NY 11725","reposts":2,"title":"MID LEVEL / SHIFT SUPERVISOR"}
+{"closed_at":"2026-12-29","company":"UCP Long Island","first_seen":"2026-12-03","id":"paycom:EC5C988D9B37EA1597C21B455B27E8AB:332783","location":"Commack, NY 11725","reposts":1,"title":"PROGRAM SUPERVISOR"}
+{"closed_at":"2026-12-29","company":"UCP Long Island","first_seen":"2026-12-04","id":"paycom:EC5C988D9B37EA1597C21B455B27E8AB:333094","location":"East Northport, NY 11731","title":"DIRECT SUPPT PROFESSIONAL - Elwood"}
+{"closed_at":"2026-12-29","company":"UCP Long Island","first_seen":"2026-12-04","id":"paycom:EC5C988D9B37EA1597C21B455B27E8AB:333128","location":"Lake Grove, NY 11755","reposts":1,"title":"DIRECT SUPPT PROFESSIONAL - Lakeside"}
 {"closed_at":"2026-12-12","company":"UCP Long Island","first_seen":"2026-12-04","id":"paycom:EC5C988D9B37EA1597C21B455B27E8AB:333141","location":"Hauppauge, NY 11788","title":"ADS-Direct Support Professional Driver"}
-{"company":"UCP Long Island","first_seen":"2026-12-04","id":"paycom:EC5C988D9B37EA1597C21B455B27E8AB:333149","location":"Ridge, NY 11961","reposts":1,"title":"ASST RESIDENCE MANAGER - Sally"}
+{"closed_at":"2026-12-29","company":"UCP Long Island","first_seen":"2026-12-04","id":"paycom:EC5C988D9B37EA1597C21B455B27E8AB:333149","location":"Ridge, NY 11961","reposts":1,"title":"ASST RESIDENCE MANAGER - Sally"}
 {"company":"UCP Long Island","first_seen":"2026-12-10","id":"paycom:EC5C988D9B37EA1597C21B455B27E8AB:334021","location":"Commack, NY 11725","title":"REGISTERED NURSE-UNION"}
 {"closed_at":"2026-12-18","company":"UCP Long Island","first_seen":"2026-12-10","id":"paycom:EC5C988D9B37EA1597C21B455B27E8AB:334043","location":"Islandia, NY 11749","title":"REGISTERED NURSE-NU"}
 {"company":"UCP Long Island","first_seen":"2026-12-10","id":"paycom:EC5C988D9B37EA1597C21B455B27E8AB:334095","location":"Hauppauge, NY 11788","reposts":1,"title":"PAINTER"}
@@ -76,3 +76,8 @@
 {"company":"UCP Long Island","first_seen":"2026-12-18","id":"paycom:EC5C988D9B37EA1597C21B455B27E8AB:336034","location":"Islandia, NY 11749","reposts":1,"title":"REGISTERED NURSE-NU"}
 {"company":"UCP Long Island","first_seen":"2026-12-22","id":"paycom:EC5C988D9B37EA1597C21B455B27E8AB:336491","location":"Hauppauge, NY 11788","reposts":3,"title":"NURSING MANAGER"}
 {"company":"UCP Long Island","first_seen":"2026-12-28","id":"paycom:EC5C988D9B37EA1597C21B455B27E8AB:337536","location":"Setauket, NY 11733","reposts":1,"title":"DIRECT SUPPT PROFESSIONAL - Martingale"}
+{"company":"UCP Long Island","first_seen":"2026-12-29","id":"paycom:EC5C988D9B37EA1597C21B455B27E8AB:337730","location":"Ridge, NY 11961","reposts":1,"title":"ASST RESIDENCE MANAGER - Sally"}
+{"company":"UCP Long Island","first_seen":"2026-12-29","id":"paycom:EC5C988D9B37EA1597C21B455B27E8AB:337739","location":"East Northport, NY 11731","reposts":1,"title":"DIRECT SUPPT PROFESSIONAL - Elwood"}
+{"company":"UCP Long Island","first_seen":"2026-12-29","id":"paycom:EC5C988D9B37EA1597C21B455B27E8AB:337817","location":"Commack, NY 11725","reposts":3,"title":"MID LEVEL / SHIFT SUPERVISOR"}
+{"company":"UCP Long Island","first_seen":"2026-12-29","id":"paycom:EC5C988D9B37EA1597C21B455B27E8AB:337827","location":"Commack, NY 11725","reposts":2,"title":"PROGRAM SUPERVISOR"}
+{"company":"UCP Long Island","first_seen":"2026-12-29","id":"paycom:EC5C988D9B37EA1597C21B455B27E8AB:337838","location":"Lake Grove, NY 11755","reposts":2,"title":"DIRECT SUPPT PROFESSIONAL - Lakeside"}

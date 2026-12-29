@@ -219,7 +219,7 @@
 {"company":"Odyssey Behavioral Healthcare","employment":"full_time","first_seen":"2026-11-25","id":"paycom:CF617674A912A5595A88C26DB8AE6325:367706","location":"Pittsburgh, PA 15220","title":"Therapist - Full-time (35467)"}
 {"closed_at":"2026-12-08","company":"Odyssey Behavioral Healthcare","employment":"full_time","first_seen":"2026-11-25","id":"paycom:CF617674A912A5595A88C26DB8AE6325:367713","location":"Levittown, PA 19056","title":"Case Manager (35456)"}
 {"company":"Odyssey Behavioral Healthcare","first_seen":"2026-11-25","id":"paycom:CF617674A912A5595A88C26DB8AE6325:367728","location":"Davenport, IA 52807","title":"Therapist - PRN As Needed (35440)"}
-{"company":"Odyssey Behavioral Healthcare","first_seen":"2026-11-25","id":"paycom:CF617674A912A5595A88C26DB8AE6325:367750","location":"Dublin, OH 43017","title":"Therapist - PRN - As Needed (35436)"}
+{"closed_at":"2026-12-29","company":"Odyssey Behavioral Healthcare","first_seen":"2026-11-25","id":"paycom:CF617674A912A5595A88C26DB8AE6325:367750","location":"Dublin, OH 43017","title":"Therapist - PRN - As Needed (35436)"}
 {"company":"Odyssey Behavioral Healthcare","first_seen":"2026-11-25","id":"paycom:CF617674A912A5595A88C26DB8AE6325:367759","location":"Independence, OH 44131","title":"Therapist - PRN As Needed (35435)"}
 {"closed_at":"2026-12-08","company":"Odyssey Behavioral Healthcare","first_seen":"2026-11-25","id":"paycom:CF617674A912A5595A88C26DB8AE6325:367774","location":"Grand Rapids, MI 49546","title":"Therapist - PRN - As Needed (35434)"}
 {"closed_at":"2026-12-22","company":"Odyssey Behavioral Healthcare","employment":"full_time","first_seen":"2026-11-25","id":"paycom:CF617674A912A5595A88C26DB8AE6325:367899","location":"Deerfield Beach, FL 33441","title":"Behavioral Health Technician - FT 3rd Shift (35527)"}
@@ -418,3 +418,4 @@
 {"company":"Odyssey Behavioral Healthcare","employment":"part_time","first_seen":"2026-12-25","id":"paycom:CF617674A912A5595A88C26DB8AE6325:379275","location":"Warminster, PA 18974","title":"Nurse, LPN or RN (36038)"}
 {"company":"Odyssey Behavioral Healthcare","first_seen":"2026-12-28","id":"paycom:CF617674A912A5595A88C26DB8AE6325:379411","location":"Locust Grove, VA 22508","title":"PRN RN Day Shift (35940)"}
 {"company":"Odyssey Behavioral Healthcare","employment":"part_time","first_seen":"2026-12-28","id":"paycom:CF617674A912A5595A88C26DB8AE6325:379412","location":"Columbiana, AL 35051","title":"Nurse Part Time (36037)"}
+{"company":"Odyssey Behavioral Healthcare","employment":"full_time","first_seen":"2026-12-29","id":"paycom:CF617674A912A5595A88C26DB8AE6325:379459","location":"San Diego, CA 92108","skills":["customer_service"],"title":"Office Coordinator (36043)"}

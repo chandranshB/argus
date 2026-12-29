@@ -3,14 +3,17 @@
 {"closed_at":"2026-10-13","company":"Mid-State Health Center","employment":"full_time","first_seen":"2026-09-13","id":"paycom:FC3D03BEA8242F32C683BD1C0F40A8C2:169868","location":"United States","posted":"2025-05-29","title":"Patient Services"}
 {"closed_at":"2026-10-15","company":"Mid-State Health Center","first_seen":"2026-10-01","id":"paycom:FC3D03BEA8242F32C683BD1C0F40A8C2:170475","location":"United States","posted":"2025-05-29","title":"Sonographer"}
 {"closed_at":"2026-10-15","company":"Mid-State Health Center","first_seen":"2026-10-08","id":"paycom:FC3D03BEA8242F32C683BD1C0F40A8C2:172118","location":"United States","posted":"2025-05-29","title":"Cardiac Sonographer"}
-{"company":"Mid-State Health Center","employment":"full_time","first_seen":"2026-10-16","id":"paycom:FC3D03BEA8242F32C683BD1C0F40A8C2:172965","title":"Physical Therapist"}
+{"closed_at":"2026-12-29","company":"Mid-State Health Center","employment":"full_time","first_seen":"2026-10-16","id":"paycom:FC3D03BEA8242F32C683BD1C0F40A8C2:172965","title":"Physical Therapist"}
 {"closed_at":"2026-11-25","company":"Mid-State Health Center","employment":"full_time","first_seen":"2026-10-16","id":"paycom:FC3D03BEA8242F32C683BD1C0F40A8C2:172972","location":"United States","posted":"2025-05-29","title":"Patient Services"}
 {"company":"Mid-State Health Center","employment":"part_time","first_seen":"2026-10-24","id":"paycom:FC3D03BEA8242F32C683BD1C0F40A8C2:173595","title":"X-Ray Technologist"}
-{"company":"Mid-State Health Center","first_seen":"2026-11-25","id":"paycom:FC3D03BEA8242F32C683BD1C0F40A8C2:175021","title":"Echo Sonographer"}
+{"closed_at":"2026-12-29","company":"Mid-State Health Center","first_seen":"2026-11-25","id":"paycom:FC3D03BEA8242F32C683BD1C0F40A8C2:175021","title":"Echo Sonographer"}
 {"company":"Mid-State Health Center","first_seen":"2026-11-25","id":"paycom:FC3D03BEA8242F32C683BD1C0F40A8C2:175147","title":"Ultrasound Technologist (Sonographer)"}
-{"company":"Mid-State Health Center","employment":"part_time","first_seen":"2026-11-25","id":"paycom:FC3D03BEA8242F32C683BD1C0F40A8C2:175339","title":"Radiology Tech"}
+{"closed_at":"2026-12-29","company":"Mid-State Health Center","employment":"part_time","first_seen":"2026-11-25","id":"paycom:FC3D03BEA8242F32C683BD1C0F40A8C2:175339","title":"Radiology Tech"}
 {"company":"Mid-State Health Center","employment":"full_time","first_seen":"2026-12-01","id":"paycom:FC3D03BEA8242F32C683BD1C0F40A8C2:176934","skills":["accounts_payable"],"title":"Accounts Payable Specialist"}
 {"company":"Mid-State Health Center","employment":"full_time","first_seen":"2026-12-04","id":"paycom:FC3D03BEA8242F32C683BD1C0F40A8C2:177286","reposts":2,"title":"Patient Services"}
 {"company":"Mid-State Health Center","employment":"full_time","first_seen":"2026-12-04","id":"paycom:FC3D03BEA8242F32C683BD1C0F40A8C2:177293","title":"MA"}
 {"closed_at":"2026-12-22","company":"Mid-State Health Center","employment":"full_time","first_seen":"2026-12-04","id":"paycom:FC3D03BEA8242F32C683BD1C0F40A8C2:177301","title":"RN"}
-{"company":"Mid-State Health Center","employment":"full_time","first_seen":"2026-12-15","id":"paycom:FC3D03BEA8242F32C683BD1C0F40A8C2:177962","title":"Outreach & Program Development Coordinator"}
+{"closed_at":"2026-12-29","company":"Mid-State Health Center","employment":"full_time","first_seen":"2026-12-15","id":"paycom:FC3D03BEA8242F32C683BD1C0F40A8C2:177962","title":"Outreach & Program Development Coordinator"}
+{"company":"Mid-State Health Center","employment":"full_time","first_seen":"2026-12-29","id":"paycom:FC3D03BEA8242F32C683BD1C0F40A8C2:178592","title":"Physical Therapist"}
+{"company":"Mid-State Health Center","first_seen":"2026-12-29","id":"paycom:FC3D03BEA8242F32C683BD1C0F40A8C2:178599","title":"Echo Sonographer"}
+{"company":"Mid-State Health Center","first_seen":"2026-12-29","id":"paycom:FC3D03BEA8242F32C683BD1C0F40A8C2:178606","title":"Radiology Tech"}

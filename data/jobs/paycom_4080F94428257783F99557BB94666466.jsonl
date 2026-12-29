@@ -1,9 +1,9 @@
 {"company":"Q39","first_seen":"2026-05-24","id":"paycom:4080F94428257783F99557BB94666466:164536","location":"Q39 Overland Park - Overland Park, KS 66210","title":"Carryout"}
 {"company":"Q39","employment":"part_time","first_seen":"2026-05-24","id":"paycom:4080F94428257783F99557BB94666466:166489","location":"Q39 Overland Park - Overland Park, KS 66210","title":"Restaurant Host"}
 {"company":"Q39","employment":"part_time","first_seen":"2026-05-24","id":"paycom:4080F94428257783F99557BB94666466:166502","location":"Q39 Overland Park - Overland Park, KS 66210","title":"Restaurant Busser"}
-{"company":"Q39","first_seen":"2026-05-24","id":"paycom:4080F94428257783F99557BB94666466:166988","location":"Q39 Overland Park - Overland Park, KS 66210","title":"Line Cook"}
+{"closed_at":"2026-12-29","company":"Q39","first_seen":"2026-05-24","id":"paycom:4080F94428257783F99557BB94666466:166988","location":"Q39 Overland Park - Overland Park, KS 66210","title":"Line Cook"}
 {"closed_at":"2026-11-25","company":"Q39","first_seen":"2026-05-24","id":"paycom:4080F94428257783F99557BB94666466:170001","location":"United States","posted":"2025-05-05","title":"Sous Chef"}
-{"company":"Q39","first_seen":"2026-11-25","id":"paycom:4080F94428257783F99557BB94666466:185839","location":"Q39 Overland Park - Overland Park, KS 66210","pay":[62000,72000,"USD"],"title":"Sous Chef"}
+{"closed_at":"2026-12-29","company":"Q39","first_seen":"2026-11-25","id":"paycom:4080F94428257783F99557BB94666466:185839","location":"Q39 Overland Park - Overland Park, KS 66210","pay":[62000,72000,"USD"],"title":"Sous Chef"}
 {"company":"Q39","first_seen":"2026-05-24","id":"paycom:4080F94428257783F99557BB94666466:191791","location":"Q39 Lawrence - Lawrence, KS 66044","title":"Restaurant Carryout"}
 {"company":"Q39","first_seen":"2026-05-24","id":"paycom:4080F94428257783F99557BB94666466:191795","location":"Q39 Lawrence - Lawrence, KS 66044","title":"Restaurant Server Assistant"}
 {"company":"Q39","first_seen":"2026-05-24","id":"paycom:4080F94428257783F99557BB94666466:191803","location":"Q39 Lawrence - Lawrence, KS 66044","title":"Restaurant Bartender"}
@@ -12,7 +12,7 @@
 {"company":"Q39","employment":"part_time","first_seen":"2026-05-24","id":"paycom:4080F94428257783F99557BB94666466:213538","location":"Q39 Overland Park - Overland Park, KS 66210","title":"Server Assistant"}
 {"company":"Q39","first_seen":"2026-05-24","id":"paycom:4080F94428257783F99557BB94666466:214160","location":"Q39 LSMO - Lees Summit, MO 64081","title":"Grill Cook"}
 {"company":"Q39","first_seen":"2026-05-24","id":"paycom:4080F94428257783F99557BB94666466:214176","location":"Q39 LSMO - Lees Summit, MO 64081","title":"Carryout And Delivery Specialist"}
-{"company":"Q39","first_seen":"2026-11-25","id":"paycom:4080F94428257783F99557BB94666466:214180","location":"Q39 Overland Park - Overland Park, KS 66210","title":"Grill Cook"}
+{"closed_at":"2026-12-29","company":"Q39","first_seen":"2026-11-25","id":"paycom:4080F94428257783F99557BB94666466:214180","location":"Q39 Overland Park - Overland Park, KS 66210","title":"Grill Cook"}
 {"company":"Q39","employment":"part_time","first_seen":"2026-11-25","id":"paycom:4080F94428257783F99557BB94666466:216064","location":"Q39 Midtown - Kansas City, MO 64111","title":"Server Assistant"}
 {"closed_at":"2026-10-15","company":"Q39","first_seen":"2026-05-24","id":"paycom:4080F94428257783F99557BB94666466:216296","location":"United States","posted":"2025-12-15","title":"Food Expediter"}
 {"company":"Q39","first_seen":"2026-05-24","id":"paycom:4080F94428257783F99557BB94666466:217589","location":"Q39 LSMO - Lees Summit, MO 64081","title":"Busser"}
@@ -26,8 +26,10 @@
 {"company":"Q39","first_seen":"2026-10-08","id":"paycom:4080F94428257783F99557BB94666466:221801","location":"Q39 Midtown - Kansas City, MO 64111; Corporate - Kansas City, MO 64111","title":"Retail Sales Manager"}
 {"company":"Q39","first_seen":"2026-11-25","id":"paycom:4080F94428257783F99557BB94666466:232170","location":"Q39 Overland Park - Overland Park, KS 66210","title":"Dishwasher"}
 {"company":"Q39","first_seen":"2026-12-03","id":"paycom:4080F94428257783F99557BB94666466:237168","location":"Q39 Lawrence - Lawrence, KS 66044","title":"Dishwasher"}
-{"company":"Q39","first_seen":"2026-11-25","id":"paycom:4080F94428257783F99557BB94666466:237173","location":"Q39 LSMO - Lees Summit, MO 64081","pay":[62000,72000,"USD"],"title":"Sous Chef"}
+{"closed_at":"2026-12-29","company":"Q39","first_seen":"2026-11-25","id":"paycom:4080F94428257783F99557BB94666466:237173","location":"Q39 LSMO - Lees Summit, MO 64081","pay":[62000,72000,"USD"],"title":"Sous Chef"}
 {"closed_at":"2026-10-13","company":"Q39","first_seen":"2026-09-24","id":"paycom:4080F94428257783F99557BB94666466:238236","location":"United States","posted":"2025-12-15","title":"Lead Delivery Driver"}
 {"closed_at":"2026-11-25","company":"Q39","employment":"full_time","first_seen":"2026-10-13","id":"paycom:4080F94428257783F99557BB94666466:239803","location":"United States","posted":"2025-12-15","team":"Restaurant - Food Service","title":"Assistant General Manager"}
-{"company":"Q39","first_seen":"2026-10-27","id":"paycom:4080F94428257783F99557BB94666466:240743","location":"Q39 LSMO - Lees Summit, MO 64081","title":"Butcher"}
-{"company":"Q39","first_seen":"2026-11-25","id":"paycom:4080F94428257783F99557BB94666466:241602","location":"Q39 Overland Park - Overland Park, KS 66210","title":"Hourly Pitmaster Assistant"}
+{"closed_at":"2026-12-29","company":"Q39","first_seen":"2026-10-27","id":"paycom:4080F94428257783F99557BB94666466:240743","location":"Q39 LSMO - Lees Summit, MO 64081","title":"Butcher"}
+{"closed_at":"2026-12-29","company":"Q39","first_seen":"2026-11-25","id":"paycom:4080F94428257783F99557BB94666466:241602","location":"Q39 Overland Park - Overland Park, KS 66210","title":"Hourly Pitmaster Assistant"}
+{"company":"Q39","first_seen":"2026-12-29","id":"paycom:4080F94428257783F99557BB94666466:255772","location":"Q39 Midtown - Kansas City, MO 64111","reposts":1,"title":"Sous Chef"}
+{"company":"Q39","first_seen":"2026-12-29","id":"paycom:4080F94428257783F99557BB94666466:255776","location":"Q39 Midtown - Kansas City, MO 64111","title":"Carryout"}

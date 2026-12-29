@@ -41,7 +41,7 @@
 {"closed_at":"2026-11-20","company":"Kettle Cuisine","first_seen":"2026-09-15","id":"paycom:53B397C10660BE45440CC3D4039FC9A4:198162","location":"United States","posted":"2022-07-14","title":"Operator-1"}
 {"closed_at":"2026-11-27","company":"Kettle Cuisine","first_seen":"2026-11-25","id":"paycom:53B397C10660BE45440CC3D4039FC9A4:198311","location":"Lynn Plant - Lynn, MA 01901","reposts":1,"title":"Sanitation Associate - 1st shift"}
 {"closed_at":"2026-11-20","company":"Kettle Cuisine","first_seen":"2026-09-17","id":"paycom:53B397C10660BE45440CC3D4039FC9A4:198396","location":"United States","posted":"2025-04-07","title":"Maintenance Planner"}
-{"company":"Kettle Cuisine","first_seen":"2026-09-19","id":"paycom:53B397C10660BE45440CC3D4039FC9A4:198502","location":"Green Bay Plant - Green Bay, WI 54303","title":"Packaging Associate 1st Shift"}
+{"closed_at":"2026-12-29","company":"Kettle Cuisine","first_seen":"2026-09-19","id":"paycom:53B397C10660BE45440CC3D4039FC9A4:198502","location":"Green Bay Plant - Green Bay, WI 54303","title":"Packaging Associate 1st Shift"}
 {"closed_at":"2026-11-20","company":"Kettle Cuisine","first_seen":"2026-09-19","id":"paycom:53B397C10660BE45440CC3D4039FC9A4:198511","location":"United States","posted":"2025-04-07","title":"Shipping and Receiving Clerk"}
 {"closed_at":"2026-11-20","company":"Kettle Cuisine","first_seen":"2026-09-19","id":"paycom:53B397C10660BE45440CC3D4039FC9A4:198559","location":"United States","posted":"2022-07-14","title":"Braising Chef"}
 {"closed_at":"2026-11-20","company":"Kettle Cuisine","first_seen":"2026-09-19","id":"paycom:53B397C10660BE45440CC3D4039FC9A4:198576","location":"United States","posted":"2022-07-14","title":"Stock Cook"}
@@ -85,7 +85,7 @@
 {"company":"Kettle Cuisine","first_seen":"2026-11-25","id":"paycom:53B397C10660BE45440CC3D4039FC9A4:201706","location":"Lynn Plant - Lynn, MA 01901","remote":true,"title":"Vendor and Ingredient Specialist"}
 {"company":"Kettle Cuisine","first_seen":"2026-11-25","id":"paycom:53B397C10660BE45440CC3D4039FC9A4:201715","location":"Lynn Plant - Lynn, MA 01901","remote":true,"title":"Labeling Compliance Specialist"}
 {"closed_at":"2026-12-20","company":"Kettle Cuisine","first_seen":"2026-11-25","id":"paycom:53B397C10660BE45440CC3D4039FC9A4:202066","location":"Green Bay Plant - Green Bay, WI 54303","reposts":1,"title":"Packaging Associate 2nd Shift"}
-{"company":"Kettle Cuisine","first_seen":"2026-11-25","id":"paycom:53B397C10660BE45440CC3D4039FC9A4:202080","location":"Green Bay Plant - Green Bay, WI 54303","reposts":1,"title":"Kitchen Machine Operator - 3rd Shift"}
+{"company":"Kettle Cuisine","first_seen":"2026-11-25","id":"paycom:53B397C10660BE45440CC3D4039FC9A4:202080","location":"Green Bay Plant - Green Bay, WI 54303","reposts":1,"title":"Kitchen Machine Operator - 3rd Shift DNU"}
 {"company":"Kettle Cuisine","first_seen":"2026-11-25","id":"paycom:53B397C10660BE45440CC3D4039FC9A4:202123","location":"Everett Plant - Everett, WA 98203","skills":["haccp"],"title":"Quality Assurance (QA) Technician (3rd Shift)"}
 {"company":"Kettle Cuisine","first_seen":"2026-11-25","id":"paycom:53B397C10660BE45440CC3D4039FC9A4:202141","location":"Everett Plant - Everett, WA 98203","title":"Quality Test Kitchen Assistant"}
 {"company":"Kettle Cuisine","first_seen":"2026-11-25","id":"paycom:53B397C10660BE45440CC3D4039FC9A4:202474","location":"Everett Plant - Everett, WA 98203","title":"Maintenance Mechanic (Day Shift 1A)"}
@@ -121,3 +121,9 @@
 {"company":"Kettle Cuisine","first_seen":"2026-12-23","id":"paycom:53B397C10660BE45440CC3D4039FC9A4:207271","location":"Lynn Plant - Lynn, MA 01901","title":"Quality Control Inspector - 3rd shift"}
 {"company":"Kettle Cuisine","first_seen":"2026-12-24","id":"paycom:53B397C10660BE45440CC3D4039FC9A4:207313","location":"Everett Plant - Everett, WA 98203","title":"Sanitation Associate (3rd Shift)"}
 {"company":"Kettle Cuisine","first_seen":"2026-12-24","id":"paycom:53B397C10660BE45440CC3D4039FC9A4:207331","location":"Everett Plant - Everett, WA 98203","skills":["procurement"],"title":"Lift Truck Operator (LTO) (Day Shift 1A)"}
+{"company":"Kettle Cuisine","first_seen":"2026-12-29","id":"paycom:53B397C10660BE45440CC3D4039FC9A4:207445","location":"Green Bay Plant - Green Bay, WI 54303","reposts":1,"title":"Warehouse Freezer Picker"}
+{"company":"Kettle Cuisine","employment":"full_time","first_seen":"2026-12-29","id":"paycom:53B397C10660BE45440CC3D4039FC9A4:207452","location":"Green Bay Plant - Green Bay, WI 54303","title":"Maintenance Technician - 3rd Shift"}
+{"company":"Kettle Cuisine","first_seen":"2026-12-29","id":"paycom:53B397C10660BE45440CC3D4039FC9A4:207460","location":"Green Bay Plant - Green Bay, WI 54303","reposts":1,"title":"Kitchen Machine Operator - 2nd Shift"}
+{"company":"Kettle Cuisine","first_seen":"2026-12-29","id":"paycom:53B397C10660BE45440CC3D4039FC9A4:207527","location":"Green Bay Plant - Green Bay, WI 54303","reposts":1,"title":"Packaging Associate - 3rd Shift"}
+{"company":"Kettle Cuisine","first_seen":"2026-12-29","id":"paycom:53B397C10660BE45440CC3D4039FC9A4:207537","location":"Green Bay Plant - Green Bay, WI 54303","reposts":1,"title":"Kitchen Machine Operator - 3rd Shift"}
+{"company":"Kettle Cuisine","first_seen":"2026-12-29","id":"paycom:53B397C10660BE45440CC3D4039FC9A4:207554","location":"Green Bay Plant - Green Bay, WI 54303","reposts":2,"title":"Packaging Associate - 2nd Shift"}

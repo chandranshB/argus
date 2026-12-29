@@ -555,7 +555,7 @@
 {"company":"Planet Fitness","first_seen":"2026-12-05","id":"paycom:41165FD7DA2DD0DA85C677E75EE5FAF0:406604","location":"Victorville VIC - Victorville, CA 92395","reposts":25,"title":"Overnight"}
 {"company":"Planet Fitness","first_seen":"2026-12-05","id":"paycom:41165FD7DA2DD0DA85C677E75EE5FAF0:406614","location":"Victorville VIC - Victorville, CA 92395","reposts":24,"title":"Trainer"}
 {"company":"Planet Fitness","employment":"full_time","first_seen":"2026-12-05","id":"paycom:41165FD7DA2DD0DA85C677E75EE5FAF0:406620","location":"Victorville VIC - Victorville, CA 92395","reposts":27,"title":"Team Lead"}
-{"company":"Planet Fitness","first_seen":"2026-12-05","id":"paycom:41165FD7DA2DD0DA85C677E75EE5FAF0:406701","location":"Ambassador AM - Lafayette, LA 70503","reposts":55,"skills":["customer_service"],"title":"Customer Service Rep"}
+{"closed_at":"2026-12-29","company":"Planet Fitness","first_seen":"2026-12-05","id":"paycom:41165FD7DA2DD0DA85C677E75EE5FAF0:406701","location":"Ambassador AM - Lafayette, LA 70503","reposts":55,"skills":["customer_service"],"title":"Customer Service Rep"}
 {"company":"Planet Fitness","employment":"full_time","first_seen":"2026-12-05","id":"paycom:41165FD7DA2DD0DA85C677E75EE5FAF0:406726","location":"Ambassador AM - Lafayette, LA 70503","reposts":5,"title":"Manager In Training"}
 {"company":"Planet Fitness","employment":"full_time","first_seen":"2026-12-05","id":"paycom:41165FD7DA2DD0DA85C677E75EE5FAF0:406739","location":"Ambassador AM - Lafayette, LA 70503","reposts":28,"title":"Team Lead"}
 {"company":"Planet Fitness","first_seen":"2026-12-05","id":"paycom:41165FD7DA2DD0DA85C677E75EE5FAF0:406757","location":"Ambassador AM - Lafayette, LA 70503","reposts":26,"skills":["customer_service"],"title":"Overnight"}
@@ -657,7 +657,7 @@
 {"company":"Planet Fitness","first_seen":"2026-12-16","id":"paycom:41165FD7DA2DD0DA85C677E75EE5FAF0:409956","location":"Fargo II FGOII - Fargo, ND 58104","title":"Overnight - M-TH - 9pm - 5am"}
 {"company":"Planet Fitness","first_seen":"2026-12-16","id":"paycom:41165FD7DA2DD0DA85C677E75EE5FAF0:409965","location":"Fargo II FGOII - Fargo, ND 58104","skills":["customer_service"],"title":"Customer Service Rep - Night and Weekends"}
 {"company":"Planet Fitness","first_seen":"2026-12-16","id":"paycom:41165FD7DA2DD0DA85C677E75EE5FAF0:409978","location":"Fargo II FGOII - Fargo, ND 58104","skills":["customer_service"],"title":"FT Customer Service Rep - Opening Shift - M-F 5a-1pm"}
-{"company":"Planet Fitness","employment":"full_time","first_seen":"2026-12-22","id":"paycom:41165FD7DA2DD0DA85C677E75EE5FAF0:410353","location":"Colorado Springs Woodmen CSW - Colorado Springs, CO 80920","reposts":46,"title":"Club Manager"}
+{"closed_at":"2026-12-29","company":"Planet Fitness","employment":"full_time","first_seen":"2026-12-22","id":"paycom:41165FD7DA2DD0DA85C677E75EE5FAF0:410353","location":"Colorado Springs Woodmen CSW - Colorado Springs, CO 80920","reposts":46,"title":"Club Manager"}
 {"company":"Planet Fitness","employment":"full_time","first_seen":"2026-12-17","id":"paycom:41165FD7DA2DD0DA85C677E75EE5FAF0:410360","location":"Northgate NG - Lafayette, LA 70507","reposts":42,"title":"Team Lead"}
 {"company":"Planet Fitness","first_seen":"2026-12-17","id":"paycom:41165FD7DA2DD0DA85C677E75EE5FAF0:410364","location":"Northgate NG - Lafayette, LA 70507","reposts":32,"title":"Trainer"}
 {"closed_at":"2026-12-17","company":"Planet Fitness","employment":"full_time","first_seen":"2026-12-17","id":"paycom:41165FD7DA2DD0DA85C677E75EE5FAF0:411100","location":"Eagan EAG - Eagan, MN 55123","reposts":7,"title":"Manager In Training"}
@@ -716,6 +716,11 @@
 {"company":"Planet Fitness","first_seen":"2026-12-29","id":"paycom:41165FD7DA2DD0DA85C677E75EE5FAF0:414761","location":"Edina ED - Edina, MN 55435","reposts":39,"title":"Overnight"}
 {"company":"Planet Fitness","first_seen":"2026-12-29","id":"paycom:41165FD7DA2DD0DA85C677E75EE5FAF0:414768","location":"Edina ED - Edina, MN 55435","reposts":42,"title":"Trainer"}
 {"company":"Planet Fitness","employment":"full_time","first_seen":"2026-12-29","id":"paycom:41165FD7DA2DD0DA85C677E75EE5FAF0:414775","location":"Edina ED - Edina, MN 55435","reposts":50,"title":"Club Manager"}
+{"company":"Planet Fitness","first_seen":"2026-12-29","id":"paycom:41165FD7DA2DD0DA85C677E75EE5FAF0:414826","location":"Marshalltown MT - Marshalltown, IA 50158","reposts":91,"skills":["customer_service"],"title":"Customer Service Rep"}
+{"company":"Planet Fitness","first_seen":"2026-12-29","id":"paycom:41165FD7DA2DD0DA85C677E75EE5FAF0:414858","location":"Pinhook PHK - Lafayette, LA 70508","reposts":43,"title":"Trainer"}
+{"company":"Planet Fitness","employment":"full_time","first_seen":"2026-12-29","id":"paycom:41165FD7DA2DD0DA85C677E75EE5FAF0:414865","location":"Pinhook PHK - Lafayette, LA 70508","reposts":65,"title":"Team Lead"}
+{"company":"Planet Fitness","first_seen":"2026-12-29","id":"paycom:41165FD7DA2DD0DA85C677E75EE5FAF0:414917","location":"Brainerd BB - Brainerd, MN 56425","reposts":91,"skills":["customer_service"],"title":"Customer Service Rep"}
+{"company":"Planet Fitness","first_seen":"2026-12-29","id":"paycom:41165FD7DA2DD0DA85C677E75EE5FAF0:414929","location":"Ambassador AM - Lafayette, LA 70503","reposts":91,"skills":["customer_service"],"title":"Customer Service Rep"}
 {"company":"Planet Fitness","first_seen":"2026-10-04","id":"paycom:41165FD7DA2DD0DA85C677E75EE5FAF0:86009","location":"Cedar Rapids CR - Cedar Rapids, IA 52405","title":"5AM Morning Opener"}
 {"company":"Planet Fitness","first_seen":"2026-11-25","id":"paycom:41165FD7DA2DD0DA85C677E75EE5FAF0:87494","location":"Waterloo WL - Waterloo, IA 50702","reposts":3,"title":"Cleaner"}
 {"company":"Planet Fitness","first_seen":"2026-10-04","id":"paycom:41165FD7DA2DD0DA85C677E75EE5FAF0:90993","location":"Cedar Rapids CR - Cedar Rapids, IA 52405","skills":["customer_service"],"title":"Weekends Only Customer Service Rep"}
