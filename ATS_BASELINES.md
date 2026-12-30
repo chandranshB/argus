@@ -104,7 +104,7 @@ The second pass runs no sooner than six hours after each baseline. It compares e
 | hrmos | hrmos | 74 | 1 | 396220 | No | Awaiting comparison |
 | ninehire | delivus | 3 | 2 | 223934 | No | Awaiting comparison |
 | onlyfy | meyle-ag | 10 | 1 | 60584 | No | Awaiting comparison |
-| pandape | infojobs | - | - | - | - | HTTP 403 |
+| pandape | infojobs | 2 | 1 | 35311 | No | Hosted immediate reads matched, six-hour check pending |
 | peopleadmin | uportland | 82 | 4 | 273485 | No | Awaiting comparison |
 | talentio | talentbook/2041 | 1 | 1 | 34279 | Yes | Awaiting comparison |
 | wantedly | wantedly | - | - | - | - | HTTP 403 |

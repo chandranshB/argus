@@ -23,6 +23,20 @@ The inventory is a static scan of 103 registered functions. 32 have no productio
 
 Keep multi-page retrieval until a provider supplies a complete change stream with removals or a validator covering every page. Test late-page updates, deletions, duplicate pages and response truncation against full snapshots before enabling incremental retrieval. Capped feeds and disappearing postings between scheduled runs remain gaps. Dover uses the public listing only because its detail endpoint returned HTTP 401. Description-only edits cannot be verified.
 
+## GitHub Actions network checks
+
+[The first hosted run](https://github.com/chandranshB/argus/actions/runs/52824322435) repeated local connectivity failures. [The second run](https://github.com/chandranshB/argus/actions/runs/52824779012) tested alternate boards and the direct Pandapé listing page. The matrix was intentionally allowed to finish each provider independently. Individual failures leave the overall workflow red.
+
+| Provider | Observed result |
+|---|---|
+| iCIMS | CAMRIS, Peraton and Community Bank failed DNS resolution. [The provider reported taking its systems offline on December 17](https://www.icims.com/wp-content/uploads/2026/12/ICIMS-Customer-FAQs-updated-Dec-28-at-8pm-ET.pdf). No live comparison was possible. |
+| Jibe | PepsiCo and Costco timed out while connecting. FedEx returned HTTP 403. The cause remains unconfirmed. |
+| Darwinbox | Gravita, Emcure, S H Kelkar and Lighthouse returned HTTP 403 across the initial and subsequent checks. The [paginated request](https://github.com/chandranshB/argus/actions/runs/52825234365) also failed. |
+| Wantedly | The public pages and API requests for Wantedly, Mercari and freee returned HTTP 403. Company IDs remain unverified. |
+| Pandapé | The old ListVacancies request returned 404. The direct Vacancies page returned two distinct InfoJobs listings. Two immediate full parses agreed on every normalized field. The local machine received HTTP 403. |
+
+The Pandapé baseline is stored in the control-pandape artifact of run 52825234365. For a hosted comparison, dispatch ATS network controls with the provider and the earlier baseline run ID after six hours. The run uses a read-only token and retains public job observations for seven days. A fresh baseline can be collected by leaving the run ID blank. Check the artifact status and changes independently of the workflow status. Two matching reads of one parser cannot establish that an employer published no other vacancies.
+
 ## Six-hour experiment
 
 See [the per-provider baseline table](ATS_BASELINES.md). Each configured provider has one selected board. Some failed or empty samples were retried with another configured board. Baseline selection favors a nonempty stored file around 12 KB, or 3 KB on Workday. This sample cannot estimate fleet-wide savings.
@@ -68,7 +82,7 @@ The [audit-only selections](audit_boards.json) supplement companies.json without
 | hiringthing | [Snail Games USA](https://snail-games-usa-inc.hiringthing.com/) | Nonempty sample |
 | ninehire | [Delivus](https://delivus.ninehire.site/recruit) | Nonempty sample |
 | onlyfy | [MEYLE AG](https://meyle-ag.onlyfy.jobs/en) | Nonempty sample |
-| pandape | [InfoJobs](https://infojobs.pandape.infojobs.com.br/) | HTTP 403 |
+| pandape | [InfoJobs](https://infojobs.pandape.infojobs.com.br/Vacancies) | Two listings on GitHub Actions |
 | talentio | [talentbook](https://open.talentio.com/r/1/c/talentbook/homes/2041) | Nonempty sample |
 | wintalent | [China Resources Bank](https://crc.wintalent.cn/wt/crcbank/mobweb/v8/position/list?brandCode=1&recruitType=1&request_locale=en) | Nonempty sample |
 | herp | [HERP](https://herp.careers/v1/herpinc) | Nonempty sample |
@@ -86,7 +100,7 @@ The [audit-only selections](audit_boards.json) supplement companies.json without
 - Microsoft returned 1,857 distinct listings over 187 requests after serialized pagination. The crawler now checks the unique count against the total on the same run. The baseline predates this guard.
 - Workday returned five openings on 3i after two throttled attempts. The meter retains the cost of every attempt. Only a successful final response for each request and a matching unique listing count qualify for this exception. A failed partition now fails the board.
 - The CAMRIS iCIMS host failed DNS resolution. PepsiCo's Jibe endpoint timed out. Failed requests now propagate to the scraper's failure handling, preserving prior listings.
-- The count of 5,371 rows across 28 nonempty new samples measures parsed rows before deduplication. A six-hour comparison is still required. Some parsers can share blind spots with their full controls.
+- The initial local count of 5,371 rows across 28 nonempty new samples measures parsed rows before deduplication. A six-hour comparison is still required. Some parsers can share blind spots with their full controls.
 
 
 ## Registry

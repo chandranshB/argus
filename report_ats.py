@@ -38,6 +38,8 @@ def report():
                 status += f" ({r['throttles']} recovered 429s)"
             if err.exists():
                 status = "Previous baseline retained, refresh failed"
+            if r.get("hosted"):
+                status = "Hosted immediate reads matched, six-hour check pending"
             if compare.exists():
                 pair = json.loads(compare.read_text(encoding="utf8"))
                 status = pair["status"]

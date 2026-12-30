@@ -75,5 +75,3 @@ def sample():
 
 if __name__ == "__main__":
     sample() if "--sample" in sys.argv else inventory()
-
-
