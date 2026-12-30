@@ -1,6 +1,9 @@
 import html
 import json
+import os
+import tempfile
 import unittest
+from pathlib import Path
 from unittest.mock import Mock, patch
 
 import scraper
@@ -178,3 +181,44 @@ class SchedulingTests(unittest.TestCase):
             scraper.wantedly("example", "Example")
         with patch.object(scraper.S, "get", return_value=Mock(text="<html></html>")), self.assertRaises(ValueError):
             scraper.pandape("example", "Example")
+
+    def test_shard_entry_point_writes_results(self):
+        original = Path.cwd()
+        with tempfile.TemporaryDirectory() as tmp:
+            try:
+                os.chdir(tmp)
+                root = Path("data")
+                root.mkdir()
+                config = Path("companies.json")
+                config.write_text('{"lever": ["example"]}', encoding="utf8")
+                full = Mock(status_code=200, headers={"ETag": '"v1"'})
+                full.json.return_value = [{"id": "7", "text": "Engineer"}]
+                with (
+                    patch.multiple(scraper, COMPANIES=config, HEALTH=root / "health.json", DIR=root / "jobs"),
+                    patch("sys.argv", ["scraper.py", "--ats-only", "--shard", "0", "--total-shards", "2"]),
+                    patch.object(scraper.S, "get", return_value=full),
+                    patch.object(scraper.os, "_exit") as exit_run,
+                ):
+                    scraper.main()
+                    exit_run.assert_called_once_with(0)
+                    artifact = root / "shards/shard-0"
+                    row = json.loads((artifact / "lever_example.jsonl").read_text(encoding="utf8"))
+                    self.assertEqual(row["id"], "lever:example:7")
+                    health = json.loads((artifact / "health.json").read_text(encoding="utf8"))
+                    self.assertEqual(health["etag"], '"v1"')
+            finally:
+                os.chdir(original)
+
+    def test_hosted_comparison_requires_six_hours(self):
+        from benchmark_ats import INTERVAL, save_comparison
+
+        base = {"start": 10, "jobs": [{"id": "old"}]}
+        current = {"start": 10 + INTERVAL, "jobs": [{"id": "new"}], "size": 12, "requests": 1}
+        with tempfile.TemporaryDirectory() as tmp:
+            with self.assertRaises(ValueError):
+                save_comparison("example", base, dict(current, start=15), current, Path(tmp))
+            save_comparison("example", base, current, current, Path(tmp))
+            pair = json.loads((Path(tmp) / "example.compare.json").read_text(encoding="utf8"))
+            self.assertEqual(pair["status"], "equal")
+            self.assertEqual(pair["changes"]["removed"], ["old"])
+            self.assertEqual(pair["changes"]["new"], ["new"])

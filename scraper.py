@@ -7047,6 +7047,7 @@ def main():
 
     month_ago = (dt.date.fromisoformat(today) - dt.timedelta(days=30)).isoformat()
     quarantined = 0
+    active_tasks = []
     _DEAD_TOKENS = ("404", "410", "NameResolutionError", "422", "S22", "permission denied")
     for t in tasks:
         h = health.get(t[0])

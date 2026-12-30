@@ -8,7 +8,7 @@ from pathlib import Path
 import requests
 
 import scraper
-from benchmark_ats import crawl, delta, write
+from benchmark_ats import INTERVAL, crawl, delta, save_comparison, write
 
 BOARDS = {
     "icims": [("careers-camris.icims.com", "CAMRIS International"),
@@ -24,16 +24,20 @@ BOARDS = {
 }
 
 
-def check(key, slug, name):
-    first = crawl(key, slug, name)
-    if not first["jobs"]:
+def check(key, slug, name, baseline=None):
+    if baseline is not None and time.time() - baseline["start"] < INTERVAL:
+        raise ValueError("Hosted baseline is less than six hours old")
+    first = crawl(key, slug, name, prior=baseline)
+    if not first["jobs"] and baseline is None:
         return {"status": "empty"}
     time.sleep(2)
     scraper.S.cookies.clear()
     control = crawl(key, slug, name)
     diff = delta(first["jobs"], control["jobs"])
-    if not any(diff.values()):
-        first.update(slug=slug, name=name)
+    if baseline is not None:
+        save_comparison(key, baseline, first, control, Path("scratch/controls"))
+    elif not any(diff.values()):
+        first.update(slug=slug, name=name, hosted=True)
         write(Path(f"scratch/controls/{key}.baseline.json"), first)
     return {"status": "equal" if not any(diff.values()) else "different",
             "counts": [len(x["jobs"]) for x in (first, control)],
@@ -51,10 +55,14 @@ def main():
     results = {}
     path = Path(f"scratch/controls/{args.key}.json")
     path.parent.mkdir(parents=True, exist_ok=True)
+    prior = Path(f"scratch/prior/{args.key}.baseline.json")
+    baseline = json.loads(prior.read_text(encoding="utf8")) if prior.exists() else None
     for slug, name in BOARDS[args.key]:
+        if baseline is not None and baseline["slug"] != slug:
+            continue
         scraper.S.cookies.clear()
         try:
-            result = check(args.key, slug, name)
+            result = check(args.key, slug, name, baseline)
         except requests.HTTPError as e:
             result = {"status": f"HTTP {e.response.status_code}"}
         except Exception as e:

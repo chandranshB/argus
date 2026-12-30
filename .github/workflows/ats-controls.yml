@@ -7,11 +7,16 @@ on:
         required: true
         type: choice
         options: [all, icims, jibe, darwinbox, pandape, wantedly]
+      baseline_run:
+        description: Optional run ID with a matching baseline at least six hours old
+        type: string
+        required: false
   push:
     branches: [audit/ats-controls]
-    paths: [scraper.py, audit_controls.py, benchmark_ats.py, .github/workflows/ats-controls.yml]
+    paths: [.github/workflows/ats-controls.yml]
 permissions:
   contents: read
+  actions: read
 jobs:
   controls:
     runs-on: ubuntu-latest
@@ -19,7 +24,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        provider: ${{ fromJSON(github.event_name == 'push' && '["darwinbox","pandape"]' || inputs.provider == 'all' && '["icims","jibe","darwinbox","pandape","wantedly"]' || format('["{0}"]', inputs.provider)) }}
+        provider: ${{ fromJSON(github.event_name == 'push' && '["pandape"]' || inputs.provider == 'all' && '["icims","jibe","darwinbox","pandape","wantedly"]' || format('["{0}"]', inputs.provider)) }}
     steps:
       - uses: actions/checkout@v4
         with:
@@ -35,6 +40,13 @@ jobs:
         with:
           python-version: "3.12"
       - run: python -m pip install requests beautifulsoup4
+      - uses: actions/download-artifact@v4
+        if: inputs.baseline_run != ''
+        with:
+          name: control-${{ matrix.provider }}
+          github-token: ${{ github.token }}
+          run-id: ${{ inputs.baseline_run }}
+          path: scratch/prior
       - run: python audit_controls.py "$PROVIDER"
         env:
           PROVIDER: ${{ matrix.provider }}

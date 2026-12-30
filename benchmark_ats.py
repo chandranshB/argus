@@ -90,6 +90,12 @@ def worker(key, phase, slug, name):
     candidate = crawl(*args, prior=base)
     scraper.S.cookies.clear()
     full = crawl(*args)
+    save_comparison(key, base, candidate, full, ROOT)
+
+
+def save_comparison(key, base, candidate, full, directory):
+    if candidate["start"] - base["start"] < INTERVAL:
+        raise ValueError("too early")
     diff = delta(candidate["jobs"], full["jobs"])
     changes = delta(base["jobs"], full["jobs"])
     status = "different" if any(diff.values()) else "equal"
@@ -98,7 +104,7 @@ def worker(key, phase, slug, name):
     verdict = scraper.verdict(candidate["jobs"], None, len(base["jobs"]), 0)
     if verdict:
         status = "quarantined"
-    write(ROOT / f"{key}.compare.json", dict(status=status, verdict=verdict, interval=candidate["start"]-base["start"],
+    write(directory / f"{key}.compare.json", dict(status=status, verdict=verdict, interval=candidate["start"]-base["start"],
           differences=diff, changes=changes, candidate=candidate, full=full,
           bytes_saved=full["size"]-candidate["size"], requests_saved=full["requests"]-candidate["requests"]))
 
@@ -131,6 +137,9 @@ def main():
             if not path.exists():
                 return
             baseline = json.loads(path.read_text(encoding="utf8"))
+            if baseline.get("hosted"):
+                print(key, "use the ATS network controls workflow for this hosted baseline", flush=True)
+                return
             if (ROOT / f"{key}.baseline.error").exists() and baseline["slug"] not in boards:
                 print(key, "outdated sample", flush=True)
                 return
