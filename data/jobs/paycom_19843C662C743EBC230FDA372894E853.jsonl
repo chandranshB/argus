@@ -23,6 +23,7 @@
 {"closed_at":"2026-12-04","company":"Life Ride","first_seen":"2026-05-24","id":"paycom:19843C662C743EBC230FDA372894E853:27566","location":"Manchester Township, NJ 08759","title":"MAVO - Toms River"}
 {"closed_at":"2026-12-04","company":"Life Ride","first_seen":"2026-05-24","id":"paycom:19843C662C743EBC230FDA372894E853:30548","location":"Paterson, NJ 07514","title":"MAVO - Paterson"}
 {"company":"Life Ride","first_seen":"2026-06-24","id":"paycom:19843C662C743EBC230FDA372894E853:41260","location":"East Hanover, NJ 07936","title":"Vascular Ultrasound Technician"}
+{"company":"Life Ride","first_seen":"2026-12-30","id":"paycom:19843C662C743EBC230FDA372894E853:47442","location":"East Hanover, NJ 07936; Paterson, NJ 07514; Mount Laurel, NJ 08054; Ewing, NJ 08628; Somerset, NJ 08873; Manchester Township, NJ 08759","title":"Emergency Medical Responder"}
 {"closed_at":"2026-11-25","company":"Life Ride","first_seen":"2026-10-16","id":"paycom:19843C662C743EBC230FDA372894E853:55342","location":"United States","posted":"2025-05-12","title":"Urgent/Primary Care Nurse Practitioner or Physician Assistant"}
 {"closed_at":"2026-11-25","company":"Life Ride","first_seen":"2026-09-04","id":"paycom:19843C662C743EBC230FDA372894E853:56429","location":"United States","posted":"2025-05-12","title":"Medical Social Worker"}
 {"closed_at":"2026-12-08","company":"Life Ride","first_seen":"2026-05-24","id":"paycom:19843C662C743EBC230FDA372894E853:67379","location":"East Hanover, NJ 07936","title":"License Practical Nurse"}
@@ -40,3 +41,6 @@
 {"closed_at":"2026-12-08","company":"Life Ride","first_seen":"2026-10-16","id":"paycom:19843C662C743EBC230FDA372894E853:88755","location":"East Hanover, NJ 07936","title":"Hospice Registered Nurse"}
 {"closed_at":"2026-12-08","company":"Life Ride","employment":"full_time","first_seen":"2026-11-25","id":"paycom:19843C662C743EBC230FDA372894E853:93324","location":"East Hanover, NJ 07936","title":"Home Health Aide Scheduler"}
 {"company":"Life Ride","first_seen":"2026-12-17","id":"paycom:19843C662C743EBC230FDA372894E853:95067","location":"East Hanover, NJ 07936; Mount Laurel, NJ 08054; Somerset, NJ 08873","title":"MAVO"}
+{"company":"Life Ride","first_seen":"2026-12-30","id":"paycom:19843C662C743EBC230FDA372894E853:95866","location":"Paterson, NJ 07514; Mount Laurel, NJ 08054; Egg Harbor Township, NJ 08234; Ewing, NJ 08628; East Hanover, NJ 07936; Manchester Township, NJ 08759; East Hanover, NJ 07936","title":"Emergency Medical Responder"}
+{"company":"Life Ride","first_seen":"2026-12-30","id":"paycom:19843C662C743EBC230FDA372894E853:95881","location":"East Hanover, NJ 07936; Paterson, NJ 07514; Mount Laurel, NJ 08054; Egg Harbor Township, NJ 08234; Ewing, NJ 08628; Somerset, NJ 08873; Manchester Township, NJ 08759","title":"EMT"}
+{"company":"Life Ride","first_seen":"2026-12-30","id":"paycom:19843C662C743EBC230FDA372894E853:95913","location":"East Hanover, NJ 07936","title":"Primary Care Physician"}

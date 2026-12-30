@@ -3,7 +3,7 @@
 {"company":"Primrose Retirement Communities","first_seen":"2026-11-25","id":"rippling:prc:037da43c-9b7e-4016-a7a1-20dd13d58408","location":"Washington, UT","team":"Clinical","title":"Certified Nursing Assistant-Washington"}
 {"closed_at":"2026-12-16","company":"Primrose Retirement Communities","first_seen":"2026-12-03","id":"rippling:prc:0416dd46-201f-413f-8470-f7e4984845d9","location":"Midland, MI","team":"Maintenance","title":"Transportation/Maintenance Assistant"}
 {"company":"Primrose Retirement Communities","first_seen":"2026-11-25","id":"rippling:prc:043d44dc-6b54-497d-bfe3-ee9bb6d423df","location":"Wausau, WI","team":"Culinary","title":"Cook"}
-{"company":"Primrose Retirement Communities","first_seen":"2026-11-25","id":"rippling:prc:05e6abe9-a14a-4752-ba2f-751c13534d96","location":"Mount Pleasant, WI","team":"Culinary","title":"Cook"}
+{"company":"Primrose Retirement Communities","first_seen":"2026-11-25","id":"rippling:prc:05e6abe9-a14a-4752-ba2f-751c13534d96","location":"Mount Pleasant, WI","team":"Culinary","title":"Cook-Mt. Pleasant"}
 {"company":"Primrose Retirement Communities","first_seen":"2026-11-25","id":"rippling:prc:060bad5e-c62a-4bb6-9deb-b3491368c81c","location":"Lancaster, OH","team":"Clinical","title":"Licensed Practical Nurse"}
 {"company":"Primrose Retirement Communities","first_seen":"2026-11-25","id":"rippling:prc:06ae93c2-49db-418c-9512-579b9fcc9fab","location":"Mount Pleasant, WI","team":"Culinary","title":"Dietary Aide"}
 {"company":"Primrose Retirement Communities","first_seen":"2026-11-25","id":"rippling:prc:07bc68e3-9c7c-46fa-81eb-a8b203aa9ea4","location":"Mansfield, OH","team":"Clinical","title":"Licensed Practical Nurse"}
@@ -64,6 +64,7 @@
 {"closed_at":"2026-12-24","company":"Primrose Retirement Communities","first_seen":"2026-11-25","id":"rippling:prc:4cb2d4be-58d8-4908-ba48-210c4650512c","location":"Mishawaka, IN","team":"Culinary","title":"Cook-Mishawaka"}
 {"company":"Primrose Retirement Communities","first_seen":"2026-11-25","id":"rippling:prc:4db02703-33e7-4316-a2f9-41e27311b721","location":"Newburgh, IN","team":"Clinical","title":"Certified Nursing Assistant-Newburgh"}
 {"company":"Primrose Retirement Communities","first_seen":"2026-11-25","id":"rippling:prc:4feb212d-e7cf-48e3-843d-2f3d3097a824","location":"Newburgh, IN","team":"Clinical","title":"Assistant Director of Nursing-Newburgh"}
+{"company":"Primrose Retirement Communities","first_seen":"2026-12-30","id":"rippling:prc:4ff68382-aa61-4539-bb4b-4f0d6b6646a4","location":"Decatur, IL","team":"Administrative","title":"Business Office Manager-Decatur"}
 {"company":"Primrose Retirement Communities","first_seen":"2026-12-01","id":"rippling:prc:5416c952-66bc-43b3-9026-df1a669bb702","location":"Council Bluffs, IA","team":"Culinary","title":"Cook-Council Bluffs"}
 {"company":"Primrose Retirement Communities","first_seen":"2026-11-25","id":"rippling:prc:54427deb-0549-47c7-ab36-2d7d6c8fe440","location":"Stillwater, OK","team":"Clinical","title":"Certified Nursing Assistant"}
 {"closed_at":"2026-12-09","company":"Primrose Retirement Communities","first_seen":"2026-10-19","id":"rippling:prc:54584b72-9e6a-4d98-b5a9-d928a63cef91","location":"Cheyenne, WY","team":"Life Enrichment","title":"Life Enrichment Assistant"}
@@ -105,7 +106,7 @@
 {"company":"Primrose Retirement Communities","first_seen":"2026-12-01","id":"rippling:prc:78b8ed3b-7a67-4eea-8f10-e84e6fc70b16","location":"Midland, MI","team":"Clinical","title":"Assistant Director of Nursing-Midland"}
 {"company":"Primrose Retirement Communities","first_seen":"2026-11-25","id":"rippling:prc:78ddbb57-0db9-414e-9469-268538d2c828","location":"Rogers, AR","team":"Clinical","title":"Nurse (LPN or RN)"}
 {"company":"Primrose Retirement Communities","first_seen":"2026-11-25","id":"rippling:prc:7a07e3e4-b9b5-43eb-84a4-4d3d7f0d0174","location":"Casper, WY","team":"Clinical","title":"Certified Nursing Assistant-Casper"}
-{"company":"Primrose Retirement Communities","first_seen":"2026-12-15","id":"rippling:prc:7b0a79ed-16aa-466e-87f6-1c9bfb6c090f","location":"Pleasant Prairie, WI","team":"Clinical","title":"Licensed Practical Nurse-Pleasant Prairie"}
+{"closed_at":"2026-12-30","company":"Primrose Retirement Communities","first_seen":"2026-12-15","id":"rippling:prc:7b0a79ed-16aa-466e-87f6-1c9bfb6c090f","location":"Pleasant Prairie, WI","team":"Clinical","title":"Licensed Practical Nurse-Pleasant Prairie"}
 {"company":"Primrose Retirement Communities","first_seen":"2026-11-25","id":"rippling:prc:7b97c946-ac92-4005-a9aa-09f0fdf52f95","location":"Newburgh, IN","team":"Culinary","title":"Cook"}
 {"company":"Primrose Retirement Communities","first_seen":"2026-11-25","id":"rippling:prc:7c33ac46-c8b7-4dce-a1ee-226bc6da4c77","location":"Kansas City, MO","team":"Clinical","title":"Resident Assistant"}
 {"company":"Primrose Retirement Communities","first_seen":"2026-11-25","id":"rippling:prc:7cc9b704-a2d5-4876-ac8f-532245ab3bf8","location":"Shawnee, OK","team":"Culinary","title":"Dietary Aide-Shawnee"}
@@ -158,7 +159,9 @@
 {"company":"Primrose Retirement Communities","first_seen":"2026-11-25","id":"rippling:prc:c62168e8-6668-49e9-b9f1-054a19b3493f","location":"Grand Island, NE","team":"Clinical","title":"Certified Medication Aide-Grand Island"}
 {"closed_at":"2026-12-24","company":"Primrose Retirement Communities","first_seen":"2026-12-08","id":"rippling:prc:c69629ad-f75f-4d9d-a230-e303b03352ff","location":"Lubbock, TX","team":"Clinical","title":"Assistant Director of Nursing-Lubbock"}
 {"company":"Primrose Retirement Communities","first_seen":"2026-12-15","id":"rippling:prc:c81de41d-e147-48e2-9f3f-57131ccdc64a","location":"Gillette, WY","team":"Life Enrichment","title":"Life Enrichment Assistant-Gillette"}
+{"company":"Primrose Retirement Communities","first_seen":"2026-12-30","id":"rippling:prc:c84f4a45-7086-4b1f-acbb-30d68a4e5a8f","location":"Newburgh, IN","team":"Clinical","title":"Resident Care Coordinator-Newburgh"}
 {"company":"Primrose Retirement Communities","first_seen":"2026-11-25","id":"rippling:prc:c86f2d5f-79a9-4893-86da-bc35f391fca7","location":"Sedalia, MO","team":"Clinical","title":"Medication Aide"}
+{"company":"Primrose Retirement Communities","first_seen":"2026-12-30","id":"rippling:prc:cc8c2515-9e26-44e7-ae76-d79cd6bf7f70","location":"Pleasant Prairie, WI","team":"Clinical","title":"Licensed Practical Nurse-Pleasant Prairie"}
 {"company":"Primrose Retirement Communities","first_seen":"2026-11-25","id":"rippling:prc:ccd51028-03b5-4f29-9947-0be1adc70ae9","location":"Midland, MI","team":"Clinical","title":"Certified Medication Aide-Midland"}
 {"closed_at":"2026-12-03","company":"Primrose Retirement Communities","first_seen":"2026-11-25","id":"rippling:prc:cdc4e48c-931d-4716-a23a-c9d8efb59e82","location":"Grand Island, NE","team":"Culinary","title":"Cook"}
 {"company":"Primrose Retirement Communities","first_seen":"2026-11-25","id":"rippling:prc:cf504308-e886-40fc-871d-bfc25f4e62a1","location":"Findlay, OH","team":"Clinical","title":"Licensed Practical Nurse-Findlay"}

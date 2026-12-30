@@ -82,7 +82,7 @@
 {"company":"The Care Team","first_seen":"2026-11-25","id":"paycom:04A5788D1E15F005336085943252CD4F:364091","location":"Crown Point Hospice - Crown Point, IN 46307","title":"Certified Nursing Assistant (42117)"}
 {"closed_at":"2026-12-08","company":"The Care Team","first_seen":"2026-11-25","id":"paycom:04A5788D1E15F005336085943252CD4F:364400","location":"Akron Cuyahoga Falls Hospice - Akron , OH 44311","title":"Registered Nurse Case Manager - Hospice (42151)"}
 {"closed_at":"2026-12-11","company":"The Care Team","first_seen":"2026-11-25","id":"paycom:04A5788D1E15F005336085943252CD4F:364471","location":"Mt Pleasant, MI - Mt Pleasant, MI 48858","title":"Registered Nurse (42163)"}
-{"company":"The Care Team","first_seen":"2026-11-25","id":"paycom:04A5788D1E15F005336085943252CD4F:364602","location":"Mishawaka South Bend Hospice - Mishawaka , IN 46545","title":"Licensed Practical Nurse (42174)"}
+{"closed_at":"2026-12-30","company":"The Care Team","first_seen":"2026-11-25","id":"paycom:04A5788D1E15F005336085943252CD4F:364602","location":"Mishawaka South Bend Hospice - Mishawaka , IN 46545","title":"Licensed Practical Nurse (42174)"}
 {"closed_at":"2026-12-11","company":"The Care Team","first_seen":"2026-11-25","id":"paycom:04A5788D1E15F005336085943252CD4F:364608","location":"Standish Hospice - Standish, MI 48658","title":"Registered Nurse (42175)"}
 {"company":"The Care Team","first_seen":"2026-11-25","id":"paycom:04A5788D1E15F005336085943252CD4F:364837","location":"Crown Point Hospice - Crown Point, IN 46307","title":"On Call Registered Nurse - Weekend (42202)"}
 {"closed_at":"2026-12-04","company":"The Care Team","first_seen":"2026-11-25","id":"paycom:04A5788D1E15F005336085943252CD4F:364850","location":"Crown Point Hospice - Crown Point, IN 46307","title":"Registered Nurse (42204)"}
@@ -126,4 +126,5 @@
 {"company":"The Care Team","first_seen":"2026-12-28","id":"paycom:04A5788D1E15F005336085943252CD4F:370565","location":"Standish Hospice - Standish, MI 48658","title":"Registered Nurse (42916)"}
 {"company":"The Care Team","first_seen":"2026-12-29","id":"paycom:04A5788D1E15F005336085943252CD4F:370897","location":"Philadelphia Hospice - Crossroads - Plymouth Meeting, PA 19462","title":"Registered Nurse (42966)"}
 {"company":"The Care Team","first_seen":"2026-12-29","id":"paycom:04A5788D1E15F005336085943252CD4F:370953","location":"Saginaw Hospice - Saginaw, MI 48603","title":"Certified Nursing Assistant (42970)"}
-{"company":"The Care Team","first_seen":"2026-12-29","id":"paycom:04A5788D1E15F005336085943252CD4F:370974","location":"Bethlehem Hospice - Bethlehem, PA 18017","title":"On Call Licensed Practical Nurse - 7/7 (42973)"}
+{"closed_at":"2026-12-30","company":"The Care Team","first_seen":"2026-12-29","id":"paycom:04A5788D1E15F005336085943252CD4F:370974","location":"Bethlehem Hospice - Bethlehem, PA 18017","title":"On Call Licensed Practical Nurse - 7/7 (42973)"}
+{"company":"The Care Team","first_seen":"2026-12-30","id":"paycom:04A5788D1E15F005336085943252CD4F:371030","location":"Corporate - Farmington Hills, MI 48331","title":"Eligibility & Pre-Billing Coordinator - Hospice  (42977)"}
