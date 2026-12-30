@@ -5,7 +5,7 @@
 {"company":"Arctiq","employment":"full_time","first_seen":"2026-11-08","id":"bamboohr:arctiq:246","remote":true,"team":"Delivery - MSSP","title":"SOC Analyst"}
 {"company":"Arctiq","employment":"full_time","first_seen":"2026-11-08","id":"bamboohr:arctiq:304","location":"Duluth, Georgia","team":"Delivery - MSSP","title":"Networking Administrator"}
 {"closed_at":"2026-11-20","company":"Arctiq","employment":"full_time","first_seen":"2026-11-08","id":"bamboohr:arctiq:308","remote":true,"team":"Delivery - MSSP","title":"Senior Google SecOps Engineer"}
-{"company":"Arctiq","employment":"full_time","first_seen":"2026-11-08","id":"bamboohr:arctiq:317","location":"Montreal, Quebec","skills":["bilingual"],"team":"Pre-Sales","title":"Bilingual Enterprise Solutions Architect"}
+{"closed_at":"2026-12-23","company":"Arctiq","employment":"full_time","first_seen":"2026-11-08","id":"bamboohr:arctiq:317","location":"Montreal, Quebec","skills":["bilingual"],"team":"Pre-Sales","title":"Bilingual Enterprise Solutions Architect"}
 {"company":"Arctiq","employment":"full_time","first_seen":"2026-11-24","id":"bamboohr:arctiq:318","remote":true,"team":"Pre-Sales","title":"Enterprise Solutions Architect"}
 {"company":"Arctiq","employment":"full_time","first_seen":"2026-11-08","id":"bamboohr:arctiq:319","location":"Toronto, Ontario","team":"Sales","title":"Client Director"}
 {"company":"Arctiq","employment":"full_time","first_seen":"2026-10-19","id":"bamboohr:arctiq:323","remote":true,"team":"Sales","title":"Client Director"}
@@ -30,8 +30,8 @@
 {"closed_at":"2026-12-17","company":"Arctiq","employment":"contract","first_seen":"2026-11-10","id":"bamboohr:arctiq:360","remote":true,"team":"Delivery - Staff Aug","title":"Senior Systems Engineer"}
 {"company":"Arctiq","employment":"contract","first_seen":"2026-11-10","id":"bamboohr:arctiq:361","location":"Blue Bell, Pennsylvania","team":"Delivery - Staff Aug","title":"Cloud Infrastructure Engineer"}
 {"company":"Arctiq","employment":"full_time","first_seen":"2026-11-11","id":"bamboohr:arctiq:362","location":"Blue Bell, Pennsylvania","skills":["azure"],"team":"Delivery - Staff Aug","title":"Azure Cloud Engineer"}
-{"company":"Arctiq","employment":"contract","first_seen":"2026-11-17","id":"bamboohr:arctiq:363","location":"Blue Bell, Pennsylvania","team":"Delivery - Staff Aug","title":"Systems Engineer"}
-{"company":"Arctiq","employment":"contract","first_seen":"2026-11-20","id":"bamboohr:arctiq:364","location":"Brentwood, Tennessee","team":"Delivery - Staff Aug","title":"Desktop Technician"}
+{"closed_at":"2026-12-21","company":"Arctiq","employment":"contract","first_seen":"2026-11-17","id":"bamboohr:arctiq:363","location":"Blue Bell, Pennsylvania","team":"Delivery - Staff Aug","title":"Systems Engineer"}
+{"closed_at":"2026-12-23","company":"Arctiq","employment":"contract","first_seen":"2026-11-20","id":"bamboohr:arctiq:364","location":"Brentwood, Tennessee","team":"Delivery - Staff Aug","title":"Desktop Technician"}
 {"company":"Arctiq","employment":"full_time","first_seen":"2026-11-20","id":"bamboohr:arctiq:365","remote":true,"team":"Delivery - PS - DevOps","title":"Dynatrace Senior Consultant – AI Observability"}
 {"company":"Arctiq","employment":"full_time","first_seen":"2026-11-20","id":"bamboohr:arctiq:366","remote":true,"team":"Delivery - PS - DevOps","title":"Dynatrace Senior Consultant – Application Development"}
 {"company":"Arctiq","employment":"full_time","first_seen":"2026-11-20","id":"bamboohr:arctiq:367","remote":true,"team":"Delivery - PS - DevOps","title":"Dynatrace Senior Consultant – DevOps"}
@@ -52,3 +52,5 @@
 {"company":"Arctiq","employment":"contract","first_seen":"2026-12-12","id":"bamboohr:arctiq:382","remote":true,"team":"Delivery - Staff Aug","title":"Cyber Security Specialist"}
 {"company":"Arctiq","employment":"full_time","first_seen":"2026-12-17","id":"bamboohr:arctiq:383","location":"Charlotte, North Carolina","team":"Delivery - Staff Aug","title":"Senior Technical Recruiter"}
 {"company":"Arctiq","employment":"full_time","first_seen":"2026-12-17","id":"bamboohr:arctiq:384","location":"Duluth, Georgia","team":"Delivery - Staff Aug","title":"Senior Technical Recruiter"}
+{"company":"Arctiq","employment":"contract","first_seen":"2026-12-24","id":"bamboohr:arctiq:385","location":"Duluth, Georgia","team":"Delivery - Staff Aug","title":"Security Analyst"}
+{"company":"Arctiq","employment":"full_time","first_seen":"2026-12-22","id":"bamboohr:arctiq:386","remote":true,"team":"Pre-Sales","title":"Principal Architect, Autonomous Operations & Intelligence"}

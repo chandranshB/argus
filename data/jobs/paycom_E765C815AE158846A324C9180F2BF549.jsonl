@@ -1,9 +1,10 @@
 {"company":"Plastpro","first_seen":"2026-10-01","id":"paycom:E765C815AE158846A324C9180F2BF549:101943","location":"LOS ANGELES, CA 90045","title":"Product Manager"}
-{"company":"Plastpro","first_seen":"2026-10-01","id":"paycom:E765C815AE158846A324C9180F2BF549:101982","location":"ASHTABULA, OH 44004","title":"Assistant Plant Manager"}
+{"closed_at":"2026-12-28","company":"Plastpro","first_seen":"2026-10-01","id":"paycom:E765C815AE158846A324C9180F2BF549:101982","location":"ASHTABULA, OH 44004","title":"Assistant Plant Manager"}
 {"company":"Plastpro","first_seen":"2026-10-01","id":"paycom:E765C815AE158846A324C9180F2BF549:104205","location":"LOS ANGELES, CA 90045","title":"Scheduling Manager"}
 {"company":"Plastpro","first_seen":"2026-10-01","id":"paycom:E765C815AE158846A324C9180F2BF549:106681","location":"Ashtabula, OH 44004","title":"Production Superintendent"}
 {"company":"Plastpro","first_seen":"2026-10-01","id":"paycom:E765C815AE158846A324C9180F2BF549:107292","location":"Ashtabula, OH 44004","title":"Maintenance Machinist"}
 {"company":"Plastpro","first_seen":"2026-10-01","id":"paycom:E765C815AE158846A324C9180F2BF549:108735","location":"Ashtabula, OH 44004","title":"Mechanical Engineer"}
+{"company":"Plastpro","first_seen":"2026-12-23","id":"paycom:E765C815AE158846A324C9180F2BF549:108743","location":"Ashtabula, OH 44004","title":"Production Worker"}
 {"company":"Plastpro","first_seen":"2026-11-25","id":"paycom:E765C815AE158846A324C9180F2BF549:108966","location":"Ashtabula, OH 44004","title":"Chemical Engineer"}
 {"company":"Plastpro","first_seen":"2026-11-25","id":"paycom:E765C815AE158846A324C9180F2BF549:109345","location":"Ashtabula, OH 44004","title":"Quality Control Technician"}
 {"company":"Plastpro","first_seen":"2026-10-01","id":"paycom:E765C815AE158846A324C9180F2BF549:111714","location":"Ashtabula, OH 44004","title":"Assembly Worker - 3rd Shift"}
@@ -28,7 +29,7 @@
 {"company":"Plastpro","first_seen":"2026-10-01","id":"paycom:E765C815AE158846A324C9180F2BF549:128100","location":"Ashtabula, OH 44004","title":"1st Shift Supervisor (Assembly)"}
 {"company":"Plastpro","first_seen":"2026-10-01","id":"paycom:E765C815AE158846A324C9180F2BF549:129030","location":"LOS ANGELES, CA 90045","title":"Sales Manager-Retail"}
 {"company":"Plastpro","first_seen":"2026-10-01","id":"paycom:E765C815AE158846A324C9180F2BF549:130700","location":"ASHTABULA, OH 44004","title":"Chemical Engineer"}
-{"company":"Plastpro","first_seen":"2026-10-01","id":"paycom:E765C815AE158846A324C9180F2BF549:130708","location":"ASHTABULA, OH 44004","title":"Product Assurance Engineer"}
+{"closed_at":"2026-12-28","company":"Plastpro","first_seen":"2026-10-01","id":"paycom:E765C815AE158846A324C9180F2BF549:130708","location":"ASHTABULA, OH 44004","title":"Product Assurance Engineer"}
 {"company":"Plastpro","first_seen":"2026-11-25","id":"paycom:E765C815AE158846A324C9180F2BF549:133388","location":"Ashtabula, OH 44004","title":"Control Engineer"}
 {"company":"Plastpro","employment":"internship","first_seen":"2026-10-01","id":"paycom:E765C815AE158846A324C9180F2BF549:133757","location":"LOS ANGELES, CA 90045","skills":["procurement"],"title":"Summer Intern"}
 {"company":"Plastpro","first_seen":"2026-06-04","id":"paycom:E765C815AE158846A324C9180F2BF549:135452","location":"Ashtabula, OH 44004","title":"1st Shift Assembly Worker"}
@@ -50,3 +51,5 @@
 {"company":"Plastpro","employment":"full_time","first_seen":"2026-12-16","id":"paycom:E765C815AE158846A324C9180F2BF549:145823","location":"LOS ANGELES, CA 90045","skills":["supply_chain"],"title":"Supply Chain Analyst"}
 {"company":"Plastpro","employment":"full_time","first_seen":"2026-12-16","id":"paycom:E765C815AE158846A324C9180F2BF549:145830","location":"LOS ANGELES, CA 90045","skills":["supply_chain"],"title":"Supply Chain Manager"}
 {"company":"Plastpro","first_seen":"2026-12-16","id":"paycom:E765C815AE158846A324C9180F2BF549:145850","location":"LOS ANGELES, CA 90045","skills":["customer_service"],"title":"Customer Service Coordinator"}
+{"company":"Plastpro","employment":"full_time","first_seen":"2026-12-29","id":"paycom:E765C815AE158846A324C9180F2BF549:146292","location":"ASHTABULA, OH 44004","title":"Molding Technician"}
+{"company":"Plastpro","employment":"full_time","first_seen":"2026-12-29","id":"paycom:E765C815AE158846A324C9180F2BF549:146298","location":"ASHTABULA, OH 44004","title":"Production Worker"}

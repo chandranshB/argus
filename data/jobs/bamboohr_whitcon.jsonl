@@ -20,7 +20,7 @@
 {"company":"Whitaker Construction","employment":"full_time","first_seen":"2026-11-08","id":"bamboohr:whitcon:345","location":"Twin Falls, Idaho","team":"Bighorn Traffic Control","title":"Traffic Control Supervisor"}
 {"company":"Whitaker Construction","employment":"full_time","first_seen":"2026-11-08","id":"bamboohr:whitcon:348","location":"Magna, Utah","title":"Grader Operator"}
 {"company":"Whitaker Construction","employment":"full_time","first_seen":"2026-10-30","id":"bamboohr:whitcon:349","location":"Magna, Utah","team":"Heavy Civil","title":"Heavy Equipment Operator"}
-{"company":"Whitaker Construction","employment":"full_time","first_seen":"2026-11-08","id":"bamboohr:whitcon:356","location":"Lehi, Utah","title":"Pipe Layer"}
+{"closed_at":"2026-12-28","company":"Whitaker Construction","employment":"full_time","first_seen":"2026-11-08","id":"bamboohr:whitcon:356","location":"Lehi, Utah","title":"Pipe Layer"}
 {"closed_at":"2026-11-21","company":"Whitaker Construction","employment":"full_time","first_seen":"2026-11-08","id":"bamboohr:whitcon:357","location":"Pocatello, Idaho","team":"Eastern Idaho","title":"Pipe Fuser - Natural Gas"}
 {"company":"Whitaker Construction","employment":"full_time","first_seen":"2026-10-30","id":"bamboohr:whitcon:362","location":"Lehi, Utah","team":"Structures","title":"Concrete Finisher"}
 {"company":"Whitaker Construction","employment":"full_time","first_seen":"2026-11-08","id":"bamboohr:whitcon:363","location":"Brigham City, Utah","team":"Water Wastewater","title":"Concrete Finisher"}
@@ -36,7 +36,7 @@
 {"company":"Whitaker Construction","employment":"full_time","first_seen":"2026-11-08","id":"bamboohr:whitcon:379","location":"Nampa, Idaho","team":"Natural Gas-Idaho","title":"Natural Gas Technician"}
 {"company":"Whitaker Construction","employment":"full_time","first_seen":"2026-11-08","id":"bamboohr:whitcon:380","location":"Lehi, Utah","title":"Estimator"}
 {"closed_at":"2026-11-20","company":"Whitaker Construction","employment":"full_time","first_seen":"2026-11-08","id":"bamboohr:whitcon:381","location":"Brigham City, Utah","title":"Business Intelligence Analyst"}
-{"company":"Whitaker Construction","employment":"full_time","first_seen":"2026-11-08","id":"bamboohr:whitcon:382","location":"Brigham City, Utah","title":"Pipe Layer - Bear Lake Marina"}
+{"closed_at":"2026-12-28","company":"Whitaker Construction","employment":"full_time","first_seen":"2026-11-08","id":"bamboohr:whitcon:382","location":"Brigham City, Utah","title":"Pipe Layer - Bear Lake Marina"}
 {"company":"Whitaker Construction","employment":"full_time","first_seen":"2026-11-08","id":"bamboohr:whitcon:383","location":"Magna, Utah","title":"Heavy Civil Project Manager"}
 {"closed_at":"2026-11-11","company":"Whitaker Construction","employment":"full_time","first_seen":"2026-11-10","id":"bamboohr:whitcon:384","location":"Brigham City, Utah","team":"Water Wastewater","title":"Shoring Manager"}
 {"closed_at":"2026-11-11","company":"Whitaker Construction","employment":"full_time","first_seen":"2026-11-10","id":"bamboohr:whitcon:385","location":"Brigham City, Utah","team":"Water Wastewater","title":"Resource Scheduler"}
@@ -51,5 +51,9 @@
 {"company":"Whitaker Construction","employment":"full_time","first_seen":"2026-12-08","id":"bamboohr:whitcon:394","location":"Lehi, Utah","title":"Concrete Foreman"}
 {"company":"Whitaker Construction","employment":"full_time","first_seen":"2026-12-16","id":"bamboohr:whitcon:395","location":"Nampa, Idaho","team":"Horizontal Directional Drilling","title":"Directional Drill Locator"}
 {"company":"Whitaker Construction","employment":"full_time","first_seen":"2026-12-18","id":"bamboohr:whitcon:396","location":"Lehi, Utah","team":"Structures","title":"Crane Operator"}
+{"company":"Whitaker Construction","employment":"full_time","first_seen":"2026-12-23","id":"bamboohr:whitcon:397","location":"Nampa, Idaho","team":"Natural Gas-Idaho","title":"Natural Gas Superintendent"}
+{"closed_at":"2026-12-28","company":"Whitaker Construction","employment":"full_time","first_seen":"2026-12-23","id":"bamboohr:whitcon:398","location":"St. George, Utah","title":"Project Engineer"}
+{"company":"Whitaker Construction","employment":"full_time","first_seen":"2026-12-28","id":"bamboohr:whitcon:399","location":"Brigham City, Utah","title":"Pipe Layer - Bear Lake Marina"}
 {"company":"Whitaker Construction","employment":"full_time","first_seen":"2026-10-30","id":"bamboohr:whitcon:40","location":"Brigham City, Utah","title":"General Application"}
+{"company":"Whitaker Construction","employment":"full_time","first_seen":"2026-12-29","id":"bamboohr:whitcon:400","location":"St. George, Utah","title":"Construction Laborer - Southern Utah"}
 {"company":"Whitaker Construction","employment":"full_time","first_seen":"2026-10-30","id":"bamboohr:whitcon:71","location":"Ogden, Utah","team":"Natural Gas","title":"Natural Gas Foreman"}

@@ -47,7 +47,7 @@
 {"company":"Royal Life Centers","first_seen":"2026-12-11","id":"paycom:A40AD7F4B72F44CBA80FF9761B94708A:222248","location":"Las Vegas, NV 89121","reposts":4,"title":"Behavioral Health Technician"}
 {"closed_at":"2026-11-09","company":"Royal Life Centers","first_seen":"2026-10-14","id":"paycom:A40AD7F4B72F44CBA80FF9761B94708A:222375","location":"United States","posted":"2025-05-12","title":"Assistant to the Chief Clinical Director"}
 {"closed_at":"2026-11-09","company":"Royal Life Centers","first_seen":"2026-10-16","id":"paycom:A40AD7F4B72F44CBA80FF9761B94708A:222716","location":"United States","posted":"2025-05-12","skills":["accounts_payable"],"title":"Accounts Payable Specialist"}
-{"company":"Royal Life Centers","first_seen":"2026-11-25","id":"paycom:A40AD7F4B72F44CBA80FF9761B94708A:223274","location":"Sumner, WA 98390","reposts":2,"title":"Per Diem Behavioral Health Technician"}
+{"closed_at":"2026-12-30","company":"Royal Life Centers","first_seen":"2026-11-25","id":"paycom:A40AD7F4B72F44CBA80FF9761B94708A:223274","location":"Sumner, WA 98390","reposts":2,"title":"Per Diem Behavioral Health Technician"}
 {"company":"Royal Life Centers","first_seen":"2026-10-22","id":"paycom:A40AD7F4B72F44CBA80FF9761B94708A:223279","location":"Sumner, WA 98390","title":"Per Diem Behavioral Health Technician"}
 {"closed_at":"2026-11-09","company":"Royal Life Centers","first_seen":"2026-10-22","id":"paycom:A40AD7F4B72F44CBA80FF9761B94708A:223309","location":"United States","posted":"2025-05-12","title":"Group Facilitator"}
 {"closed_at":"2026-11-28","company":"Royal Life Centers","first_seen":"2026-10-26","id":"paycom:A40AD7F4B72F44CBA80FF9761B94708A:223527","location":"Las Vegas, NV 89121","title":"Maintenance Technician"}
@@ -61,13 +61,13 @@
 {"closed_at":"2026-11-29","company":"Royal Life Centers","first_seen":"2026-11-25","id":"paycom:A40AD7F4B72F44CBA80FF9761B94708A:224048","location":"Spokane, WA 99208","reposts":3,"title":"Licensed Practical Nurse"}
 {"closed_at":"2026-12-05","company":"Royal Life Centers","first_seen":"2026-11-26","id":"paycom:A40AD7F4B72F44CBA80FF9761B94708A:224507","location":"Phoenix, AZ 85016","title":"Therapist"}
 {"closed_at":"2026-12-03","company":"Royal Life Centers","first_seen":"2026-11-25","id":"paycom:A40AD7F4B72F44CBA80FF9761B94708A:224634","location":"Lacey, WA 98516; Lacey, WA 98516","reposts":1,"title":"Therapist SUDP"}
-{"company":"Royal Life Centers","first_seen":"2026-11-25","id":"paycom:A40AD7F4B72F44CBA80FF9761B94708A:224671","location":"West Palm Beach , FL 33406","skills":["accounts_payable"],"title":"Senior Accountant"}
-{"closed_at":"2026-12-08","company":"Royal Life Centers","first_seen":"2026-11-25","id":"paycom:A40AD7F4B72F44CBA80FF9761B94708A:224967","location":"Lacey, WA 98516; Lacey, WA 98516","reposts":3,"title":"Behavioral Health Technician"}
+{"closed_at":"2026-12-23","company":"Royal Life Centers","first_seen":"2026-11-25","id":"paycom:A40AD7F4B72F44CBA80FF9761B94708A:224671","location":"West Palm Beach , FL 33406","skills":["accounts_payable"],"title":"Senior Accountant"}
+{"company":"Royal Life Centers","first_seen":"2026-11-25","id":"paycom:A40AD7F4B72F44CBA80FF9761B94708A:224967","location":"Lacey, WA 98516; Lacey, WA 98516","reposts":3,"title":"Behavioral Health Technician"}
 {"closed_at":"2026-12-02","company":"Royal Life Centers","first_seen":"2026-11-25","id":"paycom:A40AD7F4B72F44CBA80FF9761B94708A:224983","location":"Spokane, WA 99208","reposts":3,"title":"Behavioral Health Technician"}
 {"closed_at":"2026-11-26","company":"Royal Life Centers","first_seen":"2026-11-25","id":"paycom:A40AD7F4B72F44CBA80FF9761B94708A:225027","location":"Oklahoma City, OK 73127","reposts":2,"title":"Therapist"}
 {"closed_at":"2026-11-29","company":"Royal Life Centers","first_seen":"2026-11-25","id":"paycom:A40AD7F4B72F44CBA80FF9761B94708A:225312","location":"Oklahoma City, OK 73127","reposts":3,"title":"Behavioral Health Technician"}
 {"closed_at":"2026-11-26","company":"Royal Life Centers","first_seen":"2026-11-25","id":"paycom:A40AD7F4B72F44CBA80FF9761B94708A:225325","location":"Spokane, WA 99208","reposts":1,"title":"Secretary"}
-{"company":"Royal Life Centers","first_seen":"2026-11-25","id":"paycom:A40AD7F4B72F44CBA80FF9761B94708A:225394","location":"West Palm Beach, FL 33406","title":"Laboratory Assistant"}
+{"closed_at":"2026-12-19","company":"Royal Life Centers","first_seen":"2026-11-25","id":"paycom:A40AD7F4B72F44CBA80FF9761B94708A:225394","location":"West Palm Beach, FL 33406","title":"Laboratory Assistant"}
 {"closed_at":"2026-12-03","company":"Royal Life Centers","first_seen":"2026-11-25","id":"paycom:A40AD7F4B72F44CBA80FF9761B94708A:225615","location":"Mead, WA 99021","reposts":3,"title":"Case Manager"}
 {"closed_at":"2026-12-06","company":"Royal Life Centers","first_seen":"2026-11-25","id":"paycom:A40AD7F4B72F44CBA80FF9761B94708A:225819","location":"Oklahoma City, OK 73127","reposts":1,"title":"Business Development Officer"}
 {"company":"Royal Life Centers","first_seen":"2026-11-25","id":"paycom:A40AD7F4B72F44CBA80FF9761B94708A:225826","location":"Oklahoma City, OK 73127","title":"Licensed Practical Nurse-PRN"}
@@ -82,21 +82,30 @@
 {"closed_at":"2026-12-13","company":"Royal Life Centers","first_seen":"2026-11-25","id":"paycom:A40AD7F4B72F44CBA80FF9761B94708A:226447","location":"Sumner, WA 98390","reposts":3,"title":"Case Manager"}
 {"company":"Royal Life Centers","first_seen":"2026-11-25","id":"paycom:A40AD7F4B72F44CBA80FF9761B94708A:226798","location":"Sumner, WA 98390","reposts":2,"title":"Behavioral Health Technician"}
 {"closed_at":"2026-12-13","company":"Royal Life Centers","first_seen":"2026-11-25","id":"paycom:A40AD7F4B72F44CBA80FF9761B94708A:226812","location":"Elgin, IL 60123","title":"Registered Nurse/ Licensed Practical Nurse"}
-{"company":"Royal Life Centers","first_seen":"2026-12-02","id":"paycom:A40AD7F4B72F44CBA80FF9761B94708A:227534","location":"West Palm Beach , FL 33406","title":"Paycom Reporting Specialist"}
+{"closed_at":"2026-12-19","company":"Royal Life Centers","first_seen":"2026-12-02","id":"paycom:A40AD7F4B72F44CBA80FF9761B94708A:227534","location":"West Palm Beach , FL 33406","title":"Paycom Reporting Specialist"}
 {"closed_at":"2026-12-18","company":"Royal Life Centers","first_seen":"2026-12-04","id":"paycom:A40AD7F4B72F44CBA80FF9761B94708A:227969","location":"West Palm Beach, FL 33406","title":"Per Diem Phlebotomist"}
-{"company":"Royal Life Centers","first_seen":"2026-12-04","id":"paycom:A40AD7F4B72F44CBA80FF9761B94708A:228039","location":"Spokane, WA 99208","reposts":1,"title":"Per Diem Licensed Practical Nurse"}
+{"closed_at":"2026-12-20","company":"Royal Life Centers","first_seen":"2026-12-04","id":"paycom:A40AD7F4B72F44CBA80FF9761B94708A:228039","location":"Spokane, WA 99208","reposts":1,"title":"Per Diem Licensed Practical Nurse"}
 {"closed_at":"2026-12-17","company":"Royal Life Centers","first_seen":"2026-12-08","id":"paycom:A40AD7F4B72F44CBA80FF9761B94708A:228197","location":"Phoenix, AZ 85016","title":"Case Manager - Lead"}
-{"company":"Royal Life Centers","first_seen":"2026-12-08","id":"paycom:A40AD7F4B72F44CBA80FF9761B94708A:228202","location":"Phoenix, AZ 85016","reposts":1,"title":"Per Diem Registered Nurse"}
-{"company":"Royal Life Centers","first_seen":"2026-12-10","id":"paycom:A40AD7F4B72F44CBA80FF9761B94708A:228416","location":"Las Vegas, NV 89121","title":"Human Resources / Office Manager"}
+{"closed_at":"2026-12-23","company":"Royal Life Centers","first_seen":"2026-12-08","id":"paycom:A40AD7F4B72F44CBA80FF9761B94708A:228202","location":"Phoenix, AZ 85016","reposts":1,"title":"Per Diem Registered Nurse"}
+{"closed_at":"2026-12-25","company":"Royal Life Centers","first_seen":"2026-12-10","id":"paycom:A40AD7F4B72F44CBA80FF9761B94708A:228416","location":"Las Vegas, NV 89121","title":"Human Resources / Office Manager"}
 {"company":"Royal Life Centers","first_seen":"2026-12-10","id":"paycom:A40AD7F4B72F44CBA80FF9761B94708A:228559","location":"Mead, WA 99021","reposts":2,"title":"Case Manager"}
 {"company":"Royal Life Centers","first_seen":"2026-12-10","id":"paycom:A40AD7F4B72F44CBA80FF9761B94708A:228669","location":"Las Vegas, NV 89121","reposts":2,"title":"Director of Nursing"}
-{"company":"Royal Life Centers","first_seen":"2026-12-10","id":"paycom:A40AD7F4B72F44CBA80FF9761B94708A:228763","location":"Spokane, WA 99208","reposts":2,"title":"Secretary"}
-{"company":"Royal Life Centers","first_seen":"2026-12-10","id":"paycom:A40AD7F4B72F44CBA80FF9761B94708A:228767","location":"Mead, WA 99021; Spokane, WA 99208","reposts":3,"title":"Group Facilitator"}
-{"company":"Royal Life Centers","first_seen":"2026-12-10","id":"paycom:A40AD7F4B72F44CBA80FF9761B94708A:228771","location":"Prescott, AZ 86305","reposts":2,"title":"Director of Nursing"}
-{"company":"Royal Life Centers","first_seen":"2026-12-14","id":"paycom:A40AD7F4B72F44CBA80FF9761B94708A:228946","location":"West Palm Beach, FL 33406","reposts":1,"title":"Phlebotomist"}
+{"closed_at":"2026-12-26","company":"Royal Life Centers","first_seen":"2026-12-10","id":"paycom:A40AD7F4B72F44CBA80FF9761B94708A:228763","location":"Spokane, WA 99208","reposts":2,"title":"Secretary"}
+{"closed_at":"2026-12-26","company":"Royal Life Centers","first_seen":"2026-12-10","id":"paycom:A40AD7F4B72F44CBA80FF9761B94708A:228767","location":"Mead, WA 99021; Spokane, WA 99208","reposts":3,"title":"Group Facilitator"}
+{"closed_at":"2026-12-26","company":"Royal Life Centers","first_seen":"2026-12-10","id":"paycom:A40AD7F4B72F44CBA80FF9761B94708A:228771","location":"Prescott, AZ 86305","reposts":2,"title":"Director of Nursing"}
+{"closed_at":"2026-12-25","company":"Royal Life Centers","first_seen":"2026-12-14","id":"paycom:A40AD7F4B72F44CBA80FF9761B94708A:228946","location":"West Palm Beach, FL 33406","reposts":1,"title":"Phlebotomist"}
 {"company":"Royal Life Centers","first_seen":"2026-12-16","id":"paycom:A40AD7F4B72F44CBA80FF9761B94708A:229287","location":"Oklahoma City, OK 73127","reposts":1,"title":"Clinical Therapist"}
 {"company":"Royal Life Centers","first_seen":"2026-12-16","id":"paycom:A40AD7F4B72F44CBA80FF9761B94708A:229291","location":"Prescott, AZ 86305","reposts":1,"title":"Per Diem Licensed Practical Nurse"}
 {"company":"Royal Life Centers","first_seen":"2026-12-16","id":"paycom:A40AD7F4B72F44CBA80FF9761B94708A:229297","location":"Prescott, AZ 86305","reposts":2,"title":"Registered Nurse"}
 {"company":"Royal Life Centers","first_seen":"2026-12-17","id":"paycom:A40AD7F4B72F44CBA80FF9761B94708A:229452","location":"Mead, WA 99021; Spokane, WA 99208","reposts":1,"title":"Clinical Director"}
 {"company":"Royal Life Centers","employment":"full_time","first_seen":"2026-12-18","id":"paycom:A40AD7F4B72F44CBA80FF9761B94708A:229527","location":"Mead, WA 99021; Spokane, WA 99208","reposts":1,"title":"Executive Director"}
 {"company":"Royal Life Centers","first_seen":"2026-12-19","id":"paycom:A40AD7F4B72F44CBA80FF9761B94708A:229626","location":"Spokane, WA 99208","reposts":6,"title":"Behavioral Health Technician"}
+{"company":"Royal Life Centers","first_seen":"2026-12-22","id":"paycom:A40AD7F4B72F44CBA80FF9761B94708A:229790","location":"Elgin, IL 60123","reposts":4,"title":"Case Manager"}
+{"company":"Royal Life Centers","first_seen":"2026-12-28","id":"paycom:A40AD7F4B72F44CBA80FF9761B94708A:230128","location":"Phoenix, AZ 85016","title":"Therapist SUDPT"}
+{"company":"Royal Life Centers","first_seen":"2026-12-28","id":"paycom:A40AD7F4B72F44CBA80FF9761B94708A:230139","location":"Elgin, IL 60123","reposts":1,"title":"Cook"}
+{"company":"Royal Life Centers","first_seen":"2026-12-28","id":"paycom:A40AD7F4B72F44CBA80FF9761B94708A:230143","location":"Elgin, IL 60123","reposts":1,"title":"Housekeeper"}
+{"company":"Royal Life Centers","first_seen":"2026-12-28","id":"paycom:A40AD7F4B72F44CBA80FF9761B94708A:230147","location":"Elgin, IL 60123","reposts":2,"title":"Maintenance Technician"}
+{"company":"Royal Life Centers","first_seen":"2026-12-28","id":"paycom:A40AD7F4B72F44CBA80FF9761B94708A:230152","location":"Elgin, IL 60123","title":"Per Diem Registered Nurse / Licensed Registered Nurse"}
+{"company":"Royal Life Centers","first_seen":"2026-12-28","id":"paycom:A40AD7F4B72F44CBA80FF9761B94708A:230207","location":"Oklahoma City, OK 73127","reposts":1,"title":"Clinical Director"}
+{"company":"Royal Life Centers","first_seen":"2026-12-29","id":"paycom:A40AD7F4B72F44CBA80FF9761B94708A:230241","location":"Prescott, AZ 86305; Prescott, AZ 86305; Prescott, AZ 86305","reposts":2,"title":"Per Diem Behavioral Health Technician"}
+{"company":"Royal Life Centers","first_seen":"2026-12-29","id":"paycom:A40AD7F4B72F44CBA80FF9761B94708A:230262","location":"Oklahoma City, OK 73127","title":"Behavioral Health Technician (PRN)"}

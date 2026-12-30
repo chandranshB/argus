@@ -17,7 +17,7 @@
 {"company":"Bauer Built","first_seen":"2026-10-01","id":"paycom:087ED62207CA10B07F2C5E3A5C5C7350:487901","location":"Mount Pleasant - Mount Pleasant, MI 48858","title":"HD Mechanic"}
 {"closed_at":"2026-11-25","company":"Bauer Built","first_seen":"2026-06-09","id":"paycom:087ED62207CA10B07F2C5E3A5C5C7350:494934","location":"United States","posted":"2025-10-08","title":"HD Tire Technician"}
 {"closed_at":"2026-12-04","company":"Bauer Built","first_seen":"2026-06-10","id":"paycom:087ED62207CA10B07F2C5E3A5C5C7350:495429","location":"South Beloit - South Beloit, IL 61080","title":"Store Manager"}
-{"company":"Bauer Built","first_seen":"2026-06-12","id":"paycom:087ED62207CA10B07F2C5E3A5C5C7350:496399","location":"Mankato - MN 56001","title":"Alignment Technician"}
+{"closed_at":"2026-12-29","company":"Bauer Built","first_seen":"2026-06-12","id":"paycom:087ED62207CA10B07F2C5E3A5C5C7350:496399","location":"Mankato - MN 56001","title":"Alignment Technician"}
 {"company":"Bauer Built","first_seen":"2026-06-13","id":"paycom:087ED62207CA10B07F2C5E3A5C5C7350:497044","location":"Mount Pleasant - Mount Pleasant, MI 48858","title":"PLT Tire Technician"}
 {"company":"Bauer Built","first_seen":"2026-06-16","id":"paycom:087ED62207CA10B07F2C5E3A5C5C7350:497656","location":"Le Roy - MN 55951","title":"AG/OTR HD Tire Technician"}
 {"company":"Bauer Built","first_seen":"2026-11-25","id":"paycom:087ED62207CA10B07F2C5E3A5C5C7350:500504","location":"Lexington - NE 68850","title":"Commercial Tire Sales Professional"}
@@ -36,7 +36,7 @@
 {"closed_at":"2026-10-14","company":"Bauer Built","first_seen":"2026-09-03","id":"paycom:087ED62207CA10B07F2C5E3A5C5C7350:530403","location":"United States","posted":"2025-10-08","title":"2nd Shift HD Tire Technician"}
 {"company":"Bauer Built","first_seen":"2026-09-04","id":"paycom:087ED62207CA10B07F2C5E3A5C5C7350:530887","location":"Muskegon - Muskegon, MI 49442","title":"Mechanic"}
 {"company":"Bauer Built","first_seen":"2026-09-09","id":"paycom:087ED62207CA10B07F2C5E3A5C5C7350:532260","location":"Mankato - MN 56001","title":"Service Lead"}
-{"company":"Bauer Built","first_seen":"2026-09-09","id":"paycom:087ED62207CA10B07F2C5E3A5C5C7350:532266","location":"Mankato - MN 56001","title":"PT- HD Tire Technician"}
+{"closed_at":"2026-12-29","company":"Bauer Built","first_seen":"2026-09-09","id":"paycom:087ED62207CA10B07F2C5E3A5C5C7350:532266","location":"Mankato - MN 56001","title":"PT- HD Tire Technician"}
 {"company":"Bauer Built","first_seen":"2026-09-13","id":"paycom:087ED62207CA10B07F2C5E3A5C5C7350:533370","location":"Indianapolis Retread - IN 46217","title":"Production Lead"}
 {"company":"Bauer Built","first_seen":"2026-11-25","id":"paycom:087ED62207CA10B07F2C5E3A5C5C7350:535488","location":"Mattawan - Mattawan, MI 49071","reposts":2,"title":"HD Tire Technician"}
 {"company":"Bauer Built","first_seen":"2026-09-19","id":"paycom:087ED62207CA10B07F2C5E3A5C5C7350:535492","location":"Durand Transportation - WI 54736","title":"PT Over the Road Driver"}
@@ -85,4 +85,11 @@
 {"company":"Bauer Built","first_seen":"2026-12-16","id":"paycom:087ED62207CA10B07F2C5E3A5C5C7350:557829","location":"Indianapolis Retread - IN 46217","reposts":1,"title":"Production Associate"}
 {"company":"Bauer Built","first_seen":"2026-12-17","id":"paycom:087ED62207CA10B07F2C5E3A5C5C7350:557998","location":"Kansas City - MO 64120","reposts":2,"title":"AG/OTR HD Tire Technician"}
 {"company":"Bauer Built","first_seen":"2026-12-18","id":"paycom:087ED62207CA10B07F2C5E3A5C5C7350:558232","location":"Lansing - Lansing, MI 48917","reposts":6,"title":"HD Tire Technician"}
+{"company":"Bauer Built","first_seen":"2026-12-24","id":"paycom:087ED62207CA10B07F2C5E3A5C5C7350:559321","location":"Grand Rapids Retread - Grand Rapids, MI 49503","title":"2nd Shift Production Supervisor"}
+{"company":"Bauer Built","first_seen":"2026-12-24","id":"paycom:087ED62207CA10B07F2C5E3A5C5C7350:559325","location":"Grand Rapids Retread - Grand Rapids, MI 49503","title":"2nd Shift Production Associate"}
+{"company":"Bauer Built","first_seen":"2026-12-24","id":"paycom:087ED62207CA10B07F2C5E3A5C5C7350:559333","location":"Indianapolis - IN 46217","reposts":1,"title":"Administrative Assistant"}
+{"company":"Bauer Built","first_seen":"2026-12-24","id":"paycom:087ED62207CA10B07F2C5E3A5C5C7350:559337","location":"West Burlington - WEST BURLINGTON, IA 52655","reposts":7,"title":"HD Tire Technician"}
+{"company":"Bauer Built","first_seen":"2026-12-24","id":"paycom:087ED62207CA10B07F2C5E3A5C5C7350:559341","location":"Clarksville - IN 47129","reposts":7,"title":"HD Tire Technician"}
+{"company":"Bauer Built","first_seen":"2026-12-28","id":"paycom:087ED62207CA10B07F2C5E3A5C5C7350:559928","location":"Saginaw Fleet - Saginaw, MI 48601","reposts":2,"title":"AG/OTR HD Tire Technician"}
+{"company":"Bauer Built","first_seen":"2026-12-28","id":"paycom:087ED62207CA10B07F2C5E3A5C5C7350:559932","location":"Des Moines - Des Moines, IA 50313","reposts":7,"title":"HD Tire Technician"}
 {"company":"Bauer Built","first_seen":"2026-10-01","id":"paycom:087ED62207CA10B07F2C5E3A5C5C7350:81511","location":"Davenport - IA 52806","title":"General Application-Davenport"}

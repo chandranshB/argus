@@ -1,3 +1,4 @@
+{"company":"CFC","first_seen":"2026-12-23","id":"pinpoint:cfc:012069a4-8ae3-4a17-9baa-e17f661e7c06","location":"UK - London","title":"Transformation Lead - Data-Led Distribution"}
 {"company":"CFC","employment":"contract","first_seen":"2026-11-08","id":"pinpoint:cfc:031b294a-7bea-49fa-9bb8-2507750a3575","location":"UK - London","title":"Risk and Controls Manager - Interim 6 months"}
 {"company":"CFC","first_seen":"2026-11-18","id":"pinpoint:cfc:031beb96-2f18-44b1-8cf8-20275c947d8f","location":"UK - London","skills":["excel"],"title":"Claims Operations Analyst"}
 {"closed_at":"2026-12-15","company":"CFC","first_seen":"2026-11-08","id":"pinpoint:cfc:07547fae-4b0e-478c-aac3-1df100b58713","location":"BE - Brussels","skills":["ml","crm","data_entry"],"title":"Senior Underwriter - Financial Lines"}
@@ -18,10 +19,12 @@
 {"company":"CFC","first_seen":"2026-11-25","id":"pinpoint:cfc:265ab83b-8ff3-44e1-aa19-b10b14e33c25","location":"UK - London","title":"Assistant Claims Adjuster, Claims"}
 {"company":"CFC","first_seen":"2026-12-16","id":"pinpoint:cfc:27b6f16e-583f-4df1-972e-118690491c96","location":"AU - Melbourne","skills":["ci/cd"],"title":"Senior Security Engineer"}
 {"company":"CFC","first_seen":"2026-11-08","id":"pinpoint:cfc:2c94b1ea-5906-4ef5-9bfb-2dddd1f04a34","location":"UK - London","skills":["customer_service"],"title":"Senior Claims Adjuster – (Transaction Liability)"}
+{"company":"CFC","first_seen":"2026-12-23","id":"pinpoint:cfc:2f3faafc-8e62-438a-a31b-c104160dc472","location":"UK - London","skills":["negotiation"],"title":"Underwriter, Technology - US Business"}
 {"company":"CFC","first_seen":"2026-11-18","id":"pinpoint:cfc:308df352-8798-49fd-af0f-a50ae668ad86","location":"UK - London","skills":["ci/cd","c#","azure","docker","kubernetes","nosql","angular"],"title":"Senior Software Engineer"}
 {"company":"CFC","first_seen":"2026-11-08","id":"pinpoint:cfc:32432ed2-c19e-46ae-8f95-46545cb2c783","location":"US - New York","pay":[130000,160000,"USD"],"skills":["budgeting","project_management","hubspot","google_analytics"],"title":"Events Manager"}
 {"company":"CFC","employment":"contract","first_seen":"2026-12-10","id":"pinpoint:cfc:3411fb02-b002-46da-834d-2c97dbbfa3ac","location":"UK - London","skills":["talent_acquisition"],"title":"Talent Sourcing Specialist  - 3 month contract"}
 {"company":"CFC","first_seen":"2026-11-08","id":"pinpoint:cfc:371da057-7aa8-4862-acb0-1db391dc9ade","location":"UK - London","title":"Head of Reserving","years":15}
+{"company":"CFC","first_seen":"2026-12-24","id":"pinpoint:cfc:3c2b0d8c-5281-4844-9cb8-80a78dd4a8cb","location":"UK - London","skills":["procurement"],"title":"EUT - Service Delivery Manager"}
 {"closed_at":"2026-11-23","company":"CFC","first_seen":"2026-11-08","id":"pinpoint:cfc:403ecf23-7c7d-4474-9f9f-dea2379bb501","location":"AU - Melbourne","title":"Underwriter - Financial Lines","years":2}
 {"company":"CFC","first_seen":"2026-10-29","id":"pinpoint:cfc:41b392fb-982e-4b66-aaca-ba981d212c0c","location":"US - California","pay":[80000,100000,"USD"],"title":"Cyber & Tech Underwriter"}
 {"company":"CFC","first_seen":"2026-11-08","id":"pinpoint:cfc:4320a44f-f81b-48a1-82da-534b16dd909f","location":"UK - London","title":"Lead Security Engineer (Access)"}
@@ -34,11 +37,13 @@
 {"company":"CFC","first_seen":"2026-11-08","id":"pinpoint:cfc:4de3da3f-2d0f-4012-93cc-919cf943efd7","location":"US - California","pay":[110000,150000,"USD"],"title":"US Media Underwriter"}
 {"company":"CFC","first_seen":"2026-10-19","id":"pinpoint:cfc:4ff77aa2-2b4e-41a1-a72d-b020531853eb","location":"AU - Gold Coast","skills":["project_management"],"title":"Cyber Incident Manager"}
 {"company":"CFC","first_seen":"2026-11-08","id":"pinpoint:cfc:5014aedd-5628-40bf-96be-6a3256b34325","location":"UK - London","skills":["python","spark","sql","azure","aws","gcp"],"title":"Lead Data Engineer"}
-{"company":"CFC","first_seen":"2026-12-04","id":"pinpoint:cfc:53567cbf-c726-46a5-9fd9-ab9de0f57cc8","location":"UK - London","skills":["erp"],"title":"Head of Finance Systems"}
+{"closed_at":"2026-12-21","company":"CFC","first_seen":"2026-12-04","id":"pinpoint:cfc:53567cbf-c726-46a5-9fd9-ab9de0f57cc8","location":"UK - London","skills":["erp"],"title":"Head of Finance Systems"}
+{"company":"CFC","first_seen":"2026-12-23","id":"pinpoint:cfc:550cef3c-86e1-4f9b-b6a9-baecfb4d215c","location":"UK - London","title":"Transformation Lead - US Strategy"}
 {"closed_at":"2026-12-11","company":"CFC","first_seen":"2026-11-08","id":"pinpoint:cfc:56767157-2fd3-4097-9eff-84dd91975d2e","location":"UK - London","title":"Senior Professional Services Consultant"}
 {"closed_at":"2026-12-16","company":"CFC","first_seen":"2026-12-15","id":"pinpoint:cfc:58b03ae1-b0da-49cd-858a-9e5cd7246164","location":"Remote","remote":true,"skills":["sql"],"title":"MDR Analyst"}
 {"company":"CFC","first_seen":"2026-11-08","id":"pinpoint:cfc:5bb3787a-8b04-47d7-9321-2020320507e7","location":"UK - London","title":"Senior DFIR Investigator"}
 {"closed_at":"2026-12-16","company":"CFC","first_seen":"2026-11-08","id":"pinpoint:cfc:5d86caa9-184b-4d7c-9d8f-7377ba85608c","location":"UK - London","skills":["project_management"],"title":"Cyber Incident Manager"}
+{"company":"CFC","first_seen":"2026-12-24","id":"pinpoint:cfc:5e2486e2-09a5-48e5-a8aa-2bfba9fc7881","location":"UK - London","skills":["procurement"],"title":"EUT Asset & Licence Manager"}
 {"company":"CFC","first_seen":"2026-11-24","id":"pinpoint:cfc:64e7c09f-950a-4b0a-b357-1859591b45d8","location":"UK - London","skills":["customer_service"],"title":"Claims Adjuster, Healthcare"}
 {"company":"CFC","first_seen":"2026-11-27","id":"pinpoint:cfc:65c2b7fc-db56-44e7-a134-3d6605aa0ba6","location":"UK - London","title":"Underwriter - US Professions","years":3}
 {"company":"CFC","first_seen":"2026-11-13","id":"pinpoint:cfc:67210c74-6c81-4676-8a7d-b33881880ec6","location":"US - New York","pay":[140000,180000,"USD"],"title":"Senior Underwriter - Corporate Professions"}
@@ -49,7 +54,9 @@
 {"closed_at":"2026-12-16","company":"CFC","first_seen":"2026-11-08","id":"pinpoint:cfc:7bad9fcc-08f0-4c88-adbe-99524c2554cc","location":"CA - Ontario","pay":[160000,220000,"CAD"],"title":"Assistant General Counsel","years":10}
 {"company":"CFC","first_seen":"2026-11-24","id":"pinpoint:cfc:7ec67b98-2cb2-4f53-ae2e-302cc89db744","location":"US - Texas","title":"Senior DFIR Investigator"}
 {"closed_at":"2026-12-11","company":"CFC","first_seen":"2026-11-13","id":"pinpoint:cfc:802cb0cc-d4df-4166-a49d-4502fcc82dd0","location":"AU - Melbourne","skills":["customer_service"],"title":"Technical Business Analyst","years":2}
+{"company":"CFC","first_seen":"2026-12-24","id":"pinpoint:cfc:80c46fd6-8060-4fff-844f-099b9ac63f6d","location":"UK - London","title":"EUT Service Delivery Analyst"}
 {"company":"CFC","first_seen":"2026-11-08","id":"pinpoint:cfc:8630e4b4-6eae-492a-83ff-940871d7ee88","location":"UK - London","title":"Threat Intellience Analyst"}
+{"company":"CFC","first_seen":"2026-12-21","id":"pinpoint:cfc:89854d06-e7e1-46ce-8fae-910387c1fc10","location":"UK - London","skills":["excel"],"title":"Credit Controller 12m FTC"}
 {"closed_at":"2026-12-09","company":"CFC","first_seen":"2026-11-08","id":"pinpoint:cfc:8bd8c371-27e3-4891-9971-b412f1ff8192","location":"UK - London","title":"Talent & Development Partner"}
 {"closed_at":"2026-11-18","company":"CFC","first_seen":"2026-11-08","id":"pinpoint:cfc:8daf71db-74f0-4904-90a9-91a93a4ffa02","location":"UK - London","title":"Quality Assurance & Controls Team Lead"}
 {"closed_at":"2026-12-15","company":"CFC","first_seen":"2026-11-08","id":"pinpoint:cfc:8e5675f0-78bd-4af7-9e7d-02aa7955a6a5","location":"US - Texas","skills":["time_management","ms_office"],"title":"Executive Assistant"}
@@ -59,7 +66,8 @@
 {"company":"CFC","first_seen":"2026-12-02","id":"pinpoint:cfc:914eabbf-f6c1-49d8-bd9a-1d4b09082a3f","location":"UK - London","title":"Assistant Claims Adjuster - Professions"}
 {"closed_at":"2026-11-18","company":"CFC","first_seen":"2026-11-08","id":"pinpoint:cfc:92875b89-b60c-4626-928c-3c97b980d262","location":"AU - Melbourne","skills":["excel","time_management"],"title":"Operations Analyst"}
 {"closed_at":"2026-12-09","company":"CFC","first_seen":"2026-10-19","id":"pinpoint:cfc:941d1626-8a4f-4bd7-bee4-76fad6cf9ad3","location":"AU - Sydney","title":"Senior Underwriter - Financial Lines","years":4}
-{"company":"CFC","first_seen":"2026-11-26","id":"pinpoint:cfc:9483b8f8-db59-4198-9e89-bda2f4f5dba7","location":"UK - London","skills":["project_management"],"title":"Cyber Incident Lead"}
+{"closed_at":"2026-12-23","company":"CFC","first_seen":"2026-11-26","id":"pinpoint:cfc:9483b8f8-db59-4198-9e89-bda2f4f5dba7","location":"UK - London","skills":["project_management"],"title":"Cyber Incident Lead"}
+{"company":"CFC","first_seen":"2026-12-23","id":"pinpoint:cfc:9688e306-313f-4fae-988a-173453e8147e","location":"UK - London","title":"Transformation Lead - Business Enablement"}
 {"company":"CFC","first_seen":"2026-11-08","id":"pinpoint:cfc:971f1dcc-f54d-4d06-9bcd-d8732766b98a","location":"UK - London","title":"Compliance Manager - Conduct"}
 {"company":"CFC","first_seen":"2026-11-08","id":"pinpoint:cfc:9a85c34c-c93d-4308-a3a3-5363249dfa1e","location":"UK - London","title":"Threat Intelligence Analyst"}
 {"company":"CFC","first_seen":"2026-11-17","id":"pinpoint:cfc:9f61dc94-a623-4885-b055-e768a886792a","location":"UK - London","skills":["azure","agile","jira"],"title":"Infrastructure Business Analyst"}
@@ -67,14 +75,14 @@
 {"closed_at":"2026-12-17","company":"CFC","first_seen":"2026-11-08","id":"pinpoint:cfc:a6dde5cf-99ee-43a3-b1ea-05f8df072cfb","location":"UK - London","title":"Business Resumption Engineer","years":3}
 {"company":"CFC","first_seen":"2026-11-08","id":"pinpoint:cfc:a725875c-2262-4197-b18b-4f121a36b161","location":"US - Texas","skills":["azure"],"title":"Infrastructure Operations Engineer"}
 {"company":"CFC","first_seen":"2026-12-11","id":"pinpoint:cfc:a85026bd-8ece-447d-b1c4-79c69975e37d","location":"UK - London","title":"Technology Industrial Placement - 2027"}
-{"company":"CFC","employment":"contract","first_seen":"2026-12-16","id":"pinpoint:cfc:af7f0aa1-23e3-4585-943f-ce8026320b33","location":"UK - London","title":"Security Engineer - 6-month fixed term contract","years":2}
+{"closed_at":"2026-12-22","company":"CFC","employment":"contract","first_seen":"2026-12-16","id":"pinpoint:cfc:af7f0aa1-23e3-4585-943f-ce8026320b33","location":"UK - London","title":"Security Engineer - 6-month fixed term contract","years":2}
 {"closed_at":"2026-11-18","company":"CFC","first_seen":"2026-11-08","id":"pinpoint:cfc:b420c1a4-4109-4980-8e5e-21ec82d41af1","location":"UK - London","skills":["sql","tableau","snowflake","databricks"],"title":"Business Analyst"}
 {"company":"CFC","first_seen":"2026-11-08","id":"pinpoint:cfc:b43cc73e-243f-4d25-8e74-59d3a06e018d","location":"UK - London","skills":["customer_service"],"title":"Claims Adjuster, Professions"}
-{"company":"CFC","first_seen":"2026-10-30","id":"pinpoint:cfc:b47e0b98-a67c-4248-a52c-c23c764acc40","location":"AU - Gold Coast","skills":["customer_service"],"title":"EUT Engineer"}
+{"closed_at":"2026-12-22","company":"CFC","first_seen":"2026-10-30","id":"pinpoint:cfc:b47e0b98-a67c-4248-a52c-c23c764acc40","location":"AU - Gold Coast","skills":["customer_service"],"title":"EUT Engineer"}
 {"company":"CFC","first_seen":"2026-11-25","id":"pinpoint:cfc:b55bc7de-7a47-48cb-88b4-6d8e72ed0833","location":"AU - Gold Coast","skills":["python"],"title":"Senior Digital Forensic Investigator"}
 {"company":"CFC","first_seen":"2026-10-19","id":"pinpoint:cfc:b782d60c-a34a-4402-b8a7-0a103e3d424f","location":"US - New York","pay":[130000,165000,"USD"],"skills":["customer_service"],"title":"Claims Specialist, Cyber/Tech"}
 {"company":"CFC","first_seen":"2026-11-24","id":"pinpoint:cfc:b81807b1-21e6-4b17-9201-836b3502cc50","location":"AU - Brisbane","skills":["ms_office"],"title":"Underwriter","years":1}
-{"company":"CFC","first_seen":"2026-12-15","id":"pinpoint:cfc:b8810354-e9d1-458d-9072-71502932e671","location":"US - Texas","skills":["linux"],"title":"Associate Forensic Investigator","years":1}
+{"closed_at":"2026-12-22","company":"CFC","first_seen":"2026-12-15","id":"pinpoint:cfc:b8810354-e9d1-458d-9072-71502932e671","location":"US - Texas","skills":["linux"],"title":"Associate Forensic Investigator","years":1}
 {"company":"CFC","first_seen":"2026-11-08","id":"pinpoint:cfc:b8f67d29-d795-473c-929e-c73444749ea5","location":"US - New York","pay":[120000,160000,"USD"],"skills":["customer_service"],"title":"Claims Specialist, Medical Malpractice/Negligence"}
 {"closed_at":"2026-11-18","company":"CFC","first_seen":"2026-11-08","id":"pinpoint:cfc:bb2b2f14-98d5-4d98-b6fa-2ae70800409a","location":"UK - London","skills":["customer_service"],"title":"Claims Adjuster, Emerging Risks"}
 {"company":"CFC","first_seen":"2026-10-30","id":"pinpoint:cfc:bb44d077-a58c-4850-9b2c-ac49605688f7","location":"US - New York","pay":[90000,105000,"USD"],"title":"Cyber & Tech Underwriter"}
@@ -82,7 +90,7 @@
 {"company":"CFC","first_seen":"2026-11-08","id":"pinpoint:cfc:bdb54b95-2c68-4462-96fb-9e3315161e35","location":"UK - London","title":"Lead Security Engineer (Data)"}
 {"company":"CFC","first_seen":"2026-11-20","id":"pinpoint:cfc:bf8daa2f-031e-48fb-9e7f-136178f8f280","location":"UK - London","skills":["customer_service","ml"],"title":"Underwriter - UK Management Liability"}
 {"company":"CFC","first_seen":"2026-11-08","id":"pinpoint:cfc:c30496bc-626c-425f-ab72-808f7e44d130","location":"UK - London","skills":["ml","terraform","llm","python","java","c#","postgres","azure"],"title":"Senior Software Engineer (AI & ML)"}
-{"company":"CFC","first_seen":"2026-11-24","id":"pinpoint:cfc:c922c19d-244a-4608-8e74-5e8687e2b901","location":"US - Texas","skills":["azure"],"title":"Senior Platform Engineer"}
+{"closed_at":"2026-12-21","company":"CFC","first_seen":"2026-11-24","id":"pinpoint:cfc:c922c19d-244a-4608-8e74-5e8687e2b901","location":"US - Texas","skills":["azure"],"title":"Senior Platform Engineer"}
 {"company":"CFC","first_seen":"2026-11-08","id":"pinpoint:cfc:c986d7b0-ff38-4ccb-a5bf-aafa576a69a5","location":"US - New York","pay":[180000,220000,"USD"],"skills":["excel","sql","python"],"title":"Pricing Manager"}
 {"closed_at":"2026-11-18","company":"CFC","first_seen":"2026-11-08","id":"pinpoint:cfc:ca06a7ac-4bfb-4f1a-93bb-cf3af5fd3edc","location":"UK - London","skills":["ml","llm","ci/cd","python","sql","azure","databricks","docker"],"title":"Data Scientist"}
 {"company":"CFC","first_seen":"2026-11-08","id":"pinpoint:cfc:cc5fa3d0-058b-4efd-a6b0-1a5df4a03d4c","location":"UK - London","title":"Senior Reporting Accountant"}
@@ -104,6 +112,8 @@
 {"company":"CFC","first_seen":"2026-11-08","id":"pinpoint:cfc:f2bac3d3-aa22-46e2-8219-dbb0df0e55dc","location":"UK - London","skills":["budgeting","forecasting","financial_modeling","excel"],"title":"Senior FP&A Manager"}
 {"company":"CFC","first_seen":"2026-11-08","id":"pinpoint:cfc:f3aabe89-dd3f-40c0-9bfe-456e19f53a2b","location":"US - New York","pay":[90000,100000,"USD"],"skills":["customer_service","azure","jira"],"title":"End User Technology (EUT) – Services Engineer, US","years":7}
 {"company":"CFC","first_seen":"2026-11-08","id":"pinpoint:cfc:f5263bf0-ccef-4703-930b-4d2baa8fc782","location":"UK - London","skills":["ci/cd","supply_chain"],"title":"Principal Product Security Engineer"}
+{"company":"CFC","first_seen":"2026-12-24","id":"pinpoint:cfc:f9159e41-9290-4efe-9300-40974266f224","location":"UK - London","skills":["procurement","negotiation"],"title":"Procurement Business Partner - IT","years":5}
 {"company":"CFC","first_seen":"2026-11-08","id":"pinpoint:cfc:f93f6bc2-386b-4234-852f-843da308c7d2","location":"UK - London","skills":["ci/cd"],"title":"Senior Security Engineer"}
+{"company":"CFC","first_seen":"2026-12-23","id":"pinpoint:cfc:fd372995-d0ee-4fac-b0e4-f5afd9cc3992","location":"UK - London","title":"Operations Assistant - Transaction Liability"}
 {"company":"CFC","first_seen":"2026-12-07","id":"pinpoint:cfc:fdfb6fc0-3fcb-48f3-8372-262ccca3f7fd","location":"UK - London","title":"Quality Assurance Analyst"}
 {"closed_at":"2026-12-15","company":"CFC","first_seen":"2026-11-17","id":"pinpoint:cfc:ff74dc93-03fa-4e83-983f-b87b5e63041d","location":"US - Texas","skills":["python","spark","sql","azure","aws","gcp"],"title":"Lead Data Engineer (Hybrid, office is based in Austin, Texas)"}

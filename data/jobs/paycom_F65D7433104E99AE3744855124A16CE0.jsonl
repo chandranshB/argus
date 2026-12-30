@@ -10,12 +10,12 @@
 {"company":"RMS Cranes","employment":"full_time","first_seen":"2026-11-25","id":"paycom:F65D7433104E99AE3744855124A16CE0:197724","location":"Denver - Denver, CO 80229","title":"Crane Operator"}
 {"closed_at":"2026-11-25","company":"RMS Cranes","employment":"full_time","first_seen":"2026-10-01","id":"paycom:F65D7433104E99AE3744855124A16CE0:198253","location":"United States","posted":"2025-09-05","title":"Rigger/Driver"}
 {"company":"RMS Cranes","employment":"full_time","first_seen":"2026-11-25","id":"paycom:F65D7433104E99AE3744855124A16CE0:200630","location":"Colorado Springs - Colorado Springs, CO 80307","title":"Crane Operator"}
-{"company":"RMS Cranes","employment":"full_time","first_seen":"2026-10-01","id":"paycom:F65D7433104E99AE3744855124A16CE0:200854","location":"RMS Wind - Casper, WY 82604","title":"Non-DOT Oiler"}
+{"closed_at":"2026-12-30","company":"RMS Cranes","employment":"full_time","first_seen":"2026-10-01","id":"paycom:F65D7433104E99AE3744855124A16CE0:200854","location":"RMS Wind - Casper, WY 82604","title":"Non-DOT Oiler"}
 {"company":"RMS Cranes","employment":"full_time","first_seen":"2026-06-02","id":"paycom:F65D7433104E99AE3744855124A16CE0:204492","location":"Albuquerque - Albuquerque, NM 87105","title":"Crane Operator - Non-DOT"}
 {"company":"RMS Cranes","employment":"full_time","first_seen":"2026-06-18","id":"paycom:F65D7433104E99AE3744855124A16CE0:207457","location":"Albuquerque - Albuquerque, NM 87105","title":"Sales"}
 {"company":"RMS Cranes","employment":"full_time","first_seen":"2026-06-30","id":"paycom:F65D7433104E99AE3744855124A16CE0:209415","location":"Albuquerque - Albuquerque, NM 87105","title":"Crane Operator"}
-{"company":"RMS Cranes","employment":"full_time","first_seen":"2026-11-25","id":"paycom:F65D7433104E99AE3744855124A16CE0:209786","location":"Casper - Casper, WY 82604","title":"Crane Operator"}
-{"company":"RMS Cranes","employment":"full_time","first_seen":"2026-11-25","id":"paycom:F65D7433104E99AE3744855124A16CE0:209794","location":"Casper - Casper, WY 82604","title":"Rigger/Driver"}
+{"closed_at":"2026-12-30","company":"RMS Cranes","employment":"full_time","first_seen":"2026-11-25","id":"paycom:F65D7433104E99AE3744855124A16CE0:209786","location":"Casper - Casper, WY 82604","title":"Crane Operator"}
+{"closed_at":"2026-12-30","company":"RMS Cranes","employment":"full_time","first_seen":"2026-11-25","id":"paycom:F65D7433104E99AE3744855124A16CE0:209794","location":"Casper - Casper, WY 82604","title":"Rigger/Driver"}
 {"company":"RMS Cranes","employment":"full_time","first_seen":"2026-11-25","id":"paycom:F65D7433104E99AE3744855124A16CE0:210489","location":"RMS Wind - Casper, WY 82604","title":"Traveling Crane Mechanic"}
 {"company":"RMS Cranes","employment":"full_time","first_seen":"2026-07-11","id":"paycom:F65D7433104E99AE3744855124A16CE0:211319","location":"Albuquerque - Albuquerque, NM 87105","title":"Heavy Lift Crane Operator"}
 {"closed_at":"2026-12-02","company":"RMS Cranes","employment":"full_time","first_seen":"2026-08-20","id":"paycom:F65D7433104E99AE3744855124A16CE0:218748","location":"Albuquerque - Albuquerque, NM 87105","title":"Rigger"}
@@ -34,3 +34,11 @@
 {"company":"RMS Cranes","employment":"full_time","first_seen":"2026-12-04","id":"paycom:F65D7433104E99AE3744855124A16CE0:236109","location":"Colorado Springs - Colorado Springs, CO 80307","reposts":1,"title":"Rigger Helper"}
 {"company":"RMS Cranes","employment":"full_time","first_seen":"2026-12-04","id":"paycom:F65D7433104E99AE3744855124A16CE0:236117","location":"Windsor - Windsor, CO 80550","reposts":1,"title":"Rigger Helper"}
 {"company":"RMS Cranes","employment":"full_time","first_seen":"2026-12-04","id":"paycom:F65D7433104E99AE3744855124A16CE0:236126","location":"Denver - Denver, CO 80229","reposts":1,"title":"Rigger Helper"}
+{"company":"RMS Cranes","employment":"full_time","first_seen":"2026-12-29","id":"paycom:F65D7433104E99AE3744855124A16CE0:240085","location":"RMS Wind - Casper, WY 82604","reposts":2,"title":"Rigger"}
+{"company":"RMS Cranes","employment":"full_time","first_seen":"2026-12-29","id":"paycom:F65D7433104E99AE3744855124A16CE0:240143","location":"Windsor - Windsor, CO 80550","title":"Crane Operator"}
+{"company":"RMS Cranes","employment":"full_time","first_seen":"2026-12-30","id":"paycom:F65D7433104E99AE3744855124A16CE0:240170","location":"Casper - Casper, WY 82604","reposts":1,"title":"Rigger/Driver"}
+{"company":"RMS Cranes","employment":"full_time","first_seen":"2026-12-30","id":"paycom:F65D7433104E99AE3744855124A16CE0:240185","location":"Casper - Casper, WY 82604","title":"Crane Operator"}
+{"company":"RMS Cranes","employment":"full_time","first_seen":"2026-12-30","id":"paycom:F65D7433104E99AE3744855124A16CE0:240200","location":"RMS Wind - Casper, WY 82604","title":"Non-DOT Oiler"}
+{"company":"RMS Cranes","employment":"full_time","first_seen":"2026-12-30","id":"paycom:F65D7433104E99AE3744855124A16CE0:240213","location":"RMS Wind - Casper, WY 82604","reposts":1,"title":"Non-DOT Crane Operator"}
+{"company":"RMS Cranes","employment":"full_time","first_seen":"2026-12-30","id":"paycom:F65D7433104E99AE3744855124A16CE0:240220","location":"RMS Wind - Casper, WY 82604","reposts":1,"title":"Oiler"}
+{"company":"RMS Cranes","employment":"full_time","first_seen":"2026-12-30","id":"paycom:F65D7433104E99AE3744855124A16CE0:240237","location":"RMS Wind - Casper, WY 82604","title":"Traveling Crane Mechanic"}

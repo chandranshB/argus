@@ -31,7 +31,7 @@
 {"closed_at":"2026-11-16","company":"Etnyre International","employment":"full_time","first_seen":"2026-10-08","id":"paycom:F92437004E1413140E5C85EC0D81E8EC:408540","location":"United States","posted":"2025-04-28","team":"Manufacturing","title":"Material Handler"}
 {"closed_at":"2026-11-16","company":"Etnyre International","employment":"full_time","first_seen":"2026-10-08","id":"paycom:F92437004E1413140E5C85EC0D81E8EC:408580","location":"United States","posted":"2022-04-27","team":"Manufacturing","title":"Tool Service Technician"}
 {"company":"Etnyre International","employment":"full_time","first_seen":"2026-10-08","id":"paycom:F92437004E1413140E5C85EC0D81E8EC:408584","location":"Hendrick Manufacturing - Carbondale, PA 18407","title":"MATERIAL HANDLER B"}
-{"closed_at":"2026-12-05","company":"Etnyre International","first_seen":"2026-10-08","id":"paycom:F92437004E1413140E5C85EC0D81E8EC:408588","location":"Hendrick Manufacturing - Carbondale, PA 18407","title":"MP Operator C"}
+{"company":"Etnyre International","first_seen":"2026-10-08","id":"paycom:F92437004E1413140E5C85EC0D81E8EC:408588","location":"Hendrick Manufacturing - Carbondale, PA 18407","title":"MP Operator C"}
 {"company":"Etnyre International","employment":"full_time","first_seen":"2026-10-08","id":"paycom:F92437004E1413140E5C85EC0D81E8EC:408640","location":"BearCat  - Wickenburg, AZ 85390","title":"Product Engineer"}
 {"closed_at":"2026-11-16","company":"Etnyre International","first_seen":"2026-10-08","id":"paycom:F92437004E1413140E5C85EC0D81E8EC:408650","location":"United States","posted":"2025-04-28","team":"Manufacturing","title":"Shipping/Receiving Clerk A"}
 {"company":"Etnyre International","employment":"full_time","first_seen":"2026-10-08","id":"paycom:F92437004E1413140E5C85EC0D81E8EC:408672","location":"SMF Anderson - Anderson, SC 29626","title":"Maintenance Technician - 2nd / 3rd Shift"}
@@ -42,7 +42,7 @@
 {"closed_at":"2026-11-16","company":"Etnyre International","first_seen":"2026-10-13","id":"paycom:F92437004E1413140E5C85EC0D81E8EC:409828","location":"United States","posted":"2025-04-28","team":"Accounting","title":"Accounting Clerk"}
 {"closed_at":"2026-11-16","company":"Etnyre International","first_seen":"2026-10-13","id":"paycom:F92437004E1413140E5C85EC0D81E8EC:409835","location":"United States","posted":"2025-04-28","team":"Engineering","title":"Manufacturing Cost Estimator"}
 {"closed_at":"2026-12-01","company":"Etnyre International","first_seen":"2026-10-14","id":"paycom:F92437004E1413140E5C85EC0D81E8EC:410102","location":"BearCat  - Wickenburg, AZ 85390","title":"Welder A"}
-{"closed_at":"2026-12-05","company":"Etnyre International","first_seen":"2026-10-16","id":"paycom:F92437004E1413140E5C85EC0D81E8EC:410432","location":"Hendrick Manufacturing - Carbondale, PA 18407","title":"Press Operator C"}
+{"company":"Etnyre International","first_seen":"2026-10-16","id":"paycom:F92437004E1413140E5C85EC0D81E8EC:410432","location":"Hendrick Manufacturing - Carbondale, PA 18407","title":"Press Operator C"}
 {"company":"Etnyre International","employment":"full_time","first_seen":"2026-10-16","id":"paycom:F92437004E1413140E5C85EC0D81E8EC:410674","location":"Etnyre  - Oregon, IL 61061","title":"Regional Sales Manager"}
 {"company":"Etnyre International","employment":"full_time","first_seen":"2026-10-16","id":"paycom:F92437004E1413140E5C85EC0D81E8EC:410684","location":"Etnyre  - Oregon, IL 61061","skills":["welding"],"title":"Welding Robot Programmer & Fixture Engineer"}
 {"company":"Etnyre International","first_seen":"2026-10-21","id":"paycom:F92437004E1413140E5C85EC0D81E8EC:411746","location":"Etnyre  - Oregon, IL 61061","title":"Welder - 2nd Shift"}
@@ -80,3 +80,7 @@
 {"company":"Etnyre International","first_seen":"2026-12-17","id":"paycom:F92437004E1413140E5C85EC0D81E8EC:424215","location":"Hendrick Manufacturing - Carbondale, PA 18407","title":"Shipping/Receiving Clerk B"}
 {"company":"Etnyre International","first_seen":"2026-12-17","id":"paycom:F92437004E1413140E5C85EC0D81E8EC:424228","location":"BearCat  - Wickenburg, AZ 85390","title":"Welder"}
 {"company":"Etnyre International","employment":"internship","first_seen":"2026-12-18","id":"paycom:F92437004E1413140E5C85EC0D81E8EC:424236","location":"BearCat  - Wickenburg, AZ 85390","title":"Engineering Intern"}
+{"company":"Etnyre International","first_seen":"2026-12-22","id":"paycom:F92437004E1413140E5C85EC0D81E8EC:424632","location":"SMF Minonk - Minonk, IL 61760","skills":["cdl"],"title":"Material Transport Driver (CDL)"}
+{"company":"Etnyre International","employment":"internship","first_seen":"2026-12-22","id":"paycom:F92437004E1413140E5C85EC0D81E8EC:424832","location":"SMF Anderson - Anderson, SC 29626","title":"Manufacturing Engineering Intern"}
+{"company":"Etnyre International","employment":"full_time","first_seen":"2026-12-23","id":"paycom:F92437004E1413140E5C85EC0D81E8EC:424977","location":"Etnyre  - Oregon, IL 61061","title":"Regional Sales Manager"}
+{"company":"Etnyre International","first_seen":"2026-12-23","id":"paycom:F92437004E1413140E5C85EC0D81E8EC:425017","location":"BearCat  - Wickenburg, AZ 85390","title":"Customer Experience Manager"}

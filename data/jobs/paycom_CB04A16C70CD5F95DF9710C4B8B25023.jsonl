@@ -3,7 +3,7 @@
 {"company":"Runk & Pratt","first_seen":"2026-11-25","id":"paycom:CB04A16C70CD5F95DF9710C4B8B25023:148484","location":"Pearls of Life - Lynchburg, VA 24502","title":"RMA"}
 {"company":"Runk & Pratt","first_seen":"2026-10-01","id":"paycom:CB04A16C70CD5F95DF9710C4B8B25023:148489","location":"Smith Mountain Lake - Hardy, VA 24101","title":"RMA"}
 {"company":"Runk & Pratt","first_seen":"2026-11-25","id":"paycom:CB04A16C70CD5F95DF9710C4B8B25023:148493","location":"Willow Ridge - Lynchburg, VA 24502","title":"RMA"}
-{"company":"Runk & Pratt","first_seen":"2026-10-01","id":"paycom:CB04A16C70CD5F95DF9710C4B8B25023:148499","location":"Smith Mountain Lake - Hardy, VA 24101","title":"CNA/NA"}
+{"closed_at":"2026-12-25","company":"Runk & Pratt","first_seen":"2026-10-01","id":"paycom:CB04A16C70CD5F95DF9710C4B8B25023:148499","location":"Smith Mountain Lake - Hardy, VA 24101","title":"CNA/NA"}
 {"closed_at":"2026-11-25","company":"Runk & Pratt","employment":"full_time","first_seen":"2026-10-04","id":"paycom:CB04A16C70CD5F95DF9710C4B8B25023:262485","location":"United States","posted":"2025-05-05","title":"Director of Nursing"}
 {"closed_at":"2026-11-25","company":"Runk & Pratt","first_seen":"2026-10-08","id":"paycom:CB04A16C70CD5F95DF9710C4B8B25023:263735","location":"United States","posted":"2025-05-05","title":"Corner Burger General Manager"}
 {"closed_at":"2026-11-25","company":"Runk & Pratt","employment":"full_time","first_seen":"2026-10-08","id":"paycom:CB04A16C70CD5F95DF9710C4B8B25023:263739","location":"United States","posted":"2025-05-05","title":"Corner Burger Line Cook"}
@@ -20,6 +20,10 @@
 {"closed_at":"2026-11-28","company":"Runk & Pratt","employment":"full_time","first_seen":"2026-11-25","id":"paycom:CB04A16C70CD5F95DF9710C4B8B25023:265455","location":"Smith Mountain Lake - Hardy, VA 24101","title":"Prep Cook"}
 {"closed_at":"2026-12-05","company":"Runk & Pratt","first_seen":"2026-11-25","id":"paycom:CB04A16C70CD5F95DF9710C4B8B25023:266148","location":"Pearls of Life - Lynchburg, VA 24502","reposts":1,"title":"Direct Care Staff (CNA, PCA, NA) TRAINING PROVIDED IF NEEDED"}
 {"closed_at":"2026-12-05","company":"Runk & Pratt","first_seen":"2026-11-25","id":"paycom:CB04A16C70CD5F95DF9710C4B8B25023:266173","location":"Liberty Ridge - Lynchburg, VA 24502","title":"Registered Medication Aide"}
-{"company":"Runk & Pratt","first_seen":"2026-11-25","id":"paycom:CB04A16C70CD5F95DF9710C4B8B25023:266635","location":"Corporate Office  - FOREST, VA 24551","skills":["customer_service"],"title":"Corner Burger Front of House Staff"}
+{"closed_at":"2026-12-19","company":"Runk & Pratt","first_seen":"2026-11-25","id":"paycom:CB04A16C70CD5F95DF9710C4B8B25023:266635","location":"Corporate Office  - FOREST, VA 24551","skills":["customer_service"],"title":"Corner Burger Front of House Staff"}
 {"closed_at":"2026-12-09","company":"Runk & Pratt","first_seen":"2026-11-25","id":"paycom:CB04A16C70CD5F95DF9710C4B8B25023:266740","location":"Corporate Office  - FOREST, VA 24551","title":"Director of Nursing"}
 {"company":"Runk & Pratt","first_seen":"2026-12-12","id":"paycom:CB04A16C70CD5F95DF9710C4B8B25023:267354","location":"Bella Vista Hotel  - Lynchburg, VA 24502","title":"Guest Services Agent"}
+{"company":"Runk & Pratt","first_seen":"2026-12-24","id":"paycom:CB04A16C70CD5F95DF9710C4B8B25023:267747","location":"Liberty Ridge - Lynchburg, VA 24502","reposts":1,"title":"Housekeeper"}
+{"company":"Runk & Pratt","first_seen":"2026-12-24","id":"paycom:CB04A16C70CD5F95DF9710C4B8B25023:267751","location":"Liberty Ridge - Lynchburg, VA 24502","skills":["customer_service"],"title":"Dietary Aide"}
+{"company":"Runk & Pratt","first_seen":"2026-12-28","id":"paycom:CB04A16C70CD5F95DF9710C4B8B25023:267823","location":"Willow Ridge - Lynchburg, VA 24502","reposts":1,"title":"Registered Medication Aide"}
+{"company":"Runk & Pratt","first_seen":"2026-12-28","id":"paycom:CB04A16C70CD5F95DF9710C4B8B25023:267827","location":"Liberty Ridge - Lynchburg, VA 24502","reposts":2,"title":"Direct Care Staff (CNA, PCA, NA) TRAINING PROVIDED IF NEEDED"}

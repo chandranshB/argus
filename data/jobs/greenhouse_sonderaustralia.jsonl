@@ -1,5 +1,5 @@
 {"company":"Sonder","first_seen":"2026-10-30","id":"greenhouse:sonderaustralia:4803442002","location":"Victoria -  Multiple Locations","posted":"2020-07-23","team":"Responder Network","title":"Sonder Responder - Expression of Interest"}
-{"company":"Sonder","first_seen":"2026-10-30","id":"greenhouse:sonderaustralia:4902165002","location":"Christchurch","posted":"2020-10-01","team":"Responder Network","title":"Sonder Responder"}
+{"closed_at":"2026-12-21","company":"Sonder","first_seen":"2026-10-30","id":"greenhouse:sonderaustralia:4902165002","location":"Christchurch","posted":"2020-10-01","team":"Responder Network","title":"Sonder Responder"}
 {"company":"Sonder","first_seen":"2026-10-30","id":"greenhouse:sonderaustralia:5935029002","location":"NSW - Multiple Locations","posted":"2022-02-22","team":"Responder Network","title":"Sonder Responder - Expression of Interest"}
 {"company":"Sonder","first_seen":"2026-10-30","id":"greenhouse:sonderaustralia:5935145002","location":"Brisbane, Queensland","posted":"2022-02-22","team":"Responder Network","title":"Sonder Responder - Queensland"}
 {"company":"Sonder","first_seen":"2026-10-30","id":"greenhouse:sonderaustralia:5935216002","location":"Darwin, Northern Territory","posted":"2022-02-22","team":"Responder Network","title":"Sonder Responder - Northern Territory"}
@@ -11,7 +11,7 @@
 {"company":"Sonder","first_seen":"2026-10-30","id":"greenhouse:sonderaustralia:6733687002","location":"Edinburgh, Scotland","posted":"2023-04-27","team":"Responder Network","title":"Sonder Responder - Edinburgh"}
 {"company":"Sonder","first_seen":"2026-10-30","id":"greenhouse:sonderaustralia:6919080002","location":"Canberra, ACT","posted":"2023-09-05","team":"Responder Network","title":"Sonder Responder - ACT"}
 {"company":"Sonder","first_seen":"2026-10-30","id":"greenhouse:sonderaustralia:7098832002","location":"Bundaberg, Queensland","posted":"2024-01-17","team":"Responder Network","title":"Sonder Responder - Queensland"}
-{"company":"Sonder","first_seen":"2026-10-30","id":"greenhouse:sonderaustralia:7532406002","location":"Auckland, New Zealand","posted":"2024-07-11","team":"Responder Network","title":"Sonder Responder"}
+{"closed_at":"2026-12-21","company":"Sonder","first_seen":"2026-10-30","id":"greenhouse:sonderaustralia:7532406002","location":"Auckland, New Zealand","posted":"2024-07-11","team":"Responder Network","title":"Sonder Responder"}
 {"closed_at":"2026-10-14","company":"Sonder","first_seen":"2026-05-24","id":"greenhouse:sonderaustralia:7593668002","location":"Australia","posted":"2024-08-13","team":"Member Support & Operations ","title":"Psychologist  - Expression of Interest"}
 {"company":"Sonder","first_seen":"2026-10-30","id":"greenhouse:sonderaustralia:7623505002","location":"Rockhampton, Queensland","posted":"2024-09-04","team":"Responder Network","title":"Sonder Responder - Queensland"}
 {"company":"Sonder","first_seen":"2026-10-30","id":"greenhouse:sonderaustralia:7651584002","location":"Melbourne, Victoria","posted":"2024-09-22","team":"Responder Network","title":"Sonder Responder"}
@@ -28,8 +28,10 @@
 {"company":"Sonder","first_seen":"2026-10-30","id":"greenhouse:sonderaustralia:8021133002","location":"Launceston, Tasmania","posted":"2025-06-02","team":"Responder Network","title":"Sonder Responder - Tasmania"}
 {"company":"Sonder","first_seen":"2026-12-15","id":"greenhouse:sonderaustralia:8114791002","location":"Auckland","posted":"2025-08-11","team":"Member Support & Operations","title":"Registered Psychologist","years":3}
 {"closed_at":"2026-10-15","company":"Sonder","first_seen":"2026-09-30","id":"greenhouse:sonderaustralia:8395443002","location":"Australia","posted":"2026-01-29","team":"Member Support & Operations ","title":"Registered Counsellor   - WA"}
-{"company":"Sonder","first_seen":"2026-10-30","id":"greenhouse:sonderaustralia:8415217002","location":"Whangārei, Northland, New Zealand","posted":"2026-02-09","team":"Responder Network","title":"Sonder Responder"}
-{"company":"Sonder","first_seen":"2026-10-30","id":"greenhouse:sonderaustralia:8415234002","location":"Wellington, New Zealand","posted":"2026-02-09","team":"Responder Network","title":"Sonder Responder"}
+{"company":"Sonder","first_seen":"2026-12-21","id":"greenhouse:sonderaustralia:8413077002","location":"Australia","posted":"2026-02-08","skills":["time_management"],"team":"Member Support & Operations","title":"Registered Counsellor  -  Australia","years":3}
+{"closed_at":"2026-12-21","company":"Sonder","first_seen":"2026-10-30","id":"greenhouse:sonderaustralia:8415217002","location":"Whangārei, Northland, New Zealand","posted":"2026-02-09","team":"Responder Network","title":"Sonder Responder"}
+{"closed_at":"2026-12-21","company":"Sonder","first_seen":"2026-10-30","id":"greenhouse:sonderaustralia:8415234002","location":"Wellington, New Zealand","posted":"2026-02-09","team":"Responder Network","title":"Sonder Responder"}
+{"company":"Sonder","first_seen":"2026-12-21","id":"greenhouse:sonderaustralia:8415252002","location":"Dunedin, New Zealand","posted":"2026-02-10","team":"Responder Network","title":"Sonder Responder"}
 {"closed_at":"2026-12-02","company":"Sonder","first_seen":"2026-10-30","id":"greenhouse:sonderaustralia:8470940002","location":"Waterloo, NSW","posted":"2026-03-20","team":"Corporate","title":"Chief of Staff","years":5}
 {"company":"Sonder","first_seen":"2026-10-30","id":"greenhouse:sonderaustralia:8549013002","location":"Gippsland Region, Victoria","posted":"2026-05-13","team":"Responder Network","title":"Sonder Responder"}
 {"company":"Sonder","first_seen":"2026-10-30","id":"greenhouse:sonderaustralia:8549021002","location":"Broken Hill, NSW","posted":"2026-05-13","team":"Responder Network","title":"Sonder Responder"}
@@ -59,3 +61,4 @@
 {"company":"Sonder","first_seen":"2026-12-16","id":"greenhouse:sonderaustralia:8987904002","location":"Limerick","posted":"2026-12-15","team":"Responder Network","title":"Sonder Responder -  Limerick"}
 {"company":"Sonder","first_seen":"2026-12-16","id":"greenhouse:sonderaustralia:8987905002","location":"Galway","posted":"2026-12-15","team":"Responder Network","title":"Sonder Responder -  Galway"}
 {"company":"Sonder","first_seen":"2026-12-16","id":"greenhouse:sonderaustralia:8987906002","location":"Exeter, United Kingdom","posted":"2026-12-15","team":"Responder Network","title":"Sonder Responder - Exeter"}
+{"company":"Sonder","first_seen":"2026-12-21","id":"greenhouse:sonderaustralia:8994890002","location":"New Zealand","posted":"2026-12-21","skills":["time_management"],"team":"Member Support & Operations","title":"Registered Counsellor  -  NZ","years":3}

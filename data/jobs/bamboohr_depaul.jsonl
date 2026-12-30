@@ -4,7 +4,7 @@
 {"closed_at":"2026-12-08","company":"Depaul","first_seen":"2026-11-17","id":"bamboohr:depaul:518","location":"Cork, Munster","title":"Health Care Assistant - Cork"}
 {"closed_at":"2026-12-08","company":"Depaul","first_seen":"2026-11-08","id":"bamboohr:depaul:521","location":"Belfast","team":"Women's Community Transition","title":"Community Transition Service - Support Worker"}
 {"company":"Depaul","first_seen":"2026-11-08","id":"bamboohr:depaul:549","location":"Galway, Ireland","team":"Cosan Nua West","title":"Case Management Worker - Cosan Nua West"}
-{"company":"Depaul","employment":"full_time","first_seen":"2026-11-27","id":"bamboohr:depaul:554","location":"Londonderry","team":"Housing First (Derry)","title":"Housing First (Derry) Case Worker"}
+{"closed_at":"2026-12-21","company":"Depaul","employment":"full_time","first_seen":"2026-11-27","id":"bamboohr:depaul:554","location":"Londonderry","team":"Housing First (Derry)","title":"Housing First (Derry) Case Worker"}
 {"closed_at":"2026-12-03","company":"Depaul","first_seen":"2026-11-08","id":"bamboohr:depaul:560","location":"Dublin, Leinster","team":"Graduate Programme","title":"Support Worker - Graduate Programme Dublin: 2027 Graduate Programme"}
 {"closed_at":"2026-12-03","company":"Depaul","first_seen":"2026-11-08","id":"bamboohr:depaul:561","location":"Cork, Munster","team":"Graduate Programme","title":"Support Worker-Graduate Programme Cork: 2027 Graduate Programme"}
 {"closed_at":"2026-12-03","company":"Depaul","first_seen":"2026-11-08","id":"bamboohr:depaul:562","location":"Westport, Connaught","team":"Graduate Programme","title":"Support Worker - Graduate Programme Mayo: 2027 Graduate Programme"}
@@ -21,12 +21,13 @@
 {"company":"Depaul","employment":"full_time","first_seen":"2026-11-27","id":"bamboohr:depaul:596","location":"Belfast","team":"Housing First (Belfast)","title":"Housing First Belfast - Case Worker"}
 {"closed_at":"2026-11-09","company":"Depaul","first_seen":"2026-11-08","id":"bamboohr:depaul:597","location":"Waterford, Leinster","team":"Manor House (Waterford)","title":"Night Deputy Manager - Manor House, Waterford"}
 {"closed_at":"2026-12-17","company":"Depaul","employment":"full_time","first_seen":"2026-11-08","id":"bamboohr:depaul:599","location":"Belfast","team":"Cloverhill","title":"Cloverhill - Support Worker"}
-{"company":"Depaul","employment":"full_time","first_seen":"2026-11-08","id":"bamboohr:depaul:600","location":"Belfast","team":"Castlehill","title":"Castlehill - Support Worker"}
+{"closed_at":"2026-12-22","company":"Depaul","employment":"full_time","first_seen":"2026-11-08","id":"bamboohr:depaul:600","location":"Belfast","team":"Castlehill","title":"Castlehill - Support Worker"}
 {"closed_at":"2026-12-03","company":"Depaul","employment":"full_time","first_seen":"2026-11-08","id":"bamboohr:depaul:602","location":"Londonderry","team":"Foyle Haven Day Centre","title":"Foyle Haven - Case Worker X2"}
 {"closed_at":"2026-12-07","company":"Depaul","employment":"full_time","first_seen":"2026-11-08","id":"bamboohr:depaul:603","location":"Dublin, Leinster","title":"Housing Development Officer - Depaul Housing"}
 {"closed_at":"2026-11-20","company":"Depaul","employment":"full_time","first_seen":"2026-10-30","id":"bamboohr:depaul:606","location":"Belfast","team":"Finance","title":"Finance Officer"}
 {"closed_at":"2026-11-20","company":"Depaul","first_seen":"2026-11-08","id":"bamboohr:depaul:608","location":"Wexford, Leinster","team":"Ozanam House (Wexford)","title":"Relief Worker - Wexford"}
 {"company":"Depaul","employment":"full_time","first_seen":"2026-11-08","id":"bamboohr:depaul:609","location":"Belfast","team":"Castlehill","title":"Castlehill - Case Worker"}
+{"company":"Depaul","first_seen":"2026-12-21","id":"bamboohr:depaul:610","location":"Dublin, Leinster","team":"Rosa's Place","title":"Night Deputy Manager - Rosa's Place"}
 {"closed_at":"2026-11-09","company":"Depaul","first_seen":"2026-11-08","id":"bamboohr:depaul:611","location":"Carlow, Leinster","team":"Barrow Place (Carlow)","title":"Night Deputy Manager - Carlow (CWI)"}
 {"closed_at":"2026-12-08","company":"Depaul","first_seen":"2026-11-11","id":"bamboohr:depaul:612","location":"Carlow, Leinster","team":"Barrow Place (Carlow)","title":"Night Support Worker - Carlow (CWI)"}
 {"company":"Depaul","employment":"full_time","first_seen":"2026-11-08","id":"bamboohr:depaul:614","location":"Dublin, Leinster","team":"Facilities","title":"Health & Safety Coordinator"}
@@ -44,7 +45,7 @@
 {"closed_at":"2026-12-09","company":"Depaul","employment":"full_time","first_seen":"2026-11-13","id":"bamboohr:depaul:627","location":"Wexford, Ireland","team":"Senior Services Team","title":"Senior Service Manager - Regions"}
 {"closed_at":"2026-12-01","company":"Depaul","employment":"full_time","first_seen":"2026-11-18","id":"bamboohr:depaul:628","location":"Dublin, Leinster","team":"Operations & Compliance","title":"Property Administrative Coordinator - Housing First"}
 {"closed_at":"2026-12-10","company":"Depaul","first_seen":"2026-11-25","id":"bamboohr:depaul:629","location":"Dublin, Leinster","team":"Moore Haven","title":"Case Worker - Moore Haven"}
-{"company":"Depaul","first_seen":"2026-12-02","id":"bamboohr:depaul:630","location":"Carlow, Leinster","team":"Barrow Place (Carlow)","title":"Night Support Worker - Carlow (Maternity Cover)"}
+{"closed_at":"2026-12-21","company":"Depaul","first_seen":"2026-12-02","id":"bamboohr:depaul:630","location":"Carlow, Leinster","team":"Barrow Place (Carlow)","title":"Night Support Worker - Carlow (Maternity Cover)"}
 {"company":"Depaul","employment":"part_time","first_seen":"2026-12-02","id":"bamboohr:depaul:631","location":"Dublin, Leinster","team":"Migrant In-reach","title":"Part-time Case Management Worker - Migrant In Reach"}
 {"company":"Depaul","employment":"full_time","first_seen":"2026-12-04","id":"bamboohr:depaul:632","location":"Dublin, Leinster","team":"Facilities","title":"Office Manager - Dublin"}
 {"company":"Depaul","employment":"full_time","first_seen":"2026-12-04","id":"bamboohr:depaul:633","location":"Dublin, Leinster","team":"Senior Services Team","title":"Senior Services Manager - Dublin"}
@@ -56,3 +57,6 @@
 {"company":"Depaul","employment":"full_time","first_seen":"2026-12-16","id":"bamboohr:depaul:639","location":"Carlow, Leinster","team":"Barrow Place (Carlow)","title":"Part Time Support Worker - Carlow"}
 {"company":"Depaul","employment":"full_time","first_seen":"2026-12-16","id":"bamboohr:depaul:640","location":"Dublin, Leinster","title":"Part Time Cleaner - Dublin (Multiple Vacancies)"}
 {"company":"Depaul","employment":"part_time","first_seen":"2026-12-16","id":"bamboohr:depaul:641","location":"Dublin, Leinster","team":"Housing First (Dublin Phase 2)","title":"Peer Support Specialist - Part Time Hours (Housing First)"}
+{"company":"Depaul","first_seen":"2026-12-22","id":"bamboohr:depaul:642","location":"Belfast","team":"Women's Community Transition","title":"Specialist Therapeutic Worker - CTS"}
+{"company":"Depaul","employment":"full_time","first_seen":"2026-12-22","id":"bamboohr:depaul:643","location":"Dublin, Leinster","title":"Senior Housing and Development Lead"}
+{"company":"Depaul","first_seen":"2026-12-22","id":"bamboohr:depaul:644","location":"Dublin, Leinster","team":"Tuath Own Door","title":"Case Management Worker - Own Door"}

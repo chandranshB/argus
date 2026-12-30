@@ -31,8 +31,8 @@
 {"company":"ILSC Education Group","first_seen":"2026-10-22","id":"bamboohr:ilsc:734","location":"Cincinnati, Ohio","team":"Faculty","title":"ELS Substitute Instructor"}
 {"company":"ILSC Education Group","employment":"contract","first_seen":"2026-11-08","id":"bamboohr:ilsc:735","location":"Cincinnati, Ohio","team":"Faculty","title":"ELS Temporary Associate Instructor"}
 {"closed_at":"2026-12-10","company":"ILSC Education Group","employment":"full_time","first_seen":"2026-11-08","id":"bamboohr:ilsc:736","location":"Cincinnati, Ohio","team":"Operations Management","title":"Academic Director"}
-{"company":"ILSC Education Group","first_seen":"2026-11-08","id":"bamboohr:ilsc:737","location":"Brisbane, Queensland","team":"Student Services","title":"Full-Time Student Advisor"}
-{"company":"ILSC Education Group","employment":"full_time","first_seen":"2026-11-08","id":"bamboohr:ilsc:738","location":"Dublin","team":"Student Services","title":"Student Advisor"}
+{"closed_at":"2026-12-22","company":"ILSC Education Group","first_seen":"2026-11-08","id":"bamboohr:ilsc:737","location":"Brisbane, Queensland","team":"Student Services","title":"Full-Time Student Advisor"}
+{"closed_at":"2026-12-29","company":"ILSC Education Group","employment":"full_time","first_seen":"2026-11-08","id":"bamboohr:ilsc:738","location":"Dublin","team":"Student Services","title":"Student Advisor"}
 {"closed_at":"2026-11-24","company":"ILSC Education Group","first_seen":"2026-11-08","id":"bamboohr:ilsc:740","location":"Toronto, Ontario","team":"Operations Management","title":"Assistant Director of Studies"}
 {"company":"ILSC Education Group","first_seen":"2026-11-08","id":"bamboohr:ilsc:741","location":"Melbourne, Florida","team":"Faculty","title":"ELS Substitute Instructor"}
 {"closed_at":"2026-12-16","company":"ILSC Education Group","first_seen":"2026-11-13","id":"bamboohr:ilsc:742","location":"Melbourne, Victoria","team":"Faculty","title":"ILSC Casual ELICOS Teacher"}
@@ -41,6 +41,9 @@
 {"company":"ILSC Education Group","employment":"full_time","first_seen":"2026-12-02","id":"bamboohr:ilsc:745","remote":true,"team":"Sales","title":"Sales Manager"}
 {"company":"ILSC Education Group","first_seen":"2026-12-01","id":"bamboohr:ilsc:746","remote":true,"team":"Marketing","title":"Marketing Technology Specialist"}
 {"company":"ILSC Education Group","employment":"contract","first_seen":"2026-12-03","id":"bamboohr:ilsc:747","location":"Minneapolis, Minnesota","team":"Testing Services","title":"IELTS Invigilator"}
-{"company":"ILSC Education Group","employment":"full_time","first_seen":"2026-12-04","id":"bamboohr:ilsc:748","location":"Dublin","team":"Student Services","title":"Student Support and Operations Lead"}
-{"company":"ILSC Education Group","first_seen":"2026-12-08","id":"bamboohr:ilsc:749","location":"Toronto, Ontario","team":"Faculty","title":"ESL Teachers"}
-{"company":"ILSC Education Group","employment":"full_time","first_seen":"2026-12-10","id":"bamboohr:ilsc:750","location":"Vancouver, British Columbia","team":"Student Services","title":"Student Services Coordinator, Vancouver"}
+{"company":"ILSC Education Group","employment":"full_time","first_seen":"2026-12-04","id":"bamboohr:ilsc:748","location":"Dublin","team":"Student Services","title":"Student Systems and Operations Lead"}
+{"closed_at":"2026-12-24","company":"ILSC Education Group","first_seen":"2026-12-08","id":"bamboohr:ilsc:749","location":"Toronto, Ontario","team":"Faculty","title":"ESL Teachers"}
+{"closed_at":"2026-12-28","company":"ILSC Education Group","employment":"full_time","first_seen":"2026-12-10","id":"bamboohr:ilsc:750","location":"Vancouver, British Columbia","team":"Student Services","title":"Student Services Coordinator, Vancouver"}
+{"company":"ILSC Education Group","employment":"full_time","first_seen":"2026-12-22","id":"bamboohr:ilsc:751","remote":true,"team":"Sales","title":"Sales Manager, Europe"}
+{"company":"ILSC Education Group","first_seen":"2026-12-22","id":"bamboohr:ilsc:752","location":"Toronto, Ontario","reposts":1,"team":"Juniors","title":"Activity Leader"}
+{"company":"ILSC Education Group","employment":"full_time","first_seen":"2026-12-22","id":"bamboohr:ilsc:753","location":"Petersburg, Florida","reposts":1,"team":"Operations Management","title":"Academic Director"}

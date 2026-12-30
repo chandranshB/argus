@@ -7,7 +7,7 @@
 {"closed_at":"2026-12-18","company":"Forterra","first_seen":"2026-11-25","id":"rippling:forterra:1ee3594d-56fd-49a1-b3e2-b88ebe96d335","location":"Durham, NC","team":"Emerging Tech","title":"Lead RF Data Scientist"}
 {"company":"Forterra","first_seen":"2026-10-23","id":"rippling:forterra:2c4f185c-042d-41eb-8399-71494dbf42a3","location":"Clarksburg, MD","team":"Emerging Tech","title":"Hardware Engineer"}
 {"company":"Forterra","first_seen":"2026-10-19","id":"rippling:forterra:2d84c1f9-f9de-416d-8c9b-7b7407f402c9","location":"Clarksburg, MD","team":"Core Product","title":"Test Engineer"}
-{"company":"Forterra","first_seen":"2026-11-08","id":"rippling:forterra:314a0305-18fc-4db8-8fe6-617f7c2929e3","location":"Arlington, VA","team":"Core Product","title":"Senior Software Engineer-Internal Tools"}
+{"company":"Forterra","first_seen":"2026-11-08","id":"rippling:forterra:314a0305-18fc-4db8-8fe6-617f7c2929e3","location":"Clarksburg, MD","team":"Core Product","title":"Senior Software Engineer-Internal Tools"}
 {"company":"Forterra","first_seen":"2026-11-25","id":"rippling:forterra:3b5c472d-4562-4afd-805b-3d0506198369","location":"Winter Park, FL","team":"Product Validation","title":"Simulation Software Engineer"}
 {"company":"Forterra","first_seen":"2026-11-25","id":"rippling:forterra:3c61744b-2eba-4c83-9a1e-e66077dec32e","location":"Clarksburg, MD","team":"Emerging Tech","title":"Drive-by-Wire Team Lead"}
 {"company":"Forterra","first_seen":"2026-10-19","id":"rippling:forterra:3f6e231a-3fdf-4336-b952-decb0d479805","location":"East Palo Alto, CA","team":"Core Product","title":"Senior Staff Software Engineer"}
@@ -25,7 +25,7 @@
 {"company":"Forterra","first_seen":"2026-12-10","id":"rippling:forterra:5cd7c5fb-5774-4519-b9fa-f787489e44a7","location":"Clarksburg, MD","team":"Mission Delivery","title":"Staff Mechanical Engineer"}
 {"company":"Forterra","first_seen":"2026-10-23","id":"rippling:forterra:626b9679-0891-4b56-9aa8-ee4b61d41ee5","location":"Clarksburg, MD","team":"Core Product","title":"Mechanical Engineer"}
 {"company":"Forterra","first_seen":"2026-11-25","id":"rippling:forterra:6b28f3cf-89bc-4056-b04b-25047cd86ce8","location":"Arlington, VA","team":"Growth","title":"Product Marketing Manager"}
-{"company":"Forterra","first_seen":"2026-11-25","id":"rippling:forterra:6e5970d8-0017-4551-afcc-08361d08a236","location":"Clarksburg, MD","team":"Product Validation","title":"Sustainment Coordinator"}
+{"closed_at":"2026-12-22","company":"Forterra","first_seen":"2026-11-25","id":"rippling:forterra:6e5970d8-0017-4551-afcc-08361d08a236","location":"Clarksburg, MD","team":"Product Validation","title":"Sustainment Coordinator"}
 {"company":"Forterra","first_seen":"2026-11-25","id":"rippling:forterra:6f4be577-609e-43d8-b5ac-fb5e47359f5b","location":"Clarksburg, MD","team":"Mission Delivery","title":"Cable Harness Manufacturer"}
 {"company":"Forterra","first_seen":"2026-11-25","id":"rippling:forterra:7130f751-84c8-49a9-85e3-83f3fe4c32aa","location":"Clarksburg, MD","team":"Product Validation","title":"Simulation Test Engineering Lead"}
 {"company":"Forterra","first_seen":"2026-11-25","id":"rippling:forterra:71482ecc-c703-4f3d-9136-f438b9a0e5cb","location":"Clarksburg, MD","team":"Emerging Tech","title":"Software Integration Engineer - C2 Systems"}
@@ -63,9 +63,9 @@
 {"company":"Forterra","first_seen":"2026-10-19","id":"rippling:forterra:e520b13d-30a3-4ace-816c-715d5cdfebaa","location":"Clarksburg, MD","team":"Core Product","title":"Senior Software Integration Engineer"}
 {"company":"Forterra","first_seen":"2026-11-08","id":"rippling:forterra:e832183e-08c5-43bd-840d-12545b224ec7","location":"Clarksburg, MD","team":"Core Product","title":"Senior Electrical Engineer - Design"}
 {"company":"Forterra","first_seen":"2026-10-19","id":"rippling:forterra:e8bbd37a-2ac8-4521-b766-95723e67d96f","location":"Remote (United States)","remote":true,"team":"Core Product","title":"Navigation Software Engineer"}
-{"company":"Forterra","first_seen":"2026-11-08","id":"rippling:forterra:ea96df27-49ea-4f18-92df-1a0100a7bb68","location":"Clarksburg, MD","team":"Emerging Tech","title":"Chief Engineer"}
+{"company":"Forterra","first_seen":"2026-11-08","id":"rippling:forterra:ea96df27-49ea-4f18-92df-1a0100a7bb68","location":"Arlington, VA","team":"Emerging Tech","title":"Chief Engineer"}
 {"company":"Forterra","first_seen":"2026-10-19","id":"rippling:forterra:eb6fb74c-e590-4304-ac3e-626929fc7a41","location":"Clarksburg, MD","team":"Emerging Tech","title":"Platform Control Software Engineer"}
 {"company":"Forterra","first_seen":"2026-11-25","id":"rippling:forterra:edd8b43d-7834-4bfb-bb89-03fba0b59a8e","location":"Clarksburg, MD","team":"Product Validation","title":"Senior System Test Engineer"}
-{"company":"Forterra","first_seen":"2026-11-25","id":"rippling:forterra:f70349f7-bf73-4783-a6fc-a207aae1a10d","location":"Clarksburg, MD","team":"Emerging Tech","title":"Class-A Surfacing Designer, Autonomous Vehicles"}
+{"closed_at":"2026-12-22","company":"Forterra","first_seen":"2026-11-25","id":"rippling:forterra:f70349f7-bf73-4783-a6fc-a207aae1a10d","location":"Clarksburg, MD","team":"Emerging Tech","title":"Class-A Surfacing Designer, Autonomous Vehicles"}
 {"company":"Forterra","first_seen":"2026-10-23","id":"rippling:forterra:fabf3835-1903-44da-a3b0-41c18a9c1eaf","location":"Clarksburg, MD","team":"Core Product","title":"Embedded Sustainment Firmware engineer"}
-{"company":"Forterra","first_seen":"2026-11-25","id":"rippling:forterra:fcec95e4-7229-4744-bc86-2f82aaaff75f","location":"Carey, ID","team":"Growth","title":"SkillBridge Mission Operations Associate"}
+{"company":"Forterra","first_seen":"2026-11-25","id":"rippling:forterra:fcec95e4-7229-4744-bc86-2f82aaaff75f","location":"Arlington, VA","team":"Growth","title":"SkillBridge Mission Operations Associate"}

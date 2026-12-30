@@ -27,7 +27,7 @@
 {"company":"Momofuku","employment":"part_time","first_seen":"2026-11-25","id":"paycom:6D2B7856AE071EBC226FF06CA28F4C9F:109990","location":"Los Angeles, CA 90067","reposts":1,"title":"Server"}
 {"closed_at":"2026-12-02","company":"Momofuku","employment":"part_time","first_seen":"2026-12-01","id":"paycom:6D2B7856AE071EBC226FF06CA28F4C9F:110464","location":"Las Vegas, NV 89109","reposts":3,"title":"Line Cook"}
 {"company":"Momofuku","first_seen":"2026-12-04","id":"paycom:6D2B7856AE071EBC226FF06CA28F4C9F:110818","location":"Las Vegas, NV 89109","reposts":1,"title":"Host"}
-{"company":"Momofuku","employment":"full_time","first_seen":"2026-12-04","id":"paycom:6D2B7856AE071EBC226FF06CA28F4C9F:111015","location":"Las Vegas, NV 89109","reposts":4,"title":"Line Cook"}
+{"closed_at":"2026-12-22","company":"Momofuku","employment":"full_time","first_seen":"2026-12-04","id":"paycom:6D2B7856AE071EBC226FF06CA28F4C9F:111015","location":"Las Vegas, NV 89109","reposts":4,"title":"Line Cook"}
 {"company":"Momofuku","first_seen":"2026-12-05","id":"paycom:6D2B7856AE071EBC226FF06CA28F4C9F:111165","location":"Las Vegas, NV 89109","title":"Bar Back"}
 {"company":"Momofuku","first_seen":"2026-12-05","id":"paycom:6D2B7856AE071EBC226FF06CA28F4C9F:111171","location":"Las Vegas, NV 89109","title":"Server Assistant"}
 {"company":"Momofuku","first_seen":"2026-12-05","id":"paycom:6D2B7856AE071EBC226FF06CA28F4C9F:111178","location":"Las Vegas, NV 89109","title":"Runner"}
@@ -36,14 +36,15 @@
 {"company":"Momofuku","employment":"full_time","first_seen":"2026-12-12","id":"paycom:6D2B7856AE071EBC226FF06CA28F4C9F:111940","location":"New York, NY 10013","reposts":4,"title":"Line Cook"}
 {"company":"Momofuku","employment":"part_time","first_seen":"2026-12-15","id":"paycom:6D2B7856AE071EBC226FF06CA28F4C9F:112118","location":"Los Angeles, CA 90067","reposts":1,"title":"Busser"}
 {"company":"Momofuku","employment":"full_time","first_seen":"2026-12-18","id":"paycom:6D2B7856AE071EBC226FF06CA28F4C9F:113210","location":"New York, NY 10019","reposts":5,"title":"Line Cook"}
+{"company":"Momofuku","first_seen":"2026-12-30","id":"paycom:6D2B7856AE071EBC226FF06CA28F4C9F:114187","location":"New York, NY 10019","reposts":1,"title":"Dishwasher"}
 {"company":"Momofuku","employment":"full_time","first_seen":"2026-10-01","id":"paycom:6D2B7856AE071EBC226FF06CA28F4C9F:14098","location":"Las Vegas, NV 89109","posted":"1 year ago","title":"Junior Sous"}
 {"closed_at":"2026-11-25","company":"Momofuku","employment":"full_time","first_seen":"2026-10-01","id":"paycom:6D2B7856AE071EBC226FF06CA28F4C9F:30257","location":"United States","posted":"2025-09-15","team":"Restaurant - Food Service","title":"Bartender"}
 {"company":"Momofuku","employment":"full_time","first_seen":"2026-11-25","id":"paycom:6D2B7856AE071EBC226FF06CA28F4C9F:39150","location":"New York, NY 10003","posted":"10 months ","reposts":2,"title":"Prep Cook"}
 {"closed_at":"2026-11-25","company":"Momofuku","employment":"full_time","first_seen":"2026-10-01","id":"paycom:6D2B7856AE071EBC226FF06CA28F4C9F:41333","location":"United States","posted":"2025-09-15","team":"Restaurant - Food Service","title":"Dishwasher"}
 {"company":"Momofuku","first_seen":"2026-11-25","id":"paycom:6D2B7856AE071EBC226FF06CA28F4C9F:44523","location":"Los Angeles, CA 90067","reposts":2,"title":"Host"}
 {"company":"Momofuku","employment":"full_time","first_seen":"2026-11-25","id":"paycom:6D2B7856AE071EBC226FF06CA28F4C9F:44577","location":"New York, NY 10013","title":"Junior Sous"}
-{"company":"Momofuku","employment":"full_time","first_seen":"2026-11-25","id":"paycom:6D2B7856AE071EBC226FF06CA28F4C9F:44590","location":"New York, NY 10013","posted":"9 months a","title":"Sous Chef"}
-{"company":"Momofuku","employment":"internship","first_seen":"2026-10-01","id":"paycom:6D2B7856AE071EBC226FF06CA28F4C9F:44770","location":"New York, NY 10019","posted":"9 months a","title":"Extern"}
+{"company":"Momofuku","employment":"full_time","first_seen":"2026-11-25","id":"paycom:6D2B7856AE071EBC226FF06CA28F4C9F:44590","location":"New York, NY 10013","posted":"10 months ","title":"Sous Chef"}
+{"company":"Momofuku","employment":"internship","first_seen":"2026-10-01","id":"paycom:6D2B7856AE071EBC226FF06CA28F4C9F:44770","location":"New York, NY 10019","posted":"10 months ","title":"Extern"}
 {"closed_at":"2026-10-13","company":"Momofuku","employment":"full_time","first_seen":"2026-10-01","id":"paycom:6D2B7856AE071EBC226FF06CA28F4C9F:57087","location":"United States","posted":"2025-09-15","team":"Restaurant - Food Service","title":"Line Cook"}
 {"company":"Momofuku","first_seen":"2026-11-25","id":"paycom:6D2B7856AE071EBC226FF06CA28F4C9F:62322","location":"Las Vegas, NV 89109","reposts":2,"title":"Prep Cook"}
 {"company":"Momofuku","employment":"full_time","first_seen":"2026-06-03","id":"paycom:6D2B7856AE071EBC226FF06CA28F4C9F:67703","location":"New York, NY 10013","title":"Sommelier"}

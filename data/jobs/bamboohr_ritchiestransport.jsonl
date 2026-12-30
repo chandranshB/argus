@@ -4,7 +4,7 @@
 {"closed_at":"2026-12-03","company":"Ritchies","first_seen":"2026-11-08","id":"bamboohr:ritchiestransport:120","location":"Albany, Auckland","team":"Depot Operations","title":"Depot Supervisor - Albany"}
 {"company":"Ritchies","first_seen":"2026-11-08","id":"bamboohr:ritchiestransport:122","location":"Morrinsville","team":"Workshop","title":"Workshop Mechanic - Morrinsville"}
 {"closed_at":"2026-11-30","company":"Ritchies","first_seen":"2026-11-08","id":"bamboohr:ritchiestransport:124","location":"Whangarei","team":"Drivers","title":"Charter Driver"}
-{"company":"Ritchies","first_seen":"2026-11-08","id":"bamboohr:ritchiestransport:127","location":"Timaru","team":"Workshop","title":"Diesel Mechanic"}
+{"closed_at":"2026-12-22","company":"Ritchies","first_seen":"2026-11-08","id":"bamboohr:ritchiestransport:127","location":"Timaru","team":"Workshop","title":"Diesel Mechanic"}
 {"company":"Ritchies","first_seen":"2026-12-14","id":"bamboohr:ritchiestransport:129","location":"Albany, Auckland","team":"Depot Operations","title":"Control Centre Supervisor x 4"}
 {"company":"Ritchies","first_seen":"2026-11-08","id":"bamboohr:ritchiestransport:138","location":"Morrinsville","team":"Drivers","title":"Casual Charter Driver - Hamilton x 2"}
 {"company":"Ritchies","first_seen":"2026-11-08","id":"bamboohr:ritchiestransport:139","location":"Oruarangi Road, Mangere","team":"Drivers","title":"Casual Tour Drivers x 2"}
@@ -12,7 +12,7 @@
 {"company":"Ritchies","first_seen":"2026-11-08","id":"bamboohr:ritchiestransport:159","location":"Gore","team":"Drivers","title":"Casual School Bus Driver - Te Anau"}
 {"closed_at":"2026-12-03","company":"Ritchies","first_seen":"2026-11-08","id":"bamboohr:ritchiestransport:162","location":"Ashburton","team":"Drivers","title":"Casual School Bus Driver - Ashburton"}
 {"company":"Ritchies","first_seen":"2026-11-08","id":"bamboohr:ritchiestransport:169","location":"Whangarei","team":"Drivers","title":"Casual School Driver x 5"}
-{"company":"Ritchies","first_seen":"2026-10-30","id":"bamboohr:ritchiestransport:170","location":"Dargaville","team":"Drivers","title":"Casual School Driver x 6"}
+{"closed_at":"2026-12-22","company":"Ritchies","first_seen":"2026-10-30","id":"bamboohr:ritchiestransport:170","location":"Dargaville","team":"Drivers","title":"Casual School Driver x 6"}
 {"company":"Ritchies","first_seen":"2026-11-08","id":"bamboohr:ritchiestransport:171","location":"Swanson, Auckland","team":"Workshop","title":"Panel Beater - Swanson"}
 {"closed_at":"2026-11-25","company":"Ritchies","first_seen":"2026-11-08","id":"bamboohr:ritchiestransport:187","location":"Takanini, Auckland","team":"Workshop","title":"Workshop Mechanic - Takanini"}
 {"closed_at":"2026-12-17","company":"Ritchies","first_seen":"2026-11-08","id":"bamboohr:ritchiestransport:191","location":"Ferry Road, Christchurch","team":"Drivers","title":"School Bus Driver"}
@@ -32,7 +32,7 @@
 {"closed_at":"2026-12-04","company":"Ritchies","first_seen":"2026-11-08","id":"bamboohr:ritchiestransport:229","location":"Birkenhead, Auckland","team":"Workshop","title":"Workshop Mechanic - Birkenhead"}
 {"closed_at":"2026-11-30","company":"Ritchies","first_seen":"2026-10-30","id":"bamboohr:ritchiestransport:232","location":"Kaitaia","team":"Drivers","title":"Casual School Driver x 5"}
 {"company":"Ritchies","first_seen":"2026-11-08","id":"bamboohr:ritchiestransport:234","location":"Kaitaia","team":"Drivers","title":"SESTA Driver - Kaitaia x 3"}
-{"company":"Ritchies","first_seen":"2026-11-08","id":"bamboohr:ritchiestransport:236","location":"Oamaru","team":"Drivers","title":"School Bus Driver - Oamaru"}
+{"company":"Ritchies","first_seen":"2026-11-08","id":"bamboohr:ritchiestransport:236","location":"Oamaru","team":"Drivers","title":"School Bus Driver - Oamaru x 3"}
 {"company":"Ritchies","first_seen":"2026-11-08","id":"bamboohr:ritchiestransport:237","location":"Oamaru","team":"Drivers","title":"MoE Driver x 1"}
 {"company":"Ritchies","first_seen":"2026-11-08","id":"bamboohr:ritchiestransport:238","location":"Oamaru","team":"Drivers","title":"MoE Driver - Ara"}
 {"closed_at":"2026-11-09","company":"Ritchies","first_seen":"2026-11-08","id":"bamboohr:ritchiestransport:241","location":"Oruarangi Road, Mangere","team":"Drivers","title":"Urban Bus Drivers - Mangere x 12"}
@@ -57,10 +57,10 @@
 {"company":"Ritchies","first_seen":"2026-11-08","id":"bamboohr:ritchiestransport:287","location":"Westgate, Auckland","team":"Workshop","title":"Diesel Mechanic - Westgate"}
 {"closed_at":"2026-11-11","company":"Ritchies","first_seen":"2026-11-08","id":"bamboohr:ritchiestransport:288","location":"Swanson, Auckland","team":"Administration","title":"Workshop Administrator - Swanson"}
 {"company":"Ritchies","first_seen":"2026-11-08","id":"bamboohr:ritchiestransport:290","location":"Takanini, Auckland","team":"Drivers","title":"Urban Bus Drivers - Takanini x 25"}
-{"company":"Ritchies","first_seen":"2026-11-08","id":"bamboohr:ritchiestransport:291","location":"Birkenhead, Auckland","team":"Facilities & Fleet Services","title":"Facilities and Fleet Cleaner - Birkenhead"}
+{"closed_at":"2026-12-21","company":"Ritchies","first_seen":"2026-11-08","id":"bamboohr:ritchiestransport:291","location":"Birkenhead, Auckland","team":"Facilities & Fleet Services","title":"Facilities and Fleet Cleaner - Birkenhead"}
 {"closed_at":"2026-12-17","company":"Ritchies","first_seen":"2026-11-08","id":"bamboohr:ritchiestransport:293","location":"Westgate, Auckland","team":"Drivers","title":"Urban Bus Driver - Westgate x 10"}
 {"closed_at":"2026-12-08","company":"Ritchies","employment":"part_time","first_seen":"2026-11-08","id":"bamboohr:ritchiestransport:295","location":"Queenstown","team":"Drivers","title":"Urban Bus Drivers Part time - Queenstown"}
-{"closed_at":"2026-11-10","company":"Ritchies","first_seen":"2026-11-08","id":"bamboohr:ritchiestransport:297","location":"Whangarei","team":"Depot Leadership","title":"Operations Manager - Whangarei"}
+{"company":"Ritchies","first_seen":"2026-11-08","id":"bamboohr:ritchiestransport:297","location":"Whangarei","team":"Depot Leadership","title":"Operations Manager - Whangarei"}
 {"company":"Ritchies","first_seen":"2026-11-08","id":"bamboohr:ritchiestransport:300","location":"Takanini, Auckland","team":"Drivers","title":"School Bus Driver - Waiuku"}
 {"closed_at":"2026-12-01","company":"Ritchies","first_seen":"2026-11-08","id":"bamboohr:ritchiestransport:302","location":"Morrinsville","team":"Drivers","title":"Charter and Tours Driver - Hamilton"}
 {"closed_at":"2026-11-18","company":"Ritchies","first_seen":"2026-11-08","id":"bamboohr:ritchiestransport:303","location":"Ferry Road, Christchurch","team":"Drivers","title":"School Bus Driver - Christchurch x 5"}
@@ -95,7 +95,13 @@
 {"company":"Ritchies","first_seen":"2026-12-10","id":"bamboohr:ritchiestransport:337","location":"Westgate, Auckland","team":"Drivers","title":"SESTA Drivers - Westgate x 10"}
 {"company":"Ritchies","first_seen":"2026-12-14","id":"bamboohr:ritchiestransport:338","location":"Whangarei","team":"Drivers","title":"Tour Driver - Whangarei x 3"}
 {"company":"Ritchies","first_seen":"2026-12-14","id":"bamboohr:ritchiestransport:339","location":"Morrinsville","reposts":1,"team":"Drivers","title":"School Bus Driver - Morrinsville"}
-{"company":"Ritchies","first_seen":"2026-12-18","id":"bamboohr:ritchiestransport:340","location":"Timaru","team":"Workshop","title":"Casual Stocktaker - Timaru"}
+{"closed_at":"2026-12-20","company":"Ritchies","first_seen":"2026-12-18","id":"bamboohr:ritchiestransport:340","location":"Timaru","team":"Workshop","title":"Casual Stocktaker - Timaru"}
+{"company":"Ritchies","first_seen":"2026-12-21","id":"bamboohr:ritchiestransport:342","location":"Ferry Road, Christchurch","team":"Drivers","title":"Urban Bus Drivers - Ferry Road Christchurch x 7"}
+{"company":"Ritchies","first_seen":"2026-12-22","id":"bamboohr:ritchiestransport:343","location":"Oamaru","team":"Administration","title":"Office Administrator - Oamaru"}
+{"company":"Ritchies","first_seen":"2026-12-22","id":"bamboohr:ritchiestransport:344","location":"Takanini, Auckland","team":"Depot Leadership","title":"School and Charter Supervisor - Takanini"}
+{"company":"Ritchies","first_seen":"2026-12-22","id":"bamboohr:ritchiestransport:346","location":"Morrinsville","team":"Drivers","title":"Airport Shuttle Driver - Hamilton x 3"}
+{"company":"Ritchies","first_seen":"2026-12-28","id":"bamboohr:ritchiestransport:347","location":"Ashburton","team":"Drivers","title":"Casual School Bus Drivers - Ashburton x 3"}
+{"company":"Ritchies","first_seen":"2026-12-30","id":"bamboohr:ritchiestransport:348","location":"Westgate, Auckland","team":"Drivers","title":"Urban Bus Driver - Westgate x 5"}
 {"closed_at":"2026-11-18","company":"Ritchies","first_seen":"2026-11-08","id":"bamboohr:ritchiestransport:47","location":"Blenheim, Marlborough","team":"Drivers","title":"Casual Urban Bus Driver - Blenheim x 1"}
 {"closed_at":"2026-11-16","company":"Ritchies","first_seen":"2026-10-30","id":"bamboohr:ritchiestransport:54","location":"Albany, Auckland","team":"Drivers","title":"School Bus Driver - Albany"}
 {"closed_at":"2026-11-10","company":"Ritchies","first_seen":"2026-11-08","id":"bamboohr:ritchiestransport:75","location":"Warkworth, Auckland","team":"Drivers","title":"School Bus Driver Casual - Wellsford x 3"}

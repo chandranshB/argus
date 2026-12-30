@@ -19,7 +19,7 @@
 {"company":"Whatnot","employment":"full_time","first_seen":"2026-11-24","id":"yc:whatnot:110295","location":"Phoenix, AZ","title":"Customer Experience Agent, 2025-27 New Grad"}
 {"company":"Whatnot","employment":"full_time","first_seen":"2026-11-24","id":"yc:whatnot:110296","location":"Dublin, Ireland","title":"Customer Experience Agent  (French Speaking)"}
 {"company":"Whatnot","employment":"full_time","first_seen":"2026-11-24","id":"yc:whatnot:110297","location":"Dublin, Ireland","title":"Customer Experience Agent (German Speaking)"}
-{"company":"Whatnot","employment":"full_time","first_seen":"2026-11-24","id":"yc:whatnot:110298","location":"Phoenix, AZ / Remote (US)","remote":true,"title":"Customer Experience Agent, High Value Items"}
+{"closed_at":"2026-12-23","company":"Whatnot","employment":"full_time","first_seen":"2026-11-24","id":"yc:whatnot:110298","location":"Phoenix, AZ / Remote (US)","remote":true,"title":"Customer Experience Agent, High Value Items"}
 {"company":"Whatnot","employment":"full_time","first_seen":"2026-11-24","id":"yc:whatnot:110299","location":"Remote (US)","remote":true,"title":"Customer Experience Agent (Japanese Speaking)"}
 {"company":"Whatnot","employment":"full_time","first_seen":"2026-11-24","id":"yc:whatnot:110300","location":"Remote (US)","remote":true,"title":"Customer Experience Agent (Whatnot Sellers as Agents)"}
 {"closed_at":"2026-11-26","company":"Whatnot","employment":"full_time","first_seen":"2026-11-24","id":"yc:whatnot:110302","location":"Remote (US)","pay":[50000,70000,"EUR"],"remote":true,"title":"Customer Experience Team Lead (Weekend), International"}
@@ -30,7 +30,7 @@
 {"company":"Whatnot","employment":"full_time","first_seen":"2026-11-24","id":"yc:whatnot:110316","location":"London, UK / Berlin, Germany","pay":[150000,180000,"GBP"],"title":"Head of Marketing, France"}
 {"company":"Whatnot","employment":"full_time","first_seen":"2026-11-24","id":"yc:whatnot:110317","location":"London, UK","title":"Head of Marketing, UK"}
 {"company":"Whatnot","employment":"full_time","first_seen":"2026-11-24","id":"yc:whatnot:110319","location":"Remote (US)","pay":[207000,230000,"USD"],"remote":true,"title":"Senior Software Engineer, Infrastructure Traffic"}
-{"company":"Whatnot","employment":"full_time","first_seen":"2026-11-24","id":"yc:whatnot:110320","location":"London, UK / Dublin, Ireland / Berlin, Germany","pay":[131000,175000,"GBP"],"title":"International Strategy & Operations Manager/Sr Manager, Commerce"}
+{"company":"Whatnot","employment":"full_time","first_seen":"2026-11-24","id":"yc:whatnot:110320","location":"London, UK / Dublin, Ireland","pay":[131000,175000,"GBP"],"title":"International Strategy & Operations Manager/Sr Manager, Commerce"}
 {"company":"Whatnot","employment":"full_time","first_seen":"2026-11-24","id":"yc:whatnot:110321","location":"London, UK / Dublin, Ireland","pay":[131000,175000,"GBP"],"title":"International Strategy & Operations Manager/Sr Manager, Commerce (French Speaking)"}
 {"company":"Whatnot","employment":"full_time","first_seen":"2026-11-24","id":"yc:whatnot:110322","location":"London, UK / Dublin, Ireland","pay":[131000,175000,"GBP"],"title":"International Strategy & Operations Manager/Sr Manager, Commerce (German-speaking)"}
 {"company":"Whatnot","employment":"full_time","first_seen":"2026-11-24","id":"yc:whatnot:110323","location":"Remote (US)","pay":[170000,290000,"USD"],"remote":true,"title":"Staff iOS Engineer, App Platform"}
@@ -50,7 +50,7 @@
 {"company":"Whatnot","employment":"full_time","first_seen":"2026-11-24","id":"yc:whatnot:110347","location":"San Francisco, CA / New York, NY / Los Angeles, CA / Seattle, WA / Remote (US)","pay":[153000,235000,"USD"],"remote":true,"title":"Product Designer, Trust & Risk"}
 {"company":"Whatnot","employment":"full_time","first_seen":"2026-11-24","id":"yc:whatnot:110350","location":"Sydney, Australia / Melbourne, Australia / Remote (US)","pay":[180000,220000,"USD"],"remote":true,"title":"Revenue Operations Manger - Australia"}
 {"company":"Whatnot","employment":"full_time","first_seen":"2026-11-24","id":"yc:whatnot:110352","location":"Los Angeles, CA / New York, NY / San Francisco, CA / Remote (US)","remote":true,"title":"Sales Manager"}
-{"company":"Whatnot","employment":"full_time","first_seen":"2026-11-24","id":"yc:whatnot:110354","location":"San Francisco, CA / New York, NY / Los Angeles, CA / Seattle, WA / Remote (US)","pay":[175000,230000,"USD"],"remote":true,"title":"Security Engineer (GRC)"}
+{"closed_at":"2026-12-29","company":"Whatnot","employment":"full_time","first_seen":"2026-11-24","id":"yc:whatnot:110354","location":"San Francisco, CA / New York, NY / Los Angeles, CA / Seattle, WA / Remote (US)","pay":[175000,230000,"USD"],"remote":true,"title":"Security Engineer (GRC)"}
 {"company":"Whatnot","employment":"full_time","first_seen":"2026-11-24","id":"yc:whatnot:110355","location":"China / Remote (US)","remote":true,"title":"Senior Android Engineer - China"}
 {"closed_at":"2026-12-16","company":"Whatnot","employment":"full_time","first_seen":"2026-11-24","id":"yc:whatnot:110358","location":"Sydney, Australia / Melbourne, Australia","pay":[200000,235000,"USD"],"title":"Senior Communications Manager, Australia"}
 {"company":"Whatnot","employment":"full_time","first_seen":"2026-11-24","id":"yc:whatnot:110359","location":"Remote (US)","remote":true,"title":"Senior Frontend Engineer - China"}
@@ -88,7 +88,7 @@
 {"company":"Whatnot","employment":"full_time","first_seen":"2026-11-24","id":"yc:whatnot:110407","location":"Dublin, Ireland","title":"Trust & Risk Agent (German Speaking)"}
 {"company":"Whatnot","employment":"full_time","first_seen":"2026-11-24","id":"yc:whatnot:110409","location":"Remote (US)","remote":true,"title":"Trust & Safety Agent"}
 {"company":"Whatnot","employment":"full_time","first_seen":"2026-11-24","id":"yc:whatnot:110410","location":"Remote (US)","remote":true,"title":"Trust & Safety Agent, 2025-27 New Grad"}
-{"company":"Whatnot","employment":"full_time","first_seen":"2026-11-24","id":"yc:whatnot:110411","location":"Phoenix, AZ / Remote (US)","remote":true,"title":"Warehouse Agent - FTC"}
+{"closed_at":"2026-12-19","company":"Whatnot","employment":"full_time","first_seen":"2026-11-24","id":"yc:whatnot:110411","location":"Phoenix, AZ / Remote (US)","remote":true,"title":"Warehouse Agent - FTC"}
 {"closed_at":"2026-12-04","company":"Whatnot","employment":"full_time","first_seen":"2026-11-24","id":"yc:whatnot:110575","location":"San Francisco, CA / New York, NY / Los Angeles, CA / Seattle, WA","pay":[144000,190000,"USD"],"title":"Contracts Manager"}
 {"company":"Whatnot","employment":"full_time","first_seen":"2026-11-24","id":"yc:whatnot:110576","location":"Remote (US)","remote":true,"title":"Trust & Risk Agent (Dutch Speaking)"}
 {"company":"Whatnot","employment":"full_time","first_seen":"2026-11-24","id":"yc:whatnot:110842","location":"New York, NY / San Francisco, CA / Los Angeles, CA / Seattle, WA","pay":[210000,300000,"USD"],"skills":["ml"],"title":"Sr/Staff Machine Learning Engineer, Applied AI"}
@@ -97,7 +97,7 @@
 {"company":"Whatnot","employment":"full_time","first_seen":"2026-11-24","id":"yc:whatnot:112248","location":"Dublin, Ireland / Remote (US)","remote":true,"title":"Staff Software Engineer, Financial Platform"}
 {"closed_at":"2026-12-16","company":"Whatnot","employment":"full_time","first_seen":"2026-11-24","id":"yc:whatnot:113084","location":"San Francisco, CA / New York, NY / Los Angeles, CA / Seattle, WA / Remote (US)","pay":[310000,365000,"USD"],"remote":true,"title":"Director, Product Design"}
 {"company":"Whatnot","employment":"full_time","first_seen":"2026-11-24","id":"yc:whatnot:113279","location":"San Francisco, CA / New York, NY / Los Angeles, CA / Seattle, WA","pay":[167000,185000,"USD"],"title":"Manager, Product Communications"}
-{"company":"Whatnot","employment":"full_time","first_seen":"2026-11-24","id":"yc:whatnot:113506","location":"Remote (US)","remote":true,"title":"Senior Benefits Analyst (Europe + APAC)"}
+{"company":"Whatnot","employment":"full_time","first_seen":"2026-11-24","id":"yc:whatnot:113506","location":"Remote (US)","remote":true,"title":"International Benefits Manager (Europe + APAC)"}
 {"company":"Whatnot","employment":"full_time","first_seen":"2026-11-24","id":"yc:whatnot:113507","location":"Remote (US)","pay":[280000,330000,"USD"],"remote":true,"title":"Senior Staff Software Engineer"}
 {"company":"Whatnot","employment":"full_time","first_seen":"2026-11-24","id":"yc:whatnot:114505","location":"New York, NY / San Francisco, CA / Los Angeles, CA / Seattle, WA / Remote (US)","pay":[158000,200000,"USD"],"remote":true,"title":"Lead Brand Designer"}
 {"company":"Whatnot","employment":"full_time","first_seen":"2026-11-24","id":"yc:whatnot:114506","location":"London, UK","title":"Sales Manager, Europe"}
@@ -109,7 +109,7 @@
 {"closed_at":"2026-12-11","company":"Whatnot","employment":"full_time","first_seen":"2026-11-24","id":"yc:whatnot:118230","location":"Dublin, Ireland","pay":[81000,115000,"EUR"],"title":"Customer Experience Manager, International"}
 {"company":"Whatnot","employment":"full_time","first_seen":"2026-11-24","id":"yc:whatnot:119055","location":"San Francisco, CA / New York, NY / Los Angeles, CA / Seattle, WA / Remote (US)","pay":[245000,290000,"USD"],"remote":true,"title":"Staff Production Engineer"}
 {"company":"Whatnot","employment":"full_time","first_seen":"2026-11-24","id":"yc:whatnot:119217","location":"Berlin, Germany","title":"Account Executive (German-speaking)"}
-{"company":"Whatnot","employment":"full_time","first_seen":"2026-11-24","id":"yc:whatnot:119218","location":"Remote (US)","pay":[167000,185000,"USD"],"remote":true,"title":"Company Operations Manager"}
+{"closed_at":"2026-12-23","company":"Whatnot","employment":"full_time","first_seen":"2026-11-24","id":"yc:whatnot:119218","location":"Remote (US)","pay":[167000,185000,"USD"],"remote":true,"title":"Company Operations Manager"}
 {"company":"Whatnot","employment":"full_time","first_seen":"2026-11-24","id":"yc:whatnot:119219","location":"San Francisco, CA / New York, NY / Los Angeles, CA","title":"GL Accounting Associate"}
 {"company":"Whatnot","employment":"full_time","first_seen":"2026-11-24","id":"yc:whatnot:119220","location":"San Francisco, CA / New York, NY / Los Angeles, CA","title":"Revenue Accounting Associate"}
 {"company":"Whatnot","employment":"full_time","first_seen":"2026-11-24","id":"yc:whatnot:119413","location":"San Francisco, CA / New York, NY / Los Angeles, CA / Seattle, WA","pay":[126000,165000,"USD"],"title":"Livestream Production Manager"}
@@ -124,7 +124,7 @@
 {"company":"Whatnot","employment":"full_time","first_seen":"2026-11-24","id":"yc:whatnot:121788","location":"New York, NY / San Francisco, CA / Seattle, WA / Remote (US)","pay":[230000,290000,"USD"],"remote":true,"title":"Staff Software Engineer, CX"}
 {"company":"Whatnot","employment":"full_time","first_seen":"2026-11-24","id":"yc:whatnot:122069","location":"New York, NY / San Francisco, CA / Los Angeles, CA / Remote (US)","pay":[157000,205000,"USD"],"remote":true,"title":"Corporate Security Investigations & Protective Intelligence Manager"}
 {"company":"Whatnot","employment":"full_time","first_seen":"2026-11-24","id":"yc:whatnot:122390","location":"San Francisco, CA / New York, NY / Los Angeles, CA / Seattle, WA","pay":[225000,335000,"USD"],"title":"Product Counsel"}
-{"company":"Whatnot","employment":"full_time","first_seen":"2026-11-24","id":"yc:whatnot:122392","location":"Remote (US)","pay":[158000,180000,"USD"],"remote":true,"title":"Senior Technical Recruiter"}
+{"closed_at":"2026-12-23","company":"Whatnot","employment":"full_time","first_seen":"2026-11-24","id":"yc:whatnot:122392","location":"Remote (US)","pay":[158000,180000,"USD"],"remote":true,"title":"Senior Technical Recruiter"}
 {"company":"Whatnot","employment":"full_time","first_seen":"2026-11-24","id":"yc:whatnot:122590","location":"Remote (US)","pay":[182000,215000,"USD"],"remote":true,"title":"Manager/Sr. Manager, Business Development"}
 {"closed_at":"2026-12-04","company":"Whatnot","employment":"full_time","first_seen":"2026-11-24","id":"yc:whatnot:122591","location":"Remote (US)","pay":[158000,205000,"USD"],"remote":true,"title":"Senior Product Recruiter"}
 {"company":"Whatnot","employment":"full_time","first_seen":"2026-11-24","id":"yc:whatnot:123852","location":"San Francisco, CA / New York, NY / Los Angeles, CA / Remote (US)","pay":[99000,140000,"USD"],"remote":true,"title":"Seller Education Associate"}
@@ -146,3 +146,6 @@
 {"company":"Whatnot","employment":"full_time","first_seen":"2026-12-18","id":"yc:whatnot:131759","location":"New York, NY / San Francisco, CA / Remote (US)","pay":[245000,300000,"USD"],"remote":true,"title":"Engineering Manager, Applied AI"}
 {"company":"Whatnot","employment":"full_time","first_seen":"2026-12-18","id":"yc:whatnot:131760","location":"San Francisco, CA / Remote (US)","pay":[210000,230000,"USD"],"remote":true,"title":"Senior IOS Engineer, Video"}
 {"company":"Whatnot","employment":"full_time","first_seen":"2026-12-18","id":"yc:whatnot:131761","location":"Dublin, Ireland / Remote (US)","pay":[63000,70000,"EUR"],"remote":true,"title":"Trust and Safety Team Lead, Fraud"}
+{"company":"Whatnot","employment":"full_time","first_seen":"2026-12-19","id":"yc:whatnot:131926","location":"New York, NY / San Francisco, CA / Los Angeles, CA / Remote (US)","pay":[80000,90000,"USD"],"remote":true,"title":"Sales Development Representative"}
+{"company":"Whatnot","employment":"full_time","first_seen":"2026-12-22","id":"yc:whatnot:132495","location":"Seattle, WA / New York, NY / San Francisco, CA / Remote (US)","pay":[247000,290000,"USD"],"remote":true,"title":"Engineering Manager, Buyer Growth"}
+{"company":"Whatnot","employment":"full_time","first_seen":"2026-12-23","id":"yc:whatnot:132683","location":"Dublin, Ireland","title":"Fraud Agent"}
