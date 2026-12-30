@@ -1,0 +1,38 @@
+name: ATS network controls
+on:
+  workflow_dispatch:
+  push:
+    branches: [audit/ats-controls]
+    paths: [scraper.py, audit_controls.py, benchmark_ats.py, .github/workflows/ats-controls.yml]
+permissions:
+  contents: read
+jobs:
+  controls:
+    runs-on: ubuntu-latest
+    timeout-minutes: 18
+    strategy:
+      fail-fast: false
+      matrix:
+        provider: [icims, jibe, darwinbox, pandape, wantedly]
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+          filter: blob:none
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /scraper.py
+            /argus/
+            /benchmark_ats.py
+            /audit_controls.py
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: python -m pip install requests beautifulsoup4
+      - run: python audit_controls.py ${{ matrix.provider }}
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: control-${{ matrix.provider }}
+          path: scratch/controls/*.json
+          retention-days: 7

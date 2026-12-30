@@ -10,6 +10,7 @@ from collections import Counter
 import csv
 import datetime as dt
 import functools
+import hashlib
 import html
 import json
 import os
@@ -348,8 +349,87 @@ def body(call, tries=3):  # retries JSON decoding errors and transient network /
             time.sleep(2 * (i + 1))
 
 
+# Only complete single-response collections can validate a whole board.
+VALIDATED_ATS = {
+    "greenhouse", "lever", "ashby", "pinpoint", "breezy", "personio", "teamtailor",
+    "gupy", "hiringthing", "jobylon", "paycor", "jsonld", "talentio", "softgarden",
+    "smartrecruiters", "jazzhr", "jobscore", "zoho", "betterteam", "recooty", "loxo", "hireology",
+}
+_board_request = threading.local()
+
+
+class _NotModified(Exception):
+    pass
+
+
+def validated_task(fn, history, cached, state, force=False):
+    def run():
+        def fingerprint(rows):
+            ids = sorted(str(row["id"]) for row in rows)
+            return hashlib.blake2b(json.dumps(ids).encode(), digest_size=16).hexdigest()
+
+        tag = history.get("etag")
+        if not force and tag and history.get("open_ids") == fingerprint(cached):
+            state["prior"] = tag
+        _board_request.state = state
+        try:
+            try:
+                jobs = fn()
+            except _NotModified:
+                state["hit"] = True
+                jobs = cached
+            if state.get("etag") and all(j.get("title") for j in jobs):
+                state["open_ids"] = fingerprint(jobs)
+            return jobs
+        finally:
+            del _board_request.state
+    return run
+
+
+def collection_get(url, **kw):
+    """Only use for a collection that can be validated by one representation."""
+    state = getattr(_board_request, "state", None)
+    if state is None:
+        return S.get(url, **kw)
+    headers = dict(kw.get("headers", {}))
+    if state.get("prior"):
+        headers["If-None-Match"] = state["prior"]
+    response = S.get(url, **{**kw, "headers": headers})
+    if response.status_code == 304:
+        if not state.get("prior"):
+            raise ValueError("Unexpected 304 without a cached board")
+        state["etag"] = state["prior"]
+        raise _NotModified
+    state["etag"] = response.headers.get("ETag")
+    return response
+
+
 def get(url, **kw):
-    return body(lambda: S.get(url, timeout=TIMEOUT, **kw))
+    state = getattr(_board_request, "state", None)
+    if state is None:
+        return body(lambda: S.get(url, timeout=TIMEOUT, **kw))
+    if state["provider"] in {"smartrecruiters", "hireology"}:
+        params = kw["params"]
+        if params.get("offset") or params.get("page", 1) > 1:
+            return body(lambda: S.get(url, timeout=TIMEOUT, **kw))
+        page = body(lambda: collection_get(url, timeout=TIMEOUT, **kw))
+        items, count = ("content", "totalFound") if state["provider"] == "smartrecruiters" else ("data", "count")
+        if len(page[items]) != int(page[count]):
+            state.pop("etag", None)
+        return page
+    payload = body(lambda: collection_get(url, timeout=TIMEOUT, **kw))
+    provider = state["provider"]
+    if provider == "softgarden":
+        rows = payload.get("dataFeedElement", payload.get("results", payload.get("jobs")))
+    elif provider in {"greenhouse", "ashby"}:
+        rows = payload["jobs"]
+    elif provider == "pinpoint" and isinstance(payload, dict):
+        rows = payload["data"]
+    else:
+        rows = payload
+    if not isinstance(rows, list):
+        raise ValueError("Missing job collection")
+    return payload
 
 
 def stealth_get(url, **kw):
@@ -667,7 +747,11 @@ def smartrecruiters(s, name):  # list endpoint has no description, so years/skil
     out, off = [], 0
     while True:
         d = get(f"https://api.smartrecruiters.com/v1/companies/{s}/postings", params={"limit": 100, "offset": off})
-        content = d.get("content", [])
+        content = d["content"]
+        if off == 0:
+            total = int(d["totalFound"])
+        if int(d["totalFound"]) != total or not isinstance(content, list):
+            raise ValueError("SmartRecruiters collection changed during pagination")
         for j in content:
             if not j.get("id") or not j.get("name"):
                 continue
@@ -678,8 +762,10 @@ def smartrecruiters(s, name):  # list endpoint has no description, so years/skil
                            team=(j.get("function") or {}).get("label") or (j.get("department") or {}).get("label"),
                            emp=[(j.get("typeOfEmployment") or {}).get("label")],
                            hint=SR_LEVEL.get((j.get("experienceLevel") or {}).get("id"))))
-        off += 100
-        if not content or off >= d.get("totalFound", 0):
+        off += len(content)
+        if not content or off >= total:
+            if off != total or len({row["id"] for row in out}) != total:
+                raise ValueError("Incomplete SmartRecruiters collection")
             return out
 
 
@@ -732,7 +818,7 @@ def workday(s, name):  # s = "<tenant>.<pod>.myworkdayjobs.com/<site>"; the list
                     res = r.json()
                 else:
                     raise
-            time.sleep(0.05)
+            time.sleep(0.65)
             return res
 
     def collect_query(first_d, facets=None):
@@ -773,6 +859,8 @@ def workday(s, name):  # s = "<tenant>.<pod>.myworkdayjobs.com/<site>"; the list
     first = page(0)
     total = first.get("total", 0) or 0
     docs = collect_query(first) if total <= 2000 else fetch_partitioned(first, {})
+    if len({j.get("externalPath") for d in docs for j in d["jobPostings"] if j.get("externalPath")}) != total:
+        raise ValueError("Incomplete Workday collection")
     return list({j["externalPath"]: job("workday", f"workday:{s}", j["externalPath"], name, j["title"], f"https://{s}{j['externalPath']}",
                                         j.get("locationsText"), posted=wd_posted(j.get("postedOn")))
                  for d in docs for j in d.get("jobPostings", []) if j.get("externalPath") and j.get("title")}.values())  # entries with no link or no title exist (KBR has one): skip them, not the board
@@ -817,7 +905,21 @@ def pcsx(host, domain, source, scope, name, cap=None):  # Eightfold "PCSX" searc
     positions = first.get("positions") or []
     size = len(positions)
     count = first.get("count", 0)
-    rest = pmap(page, range(size, min(count, cap or count), size), 2) if size and size < count else []
+    offsets = range(size, min(count, cap or count), size or 1)
+    if count and not size:
+        raise ValueError("Missing first search page")
+    if source == "microsoft":
+        rest = []
+        for index, offset in enumerate(offsets, 1):
+            time.sleep(0.85)
+            rest.append(page(offset))
+            if index % 50 == 0:
+                print(f"Microsoft pages {index}/{len(offsets)}", flush=True)
+    else:
+        rest = pmap(page, offsets, 2)
+    unique = {j["id"] for d in [first, *rest] for j in d["positions"] if j.get("id") and j.get("name")}
+    if len(unique) != count:
+        raise ValueError(f"Incomplete {source} collection: got {len(unique)} of {count}")
     return list({j["id"]: job(source, scope, j["id"], name, j["name"], f"https://{host}/careers/job/{j['id']}",
                               "; ".join(j["standardizedLocations"] or j["locations"] or []), j.get("workLocationOption") == "remote",
                               j.get("postedTs"), team=j.get("department"))
@@ -911,7 +1013,7 @@ def apple(s, name):  # Apple careers API (jobs.apple.com)
 
     first = page(1)
     total = first.get("totalRecords", 0)
-    pages_to_fetch = min(total, APPLE_CAP) // 20 + 1
+    pages_to_fetch = (min(total, APPLE_CAP) + 19) // 20
     rest = pmap(page, range(2, pages_to_fetch + 1), workers=4) if pages_to_fetch > 1 else []
 
     out = []
@@ -1258,7 +1360,7 @@ def workable(s, name):  # apply.workable.com/<slug>; many small and mid-size emp
 
 def teamtailor(s, name):  # RSS per company (capped at 100); overflows to /jobs/show_more?page=N turbo-stream HTML
     base = f"https://{s}" if "." in s else f"https://{s}.teamtailor.com"
-    r = S.get(f"{base}/jobs.rss", timeout=TIMEOUT)
+    r = collection_get(f"{base}/jobs.rss", timeout=TIMEOUT)
     r.raise_for_status()
     ns, out = {"tt": "https://teamtailor.com/locations"}, []
     seen_ids = set()
@@ -1271,6 +1373,9 @@ def teamtailor(s, name):  # RSS per company (capped at 100); overflows to /jobs/
                        i.findtext("remoteStatus") == "fully", rss_day(i.findtext("pubDate")), desc=text(i.findtext("description")),
                        team=i.findtext("tt:department", "", ns)))
     if len(out) >= 100:
+        state = getattr(_board_request, "state", None)
+        if state is not None:
+            state.pop("etag", None)
         prev_page_ids = set()
         for pg in range(2, 100):
             try:
@@ -1316,7 +1421,7 @@ PERSONIO_LEVEL = {"entry-level": "junior", "student": "intern", "executive": "ma
 
 
 def personio(s, name):  # XML feed per company: <slug>.jobs.personio.de/xml
-    r = S.get(f"https://{s}.jobs.personio.de/xml", timeout=TIMEOUT)
+    r = collection_get(f"https://{s}.jobs.personio.de/xml", timeout=TIMEOUT)
     r.raise_for_status()
     out = []
     for p in ET.fromstring(r.content).iter("position"):
@@ -1436,12 +1541,9 @@ def breezy(s, name):  # <slug>.breezy.hr/json
 
 
 def bamboohr(s, name):  # <slug>.bamboohr.com/careers/list
-    try:
-        d = get(f"https://{s}.bamboohr.com/careers/list")
-    except Exception:
-        return []
-    if not isinstance(d, dict):
-        return []
+    d = get(f"https://{s}.bamboohr.com/careers/list")
+    if not isinstance(d, dict) or not isinstance(d.get("result"), list):
+        raise ValueError("Missing BambooHR collection")
     out = []
     for j in d.get("result", []):
         if not j.get("id") or not j.get("jobOpeningName"):
@@ -1524,23 +1626,33 @@ _JOIN_GQL = """query PublicJobsList($input: PublicJobsQueryInput!) {
 }"""
 
 
-def join(s, name):  # join.com/companies/<slug> via __NEXT_DATA__ + candidate-api GraphQL pagination past 5-job SSR cap
-    r = S.get(f"https://join.com/companies/{s}", timeout=TIMEOUT)
-    r.raise_for_status()
-    m = re.search(r'<script id="__NEXT_DATA__"[^>]*>(.*?)</script>', r.text)
-    if not m:
-        return []
-    try:
-        d = json.loads(m.group(1))
-    except Exception:
-        return []
-    page_data = d.get("props", {}).get("pageProps", {}).get("pageData", {})
-    jobs_box = page_data.get("jobs") or {}
-    items = list(jobs_box.get("items") or [])
+def join(s, name):
+    base = f"https://join.com/companies/{s}"
+
+    def read_page(response):
+        response.raise_for_status()
+        script = BeautifulSoup(response.text, "html.parser").find("script", id=["island-page-data", "__NEXT_DATA__"])
+        if script is None:
+            raise ValueError("Missing JOIN board data")
+        data = json.loads(script.string)
+        if script["id"] == "island-page-data":
+            return data["pageData"], True
+        return data["props"]["pageProps"]["pageData"], False
+
+    page_data, island = read_page(S.get(base, timeout=TIMEOUT))
+    jobs_box = page_data["jobs"]
+    items = list(jobs_box["items"])
     company_id = (page_data.get("company") or {}).get("id")
     pagination = jobs_box.get("pagination") or {}
-    row_count = pagination.get("total") or len(items)
-    if company_id and (row_count > len(items) or len(items) >= 5):
+    row_count = int(pagination["total"])
+    if island:
+        for page in range(2, int(pagination["pageCount"]) + 1):
+            data, _ = read_page(S.get(base, params={"page": page}, timeout=TIMEOUT))
+            info = data["jobs"]["pagination"]
+            if int(info["page"]) != page or int(info["total"]) != row_count:
+                raise ValueError("JOIN pagination changed")
+            items.extend(data["jobs"]["items"])
+    elif company_id and row_count > len(items):
         gql_items = []
         pg = 1
         while pg <= 100:
@@ -1580,7 +1692,7 @@ def join(s, name):  # join.com/companies/<slug> via __NEXT_DATA__ + candidate-ap
         loc = ", ".join(filter(None, [city, cntry]))
         wp = (j.get("workplaceType") or "").upper()
         remote = wp in ("REMOTE", "HYBRID")
-        url = f"https://join.com/companies/{s}/jobs/{jid}"
+        url = f"{base}/{jid}" if island else f"{base}/jobs/{jid}"
         cat_raw = j.get("category")
         category_name = cat_raw.get("name") if isinstance(cat_raw, dict) else (cat_raw if isinstance(cat_raw, str) else "")
         emp_raw = j.get("employmentType")
@@ -1588,6 +1700,8 @@ def join(s, name):  # join.com/companies/<slug> via __NEXT_DATA__ + candidate-ap
         emp = [emp_name] if emp_name else []
         posted = (str(j.get("createdAt") or ""))[:10] or None
         out.append(job("join", f"join:{s}", str(jid), name or s, title, url, loc, remote, posted, team=category_name, emp=emp))
+    if len(out) != row_count:
+        raise ValueError("Incomplete JOIN collection")
     return out
 
 
@@ -1665,7 +1779,7 @@ def adp(s, name):  # workforcenow.adp.com career center
 
 
 def jazzhr(s, name):  # <slug>.applytojob.com/apply
-    r = S.get(f"https://{s}.applytojob.com/apply", timeout=TIMEOUT)
+    r = collection_get(f"https://{s}.applytojob.com/apply", timeout=TIMEOUT)
     r.raise_for_status()
     out = []
     seen = set()
@@ -1751,15 +1865,13 @@ def trakstar_hire(s, name):  # <slug>.hire.trakstar.com/?p=N (RB.init_data.pagin
 
 
 def jobscore(s, name):  # hire.jobscore.com/jobs/<slug>/feed.atom
-    r = S.get(f"https://hire.jobscore.com/jobs/{s}/feed.atom", timeout=TIMEOUT)
-    if not r.ok:
-        return []
+    r = collection_get(f"https://hire.jobscore.com/jobs/{s}/feed.atom", timeout=TIMEOUT)
+    r.raise_for_status()
     ns = {"atom": "http://www.w3.org/2005/Atom"}
-    try:
-        root = ET.fromstring(r.content)
-    except Exception:
-        return []
+    root = ET.fromstring(r.content)
     out = []
+    if root.tag != "{http://www.w3.org/2005/Atom}feed":
+        raise ValueError("Missing JobScore Atom feed")
     for entry in root.findall("atom:entry", ns):
         jid = entry.findtext("atom:id", "", ns).rsplit("/", 1)[-1]
         title = entry.findtext("atom:title", "", ns)
@@ -1788,16 +1900,12 @@ def jobscore(s, name):  # hire.jobscore.com/jobs/<slug>/feed.atom
 
 
 def zoho(s, name):  # <host>/jobs/Careers/rss
-    r = S.get(f"https://{s}/jobs/Careers/rss", timeout=TIMEOUT)
-    if not r.ok:
-        return []
-    try:
-        root = ET.fromstring(r.content)
-    except Exception:
-        return []
+    r = collection_get(f"https://{s}/jobs/Careers/rss", timeout=TIMEOUT)
+    r.raise_for_status()
+    root = ET.fromstring(r.content)
     channel = root.find("channel")
     if channel is None:
-        return []
+        raise ValueError("Missing Zoho RSS channel")
     out = []
     for item in channel.findall("item"):
         jid = item.findtext("guid")
@@ -1832,7 +1940,10 @@ def icims(s, name):  # s = "<subdomain>.icims.com"
     seen = set()
     while page < 500:
         r = S.get(f"https://{host}/jobs/search", params={"pr": page, "in_iframe": "1"}, timeout=TIMEOUT)
-        if not r.ok or "iCIMS_Anchor" not in r.text:
+        r.raise_for_status()
+        if "iCIMS_Anchor" not in r.text:
+            if not re.search(r"no (?:open |matching )?(?:jobs|positions|results)|iCIMS_NoResults", r.text, re.I):
+                raise ValueError("Missing iCIMS results")
             break
         soup = BeautifulSoup(r.text, "html.parser")
         new_jobs = 0
@@ -2181,9 +2292,8 @@ def isolved(s, name):
 
 def betterteam(s, name):  # s = "{subdomain}" or "{domain}": React Router turbo-stream JSON + <a> fallback
     base = f"https://{s}" if "." in s else f"https://{s}.betterteam.com"
-    r = S.get(base, timeout=TIMEOUT)
-    if not r.ok:
-        return []
+    r = collection_get(base, timeout=TIMEOUT)
+    r.raise_for_status()
     out = []
     comp = name or s
     seen = set()
@@ -2391,9 +2501,8 @@ def gem(s, name):
 
 
 def recooty(s, name):
-    r = S.get(f"https://careerspage.io/{s}", timeout=TIMEOUT)
-    if not r.ok:
-        return []
+    r = collection_get(f"https://careerspage.io/{s}", timeout=TIMEOUT)
+    r.raise_for_status()
     soup = BeautifulSoup(r.text, "html.parser")
     out = []
     comp = name or s
@@ -2905,12 +3014,8 @@ def manatal(s, name):
 
 
 def loxo(s, name):
-    try:
-        r = S.get(f"https://app.loxo.co/{s}", timeout=TIMEOUT)
-        if not r.ok:
-            return []
-    except Exception:
-        return []
+    r = collection_get(f"https://app.loxo.co/{s}", timeout=TIMEOUT)
+    r.raise_for_status()
     soup = BeautifulSoup(r.text, "html.parser")
     cards = soup.find_all(class_="jobs-listing-card")
     out = []
@@ -3604,15 +3709,13 @@ def hireology(s, name):
     seen = set()
     page = 1
     while page <= 500:
-        try:
-            d = get(f"https://api.hireology.com/v2/public/careers/{s}", params={"page": page, "page_size": 100})
-        except Exception:
-            break
-        if not isinstance(d, dict):
-            break
-        rows = d.get("data") or []
-        if not rows:
-            break
+        d = get(f"https://api.hireology.com/v2/public/careers/{s}", params={"page": page, "page_size": 100})
+        rows = d["data"]
+        if page == 1:
+            total = int(d["count"])
+        if int(d["count"]) != total or not isinstance(rows, list):
+            raise ValueError("Hireology collection changed during pagination")
+        before = len(out)
         for j in rows:
             jid = str(j.get("id") or "")
             if not jid or not j.get("name") or jid in seen:
@@ -3638,15 +3741,17 @@ def hireology(s, name):
             desc = text(j.get("job_description") or "")
             team = (j.get("job_family") or {}).get("name") if isinstance(j.get("job_family"), dict) else ""
             emp_status = j.get("employment_status") or ""
-            emp = [emp_status] if emp_status else None
+            emp = [emp_status] if emp_status else []
             out.append(job("hireology", f"hireology:{s}", jid, name or (j.get("organization") or {}).get("name") or s,
                            j["name"], j.get("career_site_url") or f"https://careers.hireology.com/{s}/{jid}/description",
                            location="; ".join(locs), remote=j.get("remote") is True, posted=j.get("created_at"),
                            desc=desc, team=team, emp=emp, pay=pay))
-        if len(rows) < 100 or len(out) >= int(d.get("count") or 0):
+        if len(out) == total:
+            return out
+        if len(out) <= before or len(out) > total:
             break
         page += 1
-    return out
+    raise ValueError("Incomplete Hireology collection")
 
 
 FEISHU_BROWSER_UA = "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0 Safari/537.36"
@@ -3758,21 +3863,17 @@ def moka(s, name):
     limit = 50
     for page in range(500):
         payload = {"orgId": org_id, "siteId": site_id, "locale": "zh-CN", "limit": limit, "offset": page * limit}
-        try:
-            raw = body(lambda: S.post("https://app.mokahr.com/api/outer/ats-apply/website/jobs/v2", json=payload, headers=headers, timeout=TIMEOUT))
-        except Exception:
-            break
+        raw = body(lambda: S.post("https://app.mokahr.com/api/outer/ats-apply/website/jobs/v2", json=payload, headers=headers, timeout=TIMEOUT))
         dec = _decrypt_moka(raw)
-        data = dec.get("data") if isinstance(dec, dict) else {}
+        data = dec.get("data") if isinstance(dec, dict) else None
         if isinstance(data, str):
-            try:
-                data = json.loads(data)
-            except Exception:
-                data = {}
+            data = json.loads(data)
         if not isinstance(data, dict):
-            data = {}
-        jobs = data.get("jobs") or data.get("list") or []
-        if not isinstance(jobs, list) or not jobs:
+            raise ValueError("Missing Moka response data")
+        jobs = data.get("jobs", data.get("list"))
+        if not isinstance(jobs, list):
+            raise ValueError("Missing Moka collection")
+        if not jobs:
             break
         new_jobs = 0
         for j in jobs:
@@ -4118,7 +4219,7 @@ def yc(s, name):
                 c = data.get("props", {}).get("company", {})
                 c_name = name or c.get("name") or s
                 desc = text(c.get("long_description") or c.get("one_liner") or "")
-                jobs = c.get("jobPostings", []) or []
+                jobs = data["props"].get("jobPostings", c.get("jobPostings")) or []
                 for j in jobs:
                     if not isinstance(j, dict):
                         continue
@@ -4158,14 +4259,11 @@ def jibe(s, name):
     base = f"https://{s}" if "." in s else f"https://{s}.jibeapply.com"
     while page <= 500:
         url = f"{base}/api/jobs?page={page}&limit=100"
-        try:
-            r = S.get(url, timeout=TIMEOUT)
-            if not r.ok:
-                break
-            d = r.json()
-        except Exception:
-            break
-        jobs = d.get("jobs") or []
+        r = S.get(url, timeout=TIMEOUT)
+        r.raise_for_status()
+        jobs = r.json()["jobs"]
+        if not isinstance(jobs, list):
+            raise ValueError("Missing Jibe collection")
         if not jobs:
             break
         new_jobs = 0
@@ -4624,7 +4722,7 @@ def dover(s, name):  # Dover career pages (app.dover.com/api/v1)
                            f"https://app.dover.com/apply/{s}/{jid}",
                            location=loc, remote=remote))
         url = (d or {}).get("next")
-    return hydrate_details(out, f"dover:{s}", lambda j: (get(f"https://app.dover.com/api/v1/jobs/{j['id'].split(':')[-1]}") or {}).get("user_provided_description") or "")
+    return out  # The public list is complete. The detail API requires authentication.
 
 
 def hibob(s, name):  # HiBob (<slug>.careers.hibob.com/api/job-ad)
@@ -4713,7 +4811,7 @@ def traffit(s, name):  # Traffit (<slug>.traffit.com/public/an/list/)
         if not rows:
             break
         for j in rows:
-            jid = str(j.get("id") or "").strip()
+            jid = str(j.get("id") or j.get("advertPublishId") or "").strip()
             title = (j.get("title") or j.get("name") or "").strip()
             if not jid or not title:
                 continue
@@ -4734,9 +4832,14 @@ def traffit(s, name):  # Traffit (<slug>.traffit.com/public/an/list/)
 def softgarden(s, name):  # Softgarden (<slug>.career.softgarden.de/jobs.feed.json)
     d = get(f"https://{s}.career.softgarden.de/jobs.feed.json")
     rows = (d or {}).get("results") or (d or {}).get("jobs") or []
+    if "dataFeedElement" in d:
+        rows = [entry["item"] for entry in d["dataFeedElement"]]
+        if len(rows) != int(d.get("numberOfItems", len(rows))):
+            raise ValueError("Incomplete Softgarden feed")
     out = []
     for j in rows:
-        jid = str(j.get("identifier") or j.get("id") or "").strip()
+        identifier = j.get("identifier") or j.get("id")
+        jid = str((identifier.get("value") if isinstance(identifier, dict) else identifier) or "").strip()
         title = (j.get("title") or "").strip()
         if not jid or not title:
             continue
@@ -4791,7 +4894,10 @@ def keka(s, name):  # Keka Hire (<slug>.keka.com/careers/api/embedjobs/{portal}/
     host = parts[0] if "." in parts[0] else f"{parts[0]}.keka.com"
     portal = parts[1] if len(parts) > 1 else "default"
     api_root = f"https://{host}/careers/api"
-    info = get(f"{api_root}/organization/{portal}/careerportalinfo")
+    if re.fullmatch(r"[a-f0-9-]{36}", portal):
+        info, portal = {"id": portal}, "default"
+    else:
+        info = get(f"{api_root}/organization/{portal}/careerportalinfo")
     ident = (info or {}).get("id") or (info or {}).get("identifier") or portal
     rows = get(f"{api_root}/embedjobs/{portal}/active/{ident}")
     if not isinstance(rows, list):
@@ -4818,13 +4924,13 @@ def keka(s, name):  # Keka Hire (<slug>.keka.com/careers/api/embedjobs/{portal}/
 
 
 def gupy(s, name):  # Gupy (<slug>.gupy.io __NEXT_DATA__)
-    r = S.get(f"https://{s}.gupy.io/", timeout=TIMEOUT)
+    r = collection_get(f"https://{s}.gupy.io/", timeout=TIMEOUT)
     r.raise_for_status()
     m = re.search(r'<script id="__NEXT_DATA__"[^>]*>(.*?)</script>', r.text, re.DOTALL)
     if not m:
-        return []
+        raise ValueError("Missing Gupy board data")
     data = json.loads(m.group(1))
-    pp = data.get("props", {}).get("pageProps", {})
+    pp = data["props"]["pageProps"]
     rows = pp.get("jobs") or (pp.get("initialData") or {}).get("jobs") or []
     comp = (pp.get("company") or {}).get("name") or name or s
     out = []
@@ -5205,7 +5311,7 @@ def neogov(s, name):  # NEOGOV / GovernmentJobs.com (<agency> or <domain>/<agenc
     domain, agency = (s.split("/", 1) if "/" in s else ("governmentjobs.com", s))
     out, seen = [], set()
     for page in range(1, 21):
-        r = S.get(f"https://www.{domain}/careers/{agency}", params={"page": page}, timeout=TIMEOUT)
+        r = S.get(f"https://www.{domain}/careers/home/index", params={"agency": agency, "page": page}, timeout=TIMEOUT)
         if not r.ok:
             break
         parsed = _extract_jsonld_jobs(r.text, "neogov", f"neogov:{s}", name or agency, f"https://www.{domain}")
@@ -5269,7 +5375,7 @@ def ukg(s, name):  # UKG Pro Recruiting (<host>/<tenant>/<guid>)
 
 
 def paycor(s, name):  # Paycor Recruiting (recruitingbypaycor.com/career/CareerHome.action?clientId=<s>)
-    r = S.get("https://recruitingbypaycor.com/career/CareerHome.action", params={"clientId": s}, timeout=TIMEOUT)
+    r = collection_get("https://recruitingbypaycor.com/career/CareerHome.action", params={"clientId": s}, timeout=TIMEOUT)
     r.raise_for_status()
     parsed = _extract_jsonld_jobs(r.text, "paycor", f"paycor:{s}", name or s, "https://recruitingbypaycor.com")
     if parsed:
@@ -5285,18 +5391,33 @@ def paycor(s, name):  # Paycor Recruiting (recruitingbypaycor.com/career/CareerH
         seen.add(m.group(1))
         out.append(job("paycor", f"paycor:{s}", m.group(1), name or s, title,
                        urllib.parse.urljoin("https://recruitingbypaycor.com/career/", href)))
+    if not out and "do not currently have any open jobs" not in soup.get_text(" ", strip=True).lower():
+        raise ValueError("Unrecognized Paycor job list")
     return out
+
+
+def listing_links(source, scope, name, response, base, selector, pattern):
+    response.raise_for_status()
+    found = {}
+    for a in BeautifulSoup(response.text, "html.parser").select(selector):
+        match = re.search(pattern, a["href"])
+        title = a.get("title") or (a.find(["h2", "h3"]) or a).get_text(" ", strip=True)
+        if match and title:
+            found[match[1]] = job(source, f"{source}:{scope}", match[1], name or scope, title,
+                                  urllib.parse.urljoin(base, a["href"]))
+    return list(found.values())
 
 
 def rexx(s, name):  # rexx systems (<host>)
     host = s if "." in s else f"{s}.rexx-recruitment.com"
     r = S.get(f"https://{host}/", timeout=TIMEOUT)
     r.raise_for_status()
-    return _extract_jsonld_jobs(r.text, "rexx", f"rexx:{s}", name or s, f"https://{host}")
+    parsed = _extract_jsonld_jobs(r.text, "rexx", f"rexx:{s}", name or s, f"https://{host}")
+    return parsed or listing_links("rexx", s, name, r, f"https://{host}", "a[href]", r"-j(\d+)\.html")
 
 
-def varbi(s, name):  # Varbi (https://<s>.varbi.com/en/what:jobs/)
-    r = S.get(f"https://{s}.varbi.com/en/what:jobs/", timeout=TIMEOUT)
+def varbi(s, name):  # Varbi (https://<s>.varbi.com/en/)
+    r = S.get(f"https://{s}.varbi.com/en/", timeout=TIMEOUT)
     r.raise_for_status()
     parsed = _extract_jsonld_jobs(r.text, "varbi", f"varbi:{s}", name or s, f"https://{s}.varbi.com")
     if parsed:
@@ -5316,7 +5437,23 @@ def varbi(s, name):  # Varbi (https://<s>.varbi.com/en/what:jobs/)
 
 
 def jobylon(s, name):  # Jobylon (https://emp.jobylon.com/feeds/<s>/ or HTML/JSON-LD)
-    r = S.get(f"https://emp.jobylon.com/feeds/{s}/", timeout=TIMEOUT)
+    if s.startswith("company/"):
+        cid = s.split("/", 1)[1]
+        r = collection_get(f"https://cdn.jobylon.com/jobs/companies/{cid}/embed/v1/",
+                  params={"target": "jobylon-jobs-widget", "page_size": 100}, timeout=TIMEOUT)
+        r.raise_for_status()
+        soup = BeautifulSoup(r.text, "html.parser")
+        rows = []
+        for heading in soup.select(".jobylon-job-title"):
+            link = heading.find_next("a", class_="jobylon-apply-btn")
+            match = re.search(r"/jobs/(\d+)", link["href"]) if link else None
+            if not match:
+                raise ValueError("Missing Jobylon job link")
+            rows.append(job("jobylon", f"jobylon:{s}", match[1], name or cid, heading.get_text(strip=True), link["href"]))
+        if len(rows) >= 100:
+            raise ValueError("Jobylon widget reached its page limit")
+        return rows
+    r = collection_get(f"https://emp.jobylon.com/feeds/{s}/", timeout=TIMEOUT)
     if r.ok and r.text.lstrip().startswith(("[", "{")):
         rows = r.json()
         if isinstance(rows, dict):
@@ -5340,7 +5477,7 @@ def jobylon(s, name):  # Jobylon (https://emp.jobylon.com/feeds/<s>/ or HTML/JSO
 
 def umantis(s, name):  # Abacus Umantis (<host>/Vacancies)
     host = s if "." in s else f"{s}.umantis.com"
-    r = S.get(f"https://{host}/Vacancies", timeout=TIMEOUT)
+    r = S.get(f"https://{host}/Jobs/All", timeout=TIMEOUT)
     r.raise_for_status()
     parsed = _extract_jsonld_jobs(r.text, "umantis", f"umantis:{s}", name or s, f"https://{host}")
     if parsed:
@@ -5361,6 +5498,22 @@ def umantis(s, name):  # Abacus Umantis (<host>/Vacancies)
 
 def talentsoft(s, name):  # Cegid Talentsoft (<s>.talent-soft.com/offer/all/0/)
     host = s if "." in s else f"{s}.talent-soft.com"
+    if "/" in s:
+        base = f"https://{s}"
+        out = {}
+        url = base
+        while url:
+            response = S.get(url, timeout=TIMEOUT)
+            rows = listing_links("talentsoft", s, name, response, base, "a.ts-offer-card__title-link[href]", r"_(\d+)\.aspx")
+            before = len(out)
+            out.update({j["id"]: j for j in rows})
+            if len(out) == before:
+                raise ValueError("Missing Talentsoft page")
+            soup = BeautifulSoup(response.text, "html.parser")
+            current = int(urllib.parse.parse_qs(urllib.parse.urlsplit(url).query).get("page", ["1"])[0])
+            link = soup.find("a", href=re.compile(rf"[?&]page={current + 1}(?:&|$)"))
+            url = urllib.parse.urljoin(base, link["href"]) if link else None
+        return list(out.values())
     r = S.get(f"https://{host}/offer/all/0/", timeout=TIMEOUT)
     r.raise_for_status()
     return _extract_jsonld_jobs(r.text, "talentsoft", f"talentsoft:{s}", name or s, f"https://{host}")
@@ -5368,7 +5521,7 @@ def talentsoft(s, name):  # Cegid Talentsoft (<s>.talent-soft.com/offer/all/0/)
 
 def jsonld(s, name):  # Generic schema.org/JobPosting JSON-LD crawler for any careers host/URL
     url = s if s.startswith("http") else f"https://{s}"
-    r = S.get(url, timeout=TIMEOUT)
+    r = collection_get(url, timeout=TIMEOUT)
     r.raise_for_status()
     return _extract_jsonld_jobs(r.text, "jsonld", f"jsonld:{s}", name or s, url)
 
@@ -5601,12 +5754,14 @@ def googlejobs():  # Direct Google Jobs search parser
 # ---------- additional international ATS & regional feeds ----------
 
 def applitrack(s, name):  # AppliTrack K-12 school districts
-    r = S.get(f"https://www.applitrack.com/{s}/onlineapp/default.aspx", timeout=TIMEOUT)
+    r = S.get(f"https://www.applitrack.com/{s}/OnlineApp/JobPostings/view.asp?all=1&embed=1", timeout=TIMEOUT)
     r.raise_for_status()
     soup = BeautifulSoup(r.text, "html.parser")
     out, seen = [], set()
     for a in soup.select("a[href*='AppliTrackJobId=']"):
         href = (a.get("href") or "").strip()
+        if a.get_text(strip=True).lower() == "print version":
+            continue
         m = re.search(r"AppliTrackJobId=(\d+)", href)
         title = a.get_text(" ", strip=True)
         if not m or not title or m.group(1) in seen:
@@ -5614,10 +5769,29 @@ def applitrack(s, name):  # AppliTrack K-12 school districts
         seen.add(m.group(1))
         out.append(job("applitrack", f"applitrack:{s}", m.group(1), name or s, title,
                        f"https://www.applitrack.com/{s}/onlineapp/default.aspx?AppliTrackJobId={m.group(1)}"))
+    for label in soup.select("span.title2"):
+        m = re.search(r"JobID:\s*(\d+)", label.get_text())
+        row = label.find_parent("tr")
+        if m and row and m[1] not in seen:
+            seen.add(m[1])
+            out.append(job("applitrack", f"applitrack:{s}", m[1], name or s, row.find("td").get_text(" ", strip=True),
+                           f"https://www.applitrack.com/{s}/onlineapp/default.aspx?AppliTrackJobId={m[1]}"))
     return out
 
 
 def greeting(s, name):  # GreetingHR (Korea Next.js careers)
+    if "/" in s:
+        base = f"https://{s}"
+        response = S.get(base, timeout=TIMEOUT)
+        response.raise_for_status()
+        soup = BeautifulSoup(response.text, "html.parser")
+        out = []
+        for link in soup.select("a[href*='/o/']"):
+            title = link.select_one("[class*='OpeningListItemTitle']")
+            if title:
+                url = urllib.parse.urljoin(base, link["href"])
+                out.append(job("greeting", f"greeting:{s}", url.rstrip("/").split("/")[-1], name or s, title.get_text(strip=True), url))
+        return out
     base = f"https://{s}.career.greetinghr.com"
     r = S.get(f"{base}/", timeout=TIMEOUT)
     r.raise_for_status()
@@ -5654,6 +5828,8 @@ def herp(s, name):  # HERP Hire (herp.careers/v1/<s>)
     out, seen = [], set()
     for a in soup.select(f"a[href*='/v1/{s}/']"):
         href = (a.get("href") or "").strip()
+        if "/requisition-groups/" in href:
+            continue
         jid = href.rstrip("/").split("/")[-1]
         title = a.get_text(" ", strip=True)
         if not jid or not title or jid in seen:
@@ -5665,7 +5841,7 @@ def herp(s, name):  # HERP Hire (herp.careers/v1/<s>)
 
 def hiringthing(s, name):  # HiringThing (<s>.hiringthing.com)
     host = s if "." in s else f"{s}.hiringthing.com"
-    r = S.get(f"https://{host}/", timeout=TIMEOUT)
+    r = collection_get(f"https://{host}/", timeout=TIMEOUT)
     r.raise_for_status()
     parsed = _extract_jsonld_jobs(r.text, "hiringthing", f"hiringthing:{s}", name or s, f"https://{host}")
     if parsed:
@@ -5695,7 +5871,7 @@ def hrmos(s, name):  # HRMOS (hrmos.co/pages/<s>/jobs)
     for a in soup.select(f"a[href*='/pages/{s}/jobs/']"):
         href = (a.get("href") or "").strip()
         jid = href.rstrip("/").split("/")[-1]
-        title = a.get_text(" ", strip=True)
+        title = (a.find("h2") or a).get_text(" ", strip=True)
         if not jid or not title or jid in seen:
             continue
         seen.add(jid)
@@ -5717,13 +5893,18 @@ def ninehire(s, name):  # Ninehire (Korea)
         out.append(job("ninehire", f"ninehire:{s}", jid, name or s, title,
                        f"https://{s}.ninehire.site/job_posting/{jid}",
                        location="South Korea", posted=day(j.get("createdAt"))))
+    if not out:
+        base = f"https://{s}.ninehire.site"
+        page = S.get(f"{base}/recruit", timeout=TIMEOUT)
+        return listing_links("ninehire", s, name, page, base, "a[href]", r"/job_posting/([\w-]+)")
     return out
 
 
 def onlyfy(s, name):  # XING Onlyfy (<s>.onlyfy.jobs)
     r = S.get(f"https://{s}.onlyfy.jobs/", timeout=TIMEOUT)
     r.raise_for_status()
-    return _extract_jsonld_jobs(r.text, "onlyfy", f"onlyfy:{s}", name or s, f"https://{s}.onlyfy.jobs")
+    parsed = _extract_jsonld_jobs(r.text, "onlyfy", f"onlyfy:{s}", name or s, f"https://{s}.onlyfy.jobs")
+    return parsed or listing_links("onlyfy", s, name, r, f"https://{s}.onlyfy.jobs", "a[href]", r"/job/([a-zA-Z0-9_-]+)")
 
 
 def pandape(s, name):  # Pandape InfoJobs BR (<s>.pandape.infojobs.com.br)
@@ -5774,7 +5955,7 @@ def peopleadmin(s, name):  # PeopleAdmin (<s>.peopleadmin.com/postings/search)
 def talentio(s, name):  # Talentio (Japan)
     parts = s.split("/", 1)
     ns, hid = parts[0], (parts[1] if len(parts) > 1 else "1")
-    r = S.get(f"https://open.talentio.com/r/1/c/{ns}/homes/{hid}", timeout=TIMEOUT)
+    r = collection_get(f"https://open.talentio.com/r/1/c/{ns}/homes/{hid}", timeout=TIMEOUT)
     r.raise_for_status()
     soup = BeautifulSoup(r.text, "html.parser")
     out, seen = [], set()
@@ -5787,6 +5968,15 @@ def talentio(s, name):  # Talentio (Japan)
         seen.add(m.group(1))
         out.append(job("talentio", f"talentio:{s}", m.group(1), name or ns, title,
                        f"https://open.talentio.com/r/1/c/{ns}/pages/{m.group(1)}", location="Japan"))
+    for node in soup.select("[data-react-props]"):
+        home = json.loads(node["data-react-props"]).get("recruitmentOpenPageHome") or {}
+        for group in home.get("recruitmentPageGroups", []):
+            for item in group["recruitmentOpenPages"]:
+                url = item["publishedUrl"]
+                jid = url.rstrip("/").split("/")[-1]
+                if jid not in seen:
+                    seen.add(jid)
+                    out.append(job("talentio", f"talentio:{s}", jid, name or ns, item["requisition"]["name"], url, location="Japan"))
     return out
 
 
@@ -5823,7 +6013,37 @@ def wintalent(s, name):  # Wintalent (China)
         return parsed
     soup = BeautifulSoup(r.text, "html.parser")
     out, seen = [], set()
-    for a in soup.select("a[href*='recruit'], a[href*='job']"):
+    if "/position/list" in base:
+        query = dict(urllib.parse.parse_qsl(urllib.parse.urlsplit(base).query))
+        form = {node["name"]: node.get("value", "") for node in soup.select("#searchForm input[name]")}
+        page_size = len(soup.select("li.position_list-list-demo"))
+        for page in range(1, 101):
+            before = len(out)
+            cards = soup.select("li.position_list-list-demo")
+            for item in cards:
+                action = item.select_one("[onclick*='toDetailPostUrl']")
+                match = re.search(r"toDetailPostUrl\((\d+)", action["onclick"]) if action else None
+                title = item.select_one(".position_list-list-demo-title")
+                if not match or not title:
+                    raise ValueError("Invalid WinTalent card")
+                if match[1] in seen:
+                    continue
+                seen.add(match[1])
+                detail = urllib.parse.urljoin(base, "detail") + "?" + urllib.parse.urlencode({**query, "postIdsAry": match[1]})
+                out.append(job("wintalent", f"wintalent:{s}", match[1], name or s, title.get_text(strip=True), detail, location="China"))
+            last = soup.select_one("input[name='lastPage']")
+            if last and last.get("value") == "true":
+                return out
+            if not last and 0 < len(cards) < page_size and len(out) - before == len(cards):
+                return out
+            if not last or len(out) == before:
+                raise ValueError(f"Incomplete WinTalent page {page}, {len(out)} jobs")
+            r = S.get(base.split("?")[0], params={"ajaxMini": "true", "pc.currentPage": page + 1, **form},
+                      headers={"X-Requested-With": "XMLHttpRequest"}, timeout=TIMEOUT)
+            r.raise_for_status()
+            soup = BeautifulSoup(r.text, "html.parser")
+        raise ValueError("WinTalent pagination limit")
+    for a in soup.select("a[href*='/job/'], a[href*='/jobs/']"):
         href = (a.get("href") or "").strip()
         title = a.get_text(" ", strip=True)
         jid = re.sub(r"[^a-zA-Z0-9_-]", "", href[-24:])
@@ -6541,6 +6761,7 @@ def main():
     parser.add_argument("--export", "--parquet", action="store_true", dest="export_parquet", help="Export dataset to Parquet (Kaggle format)")
     parser.add_argument("--budget", type=int, default=RUN_BUDGET, help="Run budget in seconds")
     parser.add_argument("--ats-only", action="store_true", help="Run only ATS boards from companies.json (skip FEEDS)")
+    parser.add_argument("--force-refresh", action="store_true", help="Bypass HTTP validators for ATS boards")
     parser.add_argument("--feeds-only", action="store_true", help="Run only FEEDS (skip companies.json ATS boards)")
     args, _ = parser.parse_known_args()
 
@@ -6767,6 +6988,7 @@ def main():
 
     cfg = json.loads(COMPANIES.read_text(encoding="utf-8"))
     ats_tasks = [(f"{k}:{s}", lambda k=k, s=s, n=n: ATS[k](s, n)) for k, boards in cfg.items() for s, n in (boards.items() if isinstance(boards, dict) else [(x, "") for x in boards])]
+    ats_tasks = list(dict(ats_tasks).items())  # deduplicate before partitioning
     if args.feeds_only:
         tasks = list(FEEDS.items())
     elif args.ats_only:
@@ -6796,7 +7018,6 @@ def main():
 
     month_ago = (dt.date.fromisoformat(today) - dt.timedelta(days=30)).isoformat()
     quarantined = 0
-    active_tasks = []
     _DEAD_TOKENS = ("404", "410", "NameResolutionError", "422", "S22", "permission denied")
     for t in tasks:
         h = health.get(t[0])
@@ -6815,6 +7036,17 @@ def main():
         print(f"Quarantined {quarantined} dead 404/410/422/DNS/403 boards (30d backoff)", flush=True)
 
     active_tasks = rotate_lane_tasks(active_tasks, open_n, FEEDS, int(time.time() // (6 * 60 * 60)))
+    eligible = {scope for scope, _ in active_tasks if scope.split(":")[0] in VALIDATED_ATS}
+    cached = {scope: [] for scope in eligible}
+    for key, row in db.items():
+        scope = key.rsplit(":", 1)[0]
+        if scope in cached and row["closed_at"] is None:
+            cached[scope].append(row)
+    states = {scope: {"provider": scope.split(":")[0]} for scope in eligible}
+    active_tasks = [
+        (scope, validated_task(fn, health.get(scope, {}), cached[scope], states[scope], args.force_refresh))
+        if scope in eligible else (scope, fn) for scope, fn in active_tasks
+    ]
     results, unfinished = run_all(active_tasks, budget=args.budget)
 
     fetched, ats_keys, failed, err_rows = {}, set(), [], []
@@ -6849,6 +7081,9 @@ def main():
         else:
             ats_keys.update(norm(j) for j in jobs)
         fetched[scope] = [j for j in jobs if j["title"]]  # a posting with no title is not a posting
+        state = states.get(scope, {})
+        if "open_ids" in state:
+            new_health[scope].update(etag=state["etag"], open_ids=state["open_ids"])
 
     known = {t[0] for t in tasks}  # boards removed from companies.json: close their jobs instead of leaving them open forever
     for scope in (target_scopes if target_scopes is not None else open_n):
@@ -6863,7 +7098,7 @@ def main():
     for r in results:
         busy[r[0].split(":")[0]] = busy.get(r[0].split(":")[0], 0) + r[3]
     print("busy per lane (seconds of work / workers): " + ", ".join(f"{k} {v:.0f}/{LANES.get(k, 1)}" for k, v in sorted(busy.items(), key=lambda kv: -kv[1])[:6]))
-    all_failed = not fetched and bool(tasks)
+    all_failed = not fetched and bool(active_tasks)
     if all_failed:
         print("all assigned sources failed")
 
@@ -6873,7 +7108,9 @@ def main():
     db = {i: o for i, o in db.items() if not (o["closed_at"] and i.split(":")[0] in CAPPED)}
     n_open = sum(o["closed_at"] is None for o in db.values())
     print(f"sources ok={len(fetched)} failed={len(failed)} | new={len(set(db) - before)} open={n_open} closed={len(db) - n_open} | {time.time() - t_start:.0f}s")
-    save(db, target_scopes)
+    hits = {scope for scope in fetched if states.get(scope, {}).get("hit")}
+    print(f"HTTP 304: {len(hits)} boards, {sum(len(cached[k]) for k in hits)} listings reused", flush=True)
+    save(db, set(fetched) - hits if target_scopes is not None else None)
     if target_scopes is None:
         log_history(db, pruned, today)
     is_shard = target_scopes is not None and (args.total_shards > 1 or args.feeds_only)
@@ -6883,7 +7120,7 @@ def main():
     if is_shard:
         shard_out = Path(f"data/shards/shard-feeds-{args.shard}") if args.feeds_only else Path(f"data/shards/shard-{args.shard}")
         shard_out.mkdir(parents=True, exist_ok=True)
-        modified_scopes = set(fetched.keys())
+        modified_scopes = set(fetched) - hits
         target_names = {s.replace(":", "_").replace("/", "_") for s in modified_scopes}
         for name in target_names:
             src = DIR / f"{name}.jsonl"

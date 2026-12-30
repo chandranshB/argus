@@ -1,0 +1,197 @@
+# ATS retrieval audit
+
+## Live measurements
+
+One public board per sampled provider. An immediate second GET was sent only when the first response supplied an ETag. Sizes are decoded body bytes excluding headers. Compression, production hit rate and six-hour savings remain unmeasured.
+
+| Provider | Board | First body | Conditional response | Repeat body |
+|---|---|---:|---|---:|
+| Greenhouse | 10alabs | 370532 | 304 | 0 |
+| Lever | 100ms | 101003 | 304 | 0 |
+| Ashby | 0g | 90829 | 304 | 0 |
+| Pinpoint | 5starnutrition | 185059 | 304 | 0 |
+| Breezy | 021-strategic | 4034 | 304 | 0 |
+| Recruitee | bigcartel | 13 | No ETag | Unmeasured |
+| Workable | 1-resource-group | 178673 | No ETag | Unmeasured |
+| Gem | 11x-ai | 79093 | No ETag | Unmeasured |
+
+Five conditional responses avoided 751457 decoded body bytes and saved zero HTTP requests. A changed collection requires a full read so removals can be reconciled. Run `python audit_ats.py --sample` to repeat. Use `--force-refresh` on scraper runs to ignore stored validators. Shard logs count 304 responses and reused postings.
+
+## Coverage and limitations
+
+The inventory is a static scan of 103 registered functions. 32 have no production boards and use separate audit selections. It lists direct request sites and selected helpers, including fallback paths. It does not establish endpoint completeness or delta support. Run `python audit_ats.py` to regenerate the table. The earlier immediate-repeat experiment used eight live samples. The separate six-hour experiment is described below.
+
+Keep multi-page retrieval until a provider supplies a complete change stream with removals or a validator covering every page. Test late-page updates, deletions, duplicate pages and response truncation against full snapshots before enabling incremental retrieval. Capped feeds and disappearing postings between scheduled runs remain gaps. Dover uses the public listing only because its detail endpoint returned HTTP 401. Description-only edits cannot be verified.
+
+## Six-hour experiment
+
+See [the per-provider baseline table](ATS_BASELINES.md). Each configured provider has one selected board. Some failed or empty samples were retried with another configured board. Baseline selection favors a nonempty stored file around 12 KB, or 3 KB on Workday. This sample cannot estimate fleet-wide savings.
+
+Run the following from the repository root with the project dependencies installed, including cryptography for Moka.
+
+1. Run `python benchmark_ats.py baseline` to fill missing samples. Existing baseline files are retained.
+2. Run `python benchmark_ats.py compare` at least six hours later. The runner checks each board separately and skips any board that is still too early. Rerun to fill pending boards.
+3. Run `python report_ats.py` to print the status table. Raw results stay under the ignored scratch/ats-six-hour directory. No production job or health files are written.
+
+The control uses the same crawler with conditional requests disabled. Field-by-field comparisons ignore list order between jobs. Report differences separately from observed changes. Sequential reads can disagree if a posting changes between them. The runner uses ordinary HTTP with no browser or proxy rotation. Unrecovered HTTP errors invalidate the sample. Request counts exclude redirects and retries inside the transport adapter. Stored validators do not count as savings until a conditional read actually succeeds.
+
+### Accuracy findings
+
+- JOIN moved listings to island-page-data. The original parser returned zero on tuev-seminare. The corrected parser recovered all nine advertised jobs over two public pages and checks the total before accepting the board.
+- Y Combinator returned jobPostings directly under props on hylight. Reading that field recovered 11 jobs from a previously empty result.
+- Hireology now handles missing employment type and checks the final unique count. SmartRecruiters and Hireology only retain validators when page one contains all advertised rows. Teamtailor disables reuse when the RSS feed reaches its 100-row cap.
+- Moka returned zero without the cryptography dependency. The same board returned 55 postings with the dependency installed.
+
+## Additional employer samples
+
+The [audit-only selections](audit_boards.json) supplement companies.json without changing production coverage. The [baseline table](ATS_BASELINES.md) reports all attempts. These employer sources were checked individually. The generic JSON-LD sample is one posting from the Softgarden board. UKG overlaps the existing UltiPro tenant. Do not add these counts together as unique openings.
+
+| Provider | Employer source | Baseline scope |
+|---|---|---|
+| dover | [ko-br](https://jobs.dover.com/ko-br) | Nonempty sample |
+| traffit | [StratsLab](https://stratslab.traffit.com/career/) | Nonempty sample |
+| dvinci | [Kreiskliniken Reutlingen](https://kreiskliniken-reutlingen-karriere.dvinci-hr.com/de/jobs) | Nonempty sample |
+| softgarden | [Bäcker Bachmeier](https://bachmeier.career.softgarden.de/) | Nonempty sample |
+| darwinbox | [Gravita Group](https://gravita.darwinbox.in/ms/candidate/careers) | Listing API returned 403 |
+| keka | [University Living](https://universityliving.keka.com/careers/api/embedjobs/293c29ff-14fe-497b-a04a-a8e67ed0ed81) | Nonempty sample |
+| gupy | [Youcom](https://youcom.gupy.io/) | Nonempty sample |
+| tiktok | [TikTok](https://lifeattiktok.com/) | Nonempty sample |
+| ukg | [Security National Bank](https://recruiting2.ultipro.com/sec1007scnc/JobBoard/6c5645ab-257e-4ebc-94b5-e7ca5dcc66ec/) | Same employer as UltiPro control |
+| neogov | [City of Seattle](https://www.governmentjobs.com/careers/seattle) | Nonempty sample |
+| hrmos | [BizReach](https://hrmos.co/pages/hrmos/jobs) | Nonempty sample |
+| varbi | [Stockholm University](https://su.varbi.com/en/) | Nonempty sample |
+| homerun | [Homerun](https://homerun.homerun.co/) | Nonempty sample |
+| brassring | [Infosys](https://sjobs.brassring.com/tgnewui/search/home/homewithpreload?partnerid=25633&siteid=5439) | Nonempty sample |
+| rexx | [Hauraton](https://hauraton-portal.rexx-recruitment.com/) | Nonempty sample |
+| jobylon | [Jobylon](https://www.jobylon.com/careers) | Nonempty sample |
+| talentsoft | [ALTEN](https://alten-career.talent-soft.com/stelle/stellenliste.aspx?showSearchUrl=1) | Nonempty sample |
+| hiringthing | [Snail Games USA](https://snail-games-usa-inc.hiringthing.com/) | Nonempty sample |
+| ninehire | [Delivus](https://delivus.ninehire.site/recruit) | Nonempty sample |
+| onlyfy | [MEYLE AG](https://meyle-ag.onlyfy.jobs/en) | Nonempty sample |
+| pandape | [InfoJobs](https://infojobs.pandape.infojobs.com.br/) | HTTP 403 |
+| talentio | [talentbook](https://open.talentio.com/r/1/c/talentbook/homes/2041) | Nonempty sample |
+| wintalent | [China Resources Bank](https://crc.wintalent.cn/wt/crcbank/mobweb/v8/position/list?brandCode=1&recruitType=1&request_locale=en) | Nonempty sample |
+| herp | [HERP](https://herp.careers/v1/herpinc) | Nonempty sample |
+| peopleadmin | [University of Portland](https://uportland.peopleadmin.com/postings/search) | Nonempty sample |
+| applitrack | [Intermediate School District 917](https://www.applitrack.com/isd917/OnlineApp/JobPostings/view.asp?all=1&embed=1) | Nonempty sample |
+| wantedly | [Wantedly](https://www.wantedly.com/companies/wantedly/projects) | HTTP 403, company ID unverified |
+| jsonld | [Bachmeier](https://bachmeier.career.softgarden.de/jobs/62191814/Thekenkraft-m-w-d-Teilzeit-Vollzeit-in-Bad-F%C3%BCssing/) | One posting only |
+| hibob | [HiBob](https://hibob-e360.careers.hibob.com/) | Nonempty sample |
+| umantis | [VP Bank](https://recruitingapp-2813.umantis.com/Jobs/All) | Nonempty sample |
+| greeting | [Doodlin](https://www.doodlin.co.kr/ko/career) | Nonempty sample |
+| paycor | [Allied Benefit Systems](https://recruitingbypaycor.com/career/CareerHome.action?clientId=8a7883c684c013150184e3fff5d20e11) | Employer explicitly reported no open jobs |
+
+### Previously failed providers
+
+- Microsoft returned 1,857 distinct listings over 187 requests after serialized pagination. The crawler now checks the unique count against the total on the same run. The baseline predates this guard.
+- Workday returned five openings on 3i after two throttled attempts. The meter retains the cost of every attempt. Only a successful final response for each request and a matching unique listing count qualify for this exception. A failed partition now fails the board.
+- The CAMRIS iCIMS host failed DNS resolution. PepsiCo's Jibe endpoint timed out. Failed requests now propagate to the scraper's failure handling, preserving prior listings.
+- The count of 5,371 rows across 28 nonempty new samples measures parsed rows before deduplication. A six-hour comparison is still required. Some parsers can share blind spots with their full controls.
+
+
+## Registry
+| ATS | Boards | Request sites (static) | Strategy |
+|---|---:|---|---|
+| greenhouse | 9224 | get | Revalidate via ETag only for complete collections |
+| lever | 3883 | get | Revalidate via ETag only for complete collections |
+| ashby | 5598 | get | Revalidate via ETag only for complete collections |
+| smartrecruiters | 5693 | get | Revalidate via ETag only for complete collections |
+| workday | 7732 | pmap, S.post, stealth_post | Capped source, absence inconclusive |
+| microsoft | 1 | pcsx | Keep traversal |
+| eightfold | 13 | pcsx | Capped source, absence inconclusive |
+| amazon | 1 | pmap, get, get | Keep parallel page or detail reads |
+| apple | 1 | S.get, pmap, S.post | Capped source, absence inconclusive |
+| teamtailor | 19 | collection_get, S.get | Revalidate via ETag only for complete collections |
+| personio | 5486 | collection_get | Revalidate via ETag only for complete collections |
+| recruitee | 8 | get | Full JSON read |
+| oracle | 917 | get, pmap, pmap, pmap | Capped source, absence inconclusive |
+| workable | 88 | get | Full JSON read |
+| phenom | 24 | pmap, pmap, pmap, pmap, S.post | Capped source, absence inconclusive |
+| pinpoint | 548 | get | Revalidate via ETag only for complete collections |
+| breezy | 2529 | get | Revalidate via ETag only for complete collections |
+| bamboohr | 8390 | get | Validate feed structure before accepting zero jobs |
+| rippling | 2616 | S.get, S.get | Keep traversal |
+| join | 16692 | S.get, S.get, S.post | Read public listing pages and verify unique count |
+| adp | 10582 | get, stealth_get | Keep loop, verify termination and completeness |
+| jazzhr | 4789 | collection_get | Revalidate via ETag only for complete collections |
+| jobvite | 558 | S.get, S.get | Keep loop, verify termination and completeness |
+| trakstar_hire | 1498 | S.get | Keep loop, verify termination and completeness |
+| jobscore | 220 | collection_get | Revalidate via ETag only for complete collections |
+| zoho | 4254 | collection_get | Revalidate via ETag only for complete collections |
+| icims | 1744 | S.get | Keep loop, verify termination and completeness |
+| ultipro | 3216 | S.post | Keep loop, verify termination and completeness |
+| dayforce | 1785 | get, stealth_get, S.get, S.get | Keep traversal |
+| paylocity | 6215 | get, S.get | Keep traversal |
+| paycom | 6471 | S.get, S.post | Keep loop, verify termination and completeness |
+| applicantpro | 2429 | _applicantpro_like | Keep traversal |
+| isolved | 3174 | _applicantpro_like | Keep traversal |
+| betterteam | 3491 | collection_get | Revalidate via ETag only for complete collections |
+| gohire | 1998 | S.get, S.get | Keep loop, verify termination and completeness |
+| freshteam | 884 | S.get | Keep loop, verify termination and completeness |
+| gem | 1804 | get | Full JSON read |
+| recooty | 144 | collection_get | Revalidate via ETag only for complete collections |
+| csod | 459 | S.get, S.post | Keep loop, verify termination and completeness |
+| taleo | 17 | S.get, S.get, S.post, S.post | Keep loop, verify termination and completeness |
+| bullhorn | 4 | S.get | Keep loop, verify termination and completeness |
+| successfactors | 17 | S.get, S.get | Keep loop, verify termination and completeness |
+| avature | 5 | S.get | Keep loop, verify termination and completeness |
+| recruiterflow | 4 | S.get | Keep traversal |
+| manatal | 2 | S.get | Keep loop, verify termination and completeness |
+| loxo | 1 | collection_get | Revalidate via ETag only for complete collections |
+| careerplug | 9 | S.get | Keep loop, verify termination and completeness |
+| comeet | 8 | S.get | Keep traversal |
+| crelate | 4 | S.get | Keep traversal |
+| clearcompany | 2 | get | Keep traversal |
+| pageup | 28 | S.get, S.get | Keep loop, verify termination and completeness |
+| catsone | 1 | S.get | Keep traversal |
+| talentlyft | 1 | S.get | Keep loop, verify termination and completeness |
+| jobadder | 4 | S.get | Keep traversal |
+| jobsoid | 1 | S.get | Keep traversal |
+| tribepad | 1 | S.get | Keep loop, verify termination and completeness |
+| applicantstack | 4 | S.get | Keep traversal |
+| factorial | 1 | S.get, S.get | Keep traversal |
+| hireology | 2108 | get | Revalidate via ETag only for complete collections |
+| feishu | 77 | S.get, S.post | Keep loop, verify termination and completeness |
+| moka | 81 | S.post | Keep loop, verify termination and completeness |
+| beisen | 5 | S.post | Keep loop, verify termination and completeness |
+| tencent | 1 | get | Keep loop, verify termination and completeness |
+| bytedance | 1 | S.post | Keep loop, verify termination and completeness |
+| netease | 1 | S.post | Keep loop, verify termination and completeness |
+| jd | 1 | S.post | Keep loop, verify termination and completeness |
+| unitree | 1 | get | Keep traversal |
+| baidu | 1 | S.post | Keep loop, verify termination and completeness |
+| yc | 1472 | S.get, S.get | Keep traversal |
+| jibe | 1 | S.get | Keep loop, verify termination and completeness |
+| talentbrew | 3 | S.get, S.get, S.get | Capped source, absence inconclusive |
+| dover | 0 | get, get | Check detail freshness separately |
+| hibob | 0 | get | Full JSON read |
+| homerun | 0 | S.get | Keep traversal |
+| dvinci | 0 | get | Full JSON read |
+| traffit | 0 | get | Keep loop, verify termination and completeness |
+| softgarden | 0 | get | Revalidate via ETag only for complete collections |
+| darwinbox | 0 | S.post | Keep traversal |
+| keka | 0 | get, get | Keep traversal |
+| gupy | 0 | collection_get | Revalidate via ETag only for complete collections |
+| tiktok | 0 | S.post | Keep loop, verify termination and completeness |
+| brassring | 0 | S.post | Keep loop, verify termination and completeness |
+| neogov | 0 | S.get | Keep loop, verify termination and completeness |
+| ukg | 0 | S.post | Keep loop, verify termination and completeness |
+| paycor | 0 | collection_get | Revalidate via ETag only for complete collections |
+| rexx | 0 | S.get | Keep traversal |
+| varbi | 0 | S.get | Keep traversal |
+| jobylon | 0 | collection_get, collection_get | Revalidate via ETag only for complete collections |
+| umantis | 0 | S.get | Keep traversal |
+| talentsoft | 0 | S.get, S.get | Keep loop, verify termination and completeness |
+| jsonld | 0 | collection_get | Revalidate via ETag only for complete collections |
+| applitrack | 0 | S.get | Keep traversal |
+| greeting | 0 | S.get, S.get | Keep traversal |
+| herp | 0 | S.get | Keep traversal |
+| hiringthing | 0 | collection_get | Revalidate via ETag only for complete collections |
+| hrmos | 0 | S.get | Keep traversal |
+| ninehire | 0 | get, S.get | Full JSON read |
+| onlyfy | 0 | S.get | Keep traversal |
+| pandape | 0 | S.get, S.get | Keep traversal |
+| peopleadmin | 0 | S.get | Keep loop, verify termination and completeness |
+| talentio | 0 | collection_get | Revalidate via ETag only for complete collections |
+| wantedly | 0 | get | Keep loop, verify termination and completeness |
+| wintalent | 0 | S.get, S.get | Keep loop, verify termination and completeness |
