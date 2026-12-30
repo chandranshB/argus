@@ -1,16 +1,16 @@
-{"company":"Quantanite","employment":"contract","first_seen":"2026-11-08","id":"bamboohr:quantanite:551","location":"Dhaka, Dhaka","team":"Operations","title":"Associate - Operations"}
-{"company":"Quantanite","employment":"full_time","first_seen":"2026-11-08","id":"bamboohr:quantanite:613","location":"Mumbai, India","team":"IT Development","title":"Senior AI Engineer"}
-{"company":"Quantanite","employment":"full_time","first_seen":"2026-11-08","id":"bamboohr:quantanite:661","location":"Mumbai, India","team":"IT Development","title":"AI Engineer"}
-{"company":"Quantanite","employment":"full_time","first_seen":"2026-11-08","id":"bamboohr:quantanite:690","remote":true,"team":"IT Support","title":"Support Software Engineer"}
-{"company":"Quantanite","employment":"contract","first_seen":"2026-11-08","id":"bamboohr:quantanite:724","location":"Dhaka, Dhaka","team":"Operations","title":"Associate - Operations (Night Shift)"}
-{"company":"Quantanite","employment":"full_time","first_seen":"2026-11-08","id":"bamboohr:quantanite:795","location":"Mumbai, India","team":"IT","title":"AI Security Engineer/DevsecOps"}
+{"closed_at":"2026-12-30","company":"Quantanite","employment":"contract","first_seen":"2026-11-08","id":"bamboohr:quantanite:551","location":"Dhaka, Dhaka","team":"Operations","title":"Associate - Operations"}
+{"closed_at":"2026-12-30","company":"Quantanite","employment":"full_time","first_seen":"2026-11-08","id":"bamboohr:quantanite:613","location":"Mumbai, India","team":"IT Development","title":"Senior AI Engineer"}
+{"closed_at":"2026-12-30","company":"Quantanite","employment":"full_time","first_seen":"2026-11-08","id":"bamboohr:quantanite:661","location":"Mumbai, India","team":"IT Development","title":"AI Engineer"}
+{"closed_at":"2026-12-30","company":"Quantanite","employment":"full_time","first_seen":"2026-11-08","id":"bamboohr:quantanite:690","remote":true,"team":"IT Support","title":"Support Software Engineer"}
+{"closed_at":"2026-12-30","company":"Quantanite","employment":"contract","first_seen":"2026-11-08","id":"bamboohr:quantanite:724","location":"Dhaka, Dhaka","team":"Operations","title":"Associate - Operations (Night Shift)"}
+{"closed_at":"2026-12-30","company":"Quantanite","employment":"full_time","first_seen":"2026-11-08","id":"bamboohr:quantanite:795","location":"Mumbai, India","team":"IT","title":"AI Security Engineer/DevsecOps"}
 {"closed_at":"2026-11-10","company":"Quantanite","employment":"full_time","first_seen":"2026-11-08","id":"bamboohr:quantanite:820","remote":true,"team":"Sales","title":"Junior Account Executive - AI Sales (SLC)"}
 {"closed_at":"2026-11-10","company":"Quantanite","employment":"full_time","first_seen":"2026-11-08","id":"bamboohr:quantanite:821","remote":true,"team":"Sales","title":"Junior Account Executive - AI Sales (BOS)"}
 {"closed_at":"2026-11-13","company":"Quantanite","employment":"full_time","first_seen":"2026-11-08","id":"bamboohr:quantanite:822","remote":true,"team":"Sales","title":"Junior Account Executive - AI Sales (SAN)"}
-{"company":"Quantanite","employment":"full_time","first_seen":"2026-11-08","id":"bamboohr:quantanite:841","location":"Mumbai, India","team":"Operations","title":"Lead AI Engineer"}
+{"closed_at":"2026-12-30","company":"Quantanite","employment":"full_time","first_seen":"2026-11-08","id":"bamboohr:quantanite:841","location":"Mumbai, India","team":"Operations","title":"Lead AI Engineer"}
 {"closed_at":"2026-11-10","company":"Quantanite","employment":"full_time","first_seen":"2026-11-08","id":"bamboohr:quantanite:849","remote":true,"team":"Sales","title":"Junior Account Executive - AI Sales (LA)"}
 {"closed_at":"2026-11-10","company":"Quantanite","employment":"full_time","first_seen":"2026-11-08","id":"bamboohr:quantanite:851","remote":true,"team":"Sales","title":"Junior Account Executive - AI Sales (AZ)"}
-{"company":"Quantanite","employment":"full_time","first_seen":"2026-11-08","id":"bamboohr:quantanite:854","remote":true,"team":"Solutions","title":"Senior Solutions Analyst"}
+{"closed_at":"2026-12-30","company":"Quantanite","employment":"full_time","first_seen":"2026-11-08","id":"bamboohr:quantanite:854","remote":true,"team":"Solutions","title":"Senior Solutions Analyst"}
 {"closed_at":"2026-12-17","company":"Quantanite","first_seen":"2026-11-08","id":"bamboohr:quantanite:855","location":"Cairo, Maadi","team":"Operations","title":"Arabic Speaking Content Moderator"}
 {"closed_at":"2026-12-28","company":"Quantanite","employment":"full_time","first_seen":"2026-11-08","id":"bamboohr:quantanite:874","location":"Johannesburg, Gauteng","team":"Operations","title":"Call Centre Manager"}
 {"closed_at":"2026-12-17","company":"Quantanite","first_seen":"2026-11-08","id":"bamboohr:quantanite:878","location":"Cairo, Maadi","team":"Operations","title":"Secondment Team Leader"}
@@ -34,5 +34,5 @@
 {"company":"Quantanite","employment":"full_time","first_seen":"2026-12-08","id":"bamboohr:quantanite:905","location":"Dhaka, Dhaka","team":"IT Support","title":"Associate - IT"}
 {"closed_at":"2026-12-11","company":"Quantanite","employment":"full_time","first_seen":"2026-12-08","id":"bamboohr:quantanite:906","location":"Johannesburg, Gauteng","team":"Customer Service","title":"Team Leader - DD (Internal)"}
 {"closed_at":"2026-12-11","company":"Quantanite","employment":"full_time","first_seen":"2026-12-08","id":"bamboohr:quantanite:907","location":"Johannesburg, Gauteng","team":"Customer Service","title":"Compliance Officer - DD (Internal)"}
-{"company":"Quantanite","employment":"full_time","first_seen":"2026-12-23","id":"bamboohr:quantanite:909","location":"Johannesburg, Gauteng","team":"Quality Assurance","title":"Quality Assurance Analyst"}
+{"closed_at":"2026-12-30","company":"Quantanite","employment":"full_time","first_seen":"2026-12-23","id":"bamboohr:quantanite:909","location":"Johannesburg, Gauteng","team":"Quality Assurance","title":"Quality Assurance Analyst"}
 {"closed_at":"2026-12-28","company":"Quantanite","employment":"full_time","first_seen":"2026-12-23","id":"bamboohr:quantanite:910","location":"Johannesburg, Gauteng","skills":["customer_service"],"team":"Customer Service","title":"Customer Service Associate DC14 (Pipeline)"}

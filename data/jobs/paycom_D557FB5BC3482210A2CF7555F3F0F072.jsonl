@@ -29,7 +29,7 @@
 {"company":"JM Eagle","first_seen":"2026-10-01","id":"paycom:D557FB5BC3482210A2CF7555F3F0F072:120215","location":"NH","title":"District Sales Manager (New Hampshire)"}
 {"company":"JM Eagle","first_seen":"2026-10-01","id":"paycom:D557FB5BC3482210A2CF7555F3F0F072:120268","location":"ME","title":"District Sales Manager (Maine)"}
 {"company":"JM Eagle","first_seen":"2026-10-01","id":"paycom:D557FB5BC3482210A2CF7555F3F0F072:120325","location":"PA","title":"District Sales Manager (Pennsylvania)"}
-{"company":"JM Eagle","first_seen":"2026-10-01","id":"paycom:D557FB5BC3482210A2CF7555F3F0F072:122556","location":"Ashtabula, OH 44004","title":"Control Engineer"}
+{"closed_at":"2026-12-30","company":"JM Eagle","first_seen":"2026-10-01","id":"paycom:D557FB5BC3482210A2CF7555F3F0F072:122556","location":"Ashtabula, OH 44004","title":"Control Engineer"}
 {"company":"JM Eagle","first_seen":"2026-10-01","id":"paycom:D557FB5BC3482210A2CF7555F3F0F072:122854","location":"PUEBLO WEST, CO 81007","title":"Class A Over the Road Driver - Pueblo, CO"}
 {"company":"JM Eagle","first_seen":"2026-10-01","id":"paycom:D557FB5BC3482210A2CF7555F3F0F072:122858","location":"SUNNYSIDE, WA 98944","title":"Class A Over the Road Driver - Sunnyside, WA"}
 {"company":"JM Eagle","first_seen":"2026-10-01","id":"paycom:D557FB5BC3482210A2CF7555F3F0F072:122862","location":"UMATILLA, OR 97882","title":"Class A Over the Road Driver - Umatilla, OR"}
@@ -111,7 +111,7 @@
 {"closed_at":"2026-11-08","company":"JM Eagle","first_seen":"2026-10-28","id":"paycom:D557FB5BC3482210A2CF7555F3F0F072:141619","location":"United States","posted":"2025-05-12","title":"Molding Operator"}
 {"company":"JM Eagle","first_seen":"2026-09-19","id":"paycom:D557FB5BC3482210A2CF7555F3F0F072:141628","location":"PUEBLO WEST, CO 81007","title":"Maintenance Mechanic"}
 {"company":"JM Eagle","first_seen":"2026-09-22","id":"paycom:D557FB5BC3482210A2CF7555F3F0F072:141790","location":"LOS ANGELES, CA 90045","title":"Sales Operations Manager"}
-{"company":"JM Eagle","first_seen":"2026-09-24","id":"paycom:D557FB5BC3482210A2CF7555F3F0F072:141849","location":"ASHTABULA, OH 44004","title":"SMC Plant Manager"}
+{"closed_at":"2026-12-30","company":"JM Eagle","first_seen":"2026-09-24","id":"paycom:D557FB5BC3482210A2CF7555F3F0F072:141849","location":"ASHTABULA, OH 44004","title":"SMC Plant Manager"}
 {"company":"JM Eagle","first_seen":"2026-09-25","id":"paycom:D557FB5BC3482210A2CF7555F3F0F072:141961","location":"LOS ANGELES, CA 90045","skills":["erp"],"title":"ERP Systems Analyst"}
 {"company":"JM Eagle","first_seen":"2026-11-25","id":"paycom:D557FB5BC3482210A2CF7555F3F0F072:142296","location":"BATCHELOR, LA 70715","reposts":1,"title":"Mixer Operator"}
 {"closed_at":"2026-11-08","company":"JM Eagle","first_seen":"2026-10-04","id":"paycom:D557FB5BC3482210A2CF7555F3F0F072:142304","location":"United States","posted":"2024-10-17","title":"Electrical Mechanic A"}
@@ -126,8 +126,8 @@
 {"closed_at":"2026-11-29","company":"JM Eagle","first_seen":"2026-10-29","id":"paycom:D557FB5BC3482210A2CF7555F3F0F072:143387","location":"UMATILLA, OR 97882","title":"Load Driver B"}
 {"closed_at":"2026-12-02","company":"JM Eagle","first_seen":"2026-11-25","id":"paycom:D557FB5BC3482210A2CF7555F3F0F072:143424","location":"FONTANA, CA 92337","reposts":2,"title":"Electrical Technician"}
 {"company":"JM Eagle","first_seen":"2026-11-25","id":"paycom:D557FB5BC3482210A2CF7555F3F0F072:143569","location":"LOS ANGELES, CA 90045","remote":true,"title":"Outside Sales Representative - Energy Division"}
-{"company":"JM Eagle","first_seen":"2026-11-25","id":"paycom:D557FB5BC3482210A2CF7555F3F0F072:143648","location":"ASHTABULA, OH 44004","reposts":1,"title":"Quality Control Supervisor"}
-{"company":"JM Eagle","first_seen":"2026-11-25","id":"paycom:D557FB5BC3482210A2CF7555F3F0F072:143656","location":"Ashtabula, OH 44004","reposts":1,"title":"Quality Control Technician"}
+{"closed_at":"2026-12-30","company":"JM Eagle","first_seen":"2026-11-25","id":"paycom:D557FB5BC3482210A2CF7555F3F0F072:143648","location":"ASHTABULA, OH 44004","reposts":1,"title":"Quality Control Supervisor"}
+{"closed_at":"2026-12-30","company":"JM Eagle","first_seen":"2026-11-25","id":"paycom:D557FB5BC3482210A2CF7555F3F0F072:143656","location":"Ashtabula, OH 44004","reposts":1,"title":"Quality Control Technician"}
 {"closed_at":"2026-12-05","company":"JM Eagle","first_seen":"2026-11-25","id":"paycom:D557FB5BC3482210A2CF7555F3F0F072:143774","location":"UMATILLA, OR 97882","reposts":2,"title":"Extrusion Technician C"}
 {"company":"JM Eagle","first_seen":"2026-11-25","id":"paycom:D557FB5BC3482210A2CF7555F3F0F072:143790","location":"LOS ANGELES, CA 90045","reposts":1,"skills":["erp","customer_service"],"title":"ERP Systems Analyst"}
 {"company":"JM Eagle","first_seen":"2026-11-25","id":"paycom:D557FB5BC3482210A2CF7555F3F0F072:144064","location":"TULSA, OK 74107","title":"Molding Operator - 2nd shift"}

@@ -24,7 +24,7 @@
 {"closed_at":"2026-12-01","company":"MIRACORP","employment":"full_time","first_seen":"2026-10-01","id":"paycom:957B67314D085A633E5C9C5568F3BC04:397560","title":"Quality Assurance Inspector (51661)"}
 {"closed_at":"2026-12-01","company":"MIRACORP","employment":"full_time","first_seen":"2026-10-01","id":"paycom:957B67314D085A633E5C9C5568F3BC04:397578","title":"Construction Cost Estimator (51662)"}
 {"closed_at":"2026-12-01","company":"MIRACORP","employment":"full_time","first_seen":"2026-10-01","id":"paycom:957B67314D085A633E5C9C5568F3BC04:397590","skills":["autocad"],"title":"AutoCAD Specialist (51664)"}
-{"company":"MIRACORP","employment":"full_time","first_seen":"2026-10-01","id":"paycom:957B67314D085A633E5C9C5568F3BC04:402834","location":"Tucson, AZ 85701","title":"Lead Construction Project Manager (51900)"}
+{"closed_at":"2026-12-30","company":"MIRACORP","employment":"full_time","first_seen":"2026-10-01","id":"paycom:957B67314D085A633E5C9C5568F3BC04:402834","location":"Tucson, AZ 85701","title":"Lead Construction Project Manager (51900)"}
 {"closed_at":"2026-11-25","company":"MIRACORP","employment":"full_time","first_seen":"2026-10-01","id":"paycom:957B67314D085A633E5C9C5568F3BC04:402846","location":"United States","posted":"2025-05-12","title":"Lead Construction Project Manager (51901)"}
 {"closed_at":"2026-12-01","company":"MIRACORP","employment":"full_time","first_seen":"2026-10-01","id":"paycom:957B67314D085A633E5C9C5568F3BC04:402856","location":"San Diego, CA 92101","title":"Lead Construction Project Manager (51902)"}
 {"company":"MIRACORP","employment":"full_time","first_seen":"2026-10-01","id":"paycom:957B67314D085A633E5C9C5568F3BC04:402863","location":"Orlando, FL 32801","title":"Lead Construction Project Manager (51903)"}
@@ -51,7 +51,7 @@
 {"closed_at":"2026-11-25","company":"MIRACORP","employment":"full_time","first_seen":"2026-10-01","id":"paycom:957B67314D085A633E5C9C5568F3BC04:409350","location":"United States","posted":"2019-04-23","title":"Warehouse Associate (52213)"}
 {"company":"MIRACORP","employment":"part_time","first_seen":"2026-08-08","id":"paycom:957B67314D085A633E5C9C5568F3BC04:412552","location":"Fort Belvoir, VA 22060","title":"Engagement Analysis Specialist (52356)"}
 {"company":"MIRACORP","employment":"part_time","first_seen":"2026-08-13","id":"paycom:957B67314D085A633E5C9C5568F3BC04:414035","location":"Fort Belvoir, VA 22060","title":"DOD DAU Senior Financial Management SME (52407)"}
-{"closed_at":"2026-11-25","company":"MIRACORP","employment":"full_time","first_seen":"2026-10-01","id":"paycom:957B67314D085A633E5C9C5568F3BC04:414903","location":"United States","posted":"2019-04-23","title":"Building Management Support (52443)"}
+{"company":"MIRACORP","employment":"full_time","first_seen":"2026-10-01","id":"paycom:957B67314D085A633E5C9C5568F3BC04:414903","location":"St Thomas, VI 00801","title":"Building Management Support (52443)"}
 {"closed_at":"2026-11-25","company":"MIRACORP","employment":"full_time","first_seen":"2026-08-20","id":"paycom:957B67314D085A633E5C9C5568F3BC04:416668","location":"United States","posted":"2025-05-12","title":"GSA Facility Manager (52497)"}
 {"closed_at":"2026-11-25","company":"MIRACORP","employment":"full_time","first_seen":"2026-08-20","id":"paycom:957B67314D085A633E5C9C5568F3BC04:416729","location":"United States","posted":"2025-05-12","title":"GSA Facility Manager (52529)"}
 {"closed_at":"2026-11-25","company":"MIRACORP","employment":"full_time","first_seen":"2026-08-20","id":"paycom:957B67314D085A633E5C9C5568F3BC04:416764","location":"United States","posted":"2025-05-12","title":"GSA Facility Manager (52531)"}
@@ -165,7 +165,7 @@
 {"company":"MIRACORP","employment":"full_time","first_seen":"2026-11-25","id":"paycom:957B67314D085A633E5C9C5568F3BC04:441368","location":"San Juan, PR 00918","title":"Lead Construction Project Manager (53806)"}
 {"company":"MIRACORP","employment":"full_time","first_seen":"2026-11-25","id":"paycom:957B67314D085A633E5C9C5568F3BC04:441381","location":"Cleveland, OH 44114","title":"Construction Project Manager IV (53807)"}
 {"company":"MIRACORP","employment":"full_time","first_seen":"2026-11-25","id":"paycom:957B67314D085A633E5C9C5568F3BC04:441395","location":"Cincinatti, OH 45202","title":"Construction Project Manager IV (53808)"}
-{"company":"MIRACORP","employment":"full_time","first_seen":"2026-11-25","id":"paycom:957B67314D085A633E5C9C5568F3BC04:441410","location":"Fargo, ND 58102","title":"Construction Project Manager IV (53809)"}
+{"closed_at":"2026-12-30","company":"MIRACORP","employment":"full_time","first_seen":"2026-11-25","id":"paycom:957B67314D085A633E5C9C5568F3BC04:441410","location":"Fargo, ND 58102","title":"Construction Project Manager IV (53809)"}
 {"closed_at":"2026-12-08","company":"MIRACORP","employment":"full_time","first_seen":"2026-11-25","id":"paycom:957B67314D085A633E5C9C5568F3BC04:441423","location":"Philadelphia, PA 19106","title":"Project Manager II (53810)"}
 {"company":"MIRACORP","employment":"full_time","first_seen":"2026-11-25","id":"paycom:957B67314D085A633E5C9C5568F3BC04:441438","location":"Remote, VA 99999","remote":true,"title":"GSA Industrial Hygienist (53811)"}
 {"closed_at":"2026-12-29","company":"MIRACORP","employment":"full_time","first_seen":"2026-11-25","id":"paycom:957B67314D085A633E5C9C5568F3BC04:441448","location":"New York, NY 10007","title":"GSA R8 Vertical Transportation Specialist II (53812)"}
@@ -212,3 +212,4 @@
 {"company":"MIRACORP","employment":"full_time","first_seen":"2026-12-29","id":"paycom:957B67314D085A633E5C9C5568F3BC04:446873","location":"Remote, VA 99999","remote":true,"title":"GSA Industrial Hygienist (54146)"}
 {"company":"MIRACORP","employment":"full_time","first_seen":"2026-12-30","id":"paycom:957B67314D085A633E5C9C5568F3BC04:446914","location":"Philadelphia, PA 19106","title":"Project Manager II (54153)"}
 {"company":"MIRACORP","employment":"full_time","first_seen":"2026-12-30","id":"paycom:957B67314D085A633E5C9C5568F3BC04:446965","location":"Shaw AFB, SC 29152","title":"DOD 28 OWS Weather Forecaster (54158)"}
+{"company":"MIRACORP","employment":"full_time","first_seen":"2026-12-30","id":"paycom:957B67314D085A633E5C9C5568F3BC04:447058","location":"Fargo, ND 58102","title":"Construction Project Manager IV (54165)"}

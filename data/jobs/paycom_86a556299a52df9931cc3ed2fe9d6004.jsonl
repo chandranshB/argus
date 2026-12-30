@@ -515,7 +515,7 @@
 {"company":"Windsor","employment":"part_time","first_seen":"2026-11-25","id":"paycom:86a556299a52df9931cc3ed2fe9d6004:362694","location":"11 St Petersburg - St Petersburg, FL 33710","reposts":1,"title":"MIT"}
 {"company":"Windsor","first_seen":"2026-11-25","id":"paycom:86a556299a52df9931cc3ed2fe9d6004:363025","location":"03 Philadelphia - Philadelphia, PA 19154","reposts":1,"title":"Assistant Manager"}
 {"company":"Windsor","first_seen":"2026-11-25","id":"paycom:86a556299a52df9931cc3ed2fe9d6004:363389","location":"12 Dartmouth - Dartmouth, MA 02747","reposts":1,"title":"Assistant Manager"}
-{"company":"Windsor","employment":"full_time","first_seen":"2026-11-25","id":"paycom:86a556299a52df9931cc3ed2fe9d6004:369244","location":"18 Orlando Orlando Premium Outlets - Orlando, FL 32819","reposts":1,"title":"Co-Manager"}
+{"closed_at":"2026-12-30","company":"Windsor","employment":"full_time","first_seen":"2026-11-25","id":"paycom:86a556299a52df9931cc3ed2fe9d6004:369244","location":"18 Orlando Orlando Premium Outlets - Orlando, FL 32819","reposts":1,"title":"Co-Manager"}
 {"company":"Windsor","first_seen":"2026-11-25","id":"paycom:86a556299a52df9931cc3ed2fe9d6004:369298","location":"21 Friendswood - Friendswood, TX 77546","reposts":1,"title":"Assistant Manager"}
 {"company":"Windsor","employment":"part_time","first_seen":"2026-11-25","id":"paycom:86a556299a52df9931cc3ed2fe9d6004:369302","location":"21 Houston The Galleria - Houston, TX 77056","reposts":1,"title":"MIT (Manager in Training)"}
 {"company":"Windsor","employment":"part_time","first_seen":"2026-11-25","id":"paycom:86a556299a52df9931cc3ed2fe9d6004:369308","location":"27 Katy - Katy, TX 77494","reposts":1,"title":"MIT (Manager in Training)"}
@@ -539,7 +539,7 @@
 {"company":"Windsor","employment":"part_time","first_seen":"2026-11-25","id":"paycom:86a556299a52df9931cc3ed2fe9d6004:383644","location":"06 Novi - Novi, MI 48377","reposts":1,"title":"Stylist"}
 {"company":"Windsor","first_seen":"2026-11-25","id":"paycom:86a556299a52df9931cc3ed2fe9d6004:383966","location":"09 Orland Park - Orland Park, IL 60462","reposts":1,"title":"Assistant Manager"}
 {"company":"Windsor","first_seen":"2026-11-25","id":"paycom:86a556299a52df9931cc3ed2fe9d6004:384082","location":"09 Schaumburg - Schaumburg, IL 60173","reposts":1,"title":"Assistant Manager"}
-{"company":"Windsor","employment":"part_time","first_seen":"2026-11-25","id":"paycom:86a556299a52df9931cc3ed2fe9d6004:384964","location":"22 Jefferson - Louisville, KY 40219","reposts":1,"title":"Stylist"}
+{"closed_at":"2026-12-30","company":"Windsor","employment":"part_time","first_seen":"2026-11-25","id":"paycom:86a556299a52df9931cc3ed2fe9d6004:384964","location":"22 Jefferson - Louisville, KY 40219","reposts":1,"title":"Stylist"}
 {"closed_at":"2026-12-04","company":"Windsor","first_seen":"2026-11-25","id":"paycom:86a556299a52df9931cc3ed2fe9d6004:385831","location":"07 Dallas - Dallas, TX 75240","reposts":1,"title":"Co-Manager"}
 {"company":"Windsor","first_seen":"2026-11-25","id":"paycom:86a556299a52df9931cc3ed2fe9d6004:385835","location":"07 Dallas - Dallas, TX 75240","reposts":1,"title":"Assistant Manager"}
 {"company":"Windsor","first_seen":"2026-11-25","id":"paycom:86a556299a52df9931cc3ed2fe9d6004:385906","location":"11 West Tampa - Tampa, FL 33609","reposts":1,"title":"Assistant Manager"}
@@ -762,8 +762,8 @@
 {"company":"Windsor","first_seen":"2026-11-25","id":"paycom:86a556299a52df9931cc3ed2fe9d6004:527112","location":"29 Wichita - Wichita, KS 67207","reposts":1,"title":"Assistant Manager"}
 {"company":"Windsor","employment":"full_time","first_seen":"2026-11-25","id":"paycom:86a556299a52df9931cc3ed2fe9d6004:527167","location":"32 Bloomington - Bloomington, MN 55425","reposts":1,"title":"Co-Manager"}
 {"company":"Windsor","first_seen":"2026-11-25","id":"paycom:86a556299a52df9931cc3ed2fe9d6004:527559","location":"19 Beavercreek - Beavercreek, OH 45431","title":"Stylist-Seasonal"}
-{"company":"Windsor","employment":"part_time","first_seen":"2026-11-25","id":"paycom:86a556299a52df9931cc3ed2fe9d6004:527564","location":"22 Jefferson - Louisville, KY 40219","reposts":1,"title":"MIT (Manager in Training)"}
-{"company":"Windsor","first_seen":"2026-11-25","id":"paycom:86a556299a52df9931cc3ed2fe9d6004:527568","location":"22 Jefferson - Louisville, KY 40219","title":"Stylist-Seasonal"}
+{"closed_at":"2026-12-30","company":"Windsor","employment":"part_time","first_seen":"2026-11-25","id":"paycom:86a556299a52df9931cc3ed2fe9d6004:527564","location":"22 Jefferson - Louisville, KY 40219","reposts":1,"title":"MIT (Manager in Training)"}
+{"closed_at":"2026-12-30","company":"Windsor","first_seen":"2026-11-25","id":"paycom:86a556299a52df9931cc3ed2fe9d6004:527568","location":"22 Jefferson - Louisville, KY 40219","title":"Stylist-Seasonal"}
 {"company":"Windsor","employment":"part_time","first_seen":"2026-11-25","id":"paycom:86a556299a52df9931cc3ed2fe9d6004:527809","location":"14 Staten Island - Staten Island, NY 10314","reposts":1,"title":"Stock Stylist"}
 {"company":"Windsor","first_seen":"2026-11-25","id":"paycom:86a556299a52df9931cc3ed2fe9d6004:527967","location":"22 Evansville - Evansville, IN 47715","title":"Stylist-Seasonal"}
 {"company":"Windsor","employment":"full_time","first_seen":"2026-11-25","id":"paycom:86a556299a52df9931cc3ed2fe9d6004:527993","location":"02 National City - National City, CA 91950","reposts":1,"title":"Co-Manager"}
@@ -866,7 +866,7 @@
 {"company":"Windsor","first_seen":"2026-11-25","id":"paycom:86a556299a52df9931cc3ed2fe9d6004:541385","location":"20 Jacksonville NC - Jacksonville, NC 28546","reposts":1,"title":"Assistant Manager"}
 {"company":"Windsor","first_seen":"2026-11-25","id":"paycom:86a556299a52df9931cc3ed2fe9d6004:541423","location":"19 Beavercreek - Beavercreek, OH 45431","reposts":1,"title":"Assistant Manager"}
 {"company":"Windsor","employment":"full_time","first_seen":"2026-11-25","id":"paycom:86a556299a52df9931cc3ed2fe9d6004:541471","location":"06 Grandville - Grandville, MI 49418","reposts":1,"title":"Co-Manager"}
-{"company":"Windsor","employment":"full_time","first_seen":"2026-11-25","id":"paycom:86a556299a52df9931cc3ed2fe9d6004:541596","location":"22 Jefferson - Louisville, KY 40219","reposts":1,"title":"Store Manager"}
+{"closed_at":"2026-12-30","company":"Windsor","employment":"full_time","first_seen":"2026-11-25","id":"paycom:86a556299a52df9931cc3ed2fe9d6004:541596","location":"22 Jefferson - Louisville, KY 40219","reposts":1,"title":"Store Manager"}
 {"closed_at":"2026-11-25","company":"Windsor","employment":"part_time","first_seen":"2026-11-25","id":"paycom:86a556299a52df9931cc3ed2fe9d6004:541846","location":"02 Mission Viejo - Mission Viejo, CA 92691","reposts":1,"title":"MIT"}
 {"company":"Windsor","first_seen":"2026-11-25","id":"paycom:86a556299a52df9931cc3ed2fe9d6004:541853","location":"02 Mission Viejo - Mission Viejo, CA 92691","reposts":1,"title":"Assistant Manager"}
 {"company":"Windsor","first_seen":"2026-11-25","id":"paycom:86a556299a52df9931cc3ed2fe9d6004:542013","location":"29 Columbia MO - Columbia, MO 65203","reposts":1,"title":"Assistant Manager"}
@@ -933,7 +933,7 @@
 {"company":"Windsor","first_seen":"2026-11-25","id":"paycom:86a556299a52df9931cc3ed2fe9d6004:548556","location":"06 Auburn Hills - Auburn Hills, MI 48326; 06 Taylor - Taylor, MI 48180; 06 Troy - Troy, MI 48083","reposts":1,"title":"Assistant Manager"}
 {"company":"Windsor","first_seen":"2026-11-25","id":"paycom:86a556299a52df9931cc3ed2fe9d6004:548669","location":"13 Franklin - Franklin, TN 37067","reposts":1,"title":"Assistant Manager"}
 {"company":"Windsor","first_seen":"2026-11-25","id":"paycom:86a556299a52df9931cc3ed2fe9d6004:548863","location":"06 Grand Rapids - Grand Rapids, MI 49512","reposts":1,"title":"Assistant Manager"}
-{"company":"Windsor","first_seen":"2026-11-25","id":"paycom:86a556299a52df9931cc3ed2fe9d6004:548889","location":"22 Jefferson - Louisville, KY 40219","reposts":1,"title":"Assistant Manager"}
+{"closed_at":"2026-12-30","company":"Windsor","first_seen":"2026-11-25","id":"paycom:86a556299a52df9931cc3ed2fe9d6004:548889","location":"22 Jefferson - Louisville, KY 40219","reposts":1,"title":"Assistant Manager"}
 {"company":"Windsor","employment":"full_time","first_seen":"2026-11-25","id":"paycom:86a556299a52df9931cc3ed2fe9d6004:549130","location":"16 East Rutherford - East Rutherford, NJ 07073","reposts":1,"title":"Co-Manager"}
 {"company":"Windsor","employment":"full_time","first_seen":"2026-11-25","id":"paycom:86a556299a52df9931cc3ed2fe9d6004:549234","location":"08 El Paso - El Paso, TX 79925","reposts":1,"title":"Co-Manager"}
 {"company":"Windsor","first_seen":"2026-11-25","id":"paycom:86a556299a52df9931cc3ed2fe9d6004:549260","location":"08 Midland - Midland, TX 79705","reposts":1,"title":"Assistant Manager"}

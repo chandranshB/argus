@@ -21,7 +21,7 @@
 {"company":"Gsos","first_seen":"2026-12-15","id":"rippling:gsos:7ce9b935-643a-4c70-94aa-963c4996f0ce","location":"Walnut Creek, CA","team":"APPs","title":"Physician Assistant"}
 {"company":"Gsos","first_seen":"2026-12-04","id":"rippling:gsos:9efb87c8-98f4-42b4-afee-42239f93bac8","location":"San Ramon, CA","team":"Physical, Occupational, and Hand Therapy","title":"Certified Hand Therapist"}
 {"company":"Gsos","first_seen":"2026-12-04","id":"rippling:gsos:a540b8c8-4f31-4182-9b3c-bc3afeecfbcb","location":"Walnut Creek, CA","team":"Physical, Occupational, and Hand Therapy","title":"Physical Therapist Assistant"}
-{"company":"Gsos","first_seen":"2026-12-04","id":"rippling:gsos:a682eae6-9ed8-43ed-9eb4-27158a10f29c","location":"Capitola, CA","team":"Imaging","title":"X-Ray Tech"}
+{"company":"Gsos","first_seen":"2026-12-04","id":"rippling:gsos:a682eae6-9ed8-43ed-9eb4-27158a10f29c","location":"Watsonville, CA","team":"Imaging","title":"X-Ray Tech"}
 {"company":"Gsos","first_seen":"2026-12-22","id":"rippling:gsos:aeece959-35c5-4806-bdbe-5baff21af7e9","location":"San Jose, CA","team":"Clinic","title":"Clinical Assistant"}
 {"company":"Gsos","first_seen":"2026-12-04","id":"rippling:gsos:b1d71707-6ec4-47ec-8b3b-755acb3930b6","location":"Concord, CA","team":"Physical, Occupational, and Hand Therapy","title":"Physical Therapy Assistant"}
 {"company":"Gsos","first_seen":"2026-12-04","id":"rippling:gsos:b4cdd0a0-f649-4a36-8542-1bc4b86c81c0","location":"Brentwood, CA","team":"Physical, Occupational, and Hand Therapy","title":"Physical Therapy Assistant"}
@@ -32,5 +32,5 @@
 {"company":"Gsos","first_seen":"2026-12-04","id":"rippling:gsos:de59b25d-a354-40fc-b533-7fb2f1b0324b","location":"Fremont, CA","team":"Physical, Occupational, and Hand Therapy","title":"Physical Therapist"}
 {"company":"Gsos","first_seen":"2026-12-04","id":"rippling:gsos:e533974f-1998-4c83-96dd-d88ffba98341","location":"Capitola, CA","team":"Urgent Care","title":"Physician Assistant"}
 {"company":"Gsos","first_seen":"2026-12-15","id":"rippling:gsos:e826815f-b301-4187-bee2-00519e7e2801","location":"Walnut Creek, CA","team":"APPs","title":"Nurse Practitioner"}
-{"company":"Gsos","first_seen":"2026-12-16","id":"rippling:gsos:ec31b04e-42b8-4e8e-9767-6e4c52800e50","location":"Concord, CA","reposts":2,"team":"Physical, Occupational, and Hand Therapy","title":"Front Desk Receptionist"}
+{"closed_at":"2026-12-30","company":"Gsos","first_seen":"2026-12-16","id":"rippling:gsos:ec31b04e-42b8-4e8e-9767-6e4c52800e50","location":"Concord, CA","reposts":2,"team":"Physical, Occupational, and Hand Therapy","title":"Front Desk Receptionist"}
 {"closed_at":"2026-12-10","company":"Gsos","first_seen":"2026-12-04","id":"rippling:gsos:f71b2848-7f26-49b6-aeec-3e828da8f51a","location":"Walnut Creek, CA","team":"Imaging","title":"MRI Authorization Coordinator"}

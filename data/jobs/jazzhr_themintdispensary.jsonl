@@ -4,7 +4,7 @@
 {"closed_at":"2026-12-04","company":"Mint Cannabis","first_seen":"2026-12-03","id":"jazzhr:themintdispensary:1OYvaqyy0n","reposts":1,"title":"Budtender - Northern"}
 {"company":"Mint Cannabis","first_seen":"2026-11-10","id":"jazzhr:themintdispensary:1TznXga5ID","title":"Overnight Budtender - St. Peters"}
 {"closed_at":"2026-12-08","company":"Mint Cannabis","first_seen":"2026-12-05","id":"jazzhr:themintdispensary:1dSSOICBm4","title":"Budtender - Villa Park"}
-{"company":"Mint Cannabis","first_seen":"2026-12-22","id":"jazzhr:themintdispensary:1q4NYVSmmZ","title":"Budtender - Cavecreek"}
+{"company":"Mint Cannabis","first_seen":"2026-12-22","id":"jazzhr:themintdispensary:1q4NYVSmmZ","skills":["bilingual"],"title":"Bilingual Budtender - Cavecreek"}
 {"closed_at":"2026-11-08","company":"Mint Cannabis","first_seen":"2026-10-30","id":"jazzhr:themintdispensary:26wHeDm4QC","title":"Retail Lead - Springhill"}
 {"closed_at":"2026-11-10","company":"Mint Cannabis","first_seen":"2026-10-30","id":"jazzhr:themintdispensary:2BLN2XvwDe","title":"SR. General Manager - Buchanan"}
 {"company":"Mint Cannabis","first_seen":"2026-12-04","id":"jazzhr:themintdispensary:2TKtj4o7jP","title":"Assistant Manager - Brandon"}
@@ -76,7 +76,7 @@
 {"closed_at":"2026-11-08","company":"Mint Cannabis","first_seen":"2026-10-30","id":"jazzhr:themintdispensary:J5aqKhz8IL","title":"Security Guard - Gilbert"}
 {"company":"Mint Cannabis","first_seen":"2026-12-17","id":"jazzhr:themintdispensary:JJb5UCTCpS","title":"Graphic Designer - Tempe"}
 {"closed_at":"2026-12-17","company":"Mint Cannabis","first_seen":"2026-11-16","id":"jazzhr:themintdispensary:K8WqNBpj7F","title":"Post Harvest Technician - Phoenix"}
-{"company":"Mint Cannabis","first_seen":"2026-12-11","id":"jazzhr:themintdispensary:K8w6sYCYEY","title":"Retail Lead - Portage"}
+{"closed_at":"2026-12-30","company":"Mint Cannabis","first_seen":"2026-12-11","id":"jazzhr:themintdispensary:K8w6sYCYEY","title":"Retail Lead - Portage"}
 {"company":"Mint Cannabis","first_seen":"2026-11-24","id":"jazzhr:themintdispensary:KEPsjIQLI5","reposts":1,"title":"Kitchen Manager - Tempe"}
 {"closed_at":"2026-12-28","company":"Mint Cannabis","first_seen":"2026-12-08","id":"jazzhr:themintdispensary:KUf9up8AQk","reposts":1,"title":"SR. General Manager - Buchanan"}
 {"closed_at":"2026-11-16","company":"Mint Cannabis","first_seen":"2026-11-08","id":"jazzhr:themintdispensary:KbnorlipQK","title":"Retail Lead - Coldwater"}
@@ -131,7 +131,7 @@
 {"closed_at":"2026-11-19","company":"Mint Cannabis","first_seen":"2026-10-30","id":"jazzhr:themintdispensary:XpGVXlEpZJ","title":"HR Generalist"}
 {"company":"Mint Cannabis","first_seen":"2026-12-17","id":"jazzhr:themintdispensary:Y52d01SQk8","title":"Store Manager - Tempe"}
 {"company":"Mint Cannabis","first_seen":"2026-12-12","id":"jazzhr:themintdispensary:YOj3Eb56Zx","reposts":1,"title":"Overnight Budtender - Paradise"}
-{"company":"Mint Cannabis","first_seen":"2026-12-28","id":"jazzhr:themintdispensary:YdDDuUPWrU","title":"Budtender - 75th"}
+{"closed_at":"2026-12-30","company":"Mint Cannabis","first_seen":"2026-12-28","id":"jazzhr:themintdispensary:YdDDuUPWrU","title":"Budtender - 75th"}
 {"closed_at":"2026-12-23","company":"Mint Cannabis","first_seen":"2026-12-11","id":"jazzhr:themintdispensary:YiJKvF1ncw","title":"Retail Lead - Sarasota"}
 {"closed_at":"2026-12-28","company":"Mint Cannabis","first_seen":"2026-12-08","id":"jazzhr:themintdispensary:Yz9zMkTIBY","reposts":1,"title":"Area Manager - West Michigan"}
 {"company":"Mint Cannabis","first_seen":"2026-12-28","id":"jazzhr:themintdispensary:Z6L2mOXy28","title":"Cannabis Lead - Coldwater"}
@@ -170,6 +170,7 @@
 {"closed_at":"2026-12-08","company":"Mint Cannabis","first_seen":"2026-11-09","id":"jazzhr:themintdispensary:gOo2bsi4Jl","title":"General Manager - Coldwater"}
 {"company":"Mint Cannabis","first_seen":"2026-12-16","id":"jazzhr:themintdispensary:gVaCr8R4NM","title":"Transfer Driver - Arcadia"}
 {"closed_at":"2026-11-09","company":"Mint Cannabis","first_seen":"2026-10-30","id":"jazzhr:themintdispensary:ggnSDhy1yf","title":"Facilities Manager - Production"}
+{"company":"Mint Cannabis","first_seen":"2026-12-30","id":"jazzhr:themintdispensary:gjCVpmTX4D","title":"Retail Lead -75th"}
 {"closed_at":"2026-12-12","company":"Mint Cannabis","first_seen":"2026-11-09","id":"jazzhr:themintdispensary:gn9o76qpV7","title":"Overnight Budtender - Paradise"}
 {"closed_at":"2026-12-22","company":"Mint Cannabis","first_seen":"2026-12-16","id":"jazzhr:themintdispensary:hOLnGYzdGv","title":"Area Manager - Illinois"}
 {"closed_at":"2026-12-01","company":"Mint Cannabis","first_seen":"2026-11-18","id":"jazzhr:themintdispensary:hRyJNDQ1vs","title":"Retail Lead - Tempe"}
@@ -224,6 +225,7 @@
 {"closed_at":"2026-11-11","company":"Mint Cannabis","first_seen":"2026-11-11","id":"jazzhr:themintdispensary:t0d5J1yFi7","title":"Marketing Administrator"}
 {"company":"Mint Cannabis","first_seen":"2026-12-23","id":"jazzhr:themintdispensary:t0gUNemXaZ","reposts":2,"title":"Budtender - Willowbrook"}
 {"closed_at":"2026-11-08","company":"Mint Cannabis","first_seen":"2026-10-30","id":"jazzhr:themintdispensary:tNO1JwfhDJ","title":"Reliability Tech - Arcadia"}
+{"company":"Mint Cannabis","first_seen":"2026-12-30","id":"jazzhr:themintdispensary:u7EHCkGZyl","title":"BOH Clerk - Mesa"}
 {"closed_at":"2026-11-08","company":"Mint Cannabis","first_seen":"2026-10-30","id":"jazzhr:themintdispensary:u97ry8WbC2","title":"Production Tech - Arcadia"}
 {"closed_at":"2026-12-08","company":"Mint Cannabis","first_seen":"2026-11-10","id":"jazzhr:themintdispensary:uGQp5c7iT2","title":"SR. General Manager - New Buffalo"}
 {"closed_at":"2026-12-18","company":"Mint Cannabis","first_seen":"2026-12-14","id":"jazzhr:themintdispensary:udWhriiZY9","reposts":1,"title":"Retail Lead - Cape Coral"}
