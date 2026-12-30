@@ -32,8 +32,12 @@ def check(key, slug, name):
     scraper.S.cookies.clear()
     control = crawl(key, slug, name)
     diff = delta(first["jobs"], control["jobs"])
+    if not any(diff.values()):
+        first.update(slug=slug, name=name)
+        write(Path(f"scratch/controls/{key}.baseline.json"), first)
     return {"status": "equal" if not any(diff.values()) else "different",
             "counts": [len(x["jobs"]) for x in (first, control)],
+            "body_bytes": [x["size"] for x in (first, control)],
             "calls": [x["requests"] for x in (first, control)],
             "changes": {k: len(v) for k, v in diff.items()},
             "example": first["jobs"][0]["url"]}
@@ -48,18 +52,6 @@ def main():
     path = Path(f"scratch/controls/{args.key}.json")
     path.parent.mkdir(parents=True, exist_ok=True)
     for slug, name in BOARDS[args.key]:
-        if args.key in {"wantedly", "pandape"}:
-            url = (f"https://www.wantedly.com/companies/{slug}/projects" if args.key == "wantedly"
-                   else f"https://{slug}.pandape.infojobs.com.br/Vacancies")
-            try:
-                from bs4 import BeautifulSoup
-
-                page = requests.get(url, timeout=15)
-                soup = BeautifulSoup(page.content, "html.parser")
-                links = [a["href"] for a in soup.select("a[href]") if "/detail/" in a["href"].lower() or "/projects/" in a["href"]]
-                print(json.dumps([slug, page.status_code, len(links), links[:2], soup.get_text(" ", strip=True)[:240]]), flush=True)
-            except requests.RequestException as e:
-                print(type(e).__name__, flush=True)
         scraper.S.cookies.clear()
         try:
             result = check(args.key, slug, name)

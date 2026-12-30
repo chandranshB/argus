@@ -4867,16 +4867,29 @@ def softgarden(s, name):  # Softgarden (<slug>.career.softgarden.de/jobs.feed.js
 def darwinbox(s, name):  # Darwinbox (<slug>.darwinbox.{in,com}/ms/candidateapi/job/alljobs)
     host = s if "." in s else f"{s}.darwinbox.in"
     base = f"https://{host}"
-    d = body(lambda: S.post(f"{base}/ms/candidateapi/job/alljobs",
-                            headers={"Referer": f"{base}/ms/candidatev2/main/careers/allJobs"},
-                            json={}, timeout=TIMEOUT))
-    rows = next((d[k] for k in ("jobs", "data", "message") if isinstance(d.get(k), (list, dict))), None)
-    if isinstance(rows, dict):
-        rows = rows.get("jobs", rows.get("list"))
-    if not isinstance(rows, list):
-        raise ValueError("Missing Darwinbox collection")
+    def listings():
+        seen = set()
+        for page in range(1, 101):
+            payload = {"companyId": "main", "page": page, "limit": 50, "sort_option": "recent"}
+            d = body(lambda: S.post(f"{base}/ms/candidateapi/job/alljobs?companyId=main",
+                                    headers={"Referer": f"{base}/ms/candidatev2/main/careers/allJobs"},
+                                    json=payload, timeout=TIMEOUT))
+            rows = next((d[k] for k in ("jobs", "data", "message") if isinstance(d.get(k), (list, dict))), None)
+            if isinstance(rows, dict):
+                rows = rows.get("jobs", rows.get("list"))
+            if not isinstance(rows, list):
+                raise ValueError("Missing Darwinbox collection")
+            for row in rows:
+                if not row.get("id") or row["id"] in seen:
+                    raise ValueError("Invalid or repeated Darwinbox job ID")
+                seen.add(row["id"])
+                yield row
+            if len(rows) < 50:
+                return
+        raise ValueError("Incomplete Darwinbox pagination")
+
     out = []
-    for j in rows:
+    for j in listings():
         jid = str(j.get("id") or "").strip()
         title = (j.get("designation_display_name") or j.get("title") or j.get("designation_name") or "").strip()
         if not jid or not title:

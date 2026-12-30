@@ -160,3 +160,21 @@ class SchedulingTests(unittest.TestCase):
         item = {"title": "Analyst", "identifier": {"value": 8}}
         with patch.object(scraper, "get", return_value={"numberOfItems": 1, "dataFeedElement": [{"item": item}]}):
             self.assertEqual(scraper.softgarden("example", "Example")[0]["id"], "softgarden:example:8")
+
+    def test_pandape_direct_vacancies_and_pagination(self):
+        pages = [
+            Mock(text='<a href="/detail/1">Designer</a><a rel="next" href="/Vacancies?page=2">Next</a>'),
+            Mock(text='<a href="/Detail/2">Analyst</a>'),
+        ]
+        with patch.object(scraper.S, "get", side_effect=pages) as get:
+            jobs = scraper.pandape("example", "Example")
+        self.assertTrue(get.call_args_list[0].args[0].endswith("/Vacancies"))
+        self.assertEqual([row["title"] for row in jobs], ["Designer", "Analyst"])
+
+    def test_invalid_network_responses(self):
+        with patch.object(scraper, "body", return_value={"message": "not available"}), self.assertRaises(ValueError):
+            scraper.darwinbox("example", "Example")
+        with patch.object(scraper, "get", return_value={"data": None}), self.assertRaises(ValueError):
+            scraper.wantedly("example", "Example")
+        with patch.object(scraper.S, "get", return_value=Mock(text="<html></html>")), self.assertRaises(ValueError):
+            scraper.pandape("example", "Example")
