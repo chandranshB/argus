@@ -16,7 +16,7 @@ BOARDS = {
               ("careers-communitybankna.icims.com", "Community Bank")],
     "jibe": [("www.pepsicojobs.com", "PepsiCo"), ("careers.costco.com", "Costco"),
              ("careers.fedex.com", "FedEx")],
-    "darwinbox": [("gravita", "Gravita Group"), ("emcure", "Emcure Pharmaceuticals"),
+    "darwinbox": [("lighthouse.darwinbox.com", "Lighthouse"), ("emcure", "Emcure Pharmaceuticals"),
                   ("kevahrms", "S H Kelkar")],
     "pandape": [("infojobs", "InfoJobs"), ("gruporocvel", "Grupo Rocvel"),
                 ("redeplusdesupermercados", "Rede Plus")],
@@ -48,6 +48,18 @@ def main():
     path = Path(f"scratch/controls/{args.key}.json")
     path.parent.mkdir(parents=True, exist_ok=True)
     for slug, name in BOARDS[args.key]:
+        if args.key in {"wantedly", "pandape"}:
+            url = (f"https://www.wantedly.com/companies/{slug}/projects" if args.key == "wantedly"
+                   else f"https://{slug}.pandape.infojobs.com.br/Vacancies")
+            try:
+                from bs4 import BeautifulSoup
+
+                page = requests.get(url, timeout=15)
+                soup = BeautifulSoup(page.content, "html.parser")
+                links = [a["href"] for a in soup.select("a[href]") if "/detail/" in a["href"].lower() or "/projects/" in a["href"]]
+                print(json.dumps([slug, page.status_code, len(links), links[:2], soup.get_text(" ", strip=True)[:240]]), flush=True)
+            except requests.RequestException as e:
+                print(type(e).__name__, flush=True)
         scraper.S.cookies.clear()
         try:
             result = check(args.key, slug, name)

@@ -4870,9 +4870,11 @@ def darwinbox(s, name):  # Darwinbox (<slug>.darwinbox.{in,com}/ms/candidateapi/
     d = body(lambda: S.post(f"{base}/ms/candidateapi/job/alljobs",
                             headers={"Referer": f"{base}/ms/candidatev2/main/careers/allJobs"},
                             json={}, timeout=TIMEOUT))
-    rows = (d or {}).get("message") or (d or {}).get("jobs") or (d or {}).get("data") or []
+    rows = next((d[k] for k in ("jobs", "data", "message") if isinstance(d.get(k), (list, dict))), None)
     if isinstance(rows, dict):
-        rows = rows.get("jobs") or rows.get("list") or []
+        rows = rows.get("jobs", rows.get("list"))
+    if not isinstance(rows, list):
+        raise ValueError("Missing Darwinbox collection")
     out = []
     for j in rows:
         jid = str(j.get("id") or "").strip()
@@ -5909,21 +5911,33 @@ def onlyfy(s, name):  # XING Onlyfy (<s>.onlyfy.jobs)
 
 def pandape(s, name):  # Pandape InfoJobs BR (<s>.pandape.infojobs.com.br)
     base = f"https://{s}.pandape.infojobs.com.br"
-    r = S.get(f"{base}/ListVacancies", timeout=TIMEOUT)
-    if not r.ok:
-        r = S.get(f"{base}/Vacancies", timeout=TIMEOUT)
-    r.raise_for_status()
-    soup = BeautifulSoup(r.text, "html.parser")
     out, seen = [], set()
-    for a in soup.select("a[href*='/Detail/']"):
-        href = (a.get("href") or "").strip()
-        m = re.search(r"/Detail/([^/?#]+)", href)
-        title = a.get_text(" ", strip=True)
-        if not m or not title or m.group(1) in seen:
-            continue
-        seen.add(m.group(1))
-        out.append(job("pandape", f"pandape:{s}", m.group(1), name or s, title,
-                       urllib.parse.urljoin(base, href), location="Brazil"))
+    url = f"{base}/Vacancies"
+    pages = set()
+    while url:
+        if url in pages or len(pages) >= 100:
+            raise ValueError("Incomplete Pandape pagination")
+        pages.add(url)
+        r = S.get(url, timeout=TIMEOUT)
+        r.raise_for_status()
+        soup = BeautifulSoup(r.text, "html.parser")
+        before = len(out)
+        for a in soup.select("a[href]"):
+            href = a["href"].strip()
+            m = re.search(r"/detail/([^/?#]+)", href, re.I)
+            if not m or m[1] in seen:
+                continue
+            title = (a.find(["h2", "h3"]) or a).get_text(" ", strip=True)
+            if title:
+                seen.add(m[1])
+                out.append(job("pandape", f"pandape:{s}", m[1], name or s, title,
+                               urllib.parse.urljoin(base, href), location="Brazil"))
+        next_link = soup.select_one('a[rel="next"][href], li.next:not(.disabled) a[href]')
+        url = urllib.parse.urljoin(base, next_link["href"]) if next_link else None
+        if url and (not url.startswith(base + "/") or len(out) == before):
+            raise ValueError("Invalid Pandape next page")
+    if not out:
+        raise ValueError("No recognizable Pandape listings")
     return out
 
 
@@ -5985,7 +5999,9 @@ def wantedly(s, name):  # Wantedly (Japan company projects API)
     for page in range(1, 21):
         d = get("https://www.wantedly.com/api/v1/projects",
                 params={"company_id": s, "type": "recent", "per_page": 10, "page": page})
-        rows = (d or {}).get("data") or []
+        rows = d["data"]
+        if not isinstance(rows, list):
+            raise ValueError("Missing Wantedly collection")
         if not rows:
             break
         for j in rows:

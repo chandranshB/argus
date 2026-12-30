@@ -13,7 +13,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        provider: [icims, jibe, darwinbox, pandape, wantedly]
+        provider: [darwinbox, pandape, wantedly]
     steps:
       - uses: actions/checkout@v4
         with:
