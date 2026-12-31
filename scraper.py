@@ -351,7 +351,7 @@ def body(call, tries=3):  # retries JSON decoding errors and transient network /
 
 # Only complete single-response collections can validate a whole board.
 VALIDATED_ATS = {
-    "greenhouse", "lever", "ashby", "pinpoint", "breezy", "personio", "teamtailor",
+    "greenhouse", "lever", "ashby", "pinpoint", "breezy", "personio",
     "gupy", "hiringthing", "jobylon", "paycor", "jsonld", "talentio", "softgarden",
     "smartrecruiters", "jazzhr", "jobscore", "zoho", "betterteam", "recooty", "loxo", "hireology",
 }
@@ -1360,7 +1360,8 @@ def workable(s, name):  # apply.workable.com/<slug>; many small and mid-size emp
 
 def teamtailor(s, name):  # RSS per company (capped at 100); overflows to /jobs/show_more?page=N turbo-stream HTML
     base = f"https://{s}" if "." in s else f"https://{s}.teamtailor.com"
-    r = collection_get(f"{base}/jobs.rss", timeout=TIMEOUT)
+    # RSS validators can survive removals. Always read the current listing.
+    r = S.get(f"{base}/jobs.rss", timeout=TIMEOUT)
     r.raise_for_status()
     ns, out = {"tt": "https://teamtailor.com/locations"}, []
     seen_ids = set()
@@ -1373,9 +1374,6 @@ def teamtailor(s, name):  # RSS per company (capped at 100); overflows to /jobs/
                        i.findtext("remoteStatus") == "fully", rss_day(i.findtext("pubDate")), desc=text(i.findtext("description")),
                        team=i.findtext("tt:department", "", ns)))
     if len(out) >= 100:
-        state = getattr(_board_request, "state", None)
-        if state is not None:
-            state.pop("etag", None)
         prev_page_ids = set()
         for pg in range(2, 100):
             try:

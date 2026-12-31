@@ -1,8 +1,26 @@
 # ATS retrieval audit
 
-## Live measurements
+## December 31 paired results
 
-One public board per sampled provider. An immediate second GET was sent only when the first response supplied an ETag. Sizes are decoded body bytes excluding headers. Compression, production hit rate and six-hour savings remain unmeasured.
+**91 of 103 provider samples matched on every normalized field with at least one job.** Two differed on repeated full reads, one was empty, five failed during comparison and four had no usable baseline. The [per-provider table](ATS_BASELINES.md) records times, calls, decoded bytes and ID differences for each completed pair. Intervals were 30,811 to 35,571 seconds (8 h 34 min to 9 h 53 min). These observations exceed the six-hour minimum and cannot estimate exact six-hour savings.
+
+- Across 94 completed pairs, 47,420 of 47,462 control records matched exactly. There were 42 missing IDs, 18 extra IDs and no changed fields among shared IDs. The later controls contained 186 additions, 117 edits and 175 removals relative to baseline. Listing disappearance alone does not establish a closure.
+- The 91 nonempty matching pairs used 1,108 calls per side and 1,513,280 fewer decoded bytes than the 295,305,552-byte controls (0.51%). Nine matching HTTP 304 responses accounted for 1,512,798 bytes. The rest can reflect response variability. All nine reused collections were unchanged in the controls, so changed-board validation remains limited.
+- Across all pairs the candidate used 1,135 calls and 308,430,473 bytes versus 1,138 calls and 309,980,998 bytes. All three fewer calls occurred in a mismatched NEOGOV sample and do not count as savings.
+- [Pandapé on GitHub Actions](https://github.com/chandranshB/argus/actions/runs/52899337521) used [the original InfoJobs baseline](https://github.com/chandranshB/argus/actions/runs/52825234365). Both later reads agreed on the same two IDs and all fields, using 35,311 bytes each.
+
+### Discrepancies and retries
+
+Teamtailor returned HTTP 304 on Huel while the unconditional control returned 11 of the previous 15 listings. The candidate would have retained four missing listings. Conditional reuse is now disabled for this provider. Two subsequent unconditional reads matched on all 11 records. The table uses the corrected retest.
+
+BrassRing returned 8 missing and 25 extra IDs on the first pair and 15 missing and 18 extra on repeat, despite 22 calls on each side of the repeat. NEOGOV missed 13 on the first pair and 27 on repeat. On the repeat the candidate stopped after four calls while the control took seven. Both providers already used full traversal without ETags. The results show unstable page coverage. Changes between requests and ordering or pagination instability cannot be separated by this test. The table uses the latest pairs.
+
+Microsoft rejected 1,855 unique IDs against 1,863 advertised. Workday returned HTTP 429. ApplicantPro and iSolved repeatedly returned HTTP 503. NetEase failed without a usable HTTP response. Paycor returned no listings on either read. Fresh public checks also reproduced the four access failures documented below. None of these ten cases establishes parity. No production job files were updated by the benchmark.
+
+## Earlier immediate measurements
+
+
+One public board per sampled provider. An immediate second GET was sent only when the first response supplied an ETag. Sizes are decoded body bytes excluding headers. Compression and fleet-wide hit rates remain unmeasured.
 
 | Provider | Board | First body | Conditional response | Repeat body |
 |---|---|---:|---|---:|
@@ -53,7 +71,7 @@ The control uses the same crawler with conditional requests disabled. Field-by-f
 
 - JOIN moved listings to island-page-data. The original parser returned zero on tuev-seminare. The corrected parser recovered all nine advertised jobs over two public pages and checks the total before accepting the board.
 - Y Combinator returned jobPostings directly under props on hylight. Reading that field recovered 11 jobs from a previously empty result.
-- Hireology now handles missing employment type and checks the final unique count. SmartRecruiters and Hireology only retain validators when page one contains all advertised rows. Teamtailor disables reuse when the RSS feed reaches its 100-row cap.
+- Hireology now handles missing employment type and checks the final unique count. SmartRecruiters and Hireology only retain validators when page one contains all advertised rows. Teamtailor always refreshes its RSS feed after the paired test exposed stale results.
 - Moka returned zero without the cryptography dependency. The same board returned 55 postings with the dependency installed.
 
 ## Additional employer samples
@@ -115,7 +133,7 @@ The [audit-only selections](audit_boards.json) supplement companies.json without
 | eightfold | 13 | pcsx | Capped source, absence inconclusive |
 | amazon | 1 | pmap, get, get | Keep parallel page or detail reads |
 | apple | 1 | S.get, pmap, S.post | Capped source, absence inconclusive |
-| teamtailor | 19 | collection_get, S.get | Revalidate via ETag only for complete collections |
+| teamtailor | 19 | S.get, S.get | Always refresh RSS and overflow pages |
 | personio | 5486 | collection_get | Revalidate via ETag only for complete collections |
 | recruitee | 8 | get | Full JSON read |
 | oracle | 917 | get, pmap, pmap, pmap | Capped source, absence inconclusive |

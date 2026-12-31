@@ -43,9 +43,12 @@ def report():
             if compare.exists():
                 pair = json.loads(compare.read_text(encoding="utf8"))
                 status = pair["status"]
+                if key in {"teamtailor", "brassring", "neogov"}:
+                    status += " (retest, see ATS_AUDIT.md)"
                 results.append((key, pair))
             elif (ROOT / f"{key}.compare.error").exists():
-                status = "Comparison failed"
+                message = (ROOT / f"{key}.compare.error").read_text(encoding="utf8")
+                status = "Failed: " + ("timeout" if "timed out after" in message else message.split(" for url:")[0][:90])
             print(f"| {key} | {r['slug']} | {len(r['jobs'])} | {r['requests']} | {r['size']} | {'Yes' if r['state'].get('etag') else 'No'} | {status} |")
         elif not config.get(key) and key not in samples:
             print(f"| {key} | {fixtures.get(key, 'No direct fixture')} | - | - | - | - | No configured board |")
@@ -64,15 +67,18 @@ def report():
     if not results:
         return
     print("\n## Paired results\n")
-    print("Changes count additions, field edits and removals relative to baseline. Differences count missing IDs, differing fields by ID and extra IDs relative to the control. Byte and request differences are control minus candidate. Timing is measured between start times.\n")
-    print("| ATS | Elapsed seconds | Changes (+/edit/-) | Differences (missing/edit/extra) | HTTP 304 | Calls saved | Body bytes saved |")
-    print("|---|---:|---|---|---|---:|---:|")
+    print("All intervals are actual seconds since the initial observation. The minimum wait is six hours. Changes show additions, edits and removals in the later control relative to baseline. Differences show missing IDs, changed records and extra IDs in the candidate relative to that control. Matched counts require identical normalized records. Calls and decoded bytes are candidate / full. Savings are full minus candidate and can reflect live page variation. A 304 marks conditional reuse.\n")
+    print("| ATS | Seconds | Matched | Changes (+/edit/-) | Differences (missing/edit/extra) | 304 | Calls | Calls saved | Bytes | Bytes saved |")
+    print("|---|---:|---:|---|---|---|---:|---:|---:|---:|")
     for key, pair in results:
         def counts(group, result=pair):
             return "/".join(str(len(result[group][k])) for k in ("new", "updated", "removed"))
 
         hit = pair["candidate"]["state"].get("hit", False)
-        print(f"| {key} | {pair['interval']:.1f} | {counts('changes')} | {counts('differences')} | {hit} | {pair['requests_saved']} | {pair['bytes_saved']} |")
+        a, b = pair["candidate"], pair["full"]
+        matched = len(b["jobs"]) - len(pair["differences"]["new"]) - len(pair["differences"]["updated"])
+        print(f"| {key} | {pair['interval']:.1f} | {matched} | {counts('changes')} | {counts('differences')} | {hit} | "
+              f"{a['requests']}/{b['requests']} | {pair['requests_saved']} | {a['size']}/{b['size']} | {pair['bytes_saved']} |")
 
 
 if __name__ == "__main__":

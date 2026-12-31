@@ -222,3 +222,14 @@ class SchedulingTests(unittest.TestCase):
             self.assertEqual(pair["status"], "equal")
             self.assertEqual(pair["changes"]["removed"], ["old"])
             self.assertEqual(pair["changes"]["new"], ["new"])
+
+    def test_teamtailor_rechecks_removed_jobs_despite_etag(self):
+        from benchmark_ats import crawl
+
+        prior = {"jobs": [{"id": "teamtailor:test:old"}], "state": {"etag": '"stale"'}}
+        response = Mock(status_code=200, headers={"ETag": '"stale"'}, content=b"<rss><channel/></rss>")
+        with patch("requests.Session.send", return_value=response) as send:
+            result = crawl("teamtailor", "test", "Test", prior)
+        self.assertNotIn("teamtailor", scraper.VALIDATED_ATS)
+        self.assertNotIn("If-None-Match", send.call_args.args[0].headers)
+        self.assertEqual(result["jobs"], [])
