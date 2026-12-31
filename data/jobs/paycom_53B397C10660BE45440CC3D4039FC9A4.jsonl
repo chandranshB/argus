@@ -77,7 +77,7 @@
 {"closed_at":"2026-12-18","company":"Kettle Cuisine","first_seen":"2026-11-25","id":"paycom:53B397C10660BE45440CC3D4039FC9A4:201485","location":"Lynn Plant - Lynn, MA 01901","title":"Packaging Operator-1"}
 {"closed_at":"2026-12-18","company":"Kettle Cuisine","first_seen":"2026-11-25","id":"paycom:53B397C10660BE45440CC3D4039FC9A4:201494","location":"Lynn Plant - Lynn, MA 01901","title":"Packaging Operator-2"}
 {"closed_at":"2026-12-22","company":"Kettle Cuisine","first_seen":"2026-11-25","id":"paycom:53B397C10660BE45440CC3D4039FC9A4:201526","location":"Lynn Plant - Lynn, MA 01901","title":"Material Handler - 3rd shift"}
-{"company":"Kettle Cuisine","first_seen":"2026-11-25","id":"paycom:53B397C10660BE45440CC3D4039FC9A4:201649","location":"Lynn Plant - Lynn, MA 01901","remote":true,"skills":["supply_chain"],"title":"Director Supply Chain Finance"}
+{"closed_at":"2026-12-31","company":"Kettle Cuisine","first_seen":"2026-11-25","id":"paycom:53B397C10660BE45440CC3D4039FC9A4:201649","location":"Lynn Plant - Lynn, MA 01901","remote":true,"skills":["supply_chain"],"title":"Director Supply Chain Finance"}
 {"company":"Kettle Cuisine","first_seen":"2026-11-25","id":"paycom:53B397C10660BE45440CC3D4039FC9A4:201667","location":"Everett Plant - Everett, WA 98203","title":"Technical Services Manager - Customer Supplier Assurance"}
 {"company":"Kettle Cuisine","first_seen":"2026-11-25","id":"paycom:53B397C10660BE45440CC3D4039FC9A4:201680","location":"Savage Plant - Savage, MD 20763; Lynn Plant - Lynn, MA 01901","skills":["supply_chain"],"title":"Technical Services Manager - Supply Chain"}
 {"closed_at":"2026-12-18","company":"Kettle Cuisine","first_seen":"2026-11-25","id":"paycom:53B397C10660BE45440CC3D4039FC9A4:201690","location":"Everett Plant - Everett, WA 98203","title":"Process Development Technologist"}
@@ -127,3 +127,4 @@
 {"company":"Kettle Cuisine","first_seen":"2026-12-29","id":"paycom:53B397C10660BE45440CC3D4039FC9A4:207527","location":"Green Bay Plant - Green Bay, WI 54303","reposts":1,"title":"Packaging Associate - 3rd Shift"}
 {"company":"Kettle Cuisine","first_seen":"2026-12-29","id":"paycom:53B397C10660BE45440CC3D4039FC9A4:207537","location":"Green Bay Plant - Green Bay, WI 54303","reposts":1,"title":"Kitchen Machine Operator - 3rd Shift"}
 {"company":"Kettle Cuisine","first_seen":"2026-12-29","id":"paycom:53B397C10660BE45440CC3D4039FC9A4:207554","location":"Green Bay Plant - Green Bay, WI 54303","reposts":2,"title":"Packaging Associate - 2nd Shift"}
+{"company":"Kettle Cuisine","first_seen":"2026-12-31","id":"paycom:53B397C10660BE45440CC3D4039FC9A4:207628","location":"Lynn Plant - Lynn, MA 01901","title":"Maintenance Technician - 2nd shift"}

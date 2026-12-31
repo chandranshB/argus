@@ -35,7 +35,7 @@
 {"company":"Huntleigh USA","first_seen":"2026-06-30","id":"paycom:0764A8492067FBC1649C6BCF249495EB:216586","location":"EAST BOSTON, MA 02128","title":"CABIN CLEANER SUPERVISOR"}
 {"company":"Huntleigh USA","first_seen":"2026-07-14","id":"paycom:0764A8492067FBC1649C6BCF249495EB:220953","location":"PITTSBURGH, PA 15231","title":"CABIN CLEANER"}
 {"company":"Huntleigh USA","first_seen":"2026-07-14","id":"paycom:0764A8492067FBC1649C6BCF249495EB:220958","location":"PITTSBURGH, PA 15231","title":"JANITOR"}
-{"company":"Huntleigh USA","first_seen":"2026-07-18","id":"paycom:0764A8492067FBC1649C6BCF249495EB:222056","location":"NORFOLK, VA 23518","title":"WHEELCHAIR AGENT"}
+{"closed_at":"2026-12-31","company":"Huntleigh USA","first_seen":"2026-07-18","id":"paycom:0764A8492067FBC1649C6BCF249495EB:222056","location":"NORFOLK, VA 23518","title":"WHEELCHAIR AGENT"}
 {"company":"Huntleigh USA","first_seen":"2026-07-21","id":"paycom:0764A8492067FBC1649C6BCF249495EB:222820","location":"HOUSTON, TX 77061","title":"CABIN CLEANER (OVERNIGHT)"}
 {"closed_at":"2026-12-02","company":"Huntleigh USA","employment":"part_time","first_seen":"2026-07-24","id":"paycom:0764A8492067FBC1649C6BCF249495EB:224402","location":"KENNER, LA 70062","title":"WHEELCHAIR AGENT (PART TIME)"}
 {"company":"Huntleigh USA","first_seen":"2026-07-30","id":"paycom:0764A8492067FBC1649C6BCF249495EB:226076","location":"HOUSTON, TX 77061","title":"JANITOR  (FULL TIME)"}
@@ -73,7 +73,7 @@
 {"company":"Huntleigh USA","first_seen":"2026-11-25","id":"paycom:0764A8492067FBC1649C6BCF249495EB:244105","location":"St. Louis, MO 63145","title":"WHEELCHAIR AGENT"}
 {"closed_at":"2026-12-23","company":"Huntleigh USA","first_seen":"2026-12-22","id":"paycom:0764A8492067FBC1649C6BCF249495EB:244258","location":"PHOENIX, AZ 85034","reposts":2,"title":"CABIN CLEANER OVERNIGHT)"}
 {"company":"Huntleigh USA","first_seen":"2026-10-09","id":"paycom:0764A8492067FBC1649C6BCF249495EB:244278","location":"PHOENIX, AZ 85034","title":"INTERNATIONAL CABIN CLEANER (AIR FRANCE)"}
-{"company":"Huntleigh USA","first_seen":"2026-10-13","id":"paycom:0764A8492067FBC1649C6BCF249495EB:245052","location":"DULLES, VA 20166","title":"AIRCRAFT SECURITY SEARCH (PT & FT)"}
+{"closed_at":"2026-12-31","company":"Huntleigh USA","first_seen":"2026-10-13","id":"paycom:0764A8492067FBC1649C6BCF249495EB:245052","location":"DULLES, VA 20166","title":"AIRCRAFT SECURITY SEARCH (PT & FT)"}
 {"company":"Huntleigh USA","employment":"part_time","first_seen":"2026-11-25","id":"paycom:0764A8492067FBC1649C6BCF249495EB:245220","location":"BIRMINGHAM, AL 35212","reposts":1,"title":"PASSENGER SERVICES AGENT (PART TIME)"}
 {"company":"Huntleigh USA","employment":"part_time","first_seen":"2026-10-21","id":"paycom:0764A8492067FBC1649C6BCF249495EB:245434","location":"HOUSTON, TX 77032","title":"PART TIME CABIN CLEANER (BUSH)"}
 {"company":"Huntleigh USA","first_seen":"2026-10-16","id":"paycom:0764A8492067FBC1649C6BCF249495EB:245745","location":"KENT, WA 98032","title":"CABIN CLEANER SUPERVISOR (FT & PT)"}
@@ -118,6 +118,7 @@
 {"company":"Huntleigh USA","first_seen":"2026-12-23","id":"paycom:0764A8492067FBC1649C6BCF249495EB:259422","location":"LAS VEGAS, NV 89120","title":"SECURITY OFFICER"}
 {"company":"Huntleigh USA","first_seen":"2026-12-28","id":"paycom:0764A8492067FBC1649C6BCF249495EB:259852","location":"HOUSTON, TX 77032","title":"CABIN CLEANER SUPERVISOR"}
 {"company":"Huntleigh USA","first_seen":"2026-12-29","id":"paycom:0764A8492067FBC1649C6BCF249495EB:260072","location":"CLEVELAND, OH 44135","title":"ELECTRIC CART DRIVER"}
+{"company":"Huntleigh USA","first_seen":"2026-12-31","id":"paycom:0764A8492067FBC1649C6BCF249495EB:260289","location":"NORFOLK, VA 23518","reposts":1,"title":"WHEELCHAIR AGENT"}
 {"company":"Huntleigh USA","first_seen":"2026-11-25","id":"paycom:0764A8492067FBC1649C6BCF249495EB:28612","location":"Irving, TX 75062","reposts":1,"title":"CHARTER SCREENER"}
 {"company":"Huntleigh USA","first_seen":"2026-11-25","id":"paycom:0764A8492067FBC1649C6BCF249495EB:28677","location":"PANAMA CITY, FL 32409","title":"WHEELCHAIR AGENT"}
 {"company":"Huntleigh USA","first_seen":"2026-11-25","id":"paycom:0764A8492067FBC1649C6BCF249495EB:32204","location":"NORFOLK, VA 23518","title":"Janitor/Evening Shift"}

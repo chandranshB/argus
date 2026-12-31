@@ -82,7 +82,7 @@
 {"closed_at":"2026-12-26","company":"Five Star Holding","first_seen":"2026-11-25","id":"paycom:9B109B810771CA9D9B7AD4690EF1E27D:134433","location":"Houston, TX 77041-2620","title":"Mechanic Technician (FPK)"}
 {"company":"Five Star Holding","first_seen":"2026-11-25","id":"paycom:9B109B810771CA9D9B7AD4690EF1E27D:135031","location":"Houston, TX 77041-2620","reposts":2,"title":"Inspector Assistant (FPK)"}
 {"closed_at":"2026-12-10","company":"Five Star Holding","first_seen":"2026-11-26","id":"paycom:9B109B810771CA9D9B7AD4690EF1E27D:135161","location":"Houston, TX 77041","title":"Production Supervisor (PFC)"}
-{"company":"Five Star Holding","first_seen":"2026-12-01","id":"paycom:9B109B810771CA9D9B7AD4690EF1E27D:135644","location":"Houston, TX 77041-7736; Houston, TX 77041","skills":["employee_relations"],"title":"Employee Relations Specialist"}
+{"closed_at":"2026-12-31","company":"Five Star Holding","first_seen":"2026-12-01","id":"paycom:9B109B810771CA9D9B7AD4690EF1E27D:135644","location":"Houston, TX 77041-7736; Houston, TX 77041","skills":["employee_relations"],"title":"Employee Relations Specialist"}
 {"company":"Five Star Holding","first_seen":"2026-12-01","id":"paycom:9B109B810771CA9D9B7AD4690EF1E27D:135739","location":"Houston, TX 77041","reposts":3,"title":"Extrusion Operator Assistant (STP)"}
 {"closed_at":"2026-12-04","company":"Five Star Holding","employment":"full_time","first_seen":"2026-12-02","id":"paycom:9B109B810771CA9D9B7AD4690EF1E27D:135937","location":"Houston, TX 77041-2620","skills":["forklift"],"title":"Forklift Operator (FPK)"}
 {"company":"Five Star Holding","employment":"full_time","first_seen":"2026-12-03","id":"paycom:9B109B810771CA9D9B7AD4690EF1E27D:136459","location":"Houston, TX 77041","reposts":1,"skills":["forklift"],"title":"Forklift Operator (STP)"}
@@ -127,5 +127,8 @@
 {"company":"Five Star Holding","first_seen":"2026-12-23","id":"paycom:9B109B810771CA9D9B7AD4690EF1E27D:144221","location":"Houston, TX 77041","title":"Logistics Shift Lead (STP)"}
 {"closed_at":"2026-12-28","company":"Five Star Holding","employment":"full_time","first_seen":"2026-12-23","id":"paycom:9B109B810771CA9D9B7AD4690EF1E27D:144279","location":"Houston, TX 77041","title":"Custodian (PFC)"}
 {"company":"Five Star Holding","employment":"full_time","first_seen":"2026-12-24","id":"paycom:9B109B810771CA9D9B7AD4690EF1E27D:144337","location":"Houston, TX 77041","reposts":1,"title":"Plant Technician (PFC)"}
-{"company":"Five Star Holding","employment":"full_time","first_seen":"2026-12-24","id":"paycom:9B109B810771CA9D9B7AD4690EF1E27D:144384","location":"Houston, TX 77041","reposts":1,"title":"Plant Technician (UPK)"}
+{"closed_at":"2026-12-31","company":"Five Star Holding","employment":"full_time","first_seen":"2026-12-24","id":"paycom:9B109B810771CA9D9B7AD4690EF1E27D:144384","location":"Houston, TX 77041","reposts":1,"title":"Plant Technician (UPK)"}
 {"company":"Five Star Holding","first_seen":"2026-12-28","id":"paycom:9B109B810771CA9D9B7AD4690EF1E27D:144617","location":"Houston, TX 77041","reposts":2,"title":"Material Handler (UPK)"}
+{"company":"Five Star Holding","first_seen":"2026-12-31","id":"paycom:9B109B810771CA9D9B7AD4690EF1E27D:145628","location":"Houston, TX 77041","title":"Operator Assistant Lamination (PFC)"}
+{"company":"Five Star Holding","first_seen":"2026-12-31","id":"paycom:9B109B810771CA9D9B7AD4690EF1E27D:145641","location":"Houston, TX 77041","title":"Material Handler Lamination (PFC)"}
+{"company":"Five Star Holding","employment":"full_time","first_seen":"2026-12-31","id":"paycom:9B109B810771CA9D9B7AD4690EF1E27D:145707","location":"Houston, TX 77041","reposts":1,"title":"Pelletizing Operator (PFC)"}

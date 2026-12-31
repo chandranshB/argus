@@ -6,6 +6,7 @@
 {"company":"Scicom","employment":"full_time","first_seen":"2026-11-08","id":"recooty:scicom:assistant-manager-nestjs-developers-backend-sc432","title":"Assistant Manager - NestJS Developers (Backend)"}
 {"company":"Scicom","employment":"full_time","first_seen":"2026-11-08","id":"recooty:scicom:assistant-manager-operations-korean-speaker-sc404","title":"Assistant Manager - Operations (Korean Speaker)"}
 {"company":"Scicom","employment":"full_time","first_seen":"2026-12-30","id":"recooty:scicom:assistant-manager-project-management-office-sc499","skills":["project_management"],"title":"Assistant Manager - Project Management Office"}
+{"company":"Scicom","employment":"full_time","first_seen":"2026-12-31","id":"recooty:scicom:assistant-manager-software-engineer-sc502","title":"Assistant Manager – Software Engineer"}
 {"company":"Scicom","employment":"full_time","first_seen":"2026-12-24","id":"recooty:scicom:associate-solution-architect-vulnerability-assessment-analyst-sc498","title":"Associate Solution Architect – Vulnerability Assessment Analyst"}
 {"company":"Scicom","employment":"full_time","first_seen":"2026-11-08","id":"recooty:scicom:azure-data-engineer-sc473","skills":["azure"],"title":"Azure Data Engineer"}
 {"company":"Scicom","employment":"full_time","first_seen":"2026-11-08","id":"recooty:scicom:billing-validation-operation-data-analyst-power-bi-mandarin-support-sc452","title":"Billing Validation Operation & Data Analyst (Power BI) - Mandarin Support"}
@@ -33,7 +34,8 @@
 {"company":"Scicom","employment":"full_time","first_seen":"2026-11-08","id":"recooty:scicom:executive-customer-service-sc247","skills":["customer_service"],"title":"Executive - Customer Service"}
 {"company":"Scicom","employment":"full_time","first_seen":"2026-11-08","id":"recooty:scicom:executive-customer-service-sc287","skills":["customer_service"],"title":"Executive Customer Service"}
 {"company":"Scicom","employment":"full_time","first_seen":"2026-12-23","id":"recooty:scicom:executive-customer-service-spm-fresh-graduates-sc491","skills":["customer_service"],"title":"Executive Customer Service (SPM & Fresh Graduates)"}
-{"company":"Scicom","employment":"full_time","first_seen":"2026-11-08","id":"recooty:scicom:executive-customer-support-bangsar-7-months-project-sc469","title":"Executive Customer Support - Bangsar (9 months project)"}
+{"company":"Scicom","employment":"full_time","first_seen":"2026-11-08","id":"recooty:scicom:executive-customer-support-bangsar-7-months-project-sc469","title":"Executive Customer Support - Bangsar"}
+{"company":"Scicom","employment":"full_time","first_seen":"2026-12-31","id":"recooty:scicom:executive-customer-support-bangsar-sc505","title":"Executive Customer Support - Bangsar"}
 {"company":"Scicom","employment":"full_time","first_seen":"2026-11-08","id":"recooty:scicom:executive-customer-support-kl-6-months-contract-sc454","title":"Executive Customer Support - Telco (KL) - 6 months Contract"}
 {"company":"Scicom","employment":"full_time","first_seen":"2026-11-08","id":"recooty:scicom:executive-customer-support-kuching-6-months-contract-sc354","title":"Executive Customer Support (Kuching) - Short Term Contract"}
 {"company":"Scicom","employment":"full_time","first_seen":"2026-12-23","id":"recooty:scicom:executive-customer-support-kuching-short-term-contract-sc492","title":"Executive Customer Support - Kuching - Short Term Contract"}
@@ -71,10 +73,12 @@
 {"company":"Scicom","employment":"full_time","first_seen":"2026-11-08","id":"recooty:scicom:full-stack-developer-sc351","title":"Full Stack Developer"}
 {"company":"Scicom","employment":"full_time","first_seen":"2026-11-08","id":"recooty:scicom:general-java-developer-mandarin-support-sc444","skills":["java"],"title":"General Java Developer (Mandarin Support)"}
 {"company":"Scicom","employment":"full_time","first_seen":"2026-11-08","id":"recooty:scicom:general-python-engineer-sc445","skills":["python"],"title":"General Python Engineer"}
+{"company":"Scicom","employment":"full_time","first_seen":"2026-12-31","id":"recooty:scicom:ict-assistant-manager-project-management-office-sc501","skills":["project_management"],"title":"ICT Assistant Manager – Project Management Office"}
 {"closed_at":"2026-11-11","company":"Scicom","employment":"full_time","first_seen":"2026-11-08","id":"recooty:scicom:international-sales-manager-sc435","title":"International Sales Manager (Telecoms) – IoT & Travel SIM Solutions (Mandarin Speaking)"}
 {"company":"Scicom","employment":"full_time","first_seen":"2026-11-08","id":"recooty:scicom:it-operations-application-support-engineer-sc378","title":"IT Operations & Application Support Engineer (Mandarin and English support)"}
 {"company":"Scicom","employment":"full_time","first_seen":"2026-11-08","id":"recooty:scicom:it-operations-engineer-english-and-mandarin-sc438","title":"IT Operations Engineer  - (English and Mandarin)"}
 {"closed_at":"2026-11-23","company":"Scicom","employment":"full_time","first_seen":"2026-11-08","id":"recooty:scicom:japanese-interpreter-japanese-english-sc476","title":"Japanese Interpreter (Japanese-English)"}
+{"company":"Scicom","employment":"full_time","first_seen":"2026-12-31","id":"recooty:scicom:manager-devsecops-sc503","title":"Manager – DevSecOps"}
 {"company":"Scicom","employment":"full_time","first_seen":"2026-11-08","id":"recooty:scicom:manager-ict-governance-compliance-sc443","title":"Manager – ICT Governance & Compliance"}
 {"company":"Scicom","employment":"full_time","first_seen":"2026-12-24","id":"recooty:scicom:manager-ict-security-architecture-sc493","title":"Manager – ICT Security Architecture"}
 {"company":"Scicom","employment":"full_time","first_seen":"2026-11-08","id":"recooty:scicom:manager-project-management-office-sc401","skills":["project_management"],"title":"Manager - Project Management Office"}
@@ -103,6 +107,7 @@
 {"company":"Scicom","employment":"full_time","first_seen":"2026-11-08","id":"recooty:scicom:specialist-it-operations-support-specialist-english-mandarin-support-sc425","title":"Specialist IT Operations Support Specialist (English & Mandarin Support)"}
 {"company":"Scicom","employment":"full_time","first_seen":"2026-11-08","id":"recooty:scicom:specialist-junior-devops-engineer-sc372","title":"Specialist - Junior DevOps Engineer"}
 {"company":"Scicom","employment":"full_time","first_seen":"2026-11-08","id":"recooty:scicom:specialist-network-operation-centre-kuala-lumpur-sc417","title":"Specialist – Network Operation Centre (Kuala Lumpur)"}
+{"company":"Scicom","employment":"full_time","first_seen":"2026-12-31","id":"recooty:scicom:specialist-quality-assurance-engineer-sc504","title":"Specialist – Quality Assurance Engineer"}
 {"company":"Scicom","employment":"full_time","first_seen":"2026-11-08","id":"recooty:scicom:specialist-quality-assurance-mandarin-cantonese-language-support-sc362","title":"Specialist - Regional Quality Assurance (Mandarin & Cantonese Language Support)"}
 {"company":"Scicom","employment":"full_time","first_seen":"2026-11-08","id":"recooty:scicom:specialist-senior-visual-algorithm-engineer-sc397","title":"Specialist Senior Visual Algorithm Engineer"}
 {"company":"Scicom","employment":"full_time","first_seen":"2026-11-08","id":"recooty:scicom:specialist-service-delivery-coordinator-anz-sc367","title":"Specialist – Vendor Management Coordinator - ANZ"}

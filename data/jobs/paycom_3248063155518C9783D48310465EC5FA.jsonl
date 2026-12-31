@@ -191,7 +191,7 @@
 {"closed_at":"2026-12-15","company":"MEDIKO","first_seen":"2026-12-08","id":"paycom:3248063155518C9783D48310465EC5FA:563668","location":"Nisqually Correctional Facility - Olympia, WA 98513","title":"Substance Use Disorder Counselor"}
 {"closed_at":"2026-12-22","company":"MEDIKO","first_seen":"2026-12-08","id":"paycom:3248063155518C9783D48310465EC5FA:563684","location":"Nisqually Correctional Facility - Olympia, WA 98513","title":"Registered Nurse AM SHIFT - PT"}
 {"company":"MEDIKO","first_seen":"2026-12-08","id":"paycom:3248063155518C9783D48310465EC5FA:563705","location":"Nisqually Correctional Facility - Olympia, WA 98513","title":"Registered Nurse PM SHIFT - PT"}
-{"company":"MEDIKO","first_seen":"2026-12-08","id":"paycom:3248063155518C9783D48310465EC5FA:563734","location":"San Benito County Jail - Hollister, CA 95023","title":"Registered Nurse PM SHIFT"}
+{"closed_at":"2026-12-31","company":"MEDIKO","first_seen":"2026-12-08","id":"paycom:3248063155518C9783D48310465EC5FA:563734","location":"San Benito County Jail - Hollister, CA 95023","title":"Registered Nurse PM SHIFT"}
 {"closed_at":"2026-12-28","company":"MEDIKO","first_seen":"2026-12-08","id":"paycom:3248063155518C9783D48310465EC5FA:563745","location":"San Benito County Jail - Hollister, CA 95023","title":"Licensed Practical Nurse AM SHIFT"}
 {"closed_at":"2026-12-28","company":"MEDIKO","first_seen":"2026-12-08","id":"paycom:3248063155518C9783D48310465EC5FA:563754","location":"San Benito County Jail - Hollister, CA 95023","title":"Licensed Practical Nurse AM SHIFT - PT"}
 {"closed_at":"2026-12-28","company":"MEDIKO","first_seen":"2026-12-08","id":"paycom:3248063155518C9783D48310465EC5FA:563767","location":"San Benito County Jail - Hollister, CA 95023","title":"Licensed Practical Nurse PM SHIFT"}
@@ -264,7 +264,7 @@
 {"company":"MEDIKO","first_seen":"2026-12-12","id":"paycom:3248063155518C9783D48310465EC5FA:565605","location":"Shasta County Jail - Redding, CA 96001","title":"Licensed Mental Health Professional-PRN"}
 {"company":"MEDIKO","first_seen":"2026-12-12","id":"paycom:3248063155518C9783D48310465EC5FA:565620","location":"Shasta County Jail - Redding, CA 96001","reposts":1,"title":"Licensed Practical Nurse-PRN"}
 {"company":"MEDIKO","first_seen":"2026-12-12","id":"paycom:3248063155518C9783D48310465EC5FA:565634","location":"Shasta County Jail - Redding, CA 96001","title":"Registered Nurse-PRN"}
-{"company":"MEDIKO","first_seen":"2026-12-12","id":"paycom:3248063155518C9783D48310465EC5FA:565646","location":"San Benito County Jail - Hollister, CA 95023","reposts":1,"title":"Licensed Practical Nurse-PRN"}
+{"closed_at":"2026-12-31","company":"MEDIKO","first_seen":"2026-12-12","id":"paycom:3248063155518C9783D48310465EC5FA:565646","location":"San Benito County Jail - Hollister, CA 95023","reposts":1,"title":"Licensed Practical Nurse-PRN"}
 {"company":"MEDIKO","first_seen":"2026-12-12","id":"paycom:3248063155518C9783D48310465EC5FA:565669","location":"San Benito County Jail - Hollister, CA 95023","title":"Registered Nurse-PRN"}
 {"company":"MEDIKO","first_seen":"2026-12-12","id":"paycom:3248063155518C9783D48310465EC5FA:565680","location":"Nisqually Correctional Facility - Olympia, WA 98513","reposts":1,"title":"Licensed Practical Nurse-PRN"}
 {"company":"MEDIKO","first_seen":"2026-12-12","id":"paycom:3248063155518C9783D48310465EC5FA:565690","location":"Nisqually Correctional Facility - Olympia, WA 98513","title":"Registered Nurse-PRN"}
@@ -274,7 +274,7 @@
 {"company":"MEDIKO","first_seen":"2026-12-12","id":"paycom:3248063155518C9783D48310465EC5FA:565740","location":"CA Administrative Office - San Jose, CA 95131","title":"Licensed Practical Nurse Corporate-West"}
 {"company":"MEDIKO","first_seen":"2026-12-12","id":"paycom:3248063155518C9783D48310465EC5FA:565748","location":"CA Administrative Office - San Jose, CA 95131","title":"Registered Nurse Corporate-West"}
 {"company":"MEDIKO","first_seen":"2026-12-15","id":"paycom:3248063155518C9783D48310465EC5FA:565904","location":"Athens Clarke County Jail - Athens, GA 30605","reposts":1,"title":"Physician, Medical Director"}
-{"closed_at":"2026-12-22","company":"MEDIKO","first_seen":"2026-12-15","id":"paycom:3248063155518C9783D48310465EC5FA:566001","location":"Cowlitz County Correctional Facilities - Longview, WA 98632","reposts":1,"skills":["patient_care"],"title":"Registered Nurse PM SHIFT"}
+{"company":"MEDIKO","first_seen":"2026-12-15","id":"paycom:3248063155518C9783D48310465EC5FA:566001","location":"Cowlitz County Correctional Facilities - Longview, WA 98632","reposts":1,"title":"Registered Nurse PM SHIFT"}
 {"company":"MEDIKO","first_seen":"2026-12-15","id":"paycom:3248063155518C9783D48310465EC5FA:566060","location":"Nisqually Correctional Facility - Olympia, WA 98513","title":"Licensed Practical Nurse AM SHIFT - PT"}
 {"company":"MEDIKO","first_seen":"2026-12-15","id":"paycom:3248063155518C9783D48310465EC5FA:566070","location":"Nisqually Correctional Facility - Olympia, WA 98513","title":"Licensed Practical Nurse PM SHIFT"}
 {"company":"MEDIKO","first_seen":"2026-12-15","id":"paycom:3248063155518C9783D48310465EC5FA:566083","location":"Nisqually Correctional Facility - Olympia, WA 98513","title":"Licensed Practical Nurse PM SHIFT - PT"}
@@ -314,7 +314,7 @@
 {"company":"MEDIKO","first_seen":"2026-12-28","id":"paycom:3248063155518C9783D48310465EC5FA:568872","location":"South Correctional Entity (SCORE) - Des Moines, WA 98198","reposts":1,"title":"Registered Nurse AM SHIFT"}
 {"closed_at":"2026-12-30","company":"MEDIKO","first_seen":"2026-12-29","id":"paycom:3248063155518C9783D48310465EC5FA:569051","location":"Roanoke City Jail - Roanoke, VA 24016","reposts":1,"title":"Licensed Practical Nurse AM SHIFT"}
 {"closed_at":"2026-12-30","company":"MEDIKO","first_seen":"2026-12-29","id":"paycom:3248063155518C9783D48310465EC5FA:569227","location":"Athens Clarke County Jail - Athens, GA 30605","title":"Dentist"}
-{"company":"MEDIKO","first_seen":"2026-12-29","id":"paycom:3248063155518C9783D48310465EC5FA:569232","location":"Athens Clarke County Jail - Athens, GA 30605","reposts":2,"skills":["patient_care"],"title":"Registered Nurse AM SHIFT"}
+{"company":"MEDIKO","first_seen":"2026-12-29","id":"paycom:3248063155518C9783D48310465EC5FA:569232","location":"Athens Clarke County Jail - Athens, GA 30605","reposts":2,"title":"Registered Nurse Day Shift"}
 {"company":"MEDIKO","first_seen":"2026-12-29","id":"paycom:3248063155518C9783D48310465EC5FA:569248","location":"Piedmont Regional Jail - Farmville, VA 23901","reposts":2,"skills":["patient_care"],"title":"Registered Nurse PM SHIFT"}
 {"company":"MEDIKO","first_seen":"2026-12-29","id":"paycom:3248063155518C9783D48310465EC5FA:569265","location":"Shasta County Jail - Redding, CA 96001","reposts":1,"title":"Licensed Mental Health Professional AM SHIFT"}
 {"company":"MEDIKO","first_seen":"2026-12-30","id":"paycom:3248063155518C9783D48310465EC5FA:569577","location":"Portsmouth City Jail - Portsmouth, VA 23701","reposts":1,"title":"Licensed Practical Nurse MID SHIFT"}
