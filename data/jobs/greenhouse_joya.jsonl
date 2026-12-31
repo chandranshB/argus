@@ -55,8 +55,8 @@
 {"closed_at":"2026-10-27","company":"Joya","first_seen":"2026-10-01","id":"greenhouse:joya:7981574003","location":"Versailles et alentours","posted":"2026-08-31","team":"Joya - ADV","title":"AIDE A DOMICILE H/F"}
 {"closed_at":"2026-10-27","company":"Joya","first_seen":"2026-10-01","id":"greenhouse:joya:7981575003","location":"Sartrouville","posted":"2026-08-31","team":"Joya - ADV","title":"Assistant(e) de vie  H/F"}
 {"company":"Joya","first_seen":"2026-10-30","id":"greenhouse:joya:7981577003","location":"Fontenay le Fleury","posted":"2026-08-31","skills":["sap"],"team":"Joya - ADV","title":"Assistant(e) de vie H/F"}
-{"company":"Joya","first_seen":"2026-10-30","id":"greenhouse:joya:7981578003","location":"Versailles","posted":"2026-08-31","skills":["sap"],"team":"Joya - ADV","title":"ASSISTANT(E) DE VIE H/F"}
-{"company":"Joya","first_seen":"2026-10-30","id":"greenhouse:joya:7981579003","location":"Versailles","posted":"2026-08-31","skills":["sap"],"team":"Joya - ADV","title":"AUXILIAIRE DE VIE H/F"}
+{"closed_at":"2026-12-31","company":"Joya","first_seen":"2026-10-30","id":"greenhouse:joya:7981578003","location":"Versailles","posted":"2026-08-31","skills":["sap"],"team":"Joya - ADV","title":"ASSISTANT(E) DE VIE H/F"}
+{"closed_at":"2026-12-31","company":"Joya","first_seen":"2026-10-30","id":"greenhouse:joya:7981579003","location":"Versailles","posted":"2026-08-31","skills":["sap"],"team":"Joya - ADV","title":"AUXILIAIRE DE VIE H/F"}
 {"closed_at":"2026-10-27","company":"Joya","first_seen":"2026-10-01","id":"greenhouse:joya:7981580003","location":"Montesson","posted":"2026-08-31","team":"Joya - ADV","title":"Assistant(e) de vie  H/F"}
 {"closed_at":"2026-10-13","company":"Joya","first_seen":"2026-10-01","id":"greenhouse:joya:7983195003","location":"Toulon","posted":"2026-09-01","team":"Joya - ADV","title":"Aide aux personnes âgée H/F"}
 {"closed_at":"2026-10-09","company":"Joya","first_seen":"2026-10-01","id":"greenhouse:joya:7983196003","location":"la valette du var","posted":"2026-09-01","team":"Joya - ADV","title":"Aide à domicile H/F"}
@@ -639,9 +639,9 @@
 {"closed_at":"2026-12-22","company":"Joya","first_seen":"2026-12-14","id":"greenhouse:joya:8234138003","location":"Digne-les-Bains","posted":"2026-12-14","reposts":10,"team":"Joya - Opérations (RS, Coordo et Stagiaires / Alternants RH)","title":"Responsable de secteur d'aide à domicile (H/F)"}
 {"closed_at":"2026-12-22","company":"Joya","first_seen":"2026-12-14","id":"greenhouse:joya:8234166003","location":"Grenoble","posted":"2026-12-14","reposts":5,"team":"Joya - Opérations (RS, Coordo et Stagiaires / Alternants RH)","title":"Responsable d'agence d'aide à domicile H/F"}
 {"closed_at":"2026-12-22","company":"Joya","first_seen":"2026-12-15","id":"greenhouse:joya:8235442003","location":"Grenoble","posted":"2026-12-15","reposts":11,"team":"Joya - Opérations (RS, Coordo et Stagiaires / Alternants RH)","title":"Responsable de Secteur d'aide à domicile (H/F)"}
-{"company":"Joya","first_seen":"2026-12-16","id":"greenhouse:joya:8236756003","location":"Marseille","posted":"2026-12-16","reposts":89,"team":"Joya - ADV","title":"Aide à domicile H/F"}
-{"company":"Joya","first_seen":"2026-12-16","id":"greenhouse:joya:8236759003","location":"Marseille","posted":"2026-12-16","reposts":18,"team":"Joya - ADV","title":"Assistant de vie H/F"}
-{"company":"Joya","first_seen":"2026-12-16","id":"greenhouse:joya:8236760003","location":"Marseille","posted":"2026-12-16","reposts":131,"team":"Joya - ADV","title":"Auxiliaire de vie H/F"}
+{"closed_at":"2026-12-31","company":"Joya","first_seen":"2026-12-16","id":"greenhouse:joya:8236756003","location":"Marseille","posted":"2026-12-16","reposts":89,"team":"Joya - ADV","title":"Aide à domicile H/F"}
+{"closed_at":"2026-12-31","company":"Joya","first_seen":"2026-12-16","id":"greenhouse:joya:8236759003","location":"Marseille","posted":"2026-12-16","reposts":18,"team":"Joya - ADV","title":"Assistant de vie H/F"}
+{"closed_at":"2026-12-31","company":"Joya","first_seen":"2026-12-16","id":"greenhouse:joya:8236760003","location":"Marseille","posted":"2026-12-16","reposts":131,"team":"Joya - ADV","title":"Auxiliaire de vie H/F"}
 {"company":"Joya","first_seen":"2026-12-18","id":"greenhouse:joya:8238453003","location":"Villefranche sur Saône","posted":"2026-12-18","reposts":90,"team":"Joya - ADV","title":"Aide à domicile H/F"}
 {"company":"Joya","first_seen":"2026-12-18","id":"greenhouse:joya:8238454003","location":"Jassans Riottier","posted":"2026-12-18","reposts":132,"team":"Joya - ADV","title":"Auxiliaire de vie H/F"}
 {"company":"Joya","first_seen":"2026-12-19","id":"greenhouse:joya:8239745003","location":"villeurbanne","posted":"2026-12-19","reposts":133,"team":"Joya - ADV","title":"Auxiliaire de vie H/F"}
@@ -705,3 +705,7 @@
 {"company":"Joya","first_seen":"2026-12-30","id":"greenhouse:joya:8246565003","location":"Forcalquier","posted":"2026-12-30","skills":["sap"],"team":"Joya - ADV","title":"Auxiliaire de vie Nuit"}
 {"company":"Joya","first_seen":"2026-12-30","id":"greenhouse:joya:8246614003","location":"Grenoble","posted":"2026-12-30","reposts":7,"team":"Joya - Opérations (RS, Coordo et Stagiaires / Alternants RH)","title":"Responsable d'agence d'aide à domicile H/F"}
 {"company":"Joya","first_seen":"2026-12-30","id":"greenhouse:joya:8246694003","location":"Digne-les-Bains","posted":"2026-12-30","reposts":13,"team":"Joya - Opérations (RS, Coordo et Stagiaires / Alternants RH)","title":"Responsable de secteur d'aide à domicile (H/F)"}
+{"company":"Joya","first_seen":"2026-12-31","id":"greenhouse:joya:8247600003","location":"Versailles","posted":"2026-12-31","reposts":156,"skills":["sap"],"team":"Joya - ADV","title":"AUXILIAIRE DE VIE H/F"}
+{"company":"Joya","first_seen":"2026-12-31","id":"greenhouse:joya:8247730003","location":"Marseille","posted":"2026-12-31","reposts":102,"team":"Joya - ADV","title":"Aide à domicile H/F"}
+{"company":"Joya","first_seen":"2026-12-31","id":"greenhouse:joya:8247731003","location":"Marseille","posted":"2026-12-31","reposts":21,"team":"Joya - ADV","title":"Assistant de vie H/F"}
+{"company":"Joya","first_seen":"2026-12-31","id":"greenhouse:joya:8247732003","location":"Marseille","posted":"2026-12-31","reposts":156,"team":"Joya - ADV","title":"Auxiliaire de vie H/F"}

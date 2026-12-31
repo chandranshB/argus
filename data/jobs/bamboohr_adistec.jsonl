@@ -31,7 +31,7 @@
 {"company":"Adistec","employment":"part_time","first_seen":"2026-11-24","id":"bamboohr:adistec:844","location":"Miami, Florida","team":"Customer Support","title":"IT Support Technician - L1"}
 {"company":"Adistec","employment":"full_time","first_seen":"2026-11-24","id":"bamboohr:adistec:845","location":"Quito, Pichincha","team":"Engineering","title":"Engineering Sales Specialist"}
 {"company":"Adistec","employment":"full_time","first_seen":"2026-11-24","id":"bamboohr:adistec:846","location":"Quito, Pichincha","team":"Engineering","title":"Engineering Sales Specialist"}
-{"company":"Adistec","employment":"full_time","first_seen":"2026-11-26","id":"bamboohr:adistec:848","location":"santiago, Región Metropolitana","team":"Engineering","title":"Engineering Sales Specialist"}
+{"closed_at":"2026-12-31","company":"Adistec","employment":"full_time","first_seen":"2026-11-26","id":"bamboohr:adistec:848","location":"santiago, Región Metropolitana","team":"Engineering","title":"Engineering Sales Specialist"}
 {"company":"Adistec","employment":"full_time","first_seen":"2026-12-02","id":"bamboohr:adistec:849","location":"Bogota, Bogota","team":"Administration","title":"Accounting Specialist"}
 {"company":"Adistec","employment":"full_time","first_seen":"2026-12-02","id":"bamboohr:adistec:850","location":"Lima, Lima","team":"Administration","title":"Accounting Specialist"}
 {"company":"Adistec","employment":"full_time","first_seen":"2026-12-03","id":"bamboohr:adistec:851","location":"Miami, Florida","team":"Administration","title":"Administrative Assistant"}
@@ -46,5 +46,5 @@
 {"company":"Adistec","employment":"full_time","first_seen":"2026-12-23","id":"bamboohr:adistec:864","remote":true,"team":"Marketing","title":"Marketing Manager"}
 {"company":"Adistec","employment":"full_time","first_seen":"2026-12-23","id":"bamboohr:adistec:865","location":"Mexico, CDMX","reposts":1,"skills":["accounts_payable"],"team":"Administration","title":"Accounts Payable Specialist"}
 {"closed_at":"2026-12-30","company":"Adistec","employment":"full_time","first_seen":"2026-12-29","id":"bamboohr:adistec:866","location":"Miami, Florida","team":"Sales","title":"Sales Director"}
-{"company":"Adistec","employment":"full_time","first_seen":"2026-12-29","id":"bamboohr:adistec:867","location":"Miami, Florida","team":"Sales","title":"Sales Director"}
+{"closed_at":"2026-12-31","company":"Adistec","employment":"full_time","first_seen":"2026-12-29","id":"bamboohr:adistec:867","location":"Miami, Florida","team":"Sales","title":"Sales Director"}
 {"company":"Adistec","employment":"contract","first_seen":"2026-12-30","id":"bamboohr:adistec:868","remote":true,"team":"HR","title":"HR Coordinator"}

@@ -123,7 +123,7 @@
 {"company":"Five Star Holding","employment":"internship","first_seen":"2026-12-22","id":"paycom:9B109B810771CA9D9B7AD4690EF1E27D:144015","location":"Houston, TX 77041","title":"Co-Op R&D Technical Support"}
 {"company":"Five Star Holding","first_seen":"2026-12-22","id":"paycom:9B109B810771CA9D9B7AD4690EF1E27D:144028","location":"Houston, TX 77041","title":"Senior Business Systems Manager"}
 {"company":"Five Star Holding","employment":"full_time","first_seen":"2026-12-22","id":"paycom:9B109B810771CA9D9B7AD4690EF1E27D:144035","location":"Houston, TX 77041","skills":["erp"],"title":"EDI & ERP Support Specialist"}
-{"company":"Five Star Holding","first_seen":"2026-12-23","id":"paycom:9B109B810771CA9D9B7AD4690EF1E27D:144097","location":"Houston, TX 77041","title":"Mechanical Engineer (PFC)"}
+{"closed_at":"2026-12-31","company":"Five Star Holding","first_seen":"2026-12-23","id":"paycom:9B109B810771CA9D9B7AD4690EF1E27D:144097","location":"Houston, TX 77041","title":"Mechanical Engineer (PFC)"}
 {"company":"Five Star Holding","first_seen":"2026-12-23","id":"paycom:9B109B810771CA9D9B7AD4690EF1E27D:144221","location":"Houston, TX 77041","title":"Logistics Shift Lead (STP)"}
 {"closed_at":"2026-12-28","company":"Five Star Holding","employment":"full_time","first_seen":"2026-12-23","id":"paycom:9B109B810771CA9D9B7AD4690EF1E27D:144279","location":"Houston, TX 77041","title":"Custodian (PFC)"}
 {"company":"Five Star Holding","employment":"full_time","first_seen":"2026-12-24","id":"paycom:9B109B810771CA9D9B7AD4690EF1E27D:144337","location":"Houston, TX 77041","reposts":1,"title":"Plant Technician (PFC)"}
@@ -132,3 +132,4 @@
 {"company":"Five Star Holding","first_seen":"2026-12-31","id":"paycom:9B109B810771CA9D9B7AD4690EF1E27D:145628","location":"Houston, TX 77041","title":"Operator Assistant Lamination (PFC)"}
 {"company":"Five Star Holding","first_seen":"2026-12-31","id":"paycom:9B109B810771CA9D9B7AD4690EF1E27D:145641","location":"Houston, TX 77041","title":"Material Handler Lamination (PFC)"}
 {"company":"Five Star Holding","employment":"full_time","first_seen":"2026-12-31","id":"paycom:9B109B810771CA9D9B7AD4690EF1E27D:145707","location":"Houston, TX 77041","reposts":1,"title":"Pelletizing Operator (PFC)"}
+{"company":"Five Star Holding","first_seen":"2026-12-31","id":"paycom:9B109B810771CA9D9B7AD4690EF1E27D:145845","location":"Houston, TX 77041","reposts":2,"title":"Press Operator Assistant (STP)"}

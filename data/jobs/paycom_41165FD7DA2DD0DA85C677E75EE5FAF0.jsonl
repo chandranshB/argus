@@ -646,7 +646,7 @@
 {"company":"Planet Fitness","first_seen":"2026-12-16","id":"paycom:41165FD7DA2DD0DA85C677E75EE5FAF0:409637","location":"Blaine II BLNII - Blaine, MN 55449","reposts":70,"skills":["customer_service"],"title":"Customer Service Rep"}
 {"company":"Planet Fitness","employment":"full_time","first_seen":"2026-12-16","id":"paycom:41165FD7DA2DD0DA85C677E75EE5FAF0:409650","location":"Blaine II BLNII - Blaine, MN 55449","reposts":37,"title":"Team Lead"}
 {"company":"Planet Fitness","first_seen":"2026-12-16","id":"paycom:41165FD7DA2DD0DA85C677E75EE5FAF0:409663","location":"Blaine II BLNII - Blaine, MN 55449","reposts":29,"title":"Trainer"}
-{"company":"Planet Fitness","employment":"full_time","first_seen":"2026-12-16","id":"paycom:41165FD7DA2DD0DA85C677E75EE5FAF0:409709","location":"Stillwater STL - Stillwater, MN 55082","reposts":37,"title":"Team Lead"}
+{"closed_at":"2026-12-31","company":"Planet Fitness","employment":"full_time","first_seen":"2026-12-16","id":"paycom:41165FD7DA2DD0DA85C677E75EE5FAF0:409709","location":"Stillwater STL - Stillwater, MN 55082","reposts":37,"title":"Team Lead"}
 {"company":"Planet Fitness","first_seen":"2026-12-16","id":"paycom:41165FD7DA2DD0DA85C677E75EE5FAF0:409741","location":"Broadmoor BR - Baton Rouge, LA 70815","reposts":73,"skills":["customer_service"],"title":"Customer Service Rep"}
 {"company":"Planet Fitness","employment":"full_time","first_seen":"2026-12-16","id":"paycom:41165FD7DA2DD0DA85C677E75EE5FAF0:409756","location":"Broadmoor BR - Baton Rouge, LA 70815","reposts":39,"title":"Team Lead"}
 {"company":"Planet Fitness","first_seen":"2026-12-16","id":"paycom:41165FD7DA2DD0DA85C677E75EE5FAF0:409771","location":"Broadmoor BR - Baton Rouge, LA 70815","reposts":31,"title":"Trainer"}
@@ -703,7 +703,7 @@
 {"company":"Planet Fitness","first_seen":"2026-12-28","id":"paycom:41165FD7DA2DD0DA85C677E75EE5FAF0:414420","location":"Norfolk NOR - Norfolk, NE 68701","reposts":89,"skills":["customer_service"],"title":"Customer Service Rep"}
 {"company":"Planet Fitness","first_seen":"2026-12-28","id":"paycom:41165FD7DA2DD0DA85C677E75EE5FAF0:414427","location":"Norfolk NOR - Norfolk, NE 68701","reposts":41,"title":"Trainer"}
 {"company":"Planet Fitness","employment":"full_time","first_seen":"2026-12-28","id":"paycom:41165FD7DA2DD0DA85C677E75EE5FAF0:414433","location":"Norfolk NOR - Norfolk, NE 68701","reposts":61,"title":"Team Lead"}
-{"company":"Planet Fitness","employment":"full_time","first_seen":"2026-12-28","id":"paycom:41165FD7DA2DD0DA85C677E75EE5FAF0:414489","location":"Lakeville LKV - Lakeville, MN 55044","reposts":61,"title":"Team Lead"}
+{"closed_at":"2026-12-31","company":"Planet Fitness","employment":"full_time","first_seen":"2026-12-28","id":"paycom:41165FD7DA2DD0DA85C677E75EE5FAF0:414489","location":"Lakeville LKV - Lakeville, MN 55044","reposts":61,"title":"Team Lead"}
 {"company":"Planet Fitness","first_seen":"2026-12-28","id":"paycom:41165FD7DA2DD0DA85C677E75EE5FAF0:414497","location":"Rosemount RMT - Rosemount, MN 55068","reposts":1,"skills":["customer_service"],"title":"Customer Service Rep - Evenings and Weekends"}
 {"company":"Planet Fitness","first_seen":"2026-12-29","id":"paycom:41165FD7DA2DD0DA85C677E75EE5FAF0:414561","location":"Rosemount RMT - Rosemount, MN 55068","skills":["customer_service"],"title":"Customer Service Rep - Weekends"}
 {"company":"Planet Fitness","employment":"full_time","first_seen":"2026-12-28","id":"paycom:41165FD7DA2DD0DA85C677E75EE5FAF0:414582","location":"Sunray SR - St Paul, MN 55119","reposts":61,"title":"Team Lead"}
@@ -739,6 +739,7 @@
 {"company":"Planet Fitness","first_seen":"2026-12-31","id":"paycom:41165FD7DA2DD0DA85C677E75EE5FAF0:415142","location":"New Iberia NI - New Iberia, LA 70560","reposts":39,"skills":["customer_service"],"title":"Overnight"}
 {"company":"Planet Fitness","employment":"full_time","first_seen":"2026-12-31","id":"paycom:41165FD7DA2DD0DA85C677E75EE5FAF0:415149","location":"New Iberia NI - New Iberia, LA 70560","reposts":66,"title":"Team Lead"}
 {"company":"Planet Fitness","first_seen":"2026-12-31","id":"paycom:41165FD7DA2DD0DA85C677E75EE5FAF0:415156","location":"New Iberia NI - New Iberia, LA 70560","reposts":43,"title":"Trainer"}
+{"company":"Planet Fitness","employment":"full_time","first_seen":"2026-12-31","id":"paycom:41165FD7DA2DD0DA85C677E75EE5FAF0:415242","location":"Marshfield MF - Marshfield, WI 54449","reposts":53,"title":"Club Manager"}
 {"company":"Planet Fitness","first_seen":"2026-10-04","id":"paycom:41165FD7DA2DD0DA85C677E75EE5FAF0:86009","location":"Cedar Rapids CR - Cedar Rapids, IA 52405","title":"5AM Morning Opener"}
 {"company":"Planet Fitness","first_seen":"2026-11-25","id":"paycom:41165FD7DA2DD0DA85C677E75EE5FAF0:87494","location":"Waterloo WL - Waterloo, IA 50702","reposts":3,"title":"Cleaner"}
 {"company":"Planet Fitness","first_seen":"2026-10-04","id":"paycom:41165FD7DA2DD0DA85C677E75EE5FAF0:90993","location":"Cedar Rapids CR - Cedar Rapids, IA 52405","skills":["customer_service"],"title":"Weekends Only Customer Service Rep"}

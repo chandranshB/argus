@@ -20,7 +20,7 @@
 {"company":"VON","employment":"part_time","first_seen":"2026-11-12","id":"jobvite:von:o225Afwt","title":"Client Service Associate (CSA) - Planning & Scheduling - Part-time 0.7"}
 {"company":"VON","employment":"part_time","first_seen":"2026-11-08","id":"jobvite:von:o2MAAfwI","title":"Registered Nurse (RN) - Part-time 0.5, Evenings"}
 {"closed_at":"2026-11-09","company":"VON","employment":"part_time","first_seen":"2026-11-08","id":"jobvite:von:o2NVAfw4","title":"Activity Aide, Adult Day Program - Part-time 0.4"}
-{"company":"VON","employment":"part_time","first_seen":"2026-11-25","id":"jobvite:von:o2bFAfwc","title":"Personal Support Worker (PSW), Assisted Living - Part-time 0.4"}
+{"closed_at":"2026-12-31","company":"VON","employment":"part_time","first_seen":"2026-11-25","id":"jobvite:von:o2bFAfwc","title":"Personal Support Worker (PSW), Assisted Living - Part-time 0.4"}
 {"company":"VON","first_seen":"2026-11-25","id":"jobvite:von:o2e8AfwI","title":"Registered Nurse (RN), SANE - Casual"}
 {"closed_at":"2026-12-18","company":"VON","first_seen":"2026-11-08","id":"jobvite:von:o3FYAfw0","title":"Administrative Assistant I, Meals on Wheels - Casual"}
 {"company":"VON","employment":"part_time","first_seen":"2026-12-08","id":"jobvite:von:o3FbBfwe","title":"Home Helper - Part-time 0.4"}
@@ -36,6 +36,7 @@
 {"closed_at":"2026-12-10","company":"VON","first_seen":"2026-11-18","id":"jobvite:von:o467AfwB","reposts":1,"title":"Personal Support Worker (PSW), Assisted Living - Casual"}
 {"company":"VON","first_seen":"2026-11-18","id":"jobvite:von:o477AfwC","title":"Licensed Practical Nurse (LPN) - Full-time"}
 {"company":"VON","first_seen":"2026-11-08","id":"jobvite:von:o4AyAfww","title":"Registered Nurse (RN) - Full-time"}
+{"company":"VON","first_seen":"2026-12-31","id":"jobvite:von:o4JgBfwo","reposts":3,"title":"Registered Practical Nurse (RPN), Visiting Nursing - Full-time"}
 {"closed_at":"2026-11-27","company":"VON","employment":"part_time","first_seen":"2026-10-30","id":"jobvite:von:o4cyAfw8","title":"Licensed Practical Nurse (LPN) - Part-time 0.8"}
 {"closed_at":"2026-11-18","company":"VON","first_seen":"2026-11-08","id":"jobvite:von:o4kSyfwy","title":"Licensed Practical Nurse (LPN) - Full-time"}
 {"company":"VON","first_seen":"2026-12-10","id":"jobvite:von:o4uvAfwn","reposts":1,"title":"Registered Nurse (RN), Visiting Nursing - Full-time"}
@@ -350,6 +351,7 @@
 {"company":"VON","first_seen":"2026-11-25","id":"jobvite:von:opPFAfwd","title":"Registered Nurse (RN), Visiting Nursing - Full-time"}
 {"company":"VON","first_seen":"2026-10-30","id":"jobvite:von:opWezfwS","title":"Licensed Practical Nurse (LPN) - Full-time"}
 {"company":"VON","first_seen":"2026-12-30","id":"jobvite:von:opWhBfwX","title":"VON Virtual Job Fair - Ontario"}
+{"company":"VON","employment":"contract","first_seen":"2026-12-31","id":"jobvite:von:opYhBfwZ","reposts":2,"title":"Personal Support Worker (PSW), Assisted Living - Temporary, Full-time"}
 {"company":"VON","employment":"part_time","first_seen":"2026-11-25","id":"jobvite:von:opjGAfwI","title":"Registered Practical Nurse (RPN), Visiting Nursing - Part-time 0.8"}
 {"company":"VON","first_seen":"2026-12-22","id":"jobvite:von:opxfBfww","skills":["bilingual"],"title":"Administrative Assistant I (Bilingual), Branch Operations - Full-time"}
 {"closed_at":"2026-12-08","company":"VON","first_seen":"2026-11-25","id":"jobvite:von:oq05AfwP","title":"Workforce Management Analyst - Full-time"}
@@ -407,6 +409,6 @@
 {"closed_at":"2026-12-21","company":"VON","first_seen":"2026-11-25","id":"jobvite:von:ozCQAfwl","title":"Personal Support Worker (PSW), Assisted Living - Full-time"}
 {"closed_at":"2026-12-30","company":"VON","employment":"part_time","first_seen":"2026-11-25","id":"jobvite:von:ozN4AfwK","title":"Personal Support Worker (PSW), Assisted Living - Part-time 0.5"}
 {"closed_at":"2026-12-29","company":"VON","first_seen":"2026-12-02","id":"jobvite:von:ozP9BfwS","title":"Personal Support Worker (PSW), Adult Day Program - Full-time"}
-{"company":"VON","employment":"contract","first_seen":"2026-12-04","id":"jobvite:von:ozYbBfw3","title":"Nurse Practitioner (NP) - Temporary, Full-time"}
+{"closed_at":"2026-12-31","company":"VON","employment":"contract","first_seen":"2026-12-04","id":"jobvite:von:ozYbBfw3","title":"Nurse Practitioner (NP) - Temporary, Full-time"}
 {"company":"VON","employment":"part_time","first_seen":"2026-11-08","id":"jobvite:von:ozf0Afw8","title":"Personal Support Worker 'HCT' eHomecare, Pediatric/Palliative, Nights/Weekends - Part-time 0.6"}
 {"closed_at":"2026-11-25","company":"VON","first_seen":"2026-11-25","id":"jobvite:von:ozh5Afwf","title":"Personal Support Worker (PSW), Assisted Living - Full-time"}

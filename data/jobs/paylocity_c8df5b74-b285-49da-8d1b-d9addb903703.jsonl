@@ -5,12 +5,12 @@
 {"company":"Takkion","first_seen":"2026-11-25","id":"paylocity:c8df5b74-b285-49da-8d1b-d9addb903703:2900635","location":"Traveling","posted":"2026-05-13","title":"Construction Foreman"}
 {"company":"Takkion","first_seen":"2026-11-25","id":"paylocity:c8df5b74-b285-49da-8d1b-d9addb903703:3148083","location":"United States","posted":"2026-11-05","team":"Construction","title":"Field Engineer (Construction Services)"}
 {"company":"Takkion","first_seen":"2026-11-25","id":"paylocity:c8df5b74-b285-49da-8d1b-d9addb903703:3437491","location":"Tyler","posted":"2025-07-23","title":"Operations & Maintenance Technician (O&R)"}
-{"company":"Takkion","first_seen":"2026-11-25","id":"paylocity:c8df5b74-b285-49da-8d1b-d9addb903703:3466886","location":"Full Travel","posted":"2026-12-10","title":"Maintenance Traveling Wind Technician (EXPERIENCED Only)"}
+{"company":"Takkion","first_seen":"2026-11-25","id":"paylocity:c8df5b74-b285-49da-8d1b-d9addb903703:3466886","location":"Full Travel","posted":"2026-12-31","team":"Maintenance","title":"Maintenance Traveling Wind Technician (EXPERIENCED Only)"}
 {"company":"Takkion","first_seen":"2026-11-25","id":"paylocity:c8df5b74-b285-49da-8d1b-d9addb903703:3683821","location":"Sioux Falls, SD","posted":"2026-08-10","title":"Shop Technican"}
 {"closed_at":"2026-12-05","company":"Takkion","first_seen":"2026-11-25","id":"paylocity:c8df5b74-b285-49da-8d1b-d9addb903703:3723598","location":"Memphis, TN","posted":"2026-11-13","title":"Site Receiver I - FSL"}
-{"company":"Takkion","first_seen":"2026-11-25","id":"paylocity:c8df5b74-b285-49da-8d1b-d9addb903703:3810507","location":"Traveling","posted":"2026-12-10","title":"GE LOTO Certified Traveling Wind Technician"}
-{"company":"Takkion","first_seen":"2026-11-25","id":"paylocity:c8df5b74-b285-49da-8d1b-d9addb903703:3810522","location":"Traveling","posted":"2026-12-10","title":"SGRE Troubleshooters"}
-{"company":"Takkion","first_seen":"2026-11-25","id":"paylocity:c8df5b74-b285-49da-8d1b-d9addb903703:3810558","location":"Traveling","posted":"2026-12-10","remote":true,"title":"SGRE Maintenance Tech"}
+{"closed_at":"2026-12-31","company":"Takkion","first_seen":"2026-11-25","id":"paylocity:c8df5b74-b285-49da-8d1b-d9addb903703:3810507","location":"Traveling","posted":"2026-12-10","title":"GE LOTO Certified Traveling Wind Technician"}
+{"company":"Takkion","first_seen":"2026-11-25","id":"paylocity:c8df5b74-b285-49da-8d1b-d9addb903703:3810522","location":"Traveling","posted":"2026-12-31","title":"SGRE Troubleshooters"}
+{"closed_at":"2026-12-31","company":"Takkion","first_seen":"2026-11-25","id":"paylocity:c8df5b74-b285-49da-8d1b-d9addb903703:3810558","location":"Traveling","posted":"2026-12-10","remote":true,"title":"SGRE Maintenance Tech"}
 {"company":"Takkion","first_seen":"2026-11-25","id":"paylocity:c8df5b74-b285-49da-8d1b-d9addb903703:3856847","location":"Traveling","posted":"2026-08-27","remote":true,"team":"Construction/BESS","title":"Renewables Estimator - Construction"}
 {"closed_at":"2026-12-11","company":"Takkion","first_seen":"2026-11-25","id":"paylocity:c8df5b74-b285-49da-8d1b-d9addb903703:3857072","location":"Traveling","posted":"2026-01-21","team":"Construction/BESS","title":"BESS Site Manager - Construction"}
 {"company":"Takkion","first_seen":"2026-11-25","id":"paylocity:c8df5b74-b285-49da-8d1b-d9addb903703:3857199","location":"United States","posted":"2026-08-27","team":"Construction/BESS","title":"BESS Project Manager - Construction"}
@@ -32,7 +32,7 @@
 {"closed_at":"2026-12-11","company":"Takkion","first_seen":"2026-11-25","id":"paylocity:c8df5b74-b285-49da-8d1b-d9addb903703:3966631","location":"Traveling","posted":"2026-08-25","team":"Construction","title":"BESS Assistant Project Manager - Construction Services"}
 {"company":"Takkion","first_seen":"2026-11-25","id":"paylocity:c8df5b74-b285-49da-8d1b-d9addb903703:4008117","location":"Pipestone, MN","posted":"2026-06-08","title":"Operations & Maintenance Technician (O&R)"}
 {"company":"Takkion","first_seen":"2026-11-25","id":"paylocity:c8df5b74-b285-49da-8d1b-d9addb903703:4008176","location":"Jefferson, IA","posted":"2026-03-17","title":"Operations & Maintenance Technician (O&R)"}
-{"company":"Takkion","first_seen":"2026-11-25","id":"paylocity:c8df5b74-b285-49da-8d1b-d9addb903703:4037563","location":"Traveling","posted":"2026-12-10","team":"Maintenance","title":"AW3000 Maintenance Traveling Wind Technician"}
+{"closed_at":"2026-12-31","company":"Takkion","first_seen":"2026-11-25","id":"paylocity:c8df5b74-b285-49da-8d1b-d9addb903703:4037563","location":"Traveling","posted":"2026-12-10","team":"Maintenance","title":"AW3000 Maintenance Traveling Wind Technician"}
 {"company":"Takkion","first_seen":"2026-11-25","id":"paylocity:c8df5b74-b285-49da-8d1b-d9addb903703:4078033","location":"Traveling","posted":"2026-04-10","title":"Traveling Site Receiver"}
 {"company":"Takkion","first_seen":"2026-11-25","id":"paylocity:c8df5b74-b285-49da-8d1b-d9addb903703:4082764","location":"Traveling","posted":"2026-05-13","title":"Construction Manager I"}
 {"company":"Takkion","first_seen":"2026-11-25","id":"paylocity:c8df5b74-b285-49da-8d1b-d9addb903703:4084343","location":"Traveling","posted":"2026-04-14","title":"GE Install Technician (Construction)"}
@@ -90,7 +90,7 @@
 {"company":"Takkion","first_seen":"2026-12-02","id":"paylocity:c8df5b74-b285-49da-8d1b-d9addb903703:4700924","location":"San Angelo Office","posted":"2026-12-01","title":"GWO Safety Trainer"}
 {"company":"Takkion","first_seen":"2026-12-05","id":"paylocity:c8df5b74-b285-49da-8d1b-d9addb903703:4707640","location":"Traveling","posted":"2026-12-03","title":"Regional EHS Manager"}
 {"company":"Takkion","first_seen":"2026-12-05","id":"paylocity:c8df5b74-b285-49da-8d1b-d9addb903703:4713247","location":"Denver Corporate","posted":"2026-12-04","title":"Senior Accountant"}
-{"company":"Takkion","first_seen":"2026-12-08","id":"paylocity:c8df5b74-b285-49da-8d1b-d9addb903703:4716057","location":"USA","posted":"2026-12-07","title":"Director of Engineering"}
+{"company":"Takkion","first_seen":"2026-12-08","id":"paylocity:c8df5b74-b285-49da-8d1b-d9addb903703:4716057","location":"Remote/Travel","posted":"2026-12-07","remote":true,"title":"Director of Engineering"}
 {"company":"Takkion","first_seen":"2026-12-08","id":"paylocity:c8df5b74-b285-49da-8d1b-d9addb903703:4716888","location":"Traveling","posted":"2026-12-07","title":"HSE Specialist - Construction Services"}
 {"company":"Takkion","first_seen":"2026-12-08","id":"paylocity:c8df5b74-b285-49da-8d1b-d9addb903703:4717023","location":"Centennial","posted":"2026-12-07","title":"Brokerage Specialist"}
 {"company":"Takkion","first_seen":"2026-12-09","id":"paylocity:c8df5b74-b285-49da-8d1b-d9addb903703:4718952","location":"Centennial","posted":"2026-12-08","title":"Project Coordinator - Transportation Solutions"}

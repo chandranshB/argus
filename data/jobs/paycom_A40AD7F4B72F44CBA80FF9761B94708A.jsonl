@@ -36,7 +36,7 @@
 {"closed_at":"2026-10-18","company":"Royal Life Centers","first_seen":"2026-10-01","id":"paycom:A40AD7F4B72F44CBA80FF9761B94708A:221038","location":"United States","posted":"2025-05-12","title":"LPN/RN - Night"}
 {"closed_at":"2026-10-08","company":"Royal Life Centers","first_seen":"2026-10-01","id":"paycom:A40AD7F4B72F44CBA80FF9761B94708A:221051","location":"United States","posted":"2025-05-12","title":"Cook"}
 {"closed_at":"2026-10-16","company":"Royal Life Centers","first_seen":"2026-10-01","id":"paycom:A40AD7F4B72F44CBA80FF9761B94708A:221202","location":"United States","posted":"2025-05-12","title":"HR/Office Manager"}
-{"closed_at":"2026-12-02","company":"Royal Life Centers","first_seen":"2026-10-04","id":"paycom:A40AD7F4B72F44CBA80FF9761B94708A:221340","location":"Sumner, WA 98390","title":"Therapist SUDP"}
+{"company":"Royal Life Centers","first_seen":"2026-10-04","id":"paycom:A40AD7F4B72F44CBA80FF9761B94708A:221340","location":"Sumner, WA 98390","title":"Therapist SUDP/SUDPT"}
 {"closed_at":"2026-10-08","company":"Royal Life Centers","first_seen":"2026-10-04","id":"paycom:A40AD7F4B72F44CBA80FF9761B94708A:221418","location":"United States","posted":"2025-05-12","title":"Custodian"}
 {"closed_at":"2026-10-18","company":"Royal Life Centers","first_seen":"2026-10-04","id":"paycom:A40AD7F4B72F44CBA80FF9761B94708A:221422","location":"United States","posted":"2025-05-12","title":"Housekeeper"}
 {"closed_at":"2026-10-18","company":"Royal Life Centers","first_seen":"2026-10-04","id":"paycom:A40AD7F4B72F44CBA80FF9761B94708A:221426","location":"United States","posted":"2025-05-12","title":"Compliance Officer"}
@@ -53,14 +53,14 @@
 {"closed_at":"2026-11-28","company":"Royal Life Centers","first_seen":"2026-10-26","id":"paycom:A40AD7F4B72F44CBA80FF9761B94708A:223527","location":"Las Vegas, NV 89121","title":"Maintenance Technician"}
 {"closed_at":"2026-11-09","company":"Royal Life Centers","first_seen":"2026-10-27","id":"paycom:A40AD7F4B72F44CBA80FF9761B94708A:223546","location":"United States","posted":"2025-05-12","title":"Housing Technician"}
 {"closed_at":"2026-11-09","company":"Royal Life Centers","first_seen":"2026-10-27","id":"paycom:A40AD7F4B72F44CBA80FF9761B94708A:223552","location":"United States","posted":"2025-05-12","title":"Secretary"}
-{"company":"Royal Life Centers","first_seen":"2026-10-27","id":"paycom:A40AD7F4B72F44CBA80FF9761B94708A:223556","location":"Sumner, WA 98390","title":"Cook"}
+{"closed_at":"2026-12-31","company":"Royal Life Centers","first_seen":"2026-10-27","id":"paycom:A40AD7F4B72F44CBA80FF9761B94708A:223556","location":"Sumner, WA 98390","title":"Cook"}
 {"closed_at":"2026-11-09","company":"Royal Life Centers","first_seen":"2026-10-27","id":"paycom:A40AD7F4B72F44CBA80FF9761B94708A:223565","location":"United States","posted":"2025-05-12","title":"Director of Nursing"}
 {"closed_at":"2026-11-09","company":"Royal Life Centers","first_seen":"2026-10-28","id":"paycom:A40AD7F4B72F44CBA80FF9761B94708A:223761","location":"United States","posted":"2025-05-12","title":"Custodian"}
 {"company":"Royal Life Centers","first_seen":"2026-10-29","id":"paycom:A40AD7F4B72F44CBA80FF9761B94708A:223883","location":"Lacey, WA 98516; Lacey, WA 98516","title":"Executive Director"}
 {"closed_at":"2026-11-09","company":"Royal Life Centers","first_seen":"2026-10-29","id":"paycom:A40AD7F4B72F44CBA80FF9761B94708A:223945","location":"United States","posted":"2025-05-12","title":"Business Development Officer"}
 {"closed_at":"2026-11-29","company":"Royal Life Centers","first_seen":"2026-11-25","id":"paycom:A40AD7F4B72F44CBA80FF9761B94708A:224048","location":"Spokane, WA 99208","reposts":3,"title":"Licensed Practical Nurse"}
 {"closed_at":"2026-12-05","company":"Royal Life Centers","first_seen":"2026-11-26","id":"paycom:A40AD7F4B72F44CBA80FF9761B94708A:224507","location":"Phoenix, AZ 85016","title":"Therapist"}
-{"closed_at":"2026-12-03","company":"Royal Life Centers","first_seen":"2026-11-25","id":"paycom:A40AD7F4B72F44CBA80FF9761B94708A:224634","location":"Lacey, WA 98516; Lacey, WA 98516","reposts":1,"title":"Therapist SUDP"}
+{"company":"Royal Life Centers","first_seen":"2026-11-25","id":"paycom:A40AD7F4B72F44CBA80FF9761B94708A:224634","location":"Lacey, WA 98516; Lacey, WA 98516","reposts":1,"title":"Therapist SUDP/SUDPT"}
 {"closed_at":"2026-12-23","company":"Royal Life Centers","first_seen":"2026-11-25","id":"paycom:A40AD7F4B72F44CBA80FF9761B94708A:224671","location":"West Palm Beach , FL 33406","skills":["accounts_payable"],"title":"Senior Accountant"}
 {"company":"Royal Life Centers","first_seen":"2026-11-25","id":"paycom:A40AD7F4B72F44CBA80FF9761B94708A:224967","location":"Lacey, WA 98516; Lacey, WA 98516","reposts":3,"title":"Behavioral Health Technician"}
 {"closed_at":"2026-12-02","company":"Royal Life Centers","first_seen":"2026-11-25","id":"paycom:A40AD7F4B72F44CBA80FF9761B94708A:224983","location":"Spokane, WA 99208","reposts":3,"title":"Behavioral Health Technician"}
@@ -77,7 +77,7 @@
 {"closed_at":"2026-12-16","company":"Royal Life Centers","first_seen":"2026-11-25","id":"paycom:A40AD7F4B72F44CBA80FF9761B94708A:226077","location":"Phoenix, AZ 85016","reposts":3,"title":"Behavioral Health Technician"}
 {"closed_at":"2026-12-04","company":"Royal Life Centers","first_seen":"2026-11-25","id":"paycom:A40AD7F4B72F44CBA80FF9761B94708A:226335","location":"Prescott, AZ 86305; Prescott, AZ 86305; Prescott, AZ 86305","reposts":3,"title":"Group Facilitator"}
 {"company":"Royal Life Centers","first_seen":"2026-11-25","id":"paycom:A40AD7F4B72F44CBA80FF9761B94708A:226435","location":"Lacey, WA 98516; Lacey, WA 98516","reposts":1,"title":"Mental Health Therapist"}
-{"closed_at":"2026-12-13","company":"Royal Life Centers","first_seen":"2026-11-25","id":"paycom:A40AD7F4B72F44CBA80FF9761B94708A:226439","location":"Sumner, WA 98390","reposts":1,"title":"Mental Health Therapist"}
+{"company":"Royal Life Centers","first_seen":"2026-11-25","id":"paycom:A40AD7F4B72F44CBA80FF9761B94708A:226439","location":"Sumner, WA 98390","reposts":1,"title":"Mental Health Therapist"}
 {"closed_at":"2026-12-13","company":"Royal Life Centers","first_seen":"2026-11-25","id":"paycom:A40AD7F4B72F44CBA80FF9761B94708A:226443","location":"Lacey, WA 98516","reposts":3,"title":"Case Manager"}
 {"closed_at":"2026-12-13","company":"Royal Life Centers","first_seen":"2026-11-25","id":"paycom:A40AD7F4B72F44CBA80FF9761B94708A:226447","location":"Sumner, WA 98390","reposts":3,"title":"Case Manager"}
 {"company":"Royal Life Centers","first_seen":"2026-11-25","id":"paycom:A40AD7F4B72F44CBA80FF9761B94708A:226798","location":"Sumner, WA 98390","reposts":2,"title":"Behavioral Health Technician"}

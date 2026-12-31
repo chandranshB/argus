@@ -35,8 +35,8 @@
 {"closed_at":"2026-12-02","company":"Goodwill Industries of Dallas","first_seen":"2026-10-27","id":"paycom:B0F6D0FCF4642D31A88A9BAA709438A6:123046","location":"Dallas, TX 75212","title":"Career Navigator - Career Services"}
 {"closed_at":"2026-11-25","company":"Goodwill Industries of Dallas","employment":"full_time","first_seen":"2026-10-29","id":"paycom:B0F6D0FCF4642D31A88A9BAA709438A6:123575","location":"United States","posted":"2025-06-23","title":"Pricer - Miscel"}
 {"company":"Goodwill Industries of Dallas","first_seen":"2026-11-25","id":"paycom:B0F6D0FCF4642D31A88A9BAA709438A6:124140","location":"Dallas, TX 75220","reposts":1,"title":"Donation Attendant"}
-{"company":"Goodwill Industries of Dallas","first_seen":"2026-11-25","id":"paycom:B0F6D0FCF4642D31A88A9BAA709438A6:126228","location":"FRISCO, TX 75035","reposts":1,"title":"Donation Attendant"}
-{"company":"Goodwill Industries of Dallas","first_seen":"2026-11-25","id":"paycom:B0F6D0FCF4642D31A88A9BAA709438A6:126233","location":"FRISCO, TX 75035","reposts":1,"title":"Cashier"}
+{"closed_at":"2026-12-31","company":"Goodwill Industries of Dallas","first_seen":"2026-11-25","id":"paycom:B0F6D0FCF4642D31A88A9BAA709438A6:126228","location":"FRISCO, TX 75035","reposts":1,"title":"Donation Attendant"}
+{"closed_at":"2026-12-31","company":"Goodwill Industries of Dallas","first_seen":"2026-11-25","id":"paycom:B0F6D0FCF4642D31A88A9BAA709438A6:126233","location":"FRISCO, TX 75035","reposts":1,"title":"Cashier"}
 {"company":"Goodwill Industries of Dallas","first_seen":"2026-11-25","id":"paycom:B0F6D0FCF4642D31A88A9BAA709438A6:126344","location":"DENTON, TX 76205","reposts":1,"title":"Cashier"}
 {"company":"Goodwill Industries of Dallas","first_seen":"2026-11-25","id":"paycom:B0F6D0FCF4642D31A88A9BAA709438A6:126349","location":"DENTON, TX 76205","reposts":1,"title":"Donation Attendant"}
 {"company":"Goodwill Industries of Dallas","first_seen":"2026-11-25","id":"paycom:B0F6D0FCF4642D31A88A9BAA709438A6:126354","location":"DENTON, TX 76205","title":"Rack Roller"}
@@ -66,7 +66,7 @@
 {"company":"Goodwill Industries of Dallas","first_seen":"2026-11-25","id":"paycom:B0F6D0FCF4642D31A88A9BAA709438A6:132840","location":"CARROLLTON, TX 75006","title":"Rack Roller"}
 {"company":"Goodwill Industries of Dallas","first_seen":"2026-11-25","id":"paycom:B0F6D0FCF4642D31A88A9BAA709438A6:132844","location":"CARROLLTON, TX 75006","reposts":3,"title":"Grader - Textiles"}
 {"company":"Goodwill Industries of Dallas","first_seen":"2026-11-25","id":"paycom:B0F6D0FCF4642D31A88A9BAA709438A6:132857","location":"CARROLLTON, TX 75006","reposts":1,"title":"Donation Attendant"}
-{"company":"Goodwill Industries of Dallas","employment":"full_time","first_seen":"2026-12-01","id":"paycom:B0F6D0FCF4642D31A88A9BAA709438A6:133371","location":"FRISCO, TX 75035","reposts":2,"title":"Hanger - Textiles"}
+{"closed_at":"2026-12-31","company":"Goodwill Industries of Dallas","employment":"full_time","first_seen":"2026-12-01","id":"paycom:B0F6D0FCF4642D31A88A9BAA709438A6:133371","location":"FRISCO, TX 75035","reposts":2,"title":"Hanger - Textiles"}
 {"closed_at":"2026-12-15","company":"Goodwill Industries of Dallas","employment":"full_time","first_seen":"2026-12-03","id":"paycom:B0F6D0FCF4642D31A88A9BAA709438A6:134379","location":"Plano, TX 75025","reposts":1,"title":"Specialty Pricer"}
 {"closed_at":"2026-12-15","company":"Goodwill Industries of Dallas","employment":"full_time","first_seen":"2026-12-03","id":"paycom:B0F6D0FCF4642D31A88A9BAA709438A6:134383","location":"Plano, TX 75025","reposts":2,"title":"Tagger - Textiles"}
 {"closed_at":"2026-12-26","company":"Goodwill Industries of Dallas","first_seen":"2026-12-03","id":"paycom:B0F6D0FCF4642D31A88A9BAA709438A6:134493","location":"PLANO, TX 75023","reposts":3,"title":"Cashier"}
@@ -104,6 +104,7 @@
 {"company":"Goodwill Industries of Dallas","employment":"full_time","first_seen":"2026-12-17","id":"paycom:B0F6D0FCF4642D31A88A9BAA709438A6:137802","location":"PLANO, TX 75075","reposts":4,"title":"Cashier"}
 {"company":"Goodwill Industries of Dallas","first_seen":"2026-12-18","id":"paycom:B0F6D0FCF4642D31A88A9BAA709438A6:138126","location":"Dallas, TX 75214","reposts":4,"title":"Donation Attendant"}
 {"company":"Goodwill Industries of Dallas","first_seen":"2026-12-28","id":"paycom:B0F6D0FCF4642D31A88A9BAA709438A6:139502","location":"DALLAS, TX 75204","reposts":4,"title":"Donation Attendant - ADC"}
+{"company":"Goodwill Industries of Dallas","employment":"full_time","first_seen":"2026-12-31","id":"paycom:B0F6D0FCF4642D31A88A9BAA709438A6:139751","location":"FRISCO, TX 75035","reposts":5,"skills":["customer_service"],"title":"Cashier"}
 {"company":"Goodwill Industries of Dallas","first_seen":"2026-12-29","id":"paycom:B0F6D0FCF4642D31A88A9BAA709438A6:139844","location":"GARLAND, TX 75043","reposts":4,"title":"Pricer - Miscel"}
 {"company":"Goodwill Industries of Dallas","employment":"full_time","first_seen":"2026-12-29","id":"paycom:B0F6D0FCF4642D31A88A9BAA709438A6:139849","location":"Plano, TX 75025","reposts":5,"title":"Sorter - Textiles"}
 {"company":"Goodwill Industries of Dallas","employment":"full_time","first_seen":"2026-12-30","id":"paycom:B0F6D0FCF4642D31A88A9BAA709438A6:139936","location":"FRISCO, TX 75035","reposts":3,"title":"Rack Roller"}

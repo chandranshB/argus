@@ -57,6 +57,7 @@
 {"company":"阶跃星辰","first_seen":"2026-11-09","id":"moka:step/94904:165e8bf0-ffc0-465e-b51c-9cb86354391d","posted":"2026-05-12","title":"驻场厂长"}
 {"company":"阶跃星辰","first_seen":"2026-12-30","id":"moka:step/94904:16e28bf3-e26e-4513-b8f6-f671c2444f8b","location":"徐汇区","posted":"2026-12-09","title":"质量代表"}
 {"company":"阶跃星辰","first_seen":"2026-12-22","id":"moka:step/94904:181272e7-ff4b-40b0-a54b-10d3f9234d19","location":"徐汇区","posted":"2026-12-22","skills":["crm"],"title":"零售GTM经理"}
+{"company":"阶跃星辰","first_seen":"2026-12-31","id":"moka:step/94904:1838f4e7-4a43-470a-b213-a340f786140c","location":"徐汇区","posted":"2026-09-23","title":"基带专家"}
 {"company":"阶跃星辰","first_seen":"2026-12-22","id":"moka:step/94904:1932480a-7014-4ae8-b05b-71f54e9c682e","location":"徐汇区","posted":"2026-12-22","title":"创意PM"}
 {"company":"阶跃星辰","first_seen":"2026-11-10","id":"moka:step/94904:19b45948-049c-41e2-b99b-256093000737","location":"南山区, 徐汇区","posted":"2026-11-10","skills":["java","kotlin","c++"],"title":"Android 视频框架开发工程师"}
 {"company":"阶跃星辰","first_seen":"2026-11-09","id":"moka:step/94904:19b9c41f-8b27-4fc5-aaa4-b52e952d0bb2","posted":"2026-05-12","title":"短距架构师"}
@@ -75,7 +76,7 @@
 {"closed_at":"2026-11-28","company":"阶跃星辰","first_seen":"2026-11-09","id":"moka:step/94904:22a32c21-eca8-48aa-a9ba-5a4d1a412f7c","location":"徐汇区","posted":"2026-09-03","title":"解决方案工程师（金融·大模型方向）"}
 {"company":"阶跃星辰","first_seen":"2026-11-09","id":"moka:step/94904:22ab1696-8bf5-4823-bf58-e1832c3ec475","location":"徐汇区","posted":"2026-10-22","skills":["typescript","react","postgres","redis","kubernetes"],"title":"高级全栈开发工程师（AI 网关方向）"}
 {"company":"阶跃星辰","first_seen":"2026-11-09","id":"moka:step/94904:23041318-9361-46b4-8872-44e222f06e09","location":"海淀区, 徐汇区","posted":"2026-11-02","skills":["kubernetes","linux","python"],"title":"基础安全工程师"}
-{"company":"阶跃星辰","first_seen":"2026-11-09","id":"moka:step/94904:237d5dd5-4201-40b5-879f-d84715e4f5e1","location":"徐汇区","posted":"2026-08-25","title":"Agent研发工程师"}
+{"closed_at":"2026-12-31","company":"阶跃星辰","first_seen":"2026-11-09","id":"moka:step/94904:237d5dd5-4201-40b5-879f-d84715e4f5e1","location":"徐汇区","posted":"2026-08-25","title":"Agent研发工程师"}
 {"company":"阶跃星辰","first_seen":"2026-12-28","id":"moka:step/94904:24b34787-8bbe-47c4-a9fb-9c1114e9d6aa","location":"南山区","posted":"2026-12-12","title":"运动控制算法专家/工程师"}
 {"company":"阶跃星辰","first_seen":"2026-11-09","id":"moka:step/94904:270d6556-1f21-47c3-b63e-aff185be8e71","location":"海淀区, 徐汇区","posted":"2026-08-26","skills":["llm","sql","python"],"title":"AI搜索产品经理"}
 {"company":"阶跃星辰","first_seen":"2026-11-09","id":"moka:step/94904:27f7d32e-e11f-4358-8619-85032d03dc24","location":"徐汇区","posted":"2026-10-26","skills":["llm"],"title":"推理引擎研发工程师（ToB项目）"}
@@ -227,7 +228,7 @@
 {"company":"阶跃星辰","first_seen":"2026-11-09","id":"moka:step/94904:7993d823-eadd-4bc8-9301-a8368472ebc9","location":"徐汇区","posted":"2026-06-26","skills":["llm"],"title":"大模型 toB 产品经理"}
 {"company":"阶跃星辰","first_seen":"2026-11-09","id":"moka:step/94904:79a491f8-c0da-437a-bca3-ed152e80f97d","location":"南山区","posted":"2026-09-22","title":"体验评估测试（多媒体/互联/AI方向）"}
 {"company":"阶跃星辰","first_seen":"2026-11-09","id":"moka:step/94904:79ec2d06-6f75-4e8c-8d39-1ee78d659ff0","location":"徐汇区","posted":"2026-10-22","skills":["erp","java","spring-boot","mysql","postgres","redis","kafka","react"],"title":"高级全栈开发工程师（企业信息化）"}
-{"company":"阶跃星辰","first_seen":"2026-12-11","id":"moka:step/94904:7b6de252-4a98-4be1-a52d-e947dc3d6cb6","location":"徐汇区","posted":"2026-12-11","title":"营销传播"}
+{"company":"阶跃星辰","first_seen":"2026-12-11","id":"moka:step/94904:7b6de252-4a98-4be1-a52d-e947dc3d6cb6","location":"徐汇区","posted":"2026-12-11","title":"电商营销"}
 {"company":"阶跃星辰","first_seen":"2026-11-09","id":"moka:step/94904:7bd29cb9-efc7-40f0-a6a2-098de19a79c8","location":"徐汇区","posted":"2026-09-23","title":"政府事务高级经理（网信 / 网安 / 党工团）"}
 {"company":"阶跃星辰","first_seen":"2026-11-09","id":"moka:step/94904:7bedd341-0a78-4632-8085-b9c6c75d5142","location":"海淀区, 徐汇区","posted":"2025-07-16","title":"高性能网络工程师"}
 {"company":"阶跃星辰","first_seen":"2026-12-28","id":"moka:step/94904:7c6945bb-24dd-4583-910f-7895f0c80a25","location":"徐汇区, 南山区","posted":"2026-12-12","skills":["git"],"title":"硬件开源经理"}
