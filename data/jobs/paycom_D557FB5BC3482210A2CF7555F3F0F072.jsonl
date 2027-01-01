@@ -135,15 +135,15 @@
 {"closed_at":"2026-12-03","company":"JM Eagle","first_seen":"2026-11-25","id":"paycom:D557FB5BC3482210A2CF7555F3F0F072:144078","location":"TULSA, OK 74107","title":"Shipping Coordinator"}
 {"company":"JM Eagle","first_seen":"2026-11-25","id":"paycom:D557FB5BC3482210A2CF7555F3F0F072:144232","location":"HASTINGS, NE 68901","title":"Tool & Die Technician"}
 {"company":"JM Eagle","first_seen":"2026-11-25","id":"paycom:D557FB5BC3482210A2CF7555F3F0F072:144262","location":"MAGNOLIA, AR 71753","title":"Electrical Mechanic"}
-{"company":"JM Eagle","first_seen":"2026-11-25","id":"paycom:D557FB5BC3482210A2CF7555F3F0F072:144366","location":"SUNNYSIDE, WA 98944","title":"General Mechanic"}
-{"company":"JM Eagle","first_seen":"2026-11-25","id":"paycom:D557FB5BC3482210A2CF7555F3F0F072:144370","location":"SUNNYSIDE, WA 98944","reposts":1,"title":"Extrusion Technician"}
+{"closed_at":"2027-01-01","company":"JM Eagle","first_seen":"2026-11-25","id":"paycom:D557FB5BC3482210A2CF7555F3F0F072:144366","location":"SUNNYSIDE, WA 98944","title":"General Mechanic"}
+{"closed_at":"2027-01-01","company":"JM Eagle","first_seen":"2026-11-25","id":"paycom:D557FB5BC3482210A2CF7555F3F0F072:144370","location":"SUNNYSIDE, WA 98944","reposts":1,"title":"Extrusion Technician"}
 {"company":"JM Eagle","first_seen":"2026-11-25","id":"paycom:D557FB5BC3482210A2CF7555F3F0F072:144448","location":"FONTANA, CA 92337","reposts":2,"title":"Extruder Operator"}
 {"company":"JM Eagle","first_seen":"2026-11-25","id":"paycom:D557FB5BC3482210A2CF7555F3F0F072:144456","location":"FONTANA, CA 92337","reposts":1,"title":"Maintenance Mechanic"}
 {"closed_at":"2026-12-08","company":"JM Eagle","first_seen":"2026-11-25","id":"paycom:D557FB5BC3482210A2CF7555F3F0F072:144464","location":"FONTANA, CA 92337","reposts":1,"title":"Tool & Die Operator"}
 {"company":"JM Eagle","employment":"full_time","first_seen":"2026-11-25","id":"paycom:D557FB5BC3482210A2CF7555F3F0F072:144482","location":"Adel , GA 31620","reposts":1,"title":"Class A Over the Road Driver"}
 {"closed_at":"2026-12-08","company":"JM Eagle","first_seen":"2026-11-25","id":"paycom:D557FB5BC3482210A2CF7555F3F0F072:144528","location":"HASTINGS, NE 68901","title":"Mixer Operator C"}
 {"company":"JM Eagle","employment":"full_time","first_seen":"2026-11-25","id":"paycom:D557FB5BC3482210A2CF7555F3F0F072:144647","location":"LOS ANGELES, CA 90045","title":"IT Support Specialist - JM"}
-{"company":"JM Eagle","employment":"full_time","first_seen":"2026-12-01","id":"paycom:D557FB5BC3482210A2CF7555F3F0F072:145302","location":"UMATILLA, OR 97882","title":"Mixer Operator C"}
+{"closed_at":"2027-01-01","company":"JM Eagle","employment":"full_time","first_seen":"2026-12-01","id":"paycom:D557FB5BC3482210A2CF7555F3F0F072:145302","location":"UMATILLA, OR 97882","title":"Mixer Operator C"}
 {"company":"JM Eagle","first_seen":"2026-12-02","id":"paycom:D557FB5BC3482210A2CF7555F3F0F072:145334","location":"VISALIA, CA 93291","title":"Extrusion Technician C"}
 {"company":"JM Eagle","first_seen":"2026-12-04","id":"paycom:D557FB5BC3482210A2CF7555F3F0F072:145477","location":"FONTANA, CA 92337","reposts":1,"title":"Electrical Technician"}
 {"company":"JM Eagle","employment":"full_time","first_seen":"2026-12-08","id":"paycom:D557FB5BC3482210A2CF7555F3F0F072:145552","location":"WHARTON, TX 77488","title":"Tool & Die Technician"}
@@ -168,4 +168,5 @@
 {"closed_at":"2026-12-31","company":"JM Eagle","first_seen":"2026-12-23","id":"paycom:D557FB5BC3482210A2CF7555F3F0F072:146183","location":"HASTINGS, NE 68901","title":"Shipping Loader B"}
 {"company":"JM Eagle","employment":"full_time","first_seen":"2026-12-29","id":"paycom:D557FB5BC3482210A2CF7555F3F0F072:146292","location":"ASHTABULA, OH 44004","title":"Molding Technician"}
 {"company":"JM Eagle","employment":"full_time","first_seen":"2026-12-29","id":"paycom:D557FB5BC3482210A2CF7555F3F0F072:146298","location":"ASHTABULA, OH 44004","title":"Production Worker"}
+{"company":"JM Eagle","employment":"full_time","first_seen":"2027-01-01","id":"paycom:D557FB5BC3482210A2CF7555F3F0F072:146365","location":"LOS ANGELES, CA 90045","skills":["hris"],"title":"HRIS Analyst"}
 {"company":"JM Eagle","first_seen":"2026-10-01","id":"paycom:D557FB5BC3482210A2CF7555F3F0F072:99169","location":"LOS ANGELES, CA 90045","title":"Account Manager"}

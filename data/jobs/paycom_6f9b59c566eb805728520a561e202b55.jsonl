@@ -92,8 +92,8 @@
 {"company":"Velvet Taco","first_seen":"2026-05-29","id":"paycom:6f9b59c566eb805728520a561e202b55:299003","location":"PARADISE VALLEY - Phoenix, AZ 85032-7717","title":"Cook / Cocineros (51587)"}
 {"company":"Velvet Taco","first_seen":"2026-10-01","id":"paycom:6f9b59c566eb805728520a561e202b55:299119","location":"NORTH HILLS - Raleigh, NC 27609-5744","title":"Restaurant Cashier $15 - $18 (51603)"}
 {"closed_at":"2026-12-08","company":"Velvet Taco","first_seen":"2026-06-13","id":"paycom:6f9b59c566eb805728520a561e202b55:307650","location":"MEMORIAL CITY - Houston, TX 77024-1124","title":"Shift Leader (51772)"}
-{"company":"Velvet Taco","first_seen":"2026-06-13","id":"paycom:6f9b59c566eb805728520a561e202b55:307664","location":"NAPERVILLE - Naperville, IL 60540-4099","title":"Restaurant Cashier $16 - $18 (51773)"}
-{"company":"Velvet Taco","first_seen":"2026-06-13","id":"paycom:6f9b59c566eb805728520a561e202b55:307681","location":"NAPERVILLE - Naperville, IL 60540-4099","title":"Cook / Cocineros $17 - $20 (51774)"}
+{"company":"Velvet Taco","first_seen":"2026-06-13","id":"paycom:6f9b59c566eb805728520a561e202b55:307664","location":"NAPERVILLE - Naperville, IL 60540-4099","title":"Counter Server (51773)"}
+{"company":"Velvet Taco","first_seen":"2026-06-13","id":"paycom:6f9b59c566eb805728520a561e202b55:307681","location":"NAPERVILLE - Naperville, IL 60540-4099","title":"Line Cook / Cocineros (51774)"}
 {"closed_at":"2026-12-04","company":"Velvet Taco","first_seen":"2026-06-24","id":"paycom:6f9b59c566eb805728520a561e202b55:312587","location":"COLLEGE STATION - College Station, TX 77840","title":"Shift Leader (51849)"}
 {"company":"Velvet Taco","first_seen":"2026-10-01","id":"paycom:6f9b59c566eb805728520a561e202b55:312720","location":"GEORGETOWN - Georgetown, TX 78628-4445","title":"Restaurant Cashier (51855)"}
 {"company":"Velvet Taco","first_seen":"2026-07-02","id":"paycom:6f9b59c566eb805728520a561e202b55:316377","location":"GRAPEVINE - Grapevine, TX 76051-4015","title":"Shift Leader (51995)"}
@@ -167,6 +167,8 @@
 {"company":"Velvet Taco","first_seen":"2026-12-30","id":"paycom:6f9b59c566eb805728520a561e202b55:385111","location":"DOMAIN - Austin, TX 78758","title":"Counter Server (53592)"}
 {"company":"Velvet Taco","first_seen":"2026-12-30","id":"paycom:6f9b59c566eb805728520a561e202b55:385116","location":"DOMAIN - Austin, TX 78758","title":"Fry Cook (53593)"}
 {"company":"Velvet Taco","employment":"full_time","first_seen":"2026-12-30","id":"paycom:6f9b59c566eb805728520a561e202b55:385128","location":"WICKER PARK - Chicago, IL 60622-9225","pay":[70000,80000,"USD"],"title":"General Manager (53594)"}
+{"company":"Velvet Taco","first_seen":"2027-01-01","id":"paycom:6f9b59c566eb805728520a561e202b55:385422","location":"NAPERVILLE - Naperville, IL 60540-4099","title":"Dish Prep/ Preparacion (53599)"}
+{"company":"Velvet Taco","first_seen":"2027-01-01","id":"paycom:6f9b59c566eb805728520a561e202b55:385437","location":"NAPERVILLE - Naperville, IL 60540-4099","title":"Dish Prep / Dish y Preparacion (53600)"}
 {"closed_at":"2026-12-21","company":"Velvet Taco","first_seen":"2026-10-01","id":"paycom:6f9b59c566eb805728520a561e202b55:76484","location":"FULTON MARKET - Chicago, IL 60607-2208","title":"Restaurant Cashier (44713)"}
 {"company":"Velvet Taco","first_seen":"2026-10-01","id":"paycom:6f9b59c566eb805728520a561e202b55:85675","location":"THE GALLERIA - Houston, TX 77027-4504","title":"Cook (45217)"}
 {"company":"Velvet Taco","first_seen":"2026-10-01","id":"paycom:6f9b59c566eb805728520a561e202b55:85679","location":"THE GALLERIA - Houston, TX 77027-4504","title":"Restaurant Cashier (45218)"}

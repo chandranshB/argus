@@ -1,5 +1,5 @@
-{"company":"Dogwood Village of Orange County","first_seen":"2026-10-01","id":"paycom:DEDDAFAB1C0A49CA98BA809AF1AFE3EC:25971","location":"Orange, VA 22960","title":"RMA (1627)"}
-{"company":"Dogwood Village of Orange County","first_seen":"2026-10-01","id":"paycom:DEDDAFAB1C0A49CA98BA809AF1AFE3EC:25979","location":"Orange, VA 22960","title":"LPN (1628)"}
+{"closed_at":"2027-01-01","company":"Dogwood Village of Orange County","first_seen":"2026-10-01","id":"paycom:DEDDAFAB1C0A49CA98BA809AF1AFE3EC:25971","location":"Orange, VA 22960","title":"RMA (1627)"}
+{"closed_at":"2027-01-01","company":"Dogwood Village of Orange County","first_seen":"2026-10-01","id":"paycom:DEDDAFAB1C0A49CA98BA809AF1AFE3EC:25979","location":"Orange, VA 22960","title":"LPN (1628)"}
 {"company":"Dogwood Village of Orange County","first_seen":"2026-10-01","id":"paycom:DEDDAFAB1C0A49CA98BA809AF1AFE3EC:42778","location":"Orange, VA 22960","title":"Volunteer (2358)"}
 {"company":"Dogwood Village of Orange County","employment":"part_time","first_seen":"2026-10-01","id":"paycom:DEDDAFAB1C0A49CA98BA809AF1AFE3EC:44188","location":"Orange, VA 22960","title":"Part-Time Registered Dietician (2448)"}
 {"closed_at":"2026-10-08","company":"Dogwood Village of Orange County","employment":"full_time","first_seen":"2026-10-01","id":"paycom:DEDDAFAB1C0A49CA98BA809AF1AFE3EC:56803","location":"United States","posted":"2025-09-25","title":"Nursing Service RN 3 PM -11 PM FT (3062)"}
@@ -18,7 +18,7 @@
 {"closed_at":"2026-11-16","company":"Dogwood Village of Orange County","employment":"full_time","first_seen":"2026-07-30","id":"paycom:DEDDAFAB1C0A49CA98BA809AF1AFE3EC:74061","location":"United States","posted":"2025-09-25","title":"Nursing Service LPN FT Day Shift 7 AM - 3:30 PM (3789)"}
 {"closed_at":"2026-12-03","company":"Dogwood Village of Orange County","first_seen":"2026-10-08","id":"paycom:DEDDAFAB1C0A49CA98BA809AF1AFE3EC:75527","location":"Orange, VA 22960","title":"Housekeeping Staff (3858)"}
 {"closed_at":"2026-12-22","company":"Dogwood Village of Orange County","employment":"full_time","first_seen":"2026-08-18","id":"paycom:DEDDAFAB1C0A49CA98BA809AF1AFE3EC:78496","location":"Orange, VA 22960","title":"Director or RAI & MDS (4007)"}
-{"company":"Dogwood Village of Orange County","employment":"part_time","first_seen":"2026-09-17","id":"paycom:DEDDAFAB1C0A49CA98BA809AF1AFE3EC:84333","location":"Orange, VA 22960","title":"Dining Services Other Staff (4267)"}
+{"company":"Dogwood Village of Orange County","employment":"part_time","first_seen":"2026-09-17","id":"paycom:DEDDAFAB1C0A49CA98BA809AF1AFE3EC:84333","location":"Orange, VA 22960","title":"Dining Services Aide (4267)"}
 {"company":"Dogwood Village of Orange County","first_seen":"2026-09-24","id":"paycom:DEDDAFAB1C0A49CA98BA809AF1AFE3EC:84951","location":"Orange, VA 22960","title":"Nursing Service CNA PT H&R Every Other Weekend (4291)"}
 {"company":"Dogwood Village of Orange County","first_seen":"2026-10-04","id":"paycom:DEDDAFAB1C0A49CA98BA809AF1AFE3EC:86375","location":"Orange, VA 22960","title":"Nursing Service CNA Day Shift (4374)"}
 {"company":"Dogwood Village of Orange County","first_seen":"2026-10-04","id":"paycom:DEDDAFAB1C0A49CA98BA809AF1AFE3EC:86401","location":"Orange, VA 22960","title":"Nursing Service CNA Evening Shift (4375)"}
@@ -42,3 +42,6 @@
 {"company":"Dogwood Village of Orange County","first_seen":"2026-12-15","id":"paycom:DEDDAFAB1C0A49CA98BA809AF1AFE3EC:94714","location":"Orange, VA 22960","title":"RAI Assistant (4786)"}
 {"company":"Dogwood Village of Orange County","first_seen":"2026-12-15","id":"paycom:DEDDAFAB1C0A49CA98BA809AF1AFE3EC:94723","location":"Orange, VA 22960; Orange, VA 22960","title":"Dishwasher (4787)"}
 {"company":"Dogwood Village of Orange County","first_seen":"2026-12-15","id":"paycom:DEDDAFAB1C0A49CA98BA809AF1AFE3EC:94737","location":"Orange, VA 22960","title":"Housekeeping Staff (4788)"}
+{"company":"Dogwood Village of Orange County","employment":"full_time","first_seen":"2027-01-01","id":"paycom:DEDDAFAB1C0A49CA98BA809AF1AFE3EC:96519","location":"Orange, VA 22960","title":"Cook (4880)"}
+{"company":"Dogwood Village of Orange County","employment":"full_time","first_seen":"2027-01-01","id":"paycom:DEDDAFAB1C0A49CA98BA809AF1AFE3EC:96530","location":"Orange, VA 22960","title":"Cook (4881)"}
+{"company":"Dogwood Village of Orange County","first_seen":"2027-01-01","id":"paycom:DEDDAFAB1C0A49CA98BA809AF1AFE3EC:96555","location":"Orange, VA 22960","title":"Dietary Aide (4882)"}

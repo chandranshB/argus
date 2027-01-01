@@ -15,7 +15,7 @@
 {"company":"Verastem Oncology","employment":"full_time","first_seen":"2026-11-08","id":"bamboohr:verastem:313","remote":true,"title":"Director, Thought Leader Engagement – East"}
 {"company":"Verastem Oncology","employment":"full_time","first_seen":"2026-11-08","id":"bamboohr:verastem:314","remote":true,"title":"Director, Thought Leader Engagement – West"}
 {"company":"Verastem Oncology","employment":"full_time","first_seen":"2026-11-08","id":"bamboohr:verastem:315","location":"Boston, Massachusetts","skills":["gcp"],"title":"Associate Director, Quality GCP"}
-{"company":"Verastem Oncology","employment":"full_time","first_seen":"2026-11-11","id":"bamboohr:verastem:316","remote":true,"title":"Senior Medical Science Liaison (NYC Territory)"}
+{"closed_at":"2027-01-01","company":"Verastem Oncology","employment":"full_time","first_seen":"2026-11-11","id":"bamboohr:verastem:316","remote":true,"title":"Senior Medical Science Liaison (NYC Territory)"}
 {"company":"Verastem Oncology","employment":"full_time","first_seen":"2026-11-18","id":"bamboohr:verastem:318","location":"Boston, Massachusetts","team":"Clinical Operations","title":"Senior Clinical Trial Manager"}
 {"company":"Verastem Oncology","employment":"full_time","first_seen":"2026-11-18","id":"bamboohr:verastem:319","location":"Boston, Massachusetts","title":"Clinical Trial Associate"}
 {"company":"Verastem Oncology","employment":"full_time","first_seen":"2026-11-18","id":"bamboohr:verastem:320","location":"Boston, Massachusetts","team":"Clinical Operations","title":"Clinical Trial Manager"}
@@ -39,3 +39,8 @@
 {"company":"Verastem Oncology","employment":"full_time","first_seen":"2026-12-17","id":"bamboohr:verastem:339","location":"Boston, Massachusetts","skills":["supply_chain"],"title":"Supply Chain Manager"}
 {"company":"Verastem Oncology","employment":"full_time","first_seen":"2026-12-28","id":"bamboohr:verastem:340","location":"Boston, Massachusetts","title":"Associate Director, Clinical Data Management"}
 {"company":"Verastem Oncology","employment":"full_time","first_seen":"2026-12-29","id":"bamboohr:verastem:341","location":"Boston, Massachusetts","team":"Medical Affairs","title":"Medical Director/Senior Medical Director, Medical Affairs"}
+{"company":"Verastem Oncology","employment":"full_time","first_seen":"2027-01-01","id":"bamboohr:verastem:342","remote":true,"team":"Medical Affairs (MSL)","title":"Medical Science Liaison/Senior Medical Science Liaison - Gynecologic Oncology (South Central)"}
+{"company":"Verastem Oncology","employment":"full_time","first_seen":"2027-01-01","id":"bamboohr:verastem:343","remote":true,"team":"Medical Affairs (MSL)","title":"Medical Science Liaison/Senior Medical Science Liaison - Gynecologic Oncology (Midwest)"}
+{"company":"Verastem Oncology","employment":"full_time","first_seen":"2027-01-01","id":"bamboohr:verastem:344","remote":true,"team":"Medical Affairs (MSL)","title":"Senior Medical Science Liaison - Gynecologic Oncology (Southeast)"}
+{"company":"Verastem Oncology","employment":"full_time","first_seen":"2027-01-01","id":"bamboohr:verastem:345","remote":true,"team":"Medical Affairs (MSL)","title":"Senior Medical Science Liaison - Gynecologic Oncology (West)"}
+{"company":"Verastem Oncology","employment":"full_time","first_seen":"2027-01-01","id":"bamboohr:verastem:346","remote":true,"team":"Medical Affairs (MSL)","title":"Senior Medical Science Liaison - Gynecologic Oncology (Northeast)"}

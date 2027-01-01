@@ -15,7 +15,7 @@
 {"closed_at":"2026-12-31","company":"OpenRoad Auto","first_seen":"2026-11-08","id":"bamboohr:orag:4834","location":"Port Moody, British Columbia","team":"Service","title":"Service Advisor-OpenRoad Mazda Port Moody"}
 {"company":"OpenRoad Auto","first_seen":"2026-11-08","id":"bamboohr:orag:4836","location":"Port Moody, British Columbia","team":"Service","title":"Technician / Apprentice Technician- OpenRoad  Lexus Port Moody"}
 {"closed_at":"2026-11-19","company":"OpenRoad Auto","first_seen":"2026-11-08","id":"bamboohr:orag:4839","location":"Vancouver, British Columbia","title":"Brand Manager - Rolls Royce Motor Cars Vancouver"}
-{"company":"OpenRoad Auto","first_seen":"2026-11-08","id":"bamboohr:orag:4846","location":"Richmond, British Columbia","team":"Human Resources","title":"HR Coordinator- OpenRoad Auto"}
+{"closed_at":"2027-01-01","company":"OpenRoad Auto","first_seen":"2026-11-08","id":"bamboohr:orag:4846","location":"Richmond, British Columbia","team":"Human Resources","title":"HR Coordinator- OpenRoad Auto"}
 {"company":"OpenRoad Auto","first_seen":"2026-11-08","id":"bamboohr:orag:4847","location":"Burnaby, British Columbia","team":"Sales","title":"Sales Manager- OpenRoad Auto Boundary Region"}
 {"company":"OpenRoad Auto","first_seen":"2026-11-08","id":"bamboohr:orag:4856","location":"London, Ontario","team":"Information Technology","title":"IT Technician - Head Office - London"}
 {"company":"OpenRoad Auto","first_seen":"2026-11-08","id":"bamboohr:orag:4865","location":"Surrey, British Columbia","team":"Service","title":"Technician - Mercedes-Benz Surrey"}
@@ -57,7 +57,7 @@
 {"closed_at":"2026-12-04","company":"OpenRoad Auto","first_seen":"2026-11-08","id":"bamboohr:orag:4994","location":"Richmond, British Columbia","team":"Sales","title":"Product Advisor - OpenRoad Richmond Honda"}
 {"closed_at":"2026-12-01","company":"OpenRoad Auto","first_seen":"2026-11-08","id":"bamboohr:orag:5000","location":"Richmond, British Columbia","team":"Information Technology","title":"Product Developer - OpenRoad Auto"}
 {"company":"OpenRoad Auto","first_seen":"2026-11-08","id":"bamboohr:orag:5004","location":"Port Moody, British Columbia","team":"Parts","title":"Parts Advisor - OpenRoad Toyota Port Moody"}
-{"company":"OpenRoad Auto","first_seen":"2026-11-08","id":"bamboohr:orag:5005","location":"Richmond, British Columbia","team":"Human Resources","title":"Assistant HR Manager - Head Office"}
+{"closed_at":"2027-01-01","company":"OpenRoad Auto","first_seen":"2026-11-08","id":"bamboohr:orag:5005","location":"Richmond, British Columbia","team":"Human Resources","title":"Assistant HR Manager - Head Office"}
 {"closed_at":"2026-12-16","company":"OpenRoad Auto","first_seen":"2026-11-08","id":"bamboohr:orag:5006","location":"Surrey, British Columbia","team":"Sales","title":"Sales Coordinator - OpenRoad Toyota Peace Arch"}
 {"company":"OpenRoad Auto","first_seen":"2026-11-08","id":"bamboohr:orag:5008","location":"Richmond, British Columbia","team":"Sales","title":"Lot Associate - OpenRoad Toyota Richmond"}
 {"company":"OpenRoad Auto","first_seen":"2026-11-08","id":"bamboohr:orag:5009","location":"London, Ontario","team":"Service","title":"Lot Associate - Lexus of London"}
@@ -157,6 +157,7 @@
 {"company":"OpenRoad Auto","first_seen":"2026-12-12","id":"bamboohr:orag:5134","location":"Burnaby, British Columbia","team":"Service","title":"Greeter - OpenRoad Audi Boundary"}
 {"company":"OpenRoad Auto","first_seen":"2026-12-15","id":"bamboohr:orag:5136","location":"Vancouver, British Columbia","team":"Service","title":"Service Manager - The BMW Store"}
 {"company":"OpenRoad Auto","first_seen":"2026-12-15","id":"bamboohr:orag:5137","location":"Brampton, Ontario","team":"Sales","title":"Product Advisor - Brampton East Toyota"}
+{"company":"OpenRoad Auto","first_seen":"2027-01-01","id":"bamboohr:orag:5138","location":"Surrey, British Columbia","team":"Service","title":"Apprentice Technician - Mercedes-Benz Surrey"}
 {"company":"OpenRoad Auto","first_seen":"2026-12-16","id":"bamboohr:orag:5139","location":"Richmond, British Columbia","team":"Sales","title":"Product Advisor - OpenRoad Lexus Richmond"}
 {"company":"OpenRoad Auto","first_seen":"2026-12-16","id":"bamboohr:orag:5140","location":"Burnaby, British Columbia","team":"Service","title":"Mobility Coordinator - OpenRoad Audi Boundary"}
 {"closed_at":"2026-12-30","company":"OpenRoad Auto","first_seen":"2026-12-17","id":"bamboohr:orag:5141","location":"Langley, British Columbia","team":"Sales","title":"Reception Associate - Porsche Centre Langley"}
