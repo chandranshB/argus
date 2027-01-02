@@ -32,7 +32,7 @@
 {"company":"Enva","first_seen":"2026-11-08","id":"pinpoint:enva:42ce9915-0c02-489c-9334-c063cc3b6099","location":"Perth","skills":["customer_service"],"title":"HGV Driver/Loader"}
 {"company":"Enva","first_seen":"2026-11-08","id":"pinpoint:enva:440d5f5e-2dd9-4d46-a233-e6c594fcd0c8","location":"Portlaoise","skills":["powerpoint"],"title":"Health and Safety Officer","years":2}
 {"company":"Enva","first_seen":"2026-11-09","id":"pinpoint:enva:47491f7b-3d7a-407b-9603-cab0c6e10867","location":"Cork","title":"Graduate Engineer Water & WasteWater"}
-{"company":"Enva","first_seen":"2026-11-08","id":"pinpoint:enva:49afda25-6ab5-44c4-b5e5-2a3a085975a3","location":"Stourbridge","skills":["preventive_maintenance","welding"],"title":"Multiskilled Maintenance Engineer"}
+{"closed_at":"2027-01-02","company":"Enva","first_seen":"2026-11-08","id":"pinpoint:enva:49afda25-6ab5-44c4-b5e5-2a3a085975a3","location":"Stourbridge","skills":["preventive_maintenance","welding"],"title":"Multiskilled Maintenance Engineer"}
 {"company":"Enva","first_seen":"2026-10-19","id":"pinpoint:enva:49e5916a-e348-423e-baf4-cab888b8368c","location":"Enniscorthy","title":"HGV Class C Driver & Industrial Jet Vac Specialist"}
 {"company":"Enva","first_seen":"2026-12-10","id":"pinpoint:enva:4a0b24d1-f942-4211-ad6c-6f8b90e587c7","location":"Enniscorthy","skills":["project_management","ms_office","powerpoint"],"title":"Engineer - Drainage Services","years":3}
 {"closed_at":"2026-12-09","company":"Enva","first_seen":"2026-11-11","id":"pinpoint:enva:4b438c49-a337-4e9b-a3aa-eb40b1992e0d","location":"Linwood","title":"Baler Operator"}
@@ -78,7 +78,7 @@
 {"company":"Enva","first_seen":"2026-12-22","id":"pinpoint:enva:cf5f9f11-6b36-491a-82f9-7af86fcc350d","location":"Newbridge","skills":["procurement","time_management","forecasting","ms_office"],"title":"Operations Administrator"}
 {"closed_at":"2026-11-20","company":"Enva","first_seen":"2026-11-11","id":"pinpoint:enva:d0da3fbd-ac21-4c49-818b-53052a73eba1","location":"Grantham","pay":[41501,41501,"GBP"],"skills":["preventive_maintenance","welding"],"title":"Maintenance/Reactive Engineer [4 on 4 off]","years":1}
 {"closed_at":"2026-12-02","company":"Enva","first_seen":"2026-11-08","id":"pinpoint:enva:d2731cb0-6fdc-4b3e-8486-1a888acbfb93","location":"Stourbridge","title":"General Operative [Pre Pick, 4 on 4 off]"}
-{"company":"Enva","first_seen":"2026-12-10","id":"pinpoint:enva:d6ab1861-f257-4268-bb26-aae5712f6825","location":"Colwick","skills":["welding","forklift"],"title":"Welder"}
+{"closed_at":"2027-01-02","company":"Enva","first_seen":"2026-12-10","id":"pinpoint:enva:d6ab1861-f257-4268-bb26-aae5712f6825","location":"Colwick","skills":["welding","forklift"],"title":"Welder"}
 {"company":"Enva","first_seen":"2026-10-19","id":"pinpoint:enva:db10a6d4-4dff-4e05-86ac-3444055812ce","location":"Enniscorthy","title":"Trainee Industrial Services Jet Vac Operative /Driver"}
 {"company":"Enva","first_seen":"2026-10-28","id":"pinpoint:enva:dba0a955-1543-4e4b-a134-92f2053a9367","location":"Wesley Street","pay":[40000,45000,"GBP"],"skills":["time_management"],"title":"HGV DRIVER"}
 {"company":"Enva","first_seen":"2026-11-16","id":"pinpoint:enva:dbd5a2fa-bf91-4ac3-8db9-03422a0abba2","location":"Whetstone","skills":["customer_service"],"title":"HGV Utility Driver - Trade Waste & Skips"}
